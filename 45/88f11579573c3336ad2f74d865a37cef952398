@@ -1,0 +1,64 @@
+replay/pulse.vcd
+  s_44dbc98abbf8d8::t_f29849f2627c73 1-15
+frontend/check_wave.py
+  s_44dbc98abbf8d8::t_a3422e3ee1fabf 1-56,59-62,65-72,74-95,97-108,111-184
+  s_44dbc98abbf8d8::t_dc20562be52684 57-58,63-64,73,96,109-110
+frontend/sll.json
+  s_44dbc98abbf8d8::t_26ccde7addb88f 1-6
+frontend/dot4.json
+  s_44dbc98abbf8d8::t_a3422e3ee1fabf 1-6
+replay/README.md
+  s_44dbc98abbf8d8::t_f29849f2627c73 1-41,48-49,52-59,61-62,64-68,70-74
+  s_44dbc98abbf8d8::t_a740e957b92b3e 42-47,50-51,60,63,69,75-87
+frontend/README.md
+  s_44dbc98abbf8d8::t_26ccde7addb88f 1-4,7-9,13-60
+  s_44dbc98abbf8d8::t_aa4b34572aaa0b 5-6,10-12,61-66
+  s_44dbc98abbf8d8::t_2865286ba1978a 67
+frontend/test_check_wave.py
+  s_44dbc98abbf8d8::t_aaaa93a8eeb96c 1-31,39-53,55-72
+  s_44dbc98abbf8d8::t_aa4b34572aaa0b 32-38,54
+.gitignore
+  s_44dbc98abbf8d8::t_4ff03f1b44a972 1-4
+Makefile
+  s_44dbc98abbf8d8::t_8a26577b2c9c52 1-15
+README.md
+  s_44dbc98abbf8d8::t_da9128f01b8fcb 1-30
+frontend/parity.json
+  s_44dbc98abbf8d8::t_e2f0eb3fa26186 1-6
+replay/__init__.py
+  s_44dbc98abbf8d8::t_304bab2af25e5c 1
+replay/aperture.py
+  s_44dbc98abbf8d8::t_405b2fdb9cc821 1-102
+replay/check.sh
+  s_44dbc98abbf8d8::t_c53e0934a57194 1-29
+replay/test_aperture.py
+  s_44dbc98abbf8d8::t_118ac2790e5592 1-88
+timing/README.md
+  s_44dbc98abbf8d8::t_009945180510c5 1-103
+timing/__init__.py
+  s_44dbc98abbf8d8::t_340fb6a7d37107 1
+timing/examples/balanced.json
+  s_44dbc98abbf8d8::t_527f489467144a 1-23
+timing/examples/collision.json
+  s_44dbc98abbf8d8::t_f14adfc8005dba 1-23
+timing/test_window.py
+  s_44dbc98abbf8d8::t_5855707e7f5044 1-177
+timing/window.py
+  s_44dbc98abbf8d8::t_4b7973cfbddf18 1-163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4588f11579573c3336ad2f74d865a37cef952398",
+  "prompts": {},
+  "sessions": {
+    "s_44dbc98abbf8d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2be01-af77-7bb3-8e8a-81b9dfc56ab0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Zeb Taylor <zceboys@gmail.com>"
+    }
+  }
+}
