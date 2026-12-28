@@ -1,0 +1,6 @@
+{
+  "top": "sll_wave",
+  "clock": "clk",
+  "launch": ["data", "shamt"],
+  "capture": ["result"]
+}

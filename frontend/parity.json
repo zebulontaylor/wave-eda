@@ -1,0 +1,6 @@
+{
+  "top": "parity_wave",
+  "clock": "clk",
+  "launch": ["data"],
+  "capture": ["result"]
+}

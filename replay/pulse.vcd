@@ -1,0 +1,15 @@
+$timescale 1ps $end
+$scope module dut $end
+$var wire 1 ! D $end
+$upscope $end
+$enddefinitions $end
+$dumpvars
+0!
+$end
+#65
+1!
+#66
+0!
+#68
+1!
+#130

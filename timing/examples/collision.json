@@ -1,0 +1,23 @@
+{
+  "uncertainty_ps": 20,
+  "corners": [
+    {
+      "name": "slow",
+      "endpoints": [
+        {"name": "result/D", "early_ps": 670, "late_ps": 930, "setup_ps": 50, "hold_ps": 20}
+      ],
+      "internal": [
+        {"name": "merge/Y", "early_ps": 170, "late_ps": 670, "guard_ps": 40}
+      ]
+    },
+    {
+      "name": "fast",
+      "endpoints": [
+        {"name": "result/D", "early_ps": 590, "late_ps": 800, "setup_ps": 40, "hold_ps": 20}
+      ],
+      "internal": [
+        {"name": "merge/Y", "early_ps": 190, "late_ps": 530, "guard_ps": 40}
+      ]
+    }
+  ]
+}
