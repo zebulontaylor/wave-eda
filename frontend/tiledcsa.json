@@ -1,0 +1,6 @@
+{
+  "top": "tiledcsa_wave",
+  "clock": "clk",
+  "launch": ["rows", "cols"],
+  "capture": ["sums"]
+}

@@ -1,0 +1,6 @@
+{
+  "top": "dot4compact_wave",
+  "clock": "clk",
+  "launch": ["a", "b"],
+  "capture": ["sum"]
+}

@@ -1,0 +1,6 @@
+{
+  "top": "tiled_wave",
+  "clock": "clk",
+  "launch": ["rows", "cols"],
+  "capture": ["sums"]
+}

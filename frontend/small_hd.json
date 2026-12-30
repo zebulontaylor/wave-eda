@@ -1,0 +1,6 @@
+{
+  "top": "small_hd_wave",
+  "clock": "clk",
+  "launch": ["a", "b"],
+  "capture": ["result"]
+}
