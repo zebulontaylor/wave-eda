@@ -1,0 +1,59 @@
+{
+  "trial": "tile_k3g",
+  "corner": "tt",
+  "k": 3,
+  "phase_ps": 0,
+  "words": 10000,
+  "route_sha256": {
+    "tt.sdf": "fffcf36f9026bbaffa684e4181081d2455c461d5be400142cc32c28825629d6a",
+    "timing.json": "1ab7a2fc262b93d52fa5de22033bf560dd35207193c160d859e7bd3d8875c280",
+    "routed.v": "e19162ed06fbade1829cdcc6e3756368eab16a1de3e3f04c45b808a58bac2d5e",
+    "trial": "046428638bdc67dd32fa5638686a52e15c506b8b608c41825b9c194e32bb9623"
+  },
+  "window": {
+    "min_period_ps": 1473,
+    "max_period_ps": 1380,
+    "feasible": false,
+    "pulse_floor_ps": 1179,
+    "data_floor_ps": 1473
+  },
+  "directional": {
+    "threshold_fs": 1612873,
+    "uncertainty_ps": 20,
+    "min_period_ps": 1633,
+    "source": "d00_168_/X",
+    "sink": "wp_delay_367_0/A",
+    "sdf_sha256": "fffcf36f9026bbaffa684e4181081d2455c461d5be400142cc32c28825629d6a"
+  },
+  "seeds": {
+    "bench": "0xd1b54a32d192ed03",
+    "holdout": "0x53e6da4102bc89a7"
+  },
+  "words_sha256": {
+    "bench": "a5e4c7ea51b59c42c1c51824aeaf078589aa4480883c9902cbc6f95f3101f06d",
+    "holdout": "a2b5af42c6d5f9946b8e58afa6a9d72abb3e0146cc4af2b5f26c6a15deb317d4"
+  },
+  "answers_sha256": {
+    "bench": "eca2ef2a366ad8ab7d311de5989becaf118c31a6601d97dba35e31a41c162295",
+    "holdout": "ee7dc502c9fbbfcc04a879358414fb5f1018a2f32575220823ef157bc3af37c6"
+  },
+  "capacity": 32016,
+  "backend": "cuda",
+  "ideal_capture_latency_ps": [
+    3300,
+    5600
+  ],
+  "periods_ps": {
+    "1250": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[35704,23772]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[34796,23132]},"best_sample_errors":1009,"best_total_errors":2356,"sample_ps":[],"aperture_ps":[]},
+    "1300": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[7692,9438]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[7648,8926]},"best_sample_errors":616,"best_total_errors":1459,"sample_ps":[],"aperture_ps":[]},
+    "1350": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[1182,1824]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[1201,1784]},"best_sample_errors":352,"best_total_errors":867,"sample_ps":[],"aperture_ps":[]},
+    "1375": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[532,529]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[516,545]},"best_sample_errors":260,"best_total_errors":690,"sample_ps":[],"aperture_ps":[]},
+    "1400": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[166,239]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[151,245]},"best_sample_errors":190,"best_total_errors":563,"sample_ps":[],"aperture_ps":[]},
+    "1425": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[79,179]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[88,154]},"best_sample_errors":117,"best_total_errors":399,"sample_ps":[],"aperture_ps":[]},
+    "1450": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[132,135]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[285,376]},"best_sample_errors":68,"best_total_errors":306,"sample_ps":[],"aperture_ps":[]},
+    "1460": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[139,221]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[381,488]},"best_sample_errors":39,"best_total_errors":243,"sample_ps":[],"aperture_ps":[]},
+    "1473": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[294,266]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[589,574]},"best_sample_errors":20,"best_total_errors":179,"sample_ps":[],"aperture_ps":[]},
+    "1490": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[383,348]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[723,872]},"best_sample_errors":9,"best_total_errors":130,"sample_ps":[],"aperture_ps":[]},
+    "1510": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[783,880]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[1940,1875]},"best_sample_errors":5,"best_total_errors":94,"sample_ps":[],"aperture_ps":[]}
+  }
+}

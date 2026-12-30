@@ -1,0 +1,72 @@
+{
+  "drive_launch": true,
+  "trial": "tile_k3phase",
+  "corner": "ff",
+  "k": 3,
+  "phase_ps": 0,
+  "words": 10000,
+  "route_sha256": {
+    "ff.sdf": "c6621525a19a837d1763eed5b2b688f0203001bc82a7b3b65bfef119d7e46f59",
+    "timing.json": "618c38b66c090fedb0dbbe97c6bde08b917787e422da1f8649ed58f22d432cbe",
+    "routed.v": "deb8da3b517bfc4d4472ea53a4773f1364cdf77f4600872b717553b5d82b0a01",
+    "trial": "aec604f46356956d9e882af63e6d009e9a39b6f1318e8af80893b87946946394"
+  },
+  "window": {
+    "min_period_ps": 999,
+    "max_period_ps": 717,
+    "feasible": false,
+    "pulse_floor_ps": 771,
+    "data_floor_ps": 999
+  },
+  "directional": {
+    "threshold_fs": 1109960,
+    "uncertainty_ps": 20,
+    "min_period_ps": 1130,
+    "source": "d10_197_/Y",
+    "sink": "d10_209_/B2",
+    "sdf_sha256": "c6621525a19a837d1763eed5b2b688f0203001bc82a7b3b65bfef119d7e46f59"
+  },
+  "seeds": {
+    "bench": "0xd1b54a32d192ed03",
+    "holdout": "0x53e6da4102bc89a7"
+  },
+  "words_sha256": {
+    "bench": "a5e4c7ea51b59c42c1c51824aeaf078589aa4480883c9902cbc6f95f3101f06d",
+    "holdout": "a2b5af42c6d5f9946b8e58afa6a9d72abb3e0146cc4af2b5f26c6a15deb317d4"
+  },
+  "answers_sha256": {
+    "bench": "eca2ef2a366ad8ab7d311de5989becaf118c31a6601d97dba35e31a41c162295",
+    "holdout": "ee7dc502c9fbbfcc04a879358414fb5f1018a2f32575220823ef157bc3af37c6"
+  },
+  "capacity": 32016,
+  "backend": "cuda",
+  "ideal_capture_latency_ps": [
+    1800,
+    3500
+  ],
+  "periods_ps": {
+    "800": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[1701,6367]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[1673,6151]},"best_sample_errors":1460,"best_total_errors":4635,"sample_ps":[],"aperture_ps":[]},
+    "825": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[430,1019]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[615,1176]},"best_sample_errors":899,"best_total_errors":3238,"sample_ps":[],"aperture_ps":[]},
+    "850": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[1412,1293]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[2061,1824]},"best_sample_errors":558,"best_total_errors":2105,"sample_ps":[],"aperture_ps":[]},
+    "875": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[4294,3573]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[6197,5126]},"best_sample_errors":280,"best_total_errors":1306,"sample_ps":[],"aperture_ps":[]},
+    "900": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[12100,9465]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[15404,11669]},"best_sample_errors":144,"best_total_errors":775,"sample_ps":[],"aperture_ps":[]},
+    "925": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[28984,21338]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[33017,22559]},"best_sample_errors":53,"best_total_errors":493,"sample_ps":[],"aperture_ps":[]},
+    "950": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[55990,34778]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[59822,34890]},"best_sample_errors":4,"best_total_errors":260,"sample_ps":[],"aperture_ps":[]},
+    "962": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[71243,40403]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[74961,40725]},"best_sample_errors":2,"best_total_errors":175,"sample_ps":[],"aperture_ps":[]},
+    "968": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[79331,43120]},"holdout":{"sample_ps":[[2510,2515]],"aperture_ps":[],"unshifted_errors":[82721,42814]},"best_sample_errors":1,"best_total_errors":115,"sample_ps":[],"aperture_ps":[]},
+    "971": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[82558,43259]},"holdout":{"sample_ps":[[2510,2518]],"aperture_ps":[],"unshifted_errors":[85910,42907]},"best_sample_errors":1,"best_total_errors":92,"sample_ps":[],"aperture_ps":[]},
+    "973": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[84833,43811]},"holdout":{"sample_ps":[[2510,2520]],"aperture_ps":[],"unshifted_errors":[88049,43394]},"best_sample_errors":1,"best_total_errors":84,"sample_ps":[],"aperture_ps":[]},
+    "974": {"overflow":0,"bench":{"sample_ps":[[2510,2510]],"aperture_ps":[],"unshifted_errors":[85885,43617]},"holdout":{"sample_ps":[[2510,2521]],"aperture_ps":[],"unshifted_errors":[89072,43064]},"best_sample_errors":0,"best_total_errors":82,"sample_ps":[[2510,2510]],"aperture_ps":[]},
+    "975": {"overflow":0,"bench":{"sample_ps":[[2510,2511]],"aperture_ps":[],"unshifted_errors":[87003,43829]},"holdout":{"sample_ps":[[2510,2522]],"aperture_ps":[],"unshifted_errors":[90100,43254]},"best_sample_errors":0,"best_total_errors":82,"sample_ps":[[2510,2511]],"aperture_ps":[]},
+    "1000": {"overflow":0,"bench":{"sample_ps":[[2510,2536]],"aperture_ps":[],"unshifted_errors":[113137,42837]},"holdout":{"sample_ps":[[2510,2547]],"aperture_ps":[],"unshifted_errors":[115441,42106]},"best_sample_errors":0,"best_total_errors":6,"sample_ps":[[2510,2536]],"aperture_ps":[]},
+    "1012": {"overflow":0,"bench":{"sample_ps":[[2510,2548]],"aperture_ps":[],"unshifted_errors":[124043,41145]},"holdout":{"sample_ps":[[2510,2559]],"aperture_ps":[[2556,2559]],"unshifted_errors":[126461,40930]},"best_sample_errors":0,"best_total_errors":2,"sample_ps":[[2510,2548]],"aperture_ps":[]},
+    "1018": {"overflow":0,"bench":{"sample_ps":[[2510,2554]],"aperture_ps":[],"unshifted_errors":[128848,40031]},"holdout":{"sample_ps":[[2510,2565]],"aperture_ps":[[2556,2565]],"unshifted_errors":[131231,40088]},"best_sample_errors":0,"best_total_errors":2,"sample_ps":[[2510,2554]],"aperture_ps":[]},
+    "1019": {"overflow":0,"bench":{"sample_ps":[[2510,2555]],"aperture_ps":[],"unshifted_errors":[129461,39814]},"holdout":{"sample_ps":[[2510,2566]],"aperture_ps":[[2556,2566]],"unshifted_errors":[131852,39885]},"best_sample_errors":0,"best_total_errors":2,"sample_ps":[[2510,2555]],"aperture_ps":[]},
+    "1020": {"overflow":0,"bench":{"sample_ps":[[2510,2556]],"aperture_ps":[[2556,2556]],"unshifted_errors":[130204,39679]},"holdout":{"sample_ps":[[2510,2567]],"aperture_ps":[[2556,2567]],"unshifted_errors":[132522,39683]},"best_sample_errors":0,"best_total_errors":0,"sample_ps":[[2510,2556]],"aperture_ps":[[2556,2556]]},
+    "1021": {"overflow":0,"bench":{"sample_ps":[[2510,2557]],"aperture_ps":[[2556,2557]],"unshifted_errors":[130771,39675]},"holdout":{"sample_ps":[[2510,2568]],"aperture_ps":[[2556,2568]],"unshifted_errors":[133063,39615]},"best_sample_errors":0,"best_total_errors":0,"sample_ps":[[2510,2557]],"aperture_ps":[[2556,2557]]},
+    "1025": {"overflow":0,"bench":{"sample_ps":[[2510,2561]],"aperture_ps":[[2556,2561]],"unshifted_errors":[133782,38719]},"holdout":{"sample_ps":[[2510,2572]],"aperture_ps":[[2556,2572]],"unshifted_errors":[136646,39663]},"best_sample_errors":0,"best_total_errors":0,"sample_ps":[[2510,2561]],"aperture_ps":[[2556,2561]]},
+    "1050": {"overflow":0,"bench":{"sample_ps":[[2510,2586]],"aperture_ps":[[2556,2586]],"unshifted_errors":[150777,38608]},"holdout":{"sample_ps":[[2510,2597]],"aperture_ps":[[2556,2597]],"unshifted_errors":[154472,38996]},"best_sample_errors":0,"best_total_errors":0,"sample_ps":[[2510,2586]],"aperture_ps":[[2556,2586]]},
+    "1080": {"overflow":0,"bench":{"sample_ps":[[2510,2616]],"aperture_ps":[[2556,2616]],"unshifted_errors":[163107,36169]},"holdout":{"sample_ps":[[2510,2627]],"aperture_ps":[[2556,2627]],"unshifted_errors":[167691,34959]},"best_sample_errors":0,"best_total_errors":0,"sample_ps":[[2510,2616]],"aperture_ps":[[2556,2616]]},
+    "1120": {"overflow":0,"bench":{"sample_ps":[[2510,2656]],"aperture_ps":[[2556,2656]],"unshifted_errors":[172212,33294]},"holdout":{"sample_ps":[[2510,2667]],"aperture_ps":[[2556,2667]],"unshifted_errors":[178730,31117]},"best_sample_errors":0,"best_total_errors":0,"sample_ps":[[2510,2656]],"aperture_ps":[[2556,2656]]}
+  }
+}

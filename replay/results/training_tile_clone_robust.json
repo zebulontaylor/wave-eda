@@ -1,0 +1,461 @@
+{
+  "trial": "tile_clone_robust",
+  "preset_ps": 17300,
+  "step_ps": 100,
+  "first_ps": 15300,
+  "table_sha256": "7ebec19cf676ed249f19fdf2afd7cf1906bcaaa30d90dff286a3e83d588a4d15",
+  "paths_sha256": "0aeecfbec313550e3b3a4ad55dbdbb563daf918057189c0144b78da690ae56ec",
+  "training_words": 256,
+  "training_seed": "0xd1b54a32d192ed03",
+  "sweep_cycles": 10578,
+  "sweep_ps": 182999400,
+  "holdout_seed": 623017,
+  "holdout_launches": 2176,
+  "jitter_ps": 5,
+  "drift_ppm": 1000,
+  "scenarios": [
+    {
+      "tag": "ss",
+      "mode": "upper",
+      "percent": 0,
+      "changed_cells": 0,
+      "sdf_sha256": "f8e06dad79a2bc31babad6db04e9d17db30d9cc782e6787ba4797334598e3c4d",
+      "source_sdf_sha256": "f8e06dad79a2bc31babad6db04e9d17db30d9cc782e6787ba4797334598e3c4d",
+      "routed_def_sha256": "1ebd87649d491a0eba95618d699c1301287d38b94f0a40d3a9597b5b543f0559",
+      "timing_sha256": "381940603a1579be2268f76e4dbf5edf84310a8fc29b2baf2154f90a235bb2f4",
+      "netlist_sha256": "c89d0a488000184c36e284c8ac55221cea7710904c2f94af3a63abfce6ed5338",
+      "training_bit_errors": [
+        30,
+        23,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        5,
+        8,
+        17
+      ],
+      "selected_ps_by_guard": {
+        "0": 17300,
+        "1": 17300,
+        "4": 17300
+      },
+      "holdout": {
+        "17300": [
+          {
+            "period_ps": 17300,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 2072424,
+            "hold_min_fs": 1122742
+          },
+          {
+            "period_ps": 17277,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 2026424,
+            "hold_min_fs": 1145742
+          },
+          {
+            "period_ps": 17323,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 2118424,
+            "hold_min_fs": 1099742
+          }
+        ]
+      }
+    },
+    {
+      "tag": "ss",
+      "mode": "upper",
+      "percent": -5,
+      "changed_cells": 918,
+      "sdf_sha256": "9a055f1f5a22aa9e31d81a07bb76d291f58861b9998489b0b894f69a73a60a5e",
+      "source_sdf_sha256": "f8e06dad79a2bc31babad6db04e9d17db30d9cc782e6787ba4797334598e3c4d",
+      "routed_def_sha256": "1ebd87649d491a0eba95618d699c1301287d38b94f0a40d3a9597b5b543f0559",
+      "timing_sha256": "381940603a1579be2268f76e4dbf5edf84310a8fc29b2baf2154f90a235bb2f4",
+      "netlist_sha256": "c89d0a488000184c36e284c8ac55221cea7710904c2f94af3a63abfce6ed5338",
+      "training_bit_errors": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        4,
+        12,
+        19,
+        46,
+        52,
+        55,
+        61,
+        63,
+        72,
+        92,
+        102
+      ],
+      "selected_ps_by_guard": {
+        "0": 17300,
+        "1": 17300,
+        "4": 17200
+      },
+      "holdout": {
+        "17200": [
+          {
+            "period_ps": 17200,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 2346857,
+            "hold_min_fs": 359567
+          },
+          {
+            "period_ps": 17177,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 2300857,
+            "hold_min_fs": 382567
+          },
+          {
+            "period_ps": 17223,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 2392857,
+            "hold_min_fs": 336567
+          }
+        ],
+        "17300": [
+          {
+            "period_ps": 17300,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 2546857,
+            "hold_min_fs": 259567
+          },
+          {
+            "period_ps": 17277,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 2500857,
+            "hold_min_fs": 282567
+          },
+          {
+            "period_ps": 17323,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 2592857,
+            "hold_min_fs": 236567
+          }
+        ]
+      }
+    },
+    {
+      "tag": "ss",
+      "mode": "split",
+      "percent": -5,
+      "changed_cells": 1846,
+      "sdf_sha256": "91a9f3fade77d189387a2626aad69c8cc10c49dc2b33a62f21c5ddc65fa52560",
+      "source_sdf_sha256": "f8e06dad79a2bc31babad6db04e9d17db30d9cc782e6787ba4797334598e3c4d",
+      "routed_def_sha256": "1ebd87649d491a0eba95618d699c1301287d38b94f0a40d3a9597b5b543f0559",
+      "timing_sha256": "381940603a1579be2268f76e4dbf5edf84310a8fc29b2baf2154f90a235bb2f4",
+      "netlist_sha256": "c89d0a488000184c36e284c8ac55221cea7710904c2f94af3a63abfce6ed5338",
+      "training_bit_errors": [
+        46,
+        32,
+        19,
+        18,
+        6,
+        6,
+        3,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        10,
+        18,
+        46,
+        50,
+        51,
+        57,
+        60,
+        67,
+        77,
+        82
+      ],
+      "selected_ps_by_guard": {
+        "0": 17300,
+        "1": 17300,
+        "4": 17300
+      },
+      "holdout": {
+        "17300": [
+          {
+            "period_ps": 17300,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 883241,
+            "hold_min_fs": 375577
+          },
+          {
+            "period_ps": 17277,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 837241,
+            "hold_min_fs": 398577
+          },
+          {
+            "period_ps": 17323,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 929241,
+            "hold_min_fs": 352577
+          }
+        ]
+      }
+    },
+    {
+      "tag": "ss",
+      "mode": "split",
+      "percent": 5,
+      "changed_cells": 1846,
+      "sdf_sha256": "5f364b159be876d625490567b58cf2dc265ea52833eb088ba7d1490f41aab447",
+      "source_sdf_sha256": "f8e06dad79a2bc31babad6db04e9d17db30d9cc782e6787ba4797334598e3c4d",
+      "routed_def_sha256": "1ebd87649d491a0eba95618d699c1301287d38b94f0a40d3a9597b5b543f0559",
+      "timing_sha256": "381940603a1579be2268f76e4dbf5edf84310a8fc29b2baf2154f90a235bb2f4",
+      "netlist_sha256": "c89d0a488000184c36e284c8ac55221cea7710904c2f94af3a63abfce6ed5338",
+      "training_bit_errors": [
+        47,
+        33,
+        30,
+        20,
+        12,
+        3,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        5,
+        7,
+        9,
+        14,
+        29,
+        30,
+        36,
+        42,
+        47,
+        54,
+        70,
+        90
+      ],
+      "selected_ps_by_guard": {
+        "0": 17300,
+        "1": 17300,
+        "4": 17300
+      },
+      "holdout": {
+        "17300": [
+          {
+            "period_ps": 17300,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 1890004,
+            "hold_min_fs": 710284
+          },
+          {
+            "period_ps": 17277,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 1844004,
+            "hold_min_fs": 733284
+          },
+          {
+            "period_ps": 17323,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 1936004,
+            "hold_min_fs": 687284
+          }
+        ]
+      }
+    },
+    {
+      "tag": "ss",
+      "mode": "upper",
+      "percent": 5,
+      "changed_cells": 918,
+      "sdf_sha256": "8ec247f09e7ef4d111f42ef05e15cfc8759410980acbd843a03db1f0c25938f4",
+      "source_sdf_sha256": "f8e06dad79a2bc31babad6db04e9d17db30d9cc782e6787ba4797334598e3c4d",
+      "routed_def_sha256": "1ebd87649d491a0eba95618d699c1301287d38b94f0a40d3a9597b5b543f0559",
+      "timing_sha256": "381940603a1579be2268f76e4dbf5edf84310a8fc29b2baf2154f90a235bb2f4",
+      "netlist_sha256": "c89d0a488000184c36e284c8ac55221cea7710904c2f94af3a63abfce6ed5338",
+      "training_bit_errors": [
+        92,
+        77,
+        66,
+        42,
+        38,
+        33,
+        24,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        5,
+        7
+      ],
+      "selected_ps_by_guard": {
+        "0": 17300,
+        "1": 17300,
+        "4": 17300
+      },
+      "holdout": {
+        "17300": [
+          {
+            "period_ps": 17300,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 1427256,
+            "hold_min_fs": 1659353
+          },
+          {
+            "period_ps": 17277,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 1381256,
+            "hold_min_fs": 1682353
+          },
+          {
+            "period_ps": 17323,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 1473256,
+            "hold_min_fs": 1636353
+          }
+        ]
+      }
+    }
+  ]
+}

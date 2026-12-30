@@ -1,0 +1,185 @@
+{
+  "drive_launch": true,
+  "high_ps": 742,
+  "directed": [
+    "662d000055640000",
+    "5564000079cd0000"
+  ],
+  "directed_sha256": "9cbc13ec7c5a731e37d7b3c15eac947bd7dc52e2541ee98455683f3545c93fcb",
+  "trial": "tile_k3d",
+  "corner": "tt",
+  "k": 3,
+  "phase_ps": -653,
+  "words": 10000,
+  "route_sha256": {
+    "tt.sdf": "8bf9ca06ce974536631d24d98c6b92936c4b6330bb86e13c59b7d42999f3d8b1",
+    "timing.json": "c77655e11365259b9812ebbedb2551c071f366934818ea90a54394043eb4712d",
+    "routed.v": "d36868cdb9d1057246bbe9db09fc6ea7fc94f7da50111d731569f50f538addec",
+    "trial": "6ab4e327665f4eedaacdaeee6ef30f0c4511ba0baeb1d4005e93ee72fc729604"
+  },
+  "window": {
+    "min_period_ps": 1564,
+    "max_period_ps": 1600,
+    "feasible": true,
+    "pulse_floor_ps": 1122,
+    "data_floor_ps": 1564
+  },
+  "directional": {
+    "threshold_fs": 1563831,
+    "uncertainty_ps": 20,
+    "min_period_ps": 1584,
+    "source": "d10_197_/Y",
+    "sink": "d10_209_/B2",
+    "sdf_sha256": "f0234c23ef76f6b325bb6eeac1c90e6d3b46018b5af588a9ceb51eb34d63f25a"
+  },
+  "seeds": {
+    "bench": "0xd1b54a32d192ed03",
+    "holdout": "0x53e6da4102bc89a7"
+  },
+  "words_sha256": {
+    "bench": "5969a550dbe5cc6d1ed7396cf5c9957d71126cce1c2e5e5581c4b421bf51de72",
+    "holdout": "a2b5af42c6d5f9946b8e58afa6a9d72abb3e0146cc4af2b5f26c6a15deb317d4"
+  },
+  "answers_sha256": {
+    "bench": "0e053d3a51e2ffcd647087b63966ffe39172a3b00e315073240d29d6fcb3f128",
+    "holdout": "ee7dc502c9fbbfcc04a879358414fb5f1018a2f32575220823ef157bc3af37c6"
+  },
+  "cases": [
+    {
+      "changes": 450,
+      "captures": 680,
+      "sample_errors": 1,
+      "first_sample_error": {
+        "pin": "d11_192_/D",
+        "time_fs": 77348795,
+        "launch_id": 16,
+        "expected": 1,
+        "actual": 0,
+        "collision": false
+      },
+      "trace_errors": 0,
+      "first_trace_error": null,
+      "period_ps": 1336,
+      "expected_latency": 4,
+      "stimulus_count": 21,
+      "stopped_fs": 78551195,
+      "fill": {
+        "changes": 256,
+        "last_launch_q_fs": [
+          51776318,
+          53226300,
+          54448318,
+          55898300
+        ],
+        "first_capture_fs": 55948194,
+        "overlap_fs": 49894
+      },
+      "stimulus_sha256": "d98b04d3120c69aa0ea4b990a9a07d93b85fde01a0f9eefca3f9eca2669a1542",
+      "log_sha256": "9e01cac72257c4de48af1957a5caff20638e4cbe1ed52552bab6f9f43401ff23",
+      "trace_sha256": [
+        "5a1f377b6400e87eb6dc8401c06df8d81ecdd9e2792c690dbcc6de1865b112e2",
+        "7327c488ac055ea9aae5f91feb8bdf26da83987d5581b4ba2f85af8f28214189",
+        "01a094b57606a444578a277d33021b7b3513fa83c4e62686c3983d00a63ce846",
+        "c2b73fd62621d2dad6841bb8c68cb6c952a57f4574f86dc93b7c5dc24a8fbb95",
+        "d49cb727a916c44d3c167fe01e98b1f0d87cf6295874ac64b77ee31e3f4e8649",
+        "9638e8c53d351529f4e8618a4915ccc8fe40d7025fe9156d9af2fa036b93a2b7",
+        "dd77cb9bd3877a44820e0feb00adbbab0c280d57e06f53d1d92a0497e32d1803",
+        "8ce69ab19558cf3f78ab0befe9ce97d33711bd1982c1ec9a844e9a1247423dcf",
+        "528b91e0c284c427745a5b0af91469135d4e133eda849aee75c7b5692df04139",
+        "8be63294175a217e1af04453700e3718338e4709c76a8f4ef36bec1c94a51711",
+        "086206fa5836fc1e881a4bf52d9df5910f1563b864e13622969576f258bbd617",
+        "868f81a3f8c4f27ecbd9f377bddec6fc7f86d317d3537174e88d75feff0d37c0",
+        "ce0872d42b8264f4e363d78fb397eee5e9c024d054472cfe70affe8fb02a36a9",
+        "c5a56fcb1607675c226e885290ee5f6e89889fd86b75c6d9c304148e782b500d",
+        "3a681a5c49e92c6c8e5bdf867bf42580dcc26e66d784e78fc651e7dac0d11b1c",
+        "741f6ae50b87eff328b68152683f7c74c2dce372d649996aaf0904b20ea9c017",
+        "5692fa00970430eff3aae75da423b5f2815fde4a42ff3b5dbafa564d86a9e177",
+        "118d20a5b1783f46cf11b2f2d207f40bd931785ca10b29691ea4f55562b20420",
+        "f72e26b71233c1aea14d7ef7aff991bc4e9cb40a35467efdea96d4acdf5a57c8",
+        "8129ae27ff7c0a66696b8c3fb41c1bb6604cf223cc3938636694e0e5f8c0d98e",
+        "130085c9549823997360ef43d5ef9dbd7adc6b00b2716ebdddd2c714f1fe2df4",
+        "4a3285e1605544e4d9ae0e23af9c9480fea84812d7fc444a41773a050e1f6c4e",
+        "5f9e1b80c91bd47fcfa93d3840a92b7e48e95cf1b28e8d0a8d96298f6ef3cde7",
+        "c2d37fcbe342617b9545b605cf5216919261b39aeeb6f517555f0b981006da47",
+        "a78f2e4c42df78913e48c6ea5916ee6bf5e9ee8546d1db6c1864d3e8562efd8b",
+        "477508dbda58bea6d5aa589359d4bf600a5e2c3f6e8258487d79034cf800e227",
+        "ca4fabe24178c01391f80e997354f378bc836246bca1c2b9c4d651dacd0abf55",
+        "fc4105f4783b209e4cdf8a46a7a9c6adfa57a76b84fb6a58133936ccf8e52b5b",
+        "c84c1094cd020624f94f53c1f7916e1b84ddd67441e1002612de7c1d31a38e30",
+        "416422ba0640f406101a7760dfb65e087c88c977fcb455f9292547b6f20baa86",
+        "216ad10cacfdd114214ffdc6d0eabf274f74135d259856c063686d5a7c1eec1a",
+        "aaee175306d64f2952d1e1cbc3bcf69a9de4da6715442ca8f1660ea9c139f8a6",
+        "8ad17c9eccfa09dd1377b1de4dd340a279a0abea6d3ab94b53222088041f749d",
+        "a0d95c9bf0383a4c258d0adb6a6d6c0f1067577d88029f3c09bd95df53c1a1d4",
+        "5e4da70aedd2567d2fd225dc46f0c99142560f3334d802ffa1b9fd6697acec0f",
+        "21d166338bf70c10727dba3488900c3e0c0dc3e6741bc4c5dfa4c3e221512794",
+        "593e67842e89a6bf8438b2ca49018d497bb626bac84e6182e1870a8c34527c77",
+        "06f0eee89d62dd7ce746f183d6c88f8dbd367a8032d52b096b262d6d7361d4de",
+        "baddca5f2a5c5878029fbbbdf2d77d9156deff24ab616e7bb73e04a745fb40c4",
+        "2050b60e067989554c79f11de3d9cd87802e947a72f7d9e04fe5c05668beb247"
+      ],
+      "gate_manifest_sha256": "705dfcea15a49b71039e0445b45ec1b7f9e6c521528055224e144cbe3a07a631",
+      "cpu_cuda_verified": true,
+      "full_replay": {
+        "transitions": 32434363,
+        "cancellations": 915890,
+        "overflow": 0,
+        "capacity": 32016,
+        "sample_errors": 1,
+        "aperture_errors": 1,
+        "setup_min_fs": -85764,
+        "hold_min_fs": 2796,
+        "first_sample_error": {
+          "stream": 0,
+          "launch": 16,
+          "pin": "d11_192_/D",
+          "actual": 0,
+          "collision": false,
+          "expected": 1,
+          "edge_fs": 77348795,
+          "words": [
+            18446744073709551615,
+            0,
+            18446744073709551615,
+            7362540967253245952,
+            6153042992938418176,
+            4,
+            8
+          ],
+          "events": [
+            [
+              76521348,
+              1
+            ],
+            [
+              77345559,
+              0
+            ],
+            [
+              183282346,
+              1
+            ],
+            [
+              184504951,
+              0
+            ]
+          ]
+        },
+        "first_aperture_error": {
+          "stream": 0,
+          "launch": 16,
+          "pin": "d11_192_/D",
+          "time_fs": 77345559,
+          "bit": 0,
+          "dt_fs": -3236,
+          "slack_fs": -85764
+        },
+        "wrong_depth": {
+          "words": 9999,
+          "earlier_k": 9923,
+          "later_k": 9923
+        }
+      }
+    }
+  ]
+}

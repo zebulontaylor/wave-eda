@@ -1,0 +1,237 @@
+[
+  {
+    "trial": "tile_k3",
+    "route_sha256": {
+      "tt.sdf": "714b03d439d793ceda5fa1fc625672f226046d85fe3690bacc7ece6d97eb1cf8",
+      "timing.json": "a2eface28a624de465dd3f92a9d5b416d9ade1856ccb75c9468940645798cbcc",
+      "routed.v": "d1fcf2ee913048bb8c1cb9fc3dcebf801d4c153fb6551e6a800f827d20db03d2",
+      "trial": "6ccc37eec57febbb67cceb69d8e51dddc594c6dec88e5d6b07b36227b769498e"
+    },
+    "k": 3,
+    "ideal_phase_ps": 0,
+    "bench_center": 1931,
+    "cpu_cuda_verified": true,
+    "periods": [
+      {
+        "period_ps": 2028,
+        "pulse": {
+          "launch": 2,
+          "output_bit": 5,
+          "receiver": "d00_192_/D",
+          "capture_fs": 60762954,
+          "receiver_events": [
+            [
+              59793723,
+              0
+            ],
+            [
+              62335389,
+              1
+            ]
+          ],
+          "expected": 1,
+          "first_word": 0,
+          "words": [
+            "0x6d5bd065bdda943c",
+            "0x855b6c160eabae14",
+            "0xd439e5a7050ffc48",
+            "0xd745f1eb1413f1b0",
+            "0xad3513accc57ba53"
+          ],
+          "pin": "wp_delay_99_0/A",
+          "high_fs": [
+            58181662,
+            58786015
+          ],
+          "width_fs": 604353,
+          "delay_fs": 605896,
+          "margin_fs": -1543,
+          "due_fs": 58787558,
+          "emitted": false
+        },
+        "sample_errors": 1,
+        "aperture_errors": 0,
+        "overflow": 0
+      },
+      {
+        "period_ps": 2029,
+        "pulse": {
+          "launch": 2,
+          "output_bit": 5,
+          "receiver": "d00_192_/D",
+          "capture_fs": 60767954,
+          "receiver_events": [
+            [
+              59795723,
+              0
+            ],
+            [
+              62338389,
+              1
+            ]
+          ],
+          "expected": 1,
+          "first_word": 0,
+          "words": [
+            "0x6d5bd065bdda943c",
+            "0x855b6c160eabae14",
+            "0xd439e5a7050ffc48",
+            "0xd745f1eb1413f1b0",
+            "0xad3513accc57ba53"
+          ],
+          "pin": "wp_delay_99_0/A",
+          "high_fs": [
+            58183662,
+            58789015
+          ],
+          "width_fs": 605353,
+          "delay_fs": 605896,
+          "margin_fs": -543,
+          "due_fs": 58789558,
+          "emitted": false
+        },
+        "sample_errors": 1,
+        "aperture_errors": 0,
+        "overflow": 0
+      },
+      {
+        "period_ps": 2030,
+        "pulse": {
+          "launch": 2,
+          "output_bit": 5,
+          "receiver": "d00_192_/D",
+          "capture_fs": 60772954,
+          "receiver_events": [
+            [
+              59797723,
+              0
+            ],
+            [
+              60693017,
+              1
+            ],
+            [
+              61311182,
+              0
+            ],
+            [
+              62341389,
+              1
+            ]
+          ],
+          "expected": 1,
+          "first_word": 0,
+          "words": [
+            "0x6d5bd065bdda943c",
+            "0x855b6c160eabae14",
+            "0xd439e5a7050ffc48",
+            "0xd745f1eb1413f1b0",
+            "0xad3513accc57ba53"
+          ],
+          "pin": "wp_delay_99_0/A",
+          "high_fs": [
+            58185662,
+            58792015
+          ],
+          "width_fs": 606353,
+          "delay_fs": 605896,
+          "margin_fs": 457,
+          "due_fs": 58791558,
+          "emitted": true
+        },
+        "sample_errors": 0,
+        "aperture_errors": 0,
+        "overflow": 0
+      }
+    ]
+  },
+  {
+    "trial": "tile_k3b",
+    "route_sha256": {
+      "tt.sdf": "85d5f6a7b82fc09cac82c5ac66e39314bb3a6088e94335c6bfbd863e19c95c29",
+      "timing.json": "a03a08e0ddf63698919295528882a8115e99b910b3e90a5726a3c3038518aacf",
+      "routed.v": "096ae6cf8afce3dbf6e5cd355b8889c0582cee202cd12fdd144341c2a06b0800",
+      "trial": "dd05e77dd00efaaac3585a6f3634f0273464f8fa0b178f2938320f0ef0b9b26a"
+    },
+    "k": 4,
+    "ideal_phase_ps": -530,
+    "bench_center": 6217,
+    "cpu_cuda_verified": true,
+    "periods": [
+      {
+        "period_ps": 1477,
+        "pulse": {
+          "launch": 2,
+          "output_bit": 3,
+          "receiver": "d00_200_/D",
+          "capture_fs": 58960422,
+          "receiver_events": [
+            [
+              59714065,
+              1
+            ]
+          ],
+          "expected": 1,
+          "first_word": 0,
+          "words": [
+            "0xa344dbbce0c759a2",
+            "0x7a15a6e2bcc6ff91",
+            "0xa654d7dfbaeb62e",
+            "0x6d551d8f7cb5a0c2",
+            "0xb882cd848d3abb03"
+          ],
+          "pin": "wp_delay_150_0/A",
+          "high_fs": [
+            56226374,
+            56783214
+          ],
+          "width_fs": 556840,
+          "delay_fs": 557202,
+          "margin_fs": -362,
+          "due_fs": 56783576,
+          "emitted": false
+        },
+        "sample_errors": 1,
+        "aperture_errors": 0,
+        "overflow": 0
+      },
+      {
+        "period_ps": 1478,
+        "pulse": {
+          "launch": 2,
+          "output_bit": 3,
+          "receiver": "d00_200_/D",
+          "capture_fs": 58966422,
+          "receiver_events": [
+            [
+              58696499,
+              1
+            ]
+          ],
+          "expected": 1,
+          "first_word": 0,
+          "words": [
+            "0xa344dbbce0c759a2",
+            "0x7a15a6e2bcc6ff91",
+            "0xa654d7dfbaeb62e",
+            "0x6d551d8f7cb5a0c2",
+            "0xb882cd848d3abb03"
+          ],
+          "pin": "wp_delay_150_0/A",
+          "high_fs": [
+            56228374,
+            56786214
+          ],
+          "width_fs": 557840,
+          "delay_fs": 557202,
+          "margin_fs": 638,
+          "due_fs": 56785576,
+          "emitted": true
+        },
+        "sample_errors": 0,
+        "aperture_errors": 0,
+        "overflow": 0
+      }
+    ]
+  }
+]

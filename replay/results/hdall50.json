@@ -1,0 +1,39 @@
+{
+  "trial": "hdall50",
+  "top": "small_hd_wave",
+  "corner": "ss",
+  "period_ps": 3900,
+  "latency": 2,
+  "seed": "0xd1b54a32d192ed03",
+  "sdf_sha256": "375bd11ddac88e673cb8cfbafc565c0bb2c4d7231c816dd112064b6961268e49",
+  "first_sample_error": {
+    "pin": "_32_/D",
+    "launch_id": 198,
+    "time_fs": 831175309,
+    "expected": 0,
+    "actual": 1
+  },
+  "vcs_prefix": {
+    "bits": 8,
+    "D_changes": 648,
+    "C_captures": 1592,
+    "probe_changes": 340,
+    "probe_sha256": "a3abbc10521abafc4fa8e193f4f71fc4e304bf2e78cc5ac76df914ca16a486ca",
+    "trace_errors": 0
+  },
+  "replay": {
+    "engines": ["cpu", "cuda"],
+    "D_changes": 40195,
+    "C_captures": 80000,
+    "sample_errors": 53
+  },
+  "cell": "sky130_fd_sc_hd__clkdlybuf4s50_1",
+  "input": "wp_delay_0_0/A",
+  "output": "wp_delay_0_0/X",
+  "rise_fall_fs": [1750766, 1485529],
+  "wire_to_D_rise_fall_fs": [94, 92],
+  "input_events": [[820545750, 0], [822676215, 1], [828345750, 0], [829698984, 1], [838527963, 0]],
+  "D_events": [[822031371, 0], [824427075, 1], [840013584, 0]],
+  "pulse_width_fs": 1353234,
+  "cancelled_before_due_fs": 132295
+}

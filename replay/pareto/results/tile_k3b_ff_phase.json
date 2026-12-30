@@ -1,0 +1,66 @@
+{
+  "trial": "tile_k3b",
+  "corner": "ff",
+  "k": 3,
+  "phase_ps": 0,
+  "words": 10000,
+  "route_sha256": {
+    "ff.sdf": "76234bbccf539e95b38c11dc049baba613b4907060d9edb7b5d842771b8e0902",
+    "timing.json": "a03a08e0ddf63698919295528882a8115e99b910b3e90a5726a3c3038518aacf",
+    "routed.v": "096ae6cf8afce3dbf6e5cd355b8889c0582cee202cd12fdd144341c2a06b0800",
+    "trial": "dd05e77dd00efaaac3585a6f3634f0273464f8fa0b178f2938320f0ef0b9b26a"
+  },
+  "window": {
+    "min_period_ps": 1146,
+    "max_period_ps": 1188,
+    "feasible": true,
+    "pulse_floor_ps": 1043,
+    "data_floor_ps": 1146
+  },
+  "directional": {
+    "threshold_fs": 1120465,
+    "uncertainty_ps": 20,
+    "min_period_ps": 1141,
+    "source": "d01_193_/Y",
+    "sink": "wp_delay_348_0/A",
+    "sdf_sha256": "76234bbccf539e95b38c11dc049baba613b4907060d9edb7b5d842771b8e0902"
+  },
+  "seeds": {
+    "bench": "0xd1b54a32d192ed03",
+    "holdout": "0x53e6da4102bc89a7"
+  },
+  "words_sha256": {
+    "bench": "a5e4c7ea51b59c42c1c51824aeaf078589aa4480883c9902cbc6f95f3101f06d",
+    "holdout": "a2b5af42c6d5f9946b8e58afa6a9d72abb3e0146cc4af2b5f26c6a15deb317d4"
+  },
+  "answers_sha256": {
+    "bench": "eca2ef2a366ad8ab7d311de5989becaf118c31a6601d97dba35e31a41c162295",
+    "holdout": "ee7dc502c9fbbfcc04a879358414fb5f1018a2f32575220823ef157bc3af37c6"
+  },
+  "capacity": 32016,
+  "backend": "cuda",
+  "ideal_capture_latency_ps": [
+    2300,
+    4400
+  ],
+  "periods_ps": {
+    "800": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[177087,14595]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[183610,13836]},"best_sample_errors":4576,"best_total_errors":8286,"sample_ps":[],"aperture_ps":[]},
+    "825": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[177065,3542]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[184443,3478]},"best_sample_errors":2805,"best_total_errors":5159,"sample_ps":[],"aperture_ps":[]},
+    "850": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[176828,795]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[184269,1027]},"best_sample_errors":1656,"best_total_errors":3069,"sample_ps":[],"aperture_ps":[]},
+    "875": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[175576,6782]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[181804,8448]},"best_sample_errors":918,"best_total_errors":1682,"sample_ps":[],"aperture_ps":[]},
+    "900": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[168588,24040]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[171442,26125]},"best_sample_errors":542,"best_total_errors":797,"sample_ps":[],"aperture_ps":[]},
+    "925": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[156047,34758]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[156407,35336]},"best_sample_errors":232,"best_total_errors":332,"sample_ps":[],"aperture_ps":[]},
+    "950": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[138731,31817]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[137493,31231]},"best_sample_errors":75,"best_total_errors":119,"sample_ps":[],"aperture_ps":[]},
+    "975": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[114691,28275]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[113456,27946]},"best_sample_errors":28,"best_total_errors":36,"sample_ps":[],"aperture_ps":[]},
+    "1000": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[86740,26666]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[84401,27382]},"best_sample_errors":13,"best_total_errors":13,"sample_ps":[],"aperture_ps":[]},
+    "1012": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[72290,26600]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[70709,25545]},"best_sample_errors":9,"best_total_errors":9,"sample_ps":[],"aperture_ps":[]},
+    "1018": {"overflow":0,"bench":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[64768,26845]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[63697,24900]},"best_sample_errors":6,"best_total_errors":6,"sample_ps":[],"aperture_ps":[]},
+    "1021": {"overflow":0,"bench":{"sample_ps":[[3393,3478]],"aperture_ps":[[3438,3478]],"unshifted_errors":[60989,26778]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[59995,25000]},"best_sample_errors":2,"best_total_errors":2,"sample_ps":[],"aperture_ps":[]},
+    "1023": {"overflow":0,"bench":{"sample_ps":[[3393,3480]],"aperture_ps":[[3438,3480]],"unshifted_errors":[58240,26849]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[57379,25203]},"best_sample_errors":1,"best_total_errors":1,"sample_ps":[],"aperture_ps":[]},
+    "1024": {"overflow":0,"bench":{"sample_ps":[[3393,3481]],"aperture_ps":[[3438,3481]],"unshifted_errors":[56692,26944]},"holdout":{"sample_ps":[],"aperture_ps":[],"unshifted_errors":[55933,25307]},"best_sample_errors":1,"best_total_errors":1,"sample_ps":[],"aperture_ps":[]},
+    "1025": {"overflow":0,"bench":{"sample_ps":[[3393,3482]],"aperture_ps":[[3438,3482]],"unshifted_errors":[55413,26934]},"holdout":{"sample_ps":[[3393,3468]],"aperture_ps":[[3438,3468]],"unshifted_errors":[54671,25356]},"best_sample_errors":0,"best_total_errors":0,"sample_ps":[[3393,3468]],"aperture_ps":[[3438,3468]]},
+    "1050": {"overflow":0,"bench":{"sample_ps":[[3393,3507]],"aperture_ps":[[3438,3507]],"unshifted_errors":[24582,23112]},"holdout":{"sample_ps":[[3393,3493]],"aperture_ps":[[3438,3493]],"unshifted_errors":[23570,23118]},"best_sample_errors":0,"best_total_errors":0,"sample_ps":[[3393,3493]],"aperture_ps":[[3438,3493]]},
+    "1100": {"overflow":0,"bench":{"sample_ps":[[3393,3557]],"aperture_ps":[[3438,3557]],"unshifted_errors":[1036,3617]},"holdout":{"sample_ps":[[3393,3543]],"aperture_ps":[[3438,3543]],"unshifted_errors":[883,3619]},"best_sample_errors":0,"best_total_errors":0,"sample_ps":[[3393,3543]],"aperture_ps":[[3438,3543]]},
+    "1153": {"overflow":0,"bench":{"sample_ps":[[3393,3610]],"aperture_ps":[[3438,3610]],"unshifted_errors":[0,0]},"holdout":{"sample_ps":[[3393,3596]],"aperture_ps":[[3438,3596]],"unshifted_errors":[0,0]},"best_sample_errors":0,"best_total_errors":0,"sample_ps":[[3393,3596]],"aperture_ps":[[3438,3596]]}
+  }
+}

@@ -1,0 +1,1500 @@
+{
+  "trial": "tile_joint2",
+  "top": "tiledcsa_wave",
+  "seed": "0xd1b54a32d192ed03",
+  "words": 10000,
+  "uncertainty_ps": 20,
+  "cuda_checked": true,
+  "latency": 2,
+  "phase_ps": 0,
+  "fields": {
+    "tt_nominal_0": {
+      "tag": "tt",
+      "mode": "upper",
+      "percent": 0,
+      "changed_cells": 0,
+      "sdf_sha256": "1a577dbaa758351d2f12874168647c8a7554b88c8696de5fe6da9ae35083bb2e",
+      "source_sdf_sha256": "1a577dbaa758351d2f12874168647c8a7554b88c8696de5fe6da9ae35083bb2e",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "paths_sha256": "a8da3aad0906fa9acebf7ef41d007504261e46a2170d99a9e437a055070e8fe2",
+      "runs": {
+        "4800": {
+          "changes": 430243,
+          "captures": 400000,
+          "sample_errors": 0,
+          "first_sample_error": null,
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 37868386,
+          "cancellations": 985578,
+          "overflow": 0,
+          "period_ps": 4800,
+          "capacity": 30016,
+          "checked_vcs": true,
+          "setup_min_fs": 755346,
+          "hold_min_fs": 505131,
+          "aperture_errors": 0,
+          "passed": true
+        }
+      }
+    },
+    "tt_x_5": {
+      "tag": "tt",
+      "mode": "x",
+      "percent": 5,
+      "changed_cells": 2036,
+      "sdf_sha256": "7b27c5745189558c219d42334ee8d68184d07a2dcc868fe3a5d9e3e7b048f531",
+      "source_sdf_sha256": "1a577dbaa758351d2f12874168647c8a7554b88c8696de5fe6da9ae35083bb2e",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "paths_sha256": "a8da3aad0906fa9acebf7ef41d007504261e46a2170d99a9e437a055070e8fe2",
+      "runs": {
+        "4800": {
+          "changes": 436295,
+          "captures": 400000,
+          "sample_errors": 0,
+          "first_sample_error": null,
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 38300536,
+          "cancellations": 989524,
+          "overflow": 0,
+          "period_ps": 4800,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": 696252,
+          "hold_min_fs": 450627,
+          "aperture_errors": 0,
+          "nominal_aperture_errors": 0,
+          "passed": true
+        }
+      }
+    },
+    "tt_y_5": {
+      "tag": "tt",
+      "mode": "y",
+      "percent": 5,
+      "changed_cells": 2036,
+      "sdf_sha256": "894d08b09136ab3144066857ed6bdc99eaedc03439f131a215a397af8ad54bce",
+      "source_sdf_sha256": "1a577dbaa758351d2f12874168647c8a7554b88c8696de5fe6da9ae35083bb2e",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "paths_sha256": "a8da3aad0906fa9acebf7ef41d007504261e46a2170d99a9e437a055070e8fe2",
+      "runs": {
+        "4800": {
+          "changes": 428541,
+          "captures": 400000,
+          "sample_errors": 0,
+          "first_sample_error": null,
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 37754954,
+          "cancellations": 984186,
+          "overflow": 0,
+          "period_ps": 4800,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": 807452,
+          "hold_min_fs": 452235,
+          "aperture_errors": 0,
+          "nominal_aperture_errors": 0,
+          "passed": true
+        }
+      }
+    },
+    "tt_x_-5": {
+      "tag": "tt",
+      "mode": "x",
+      "percent": -5,
+      "changed_cells": 2036,
+      "sdf_sha256": "ff8cf92d9244e906c252cc2d67183619c19e4ec19728eaf0023a295b836254f7",
+      "source_sdf_sha256": "1a577dbaa758351d2f12874168647c8a7554b88c8696de5fe6da9ae35083bb2e",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "paths_sha256": "a8da3aad0906fa9acebf7ef41d007504261e46a2170d99a9e437a055070e8fe2",
+      "runs": {
+        "4800": {
+          "changes": 430509,
+          "captures": 400000,
+          "sample_errors": 0,
+          "first_sample_error": null,
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 37794940,
+          "cancellations": 984634,
+          "overflow": 0,
+          "period_ps": 4800,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": 804211,
+          "hold_min_fs": 458413,
+          "aperture_errors": 0,
+          "nominal_aperture_errors": 0,
+          "passed": true
+        }
+      }
+    },
+    "tt_y_-5": {
+      "tag": "tt",
+      "mode": "y",
+      "percent": -5,
+      "changed_cells": 2036,
+      "sdf_sha256": "799b19e74cfc67d72ebc8980c39b4f441a6c887a2b6c361a8c9299ed93972dad",
+      "source_sdf_sha256": "1a577dbaa758351d2f12874168647c8a7554b88c8696de5fe6da9ae35083bb2e",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "paths_sha256": "a8da3aad0906fa9acebf7ef41d007504261e46a2170d99a9e437a055070e8fe2",
+      "runs": {
+        "4800": {
+          "changes": 432201,
+          "captures": 400000,
+          "sample_errors": 0,
+          "first_sample_error": null,
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 37994118,
+          "cancellations": 988732,
+          "overflow": 0,
+          "period_ps": 4800,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": 507607,
+          "hold_min_fs": 351337,
+          "aperture_errors": 0,
+          "nominal_aperture_errors": 0,
+          "passed": true
+        }
+      }
+    },
+    "tt_upper_-5": {
+      "tag": "tt",
+      "mode": "upper",
+      "percent": -5,
+      "changed_cells": 991,
+      "sdf_sha256": "ef6171637d156fdb3850dabc71595cfc18d9dfded6d5f0eb6679e9b843d6d31c",
+      "source_sdf_sha256": "1a577dbaa758351d2f12874168647c8a7554b88c8696de5fe6da9ae35083bb2e",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "paths_sha256": "a8da3aad0906fa9acebf7ef41d007504261e46a2170d99a9e437a055070e8fe2",
+      "runs": {
+        "4800": {
+          "changes": 431083,
+          "captures": 400000,
+          "sample_errors": 0,
+          "first_sample_error": null,
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 37906740,
+          "cancellations": 986359,
+          "overflow": 0,
+          "period_ps": 4800,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": 802544,
+          "hold_min_fs": 239518,
+          "aperture_errors": 0,
+          "nominal_aperture_errors": 0,
+          "passed": true
+        }
+      }
+    },
+    "tt_split_-5": {
+      "tag": "tt",
+      "mode": "split",
+      "percent": -5,
+      "changed_cells": 2036,
+      "sdf_sha256": "e120a8ee992edccd7550de0c325c8fcb86bccdbc6aeb83aa8457fc2ff03355ea",
+      "source_sdf_sha256": "1a577dbaa758351d2f12874168647c8a7554b88c8696de5fe6da9ae35083bb2e",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "paths_sha256": "a8da3aad0906fa9acebf7ef41d007504261e46a2170d99a9e437a055070e8fe2",
+      "runs": {
+        "4800": {
+          "changes": 434589,
+          "captures": 400000,
+          "sample_errors": 0,
+          "first_sample_error": null,
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 38107370,
+          "cancellations": 995906,
+          "overflow": 0,
+          "period_ps": 4800,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": 408685,
+          "hold_min_fs": 239518,
+          "aperture_errors": 0,
+          "nominal_aperture_errors": 0,
+          "passed": true
+        }
+      }
+    },
+    "ff_nominal_0": {
+      "tag": "ff",
+      "mode": "upper",
+      "percent": 0,
+      "changed_cells": 0,
+      "sdf_sha256": "7b610b6d4c65dda4f12c6c23cc03fa1a86a84c2d29ae681051c8792dc992415e",
+      "source_sdf_sha256": "7b610b6d4c65dda4f12c6c23cc03fa1a86a84c2d29ae681051c8792dc992415e",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "paths_sha256": "d2be5659d3dfe67eca1dd1bd53cf3a17c66e3d06a53bcced36626ce199565dc3",
+      "runs": {
+        "3100": {
+          "changes": 409767,
+          "captures": 400000,
+          "sample_errors": 0,
+          "first_sample_error": null,
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 36947554,
+          "cancellations": 972601,
+          "overflow": 0,
+          "period_ps": 3100,
+          "capacity": 30016,
+          "checked_vcs": true,
+          "setup_min_fs": 607302,
+          "hold_min_fs": 283362,
+          "aperture_errors": 0,
+          "passed": true
+        }
+      }
+    },
+    "ff_x_5": {
+      "tag": "ff",
+      "mode": "x",
+      "percent": 5,
+      "changed_cells": 2034,
+      "sdf_sha256": "93f6e2b84734aaf864d583ad21baaa2c7181a6016c2cb4135c632800a5a8fdad",
+      "source_sdf_sha256": "7b610b6d4c65dda4f12c6c23cc03fa1a86a84c2d29ae681051c8792dc992415e",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "paths_sha256": "d2be5659d3dfe67eca1dd1bd53cf3a17c66e3d06a53bcced36626ce199565dc3",
+      "runs": {
+        "3100": {
+          "changes": 416895,
+          "captures": 400000,
+          "sample_errors": 0,
+          "first_sample_error": null,
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 37451328,
+          "cancellations": 974209,
+          "overflow": 0,
+          "period_ps": 3100,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": 567287,
+          "hold_min_fs": 252513,
+          "aperture_errors": 0,
+          "nominal_aperture_errors": 0,
+          "passed": true
+        }
+      }
+    },
+    "ff_y_5": {
+      "tag": "ff",
+      "mode": "y",
+      "percent": 5,
+      "changed_cells": 2034,
+      "sdf_sha256": "b031e17146a328dcb7c38e28b2eec55d606bb26b6861a7d63a080cbf0b9bc1f5",
+      "source_sdf_sha256": "7b610b6d4c65dda4f12c6c23cc03fa1a86a84c2d29ae681051c8792dc992415e",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "paths_sha256": "d2be5659d3dfe67eca1dd1bd53cf3a17c66e3d06a53bcced36626ce199565dc3",
+      "runs": {
+        "3100": {
+          "changes": 408053,
+          "captures": 400000,
+          "sample_errors": 0,
+          "first_sample_error": null,
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 36845236,
+          "cancellations": 972036,
+          "overflow": 0,
+          "period_ps": 3100,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": 642565,
+          "hold_min_fs": 272303,
+          "aperture_errors": 0,
+          "nominal_aperture_errors": 0,
+          "passed": true
+        }
+      }
+    },
+    "ff_x_-5": {
+      "tag": "ff",
+      "mode": "x",
+      "percent": -5,
+      "changed_cells": 2034,
+      "sdf_sha256": "ba51eb7293ed87ee606f2b51ddbcf5a5e0c769654a37aabaa89fa125653f3020",
+      "source_sdf_sha256": "7b610b6d4c65dda4f12c6c23cc03fa1a86a84c2d29ae681051c8792dc992415e",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "paths_sha256": "d2be5659d3dfe67eca1dd1bd53cf3a17c66e3d06a53bcced36626ce199565dc3",
+      "runs": {
+        "3100": {
+          "changes": 410373,
+          "captures": 400000,
+          "sample_errors": 0,
+          "first_sample_error": null,
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 36891670,
+          "cancellations": 970532,
+          "overflow": 0,
+          "period_ps": 3100,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": 574166,
+          "hold_min_fs": 284056,
+          "aperture_errors": 0,
+          "nominal_aperture_errors": 0,
+          "passed": true
+        }
+      }
+    },
+    "ff_y_-5": {
+      "tag": "ff",
+      "mode": "y",
+      "percent": -5,
+      "changed_cells": 2034,
+      "sdf_sha256": "b2e61e2cb55db1da085b6392b913a1bd2090455ff53c32fd6b1f06f3308c70f6",
+      "source_sdf_sha256": "7b610b6d4c65dda4f12c6c23cc03fa1a86a84c2d29ae681051c8792dc992415e",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "paths_sha256": "d2be5659d3dfe67eca1dd1bd53cf3a17c66e3d06a53bcced36626ce199565dc3",
+      "runs": {
+        "3100": {
+          "changes": 412515,
+          "captures": 400000,
+          "sample_errors": 0,
+          "first_sample_error": null,
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 37110228,
+          "cancellations": 973441,
+          "overflow": 0,
+          "period_ps": 3100,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": 448279,
+          "hold_min_fs": 184498,
+          "aperture_errors": 0,
+          "nominal_aperture_errors": 0,
+          "passed": true
+        }
+      }
+    },
+    "ff_upper_-5": {
+      "tag": "ff",
+      "mode": "upper",
+      "percent": -5,
+      "changed_cells": 990,
+      "sdf_sha256": "1c75589759be5679cee8dad7e105d64a8e93fd1669743c47ed37580320524391",
+      "source_sdf_sha256": "7b610b6d4c65dda4f12c6c23cc03fa1a86a84c2d29ae681051c8792dc992415e",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "paths_sha256": "d2be5659d3dfe67eca1dd1bd53cf3a17c66e3d06a53bcced36626ce199565dc3",
+      "runs": {
+        "3100": {
+          "changes": 411765,
+          "captures": 400000,
+          "sample_errors": 0,
+          "first_sample_error": null,
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 37021352,
+          "cancellations": 974381,
+          "overflow": 0,
+          "period_ps": 3100,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": 638985,
+          "hold_min_fs": 114381,
+          "aperture_errors": 0,
+          "nominal_aperture_errors": 0,
+          "passed": true
+        }
+      }
+    },
+    "ff_split_-5": {
+      "tag": "ff",
+      "mode": "split",
+      "percent": -5,
+      "changed_cells": 2034,
+      "sdf_sha256": "230f3a17956edd5442cbfc27bd54d8ebc49c8713721b3923181684c429138c9e",
+      "source_sdf_sha256": "7b610b6d4c65dda4f12c6c23cc03fa1a86a84c2d29ae681051c8792dc992415e",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "paths_sha256": "d2be5659d3dfe67eca1dd1bd53cf3a17c66e3d06a53bcced36626ce199565dc3",
+      "runs": {
+        "3100": {
+          "changes": 414775,
+          "captures": 400000,
+          "sample_errors": 0,
+          "first_sample_error": null,
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 37237378,
+          "cancellations": 979590,
+          "overflow": 0,
+          "period_ps": 3100,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": 382372,
+          "hold_min_fs": 114381,
+          "aperture_errors": 0,
+          "nominal_aperture_errors": 0,
+          "passed": true
+        }
+      }
+    },
+    "ss_nominal_0": {
+      "tag": "ss",
+      "mode": "upper",
+      "percent": 0,
+      "changed_cells": 0,
+      "sdf_sha256": "5ab55e391716475cbe3ed4b978322bd06279ee48ce77f50012cb15c8dd8c70ab",
+      "source_sdf_sha256": "5ab55e391716475cbe3ed4b978322bd06279ee48ce77f50012cb15c8dd8c70ab",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "paths_sha256": "711f141f519ba2c41be9b212a191126de73b3808b617a7f1777fc5bca8a7b9fb",
+      "runs": {
+        "18200": {
+          "changes": 507295,
+          "captures": 400000,
+          "sample_errors": 0,
+          "first_sample_error": null,
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 42824830,
+          "cancellations": 986235,
+          "overflow": 0,
+          "period_ps": 18200,
+          "capacity": 30016,
+          "checked_vcs": true,
+          "setup_min_fs": 1520144,
+          "hold_min_fs": 834040,
+          "aperture_errors": 0,
+          "passed": true,
+          "pair": {
+            "pin": "_2096_/D",
+            "bit": 16,
+            "words": [
+              "0xbfffffffffffffff",
+              "0x7fffffffffffffff"
+            ],
+            "expected": 1,
+            "actual": 1,
+            "capture_fs": 88631425,
+            "fall_fs": 89493530,
+            "dt_fs": 862105,
+            "repeated_actual": 1
+          },
+          "settling": {
+            "pin": "_2134_/D",
+            "bit": 38,
+            "words": [
+              "0x7a734c02f7997401",
+              "0xfa7c8182f7f966a9"
+            ],
+            "expected": 1,
+            "events_fs": [
+              [
+                21894827,
+                0
+              ],
+              [
+                24743334,
+                1
+              ],
+              [
+                25871089,
+                0
+              ],
+              [
+                34626891,
+                1
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "ss_x_5": {
+      "tag": "ss",
+      "mode": "x",
+      "percent": 5,
+      "changed_cells": 2036,
+      "sdf_sha256": "cb1edfb39b1d61682c3a9523f6de45b4fbd704a10282463f3d912dc5b5b320a6",
+      "source_sdf_sha256": "5ab55e391716475cbe3ed4b978322bd06279ee48ce77f50012cb15c8dd8c70ab",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "paths_sha256": "711f141f519ba2c41be9b212a191126de73b3808b617a7f1777fc5bca8a7b9fb",
+      "runs": {
+        "18200": {
+          "changes": 510135,
+          "captures": 400000,
+          "sample_errors": 0,
+          "first_sample_error": null,
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 43087020,
+          "cancellations": 987787,
+          "overflow": 0,
+          "period_ps": 18200,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": 1323346,
+          "hold_min_fs": 374403,
+          "aperture_errors": 0,
+          "nominal_aperture_errors": 0,
+          "passed": true
+        }
+      }
+    },
+    "ss_y_5": {
+      "tag": "ss",
+      "mode": "y",
+      "percent": 5,
+      "changed_cells": 2036,
+      "sdf_sha256": "ff6667beee56b12f619365702ee4e64a42122a3fa1c284898fcb92fba6d4dd61",
+      "source_sdf_sha256": "5ab55e391716475cbe3ed4b978322bd06279ee48ce77f50012cb15c8dd8c70ab",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "paths_sha256": "711f141f519ba2c41be9b212a191126de73b3808b617a7f1777fc5bca8a7b9fb",
+      "runs": {
+        "18200": {
+          "changes": 506453,
+          "captures": 400000,
+          "sample_errors": 0,
+          "first_sample_error": null,
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 42768182,
+          "cancellations": 985704,
+          "overflow": 0,
+          "period_ps": 18200,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": 614341,
+          "hold_min_fs": 461481,
+          "aperture_errors": 0,
+          "nominal_aperture_errors": 0,
+          "passed": true
+        }
+      }
+    },
+    "ss_x_-5": {
+      "tag": "ss",
+      "mode": "x",
+      "percent": -5,
+      "changed_cells": 2036,
+      "sdf_sha256": "3dbd89be5b58b031cf388060d4591177a29b6d5d48ac33c70e21ba37d7fb417b",
+      "source_sdf_sha256": "5ab55e391716475cbe3ed4b978322bd06279ee48ce77f50012cb15c8dd8c70ab",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "paths_sha256": "711f141f519ba2c41be9b212a191126de73b3808b617a7f1777fc5bca8a7b9fb",
+      "runs": {
+        "18200": {
+          "changes": 509423,
+          "captures": 400000,
+          "sample_errors": 0,
+          "first_sample_error": null,
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 42809890,
+          "cancellations": 984965,
+          "overflow": 0,
+          "period_ps": 18200,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": 926086,
+          "hold_min_fs": 382717,
+          "aperture_errors": 0,
+          "nominal_aperture_errors": 0,
+          "passed": true
+        }
+      }
+    },
+    "ss_y_-5": {
+      "tag": "ss",
+      "mode": "y",
+      "percent": -5,
+      "changed_cells": 2036,
+      "sdf_sha256": "5771bee4437f14e68e870743d824ae25e1fcc66a6c43e2bce8d257bfdd6df070",
+      "source_sdf_sha256": "5ab55e391716475cbe3ed4b978322bd06279ee48ce77f50012cb15c8dd8c70ab",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "paths_sha256": "711f141f519ba2c41be9b212a191126de73b3808b617a7f1777fc5bca8a7b9fb",
+      "runs": {
+        "18200": {
+          "changes": 509373,
+          "captures": 400000,
+          "sample_errors": 0,
+          "first_sample_error": null,
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 42925526,
+          "cancellations": 986569,
+          "overflow": 0,
+          "period_ps": 18200,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": 602155,
+          "hold_min_fs": 168716,
+          "aperture_errors": 0,
+          "nominal_aperture_errors": 0,
+          "passed": true
+        }
+      }
+    },
+    "ss_upper_-5": {
+      "tag": "ss",
+      "mode": "upper",
+      "percent": -5,
+      "changed_cells": 991,
+      "sdf_sha256": "18a818352e9782f3106b692d1437039e28b4fcba08e8c450f12444f09e3516ea",
+      "source_sdf_sha256": "5ab55e391716475cbe3ed4b978322bd06279ee48ce77f50012cb15c8dd8c70ab",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "paths_sha256": "711f141f519ba2c41be9b212a191126de73b3808b617a7f1777fc5bca8a7b9fb",
+      "runs": {
+        "18200": {
+          "changes": 509561,
+          "captures": 400000,
+          "sample_errors": 5,
+          "first_sample_error": {
+            "pin": "_2096_/D",
+            "time_fs": 2672969006,
+            "launch_id": 142,
+            "expected": 1,
+            "actual": 0,
+            "collision": false
+          },
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 42946332,
+          "cancellations": 986915,
+          "overflow": 0,
+          "period_ps": 18200,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": -438141,
+          "hold_min_fs": -55850,
+          "aperture_errors": 19,
+          "first_aperture_error": {
+            "stream": 0,
+            "launch": 142,
+            "pin": "_2096_/D",
+            "time_fs": 2672878147,
+            "bit": 0,
+            "dt_fs": -90859,
+            "slack_fs": -438141
+          },
+          "nominal_aperture_errors": 19,
+          "passed": false,
+          "pair": {
+            "pin": "_2096_/D",
+            "bit": 16,
+            "words": [
+              "0xbfffffffffffffff",
+              "0x7fffffffffffffff"
+            ],
+            "expected": 1,
+            "actual": 0,
+            "capture_fs": 88569006,
+            "fall_fs": 88478147,
+            "dt_fs": -90859,
+            "repeated_actual": 1
+          },
+          "settling": {
+            "pin": "_2134_/D",
+            "bit": 38,
+            "words": [
+              "0x7a734c02f7997401",
+              "0xfa7c8182f7f966a9"
+            ],
+            "expected": 1,
+            "events_fs": [
+              [
+                21718720,
+                0
+              ],
+              [
+                24567227,
+                1
+              ],
+              [
+                27077700,
+                0
+              ],
+              [
+                34626891,
+                1
+              ]
+            ]
+          }
+        },
+        "17700": {
+          "changes": 509561,
+          "captures": 400000,
+          "sample_errors": 0,
+          "first_sample_error": null,
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 42946332,
+          "cancellations": 986915,
+          "overflow": 0,
+          "period_ps": 17700,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": 720109,
+          "hold_min_fs": 381189,
+          "aperture_errors": 0,
+          "nominal_aperture_errors": 0,
+          "passed": true,
+          "pair": {
+            "pin": "_2096_/D",
+            "bit": 16,
+            "words": [
+              "0xbfffffffffffffff",
+              "0x7fffffffffffffff"
+            ],
+            "expected": 1,
+            "actual": 1,
+            "capture_fs": 87569006,
+            "fall_fs": 87978147,
+            "dt_fs": 409141,
+            "repeated_actual": 1
+          },
+          "settling": {
+            "pin": "_2134_/D",
+            "bit": 38,
+            "words": [
+              "0x7a734c02f7997401",
+              "0xfa7c8182f7f966a9"
+            ],
+            "expected": 1,
+            "events_fs": [
+              [
+                21718720,
+                0
+              ],
+              [
+                24567227,
+                1
+              ],
+              [
+                27077700,
+                0
+              ],
+              [
+                34626891,
+                1
+              ]
+            ]
+          }
+        },
+        "17673": {
+          "changes": 509561,
+          "captures": 400000,
+          "sample_errors": 0,
+          "first_sample_error": null,
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 42946332,
+          "cancellations": 986915,
+          "overflow": 0,
+          "period_ps": 17673,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": 666109,
+          "hold_min_fs": 408189,
+          "aperture_errors": 0,
+          "nominal_aperture_errors": 0,
+          "passed": true,
+          "pair": {
+            "pin": "_2096_/D",
+            "bit": 16,
+            "words": [
+              "0xbfffffffffffffff",
+              "0x7fffffffffffffff"
+            ],
+            "expected": 1,
+            "actual": 1,
+            "capture_fs": 87515006,
+            "fall_fs": 87951147,
+            "dt_fs": 436141,
+            "repeated_actual": 1
+          },
+          "settling": {
+            "pin": "_2134_/D",
+            "bit": 38,
+            "words": [
+              "0x7a734c02f7997401",
+              "0xfa7c8182f7f966a9"
+            ],
+            "expected": 1,
+            "events_fs": [
+              [
+                21718720,
+                0
+              ],
+              [
+                24567227,
+                1
+              ],
+              [
+                27077700,
+                0
+              ],
+              [
+                34626891,
+                1
+              ]
+            ]
+          }
+        },
+        "17650": {
+          "changes": 509561,
+          "captures": 400000,
+          "sample_errors": 0,
+          "first_sample_error": null,
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 42946332,
+          "cancellations": 986915,
+          "overflow": 0,
+          "period_ps": 17650,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": 620109,
+          "hold_min_fs": 431189,
+          "aperture_errors": 0,
+          "nominal_aperture_errors": 0,
+          "passed": true,
+          "pair": {
+            "pin": "_2096_/D",
+            "bit": 16,
+            "words": [
+              "0xbfffffffffffffff",
+              "0x7fffffffffffffff"
+            ],
+            "expected": 1,
+            "actual": 1,
+            "capture_fs": 87469006,
+            "fall_fs": 87928147,
+            "dt_fs": 459141,
+            "repeated_actual": 1
+          },
+          "settling": {
+            "pin": "_2134_/D",
+            "bit": 38,
+            "words": [
+              "0x7a734c02f7997401",
+              "0xfa7c8182f7f966a9"
+            ],
+            "expected": 1,
+            "events_fs": [
+              [
+                21718720,
+                0
+              ],
+              [
+                24567227,
+                1
+              ],
+              [
+                27077700,
+                0
+              ],
+              [
+                34626891,
+                1
+              ]
+            ]
+          }
+        },
+        "17627": {
+          "changes": 509561,
+          "captures": 400000,
+          "sample_errors": 0,
+          "first_sample_error": null,
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 42946332,
+          "cancellations": 986915,
+          "overflow": 0,
+          "period_ps": 17627,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": 574109,
+          "hold_min_fs": 454189,
+          "aperture_errors": 0,
+          "nominal_aperture_errors": 0,
+          "passed": true,
+          "pair": {
+            "pin": "_2096_/D",
+            "bit": 16,
+            "words": [
+              "0xbfffffffffffffff",
+              "0x7fffffffffffffff"
+            ],
+            "expected": 1,
+            "actual": 1,
+            "capture_fs": 87423006,
+            "fall_fs": 87905147,
+            "dt_fs": 482141,
+            "repeated_actual": 1
+          },
+          "settling": {
+            "pin": "_2134_/D",
+            "bit": 38,
+            "words": [
+              "0x7a734c02f7997401",
+              "0xfa7c8182f7f966a9"
+            ],
+            "expected": 1,
+            "events_fs": [
+              [
+                21718720,
+                0
+              ],
+              [
+                24567227,
+                1
+              ],
+              [
+                27077700,
+                0
+              ],
+              [
+                34626891,
+                1
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "ss_split_-5": {
+      "tag": "ss",
+      "mode": "split",
+      "percent": -5,
+      "changed_cells": 2036,
+      "sdf_sha256": "5e4601d0845f24a1266dce6f390e30a0b804be483bd785edf76513d9ab1e3044",
+      "source_sdf_sha256": "5ab55e391716475cbe3ed4b978322bd06279ee48ce77f50012cb15c8dd8c70ab",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "paths_sha256": "711f141f519ba2c41be9b212a191126de73b3808b617a7f1777fc5bca8a7b9fb",
+      "runs": {
+        "18200": {
+          "changes": 511457,
+          "captures": 400000,
+          "sample_errors": 5,
+          "first_sample_error": {
+            "pin": "_2096_/D",
+            "time_fs": 2673017744,
+            "launch_id": 142,
+            "expected": 1,
+            "actual": 0,
+            "collision": false
+          },
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 43069388,
+          "cancellations": 989621,
+          "overflow": 0,
+          "period_ps": 18200,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": -438141,
+          "hold_min_fs": -55850,
+          "aperture_errors": 21,
+          "first_aperture_error": {
+            "stream": 0,
+            "launch": 142,
+            "pin": "_2096_/D",
+            "time_fs": 2672926885,
+            "bit": 0,
+            "dt_fs": -90859,
+            "slack_fs": -438141
+          },
+          "nominal_aperture_errors": 21,
+          "passed": false,
+          "pair": {
+            "pin": "_2096_/D",
+            "bit": 16,
+            "words": [
+              "0xbfffffffffffffff",
+              "0x7fffffffffffffff"
+            ],
+            "expected": 1,
+            "actual": 0,
+            "capture_fs": 88617744,
+            "fall_fs": 88526885,
+            "dt_fs": -90859,
+            "repeated_actual": 1
+          },
+          "settling": {
+            "pin": "_2134_/D",
+            "bit": 38,
+            "words": [
+              "0x7a734c02f7997401",
+              "0xfa7c8182f7f966a9"
+            ],
+            "expected": 1,
+            "events_fs": [
+              [
+                22637212,
+                0
+              ],
+              [
+                25628114,
+                1
+              ],
+              [
+                28431123,
+                0
+              ],
+              [
+                36357846,
+                1
+              ]
+            ]
+          }
+        },
+        "17700": {
+          "changes": 511457,
+          "captures": 400000,
+          "sample_errors": 70,
+          "first_sample_error": {
+            "pin": "_2134_/D",
+            "time_fs": 3787087811,
+            "launch_id": 209,
+            "expected": 1,
+            "actual": 0,
+            "collision": false
+          },
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 43069388,
+          "cancellations": 989621,
+          "overflow": 0,
+          "period_ps": 17700,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": -403763,
+          "hold_min_fs": -106487,
+          "aperture_errors": 67,
+          "first_aperture_error": {
+            "stream": 0,
+            "launch": 209,
+            "pin": "_2134_/D",
+            "time_fs": 3787204470,
+            "bit": 1,
+            "dt_fs": 116659,
+            "slack_fs": -9341
+          },
+          "nominal_aperture_errors": 59,
+          "passed": false,
+          "pair": {
+            "pin": "_2096_/D",
+            "bit": 16,
+            "words": [
+              "0xbfffffffffffffff",
+              "0x7fffffffffffffff"
+            ],
+            "expected": 1,
+            "actual": 1,
+            "capture_fs": 87617744,
+            "fall_fs": 88026885,
+            "dt_fs": 409141,
+            "repeated_actual": 1
+          },
+          "settling": {
+            "pin": "_2134_/D",
+            "bit": 38,
+            "words": [
+              "0x7a734c02f7997401",
+              "0xfa7c8182f7f966a9"
+            ],
+            "expected": 1,
+            "events_fs": [
+              [
+                22637212,
+                0
+              ],
+              [
+                25628114,
+                1
+              ],
+              [
+                28431123,
+                0
+              ],
+              [
+                36357846,
+                1
+              ]
+            ]
+          }
+        },
+        "17673": {
+          "changes": 511457,
+          "captures": 400000,
+          "sample_errors": 85,
+          "first_sample_error": {
+            "pin": "_2134_/D",
+            "time_fs": 3781390811,
+            "launch_id": 209,
+            "expected": 1,
+            "actual": 0,
+            "collision": false
+          },
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 43069388,
+          "cancellations": 989621,
+          "overflow": 0,
+          "period_ps": 17673,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": -457763,
+          "hold_min_fs": -116839,
+          "aperture_errors": 76,
+          "first_aperture_error": {
+            "stream": 0,
+            "launch": 378,
+            "pin": "_2134_/D",
+            "time_fs": 6768201324,
+            "bit": 1,
+            "dt_fs": 73513,
+            "slack_fs": -52487
+          },
+          "nominal_aperture_errors": 73,
+          "passed": false,
+          "pair": {
+            "pin": "_2096_/D",
+            "bit": 16,
+            "words": [
+              "0xbfffffffffffffff",
+              "0x7fffffffffffffff"
+            ],
+            "expected": 1,
+            "actual": 1,
+            "capture_fs": 87563744,
+            "fall_fs": 87999885,
+            "dt_fs": 436141,
+            "repeated_actual": 1
+          },
+          "settling": {
+            "pin": "_2134_/D",
+            "bit": 38,
+            "words": [
+              "0x7a734c02f7997401",
+              "0xfa7c8182f7f966a9"
+            ],
+            "expected": 1,
+            "events_fs": [
+              [
+                22637212,
+                0
+              ],
+              [
+                25628114,
+                1
+              ],
+              [
+                28431123,
+                0
+              ],
+              [
+                36357846,
+                1
+              ]
+            ]
+          }
+        },
+        "17650": {
+          "changes": 511457,
+          "captures": 400000,
+          "sample_errors": 91,
+          "first_sample_error": {
+            "pin": "_2134_/D",
+            "time_fs": 3776537811,
+            "launch_id": 209,
+            "expected": 1,
+            "actual": 0,
+            "collision": false
+          },
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 43069388,
+          "cancellations": 989621,
+          "overflow": 0,
+          "period_ps": 17650,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": -503763,
+          "hold_min_fs": -118400,
+          "aperture_errors": 85,
+          "first_aperture_error": {
+            "stream": 0,
+            "launch": 378,
+            "pin": "_2134_/D",
+            "time_fs": 6759507324,
+            "bit": 1,
+            "dt_fs": 119513,
+            "slack_fs": -6487
+          },
+          "nominal_aperture_errors": 78,
+          "passed": false,
+          "pair": {
+            "pin": "_2096_/D",
+            "bit": 16,
+            "words": [
+              "0xbfffffffffffffff",
+              "0x7fffffffffffffff"
+            ],
+            "expected": 1,
+            "actual": 1,
+            "capture_fs": 87517744,
+            "fall_fs": 87976885,
+            "dt_fs": 459141,
+            "repeated_actual": 1
+          },
+          "settling": {
+            "pin": "_2134_/D",
+            "bit": 38,
+            "words": [
+              "0x7a734c02f7997401",
+              "0xfa7c8182f7f966a9"
+            ],
+            "expected": 1,
+            "events_fs": [
+              [
+                22637212,
+                0
+              ],
+              [
+                25628114,
+                1
+              ],
+              [
+                28431123,
+                0
+              ],
+              [
+                36357846,
+                1
+              ]
+            ]
+          }
+        },
+        "17627": {
+          "changes": 511457,
+          "captures": 400000,
+          "sample_errors": 99,
+          "first_sample_error": {
+            "pin": "_2134_/D",
+            "time_fs": 3771684811,
+            "launch_id": 209,
+            "expected": 1,
+            "actual": 0,
+            "collision": false
+          },
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 43069388,
+          "cancellations": 989621,
+          "overflow": 0,
+          "period_ps": 17627,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": -549763,
+          "hold_min_fs": -114965,
+          "aperture_errors": 92,
+          "first_aperture_error": {
+            "stream": 0,
+            "launch": 185,
+            "pin": "_2133_/D",
+            "time_fs": 3348106287,
+            "bit": 0,
+            "dt_fs": -530594,
+            "slack_fs": -24406
+          },
+          "nominal_aperture_errors": 84,
+          "passed": false,
+          "pair": {
+            "pin": "_2096_/D",
+            "bit": 16,
+            "words": [
+              "0xbfffffffffffffff",
+              "0x7fffffffffffffff"
+            ],
+            "expected": 1,
+            "actual": 1,
+            "capture_fs": 87471744,
+            "fall_fs": 87953885,
+            "dt_fs": 482141,
+            "repeated_actual": 1
+          },
+          "settling": {
+            "pin": "_2134_/D",
+            "bit": 38,
+            "words": [
+              "0x7a734c02f7997401",
+              "0xfa7c8182f7f966a9"
+            ],
+            "expected": 1,
+            "events_fs": [
+              [
+                22637212,
+                0
+              ],
+              [
+                25628114,
+                1
+              ],
+              [
+                28431123,
+                0
+              ],
+              [
+                36357846,
+                1
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "ss_upper_-2": {
+      "tag": "ss",
+      "mode": "upper",
+      "percent": -2,
+      "changed_cells": 991,
+      "sdf_sha256": "98d1649803f51f2771097de274a6281dd6901fb035e1f9c7a57c303a30a155a9",
+      "source_sdf_sha256": "5ab55e391716475cbe3ed4b978322bd06279ee48ce77f50012cb15c8dd8c70ab",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "paths_sha256": "711f141f519ba2c41be9b212a191126de73b3808b617a7f1777fc5bca8a7b9fb",
+      "runs": {
+        "18200": {
+          "changes": 507991,
+          "captures": 400000,
+          "sample_errors": 0,
+          "first_sample_error": null,
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 42855198,
+          "cancellations": 986091,
+          "overflow": 0,
+          "period_ps": 18200,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": 1720109,
+          "hold_min_fs": 452903,
+          "aperture_errors": 0,
+          "nominal_aperture_errors": 0,
+          "passed": true
+        }
+      }
+    },
+    "ss_upper_-3": {
+      "tag": "ss",
+      "mode": "upper",
+      "percent": -3,
+      "changed_cells": 991,
+      "sdf_sha256": "8fd302d1d30fcdb491b4e3d589802a668b790a547592792c8b93ad75c300d755",
+      "source_sdf_sha256": "5ab55e391716475cbe3ed4b978322bd06279ee48ce77f50012cb15c8dd8c70ab",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "paths_sha256": "711f141f519ba2c41be9b212a191126de73b3808b617a7f1777fc5bca8a7b9fb",
+      "runs": {
+        "18200": {
+          "changes": 508495,
+          "captures": 400000,
+          "sample_errors": 0,
+          "first_sample_error": null,
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 42879236,
+          "cancellations": 986433,
+          "overflow": 0,
+          "period_ps": 18200,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": 1720109,
+          "hold_min_fs": 262332,
+          "aperture_errors": 0,
+          "nominal_aperture_errors": 0,
+          "passed": true
+        }
+      }
+    },
+    "ss_upper_-4": {
+      "tag": "ss",
+      "mode": "upper",
+      "percent": -4,
+      "changed_cells": 991,
+      "sdf_sha256": "10fcec47c8cae69352d5e9312a8c734c16a2b047ad97f69a462820f5b0b59497",
+      "source_sdf_sha256": "5ab55e391716475cbe3ed4b978322bd06279ee48ce77f50012cb15c8dd8c70ab",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "paths_sha256": "711f141f519ba2c41be9b212a191126de73b3808b617a7f1777fc5bca8a7b9fb",
+      "runs": {
+        "18200": {
+          "changes": 508993,
+          "captures": 400000,
+          "sample_errors": 0,
+          "first_sample_error": null,
+          "trace_errors": 0,
+          "first_trace_error": null,
+          "transitions": 42900214,
+          "cancellations": 986279,
+          "overflow": 0,
+          "period_ps": 18200,
+          "capacity": 30016,
+          "checked_vcs": false,
+          "setup_min_fs": 1720109,
+          "hold_min_fs": 71760,
+          "aperture_errors": 0,
+          "nominal_aperture_errors": 0,
+          "passed": true
+        }
+      }
+    }
+  }
+}

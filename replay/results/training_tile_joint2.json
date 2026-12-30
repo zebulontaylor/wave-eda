@@ -1,0 +1,873 @@
+{
+  "trial": "tile_joint2",
+  "preset_ps": 18200,
+  "step_ps": 100,
+  "first_ps": 16200,
+  "table_sha256": "568a6597fb3cbd6056e50a55b33778a0f5828b3b2c232d0e1ab26fbd7f934c65",
+  "paths_sha256": "711f141f519ba2c41be9b212a191126de73b3808b617a7f1777fc5bca8a7b9fb",
+  "training_words": 256,
+  "training_seed": "0xd1b54a32d192ed03",
+  "sweep_cycles": 10578,
+  "sweep_ps": 192519600,
+  "holdout_seed": 623017,
+  "holdout_launches": 2176,
+  "jitter_ps": 5,
+  "drift_ppm": 1000,
+  "scenarios": [
+    {
+      "tag": "ss",
+      "mode": "upper",
+      "percent": 0,
+      "changed_cells": 0,
+      "sdf_sha256": "5ab55e391716475cbe3ed4b978322bd06279ee48ce77f50012cb15c8dd8c70ab",
+      "source_sdf_sha256": "5ab55e391716475cbe3ed4b978322bd06279ee48ce77f50012cb15c8dd8c70ab",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "training_bit_errors": [
+        23,
+        16,
+        10,
+        7,
+        4,
+        3,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        24,
+        25,
+        29,
+        47,
+        83,
+        108,
+        143,
+        167,
+        182
+      ],
+      "selected_ps_by_guard": {
+        "0": 18200,
+        "1": 18200,
+        "4": 18200
+      },
+      "holdout": {
+        "18200": [
+          {
+            "period_ps": 18200,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 1656491,
+            "hold_min_fs": 837105
+          },
+          {
+            "period_ps": 18176,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 1608491,
+            "hold_min_fs": 861105
+          },
+          {
+            "period_ps": 18224,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 1704491,
+            "hold_min_fs": 813105
+          }
+        ]
+      }
+    },
+    {
+      "tag": "ss",
+      "mode": "upper",
+      "percent": -5,
+      "changed_cells": 991,
+      "sdf_sha256": "18a818352e9782f3106b692d1437039e28b4fcba08e8c450f12444f09e3516ea",
+      "source_sdf_sha256": "5ab55e391716475cbe3ed4b978322bd06279ee48ce77f50012cb15c8dd8c70ab",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "training_bit_errors": [
+        18,
+        14,
+        9,
+        5,
+        3,
+        3,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        13,
+        13,
+        26,
+        26,
+        35,
+        48,
+        64,
+        86,
+        93,
+        103,
+        111,
+        126,
+        165,
+        196,
+        254,
+        296,
+        330,
+        372,
+        383
+      ],
+      "selected_ps_by_guard": {
+        "0": 18100,
+        "1": 18000,
+        "4": 17700
+      },
+      "holdout": {
+        "17700": [
+          {
+            "period_ps": 17700,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 656491,
+            "hold_min_fs": 384141
+          },
+          {
+            "period_ps": 17677,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 610491,
+            "hold_min_fs": 407141
+          },
+          {
+            "period_ps": 17723,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 702491,
+            "hold_min_fs": 361141
+          }
+        ],
+        "18000": [
+          {
+            "period_ps": 18000,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 1256491,
+            "hold_min_fs": 84141
+          },
+          {
+            "period_ps": 17977,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 1210491,
+            "hold_min_fs": 107141
+          },
+          {
+            "period_ps": 18023,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 1302491,
+            "hold_min_fs": 61141
+          }
+        ],
+        "18100": [
+          {
+            "period_ps": 18100,
+            "sample_errors": 0,
+            "aperture_errors": 1,
+            "setup_min_fs": 1456491,
+            "hold_min_fs": -15859,
+            "first_aperture_error": {
+              "stream": 0,
+              "launch": 62,
+              "pin": "_2096_/D",
+              "time_fs": 1210578147,
+              "bit": 0,
+              "dt_fs": 9141,
+              "slack_fs": -15859
+            }
+          },
+          {
+            "period_ps": 18076,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 1408491,
+            "hold_min_fs": 8141
+          },
+          {
+            "period_ps": 18124,
+            "sample_errors": 1,
+            "aperture_errors": 1,
+            "setup_min_fs": -514141,
+            "hold_min_fs": 20150,
+            "first_sample_error": {
+              "stream": 0,
+              "launch": 62,
+              "pin": "_2096_/D",
+              "actual": 0,
+              "collision": false,
+              "expected": 1,
+              "edge_fs": 1212105006
+            },
+            "first_aperture_error": {
+              "stream": 0,
+              "launch": 62,
+              "pin": "_2096_/D",
+              "time_fs": 1212090147,
+              "bit": 0,
+              "dt_fs": -14859,
+              "slack_fs": -514141
+            }
+          }
+        ],
+        "18200": [
+          {
+            "period_ps": 18200,
+            "sample_errors": 1,
+            "aperture_errors": 3,
+            "setup_min_fs": -438141,
+            "hold_min_fs": -55850,
+            "first_sample_error": {
+              "stream": 0,
+              "launch": 62,
+              "pin": "_2096_/D",
+              "actual": 0,
+              "collision": false,
+              "expected": 1,
+              "edge_fs": 1216969006
+            },
+            "first_aperture_error": {
+              "stream": 0,
+              "launch": 62,
+              "pin": "_2096_/D",
+              "time_fs": 1216878147,
+              "bit": 0,
+              "dt_fs": -90859,
+              "slack_fs": -438141
+            }
+          },
+          {
+            "period_ps": 18176,
+            "sample_errors": 1,
+            "aperture_errors": 3,
+            "setup_min_fs": -462141,
+            "hold_min_fs": -31850,
+            "first_sample_error": {
+              "stream": 0,
+              "launch": 62,
+              "pin": "_2096_/D",
+              "actual": 0,
+              "collision": false,
+              "expected": 1,
+              "edge_fs": 1215433006
+            },
+            "first_aperture_error": {
+              "stream": 0,
+              "launch": 62,
+              "pin": "_2096_/D",
+              "time_fs": 1215366147,
+              "bit": 0,
+              "dt_fs": -66859,
+              "slack_fs": -462141
+            }
+          },
+          {
+            "period_ps": 18224,
+            "sample_errors": 1,
+            "aperture_errors": 3,
+            "setup_min_fs": -414141,
+            "hold_min_fs": -79850,
+            "first_sample_error": {
+              "stream": 0,
+              "launch": 62,
+              "pin": "_2096_/D",
+              "actual": 0,
+              "collision": false,
+              "expected": 1,
+              "edge_fs": 1218505006
+            },
+            "first_aperture_error": {
+              "stream": 0,
+              "launch": 62,
+              "pin": "_2096_/D",
+              "time_fs": 1218390147,
+              "bit": 0,
+              "dt_fs": -114859,
+              "slack_fs": -414141
+            }
+          }
+        ]
+      }
+    },
+    {
+      "tag": "ss",
+      "mode": "split",
+      "percent": -5,
+      "changed_cells": 2036,
+      "sdf_sha256": "5e4601d0845f24a1266dce6f390e30a0b804be483bd785edf76513d9ab1e3044",
+      "source_sdf_sha256": "5ab55e391716475cbe3ed4b978322bd06279ee48ce77f50012cb15c8dd8c70ab",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "training_bit_errors": [
+        125,
+        103,
+        87,
+        69,
+        61,
+        53,
+        36,
+        23,
+        19,
+        13,
+        8,
+        5,
+        3,
+        3,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        13,
+        13,
+        14,
+        25,
+        29,
+        45,
+        62,
+        81,
+        93,
+        95,
+        108,
+        118,
+        153,
+        176,
+        201,
+        222,
+        249,
+        277,
+        289
+      ],
+      "selected_ps_by_guard": {
+        "0": 18100,
+        "1": 18000,
+        "4": null
+      },
+      "holdout": {
+        "18000": [
+          {
+            "period_ps": 18000,
+            "sample_errors": 2,
+            "aperture_errors": 2,
+            "setup_min_fs": -431010,
+            "hold_min_fs": -64056,
+            "first_sample_error": {
+              "stream": 4,
+              "launch": 75,
+              "pin": "_2122_/D",
+              "actual": 0,
+              "collision": false,
+              "expected": 1,
+              "edge_fs": 1438266424
+            },
+            "first_aperture_error": {
+              "stream": 4,
+              "launch": 75,
+              "pin": "_2122_/D",
+              "time_fs": 1438269368,
+              "bit": 1,
+              "dt_fs": 2944,
+              "slack_fs": -64056
+            }
+          },
+          {
+            "period_ps": 17977,
+            "sample_errors": 2,
+            "aperture_errors": 3,
+            "setup_min_fs": -477010,
+            "hold_min_fs": -18056,
+            "first_sample_error": {
+              "stream": 4,
+              "launch": 75,
+              "pin": "_2122_/D",
+              "actual": 0,
+              "collision": false,
+              "expected": 1,
+              "edge_fs": 1436495424
+            },
+            "first_aperture_error": {
+              "stream": 4,
+              "launch": 75,
+              "pin": "_2122_/D",
+              "time_fs": 1436544368,
+              "bit": 1,
+              "dt_fs": 48944,
+              "slack_fs": -18056
+            }
+          },
+          {
+            "period_ps": 18023,
+            "sample_errors": 1,
+            "aperture_errors": 2,
+            "setup_min_fs": -385010,
+            "hold_min_fs": 61141,
+            "first_aperture_error": {
+              "stream": 4,
+              "launch": 75,
+              "pin": "_2122_/D",
+              "time_fs": 1439994368,
+              "bit": 1,
+              "dt_fs": -43056,
+              "slack_fs": -70944
+            },
+            "first_sample_error": {
+              "stream": 4,
+              "launch": 81,
+              "pin": "_2133_/D",
+              "actual": 0,
+              "collision": false,
+              "expected": 1,
+              "edge_fs": 1548296881
+            }
+          }
+        ],
+        "18100": [
+          {
+            "period_ps": 18100,
+            "sample_errors": 1,
+            "aperture_errors": 2,
+            "setup_min_fs": -231010,
+            "hold_min_fs": -15859,
+            "first_aperture_error": {
+              "stream": 0,
+              "launch": 62,
+              "pin": "_2096_/D",
+              "time_fs": 1210626885,
+              "bit": 0,
+              "dt_fs": 9141,
+              "slack_fs": -15859
+            },
+            "first_sample_error": {
+              "stream": 4,
+              "launch": 81,
+              "pin": "_2133_/D",
+              "actual": 0,
+              "collision": false,
+              "expected": 1,
+              "edge_fs": 1554687881
+            }
+          },
+          {
+            "period_ps": 18076,
+            "sample_errors": 1,
+            "aperture_errors": 1,
+            "setup_min_fs": -279010,
+            "hold_min_fs": 8141,
+            "first_sample_error": {
+              "stream": 4,
+              "launch": 81,
+              "pin": "_2133_/D",
+              "actual": 0,
+              "collision": false,
+              "expected": 1,
+              "edge_fs": 1552695881
+            },
+            "first_aperture_error": {
+              "stream": 4,
+              "launch": 81,
+              "pin": "_2134_/D",
+              "time_fs": 1552419821,
+              "bit": 0,
+              "dt_fs": -275990,
+              "slack_fs": -279010
+            }
+          },
+          {
+            "period_ps": 18124,
+            "sample_errors": 2,
+            "aperture_errors": 2,
+            "setup_min_fs": -514141,
+            "hold_min_fs": 20150,
+            "first_sample_error": {
+              "stream": 0,
+              "launch": 62,
+              "pin": "_2096_/D",
+              "actual": 0,
+              "collision": false,
+              "expected": 1,
+              "edge_fs": 1212153744
+            },
+            "first_aperture_error": {
+              "stream": 0,
+              "launch": 62,
+              "pin": "_2096_/D",
+              "time_fs": 1212138885,
+              "bit": 0,
+              "dt_fs": -14859,
+              "slack_fs": -514141
+            }
+          }
+        ],
+        "18200": [
+          {
+            "period_ps": 18200,
+            "sample_errors": 2,
+            "aperture_errors": 5,
+            "setup_min_fs": -438141,
+            "hold_min_fs": -100662,
+            "first_sample_error": {
+              "stream": 0,
+              "launch": 62,
+              "pin": "_2096_/D",
+              "actual": 0,
+              "collision": false,
+              "expected": 1,
+              "edge_fs": 1217017744
+            },
+            "first_aperture_error": {
+              "stream": 0,
+              "launch": 62,
+              "pin": "_2096_/D",
+              "time_fs": 1216926885,
+              "bit": 0,
+              "dt_fs": -90859,
+              "slack_fs": -438141
+            }
+          },
+          {
+            "period_ps": 18176,
+            "sample_errors": 2,
+            "aperture_errors": 5,
+            "setup_min_fs": -462141,
+            "hold_min_fs": -52662,
+            "first_sample_error": {
+              "stream": 0,
+              "launch": 62,
+              "pin": "_2096_/D",
+              "actual": 0,
+              "collision": false,
+              "expected": 1,
+              "edge_fs": 1215481744
+            },
+            "first_aperture_error": {
+              "stream": 0,
+              "launch": 62,
+              "pin": "_2096_/D",
+              "time_fs": 1215414885,
+              "bit": 0,
+              "dt_fs": -66859,
+              "slack_fs": -462141
+            }
+          },
+          {
+            "period_ps": 18224,
+            "sample_errors": 1,
+            "aperture_errors": 4,
+            "setup_min_fs": -414141,
+            "hold_min_fs": -79850,
+            "first_sample_error": {
+              "stream": 0,
+              "launch": 62,
+              "pin": "_2096_/D",
+              "actual": 0,
+              "collision": false,
+              "expected": 1,
+              "edge_fs": 1218553744
+            },
+            "first_aperture_error": {
+              "stream": 0,
+              "launch": 62,
+              "pin": "_2096_/D",
+              "time_fs": 1218438885,
+              "bit": 0,
+              "dt_fs": -114859,
+              "slack_fs": -414141
+            }
+          }
+        ]
+      }
+    },
+    {
+      "tag": "ss",
+      "mode": "split",
+      "percent": 5,
+      "changed_cells": 2036,
+      "sdf_sha256": "ddd3f9fcbd96709d274e52e546c9da3068eb5a7244e0958a74671ef72d8ed25e",
+      "source_sdf_sha256": "5ab55e391716475cbe3ed4b978322bd06279ee48ce77f50012cb15c8dd8c70ab",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "training_bit_errors": [
+        40,
+        32,
+        23,
+        21,
+        15,
+        10,
+        8,
+        6,
+        5,
+        3,
+        3,
+        3,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        3,
+        30,
+        53,
+        57,
+        67,
+        87,
+        94,
+        110,
+        122,
+        139,
+        171,
+        210,
+        226,
+        263,
+        301,
+        327
+      ],
+      "selected_ps_by_guard": {
+        "0": 18200,
+        "1": 18200,
+        "4": 18100
+      },
+      "holdout": {
+        "18100": [
+          {
+            "period_ps": 18100,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 98119,
+            "hold_min_fs": 66001
+          },
+          {
+            "period_ps": 18076,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 50119,
+            "hold_min_fs": 90001
+          },
+          {
+            "period_ps": 18124,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 146119,
+            "hold_min_fs": 42001
+          }
+        ],
+        "18200": [
+          {
+            "period_ps": 18200,
+            "sample_errors": 5,
+            "aperture_errors": 5,
+            "setup_min_fs": -542001,
+            "hold_min_fs": 92113,
+            "first_sample_error": {
+              "stream": 3,
+              "launch": 103,
+              "pin": "_2118_/D",
+              "actual": 0,
+              "collision": false,
+              "expected": 1,
+              "edge_fs": 1963157041
+            },
+            "first_aperture_error": {
+              "stream": 3,
+              "launch": 103,
+              "pin": "_2118_/D",
+              "time_fs": 1963123042,
+              "bit": 0,
+              "dt_fs": -33999,
+              "slack_fs": -542001
+            }
+          },
+          {
+            "period_ps": 18176,
+            "sample_errors": 5,
+            "aperture_errors": 5,
+            "setup_min_fs": -566001,
+            "hold_min_fs": 116113,
+            "first_sample_error": {
+              "stream": 3,
+              "launch": 103,
+              "pin": "_2118_/D",
+              "actual": 0,
+              "collision": false,
+              "expected": 1,
+              "edge_fs": 1960637041
+            },
+            "first_aperture_error": {
+              "stream": 3,
+              "launch": 103,
+              "pin": "_2118_/D",
+              "time_fs": 1960627042,
+              "bit": 0,
+              "dt_fs": -9999,
+              "slack_fs": -566001
+            }
+          },
+          {
+            "period_ps": 18224,
+            "sample_errors": 5,
+            "aperture_errors": 5,
+            "setup_min_fs": -518001,
+            "hold_min_fs": 68113,
+            "first_sample_error": {
+              "stream": 3,
+              "launch": 103,
+              "pin": "_2118_/D",
+              "actual": 0,
+              "collision": false,
+              "expected": 1,
+              "edge_fs": 1965677041
+            },
+            "first_aperture_error": {
+              "stream": 3,
+              "launch": 103,
+              "pin": "_2118_/D",
+              "time_fs": 1965619042,
+              "bit": 0,
+              "dt_fs": -57999,
+              "slack_fs": -518001
+            }
+          }
+        ]
+      }
+    },
+    {
+      "tag": "ss",
+      "mode": "upper",
+      "percent": 5,
+      "changed_cells": 991,
+      "sdf_sha256": "ac9aed7ac90387e3ba07beb76a7f786ec497cfe66dcf439d5728b8d9b1a07629",
+      "source_sdf_sha256": "5ab55e391716475cbe3ed4b978322bd06279ee48ce77f50012cb15c8dd8c70ab",
+      "routed_def_sha256": "9849a39d418e2a10b002c29194a6ab687257a287dc20e596b120610c346dfb34",
+      "timing_sha256": "85c45360061875a1f5b5f2388a9ba9709935e7bb4c263eb4fc10ad4a8c4e5685",
+      "netlist_sha256": "b3998eb91128bab81556903da12a264abb481501e7a6aac5b4e823a705e4e177",
+      "training_bit_errors": [
+        63,
+        50,
+        34,
+        28,
+        21,
+        14,
+        11,
+        7,
+        4,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        5,
+        43,
+        53,
+        66,
+        83,
+        90
+      ],
+      "selected_ps_by_guard": {
+        "0": 18200,
+        "1": 18200,
+        "4": 18200
+      },
+      "holdout": {
+        "18200": [
+          {
+            "period_ps": 18200,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 231620,
+            "hold_min_fs": 921964
+          },
+          {
+            "period_ps": 18176,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 183620,
+            "hold_min_fs": 945964
+          },
+          {
+            "period_ps": 18224,
+            "sample_errors": 0,
+            "aperture_errors": 0,
+            "setup_min_fs": 279620,
+            "hold_min_fs": 897964
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,439 @@
+{
+  "layout": "tile_cm3100",
+  "streams": 8,
+  "words": 256,
+  "seed": "0x67c100c42a7e8d58",
+  "cuda_checked": true,
+  "capacity": 1040,
+  "memory_mib": 192,
+  "words_sha256": "45e8533b0f1248a42206240eb3b82ea3ce8526b7106bdd31c36301825468d755",
+  "answers_sha256": "3e5f5679f886650ac93ef42c36a741c2e1b0f683f44adce321056f7cfd68cba3",
+  "sources": {
+    "measured": "8dba0f1177f969848eb6402c74fd36846d821938cbf8c4001670d9749849cf93",
+    "launch": "eac53db98315b91847ae2fe5843d859a0ba3f5fcc8823717dc84a06e95238738",
+    "replay": "abb87493bd3162e11ca0e5531edd97c9ffc776e19411a440a815d32ee8b2ba0e"
+  },
+  "netlist_sha256": "c0b3eead93f3c6e8a5826f19153b78cf48aefa7aac23dff7c9fb45678e5ae5ea",
+  "corners": {
+    "tt": {
+      "sdf_sha256": "30bc19b1a35031b22304d6525b1ff221e8395bdb3f90ebc137ec7b94fcbd0f9e",
+      "clock_floor_fs": 618000,
+      "reference_fs": 639257,
+      "runs": {
+        "nominal": {
+          "delta_percent": 0,
+          "period_ps": 3100,
+          "shift_fs": 0,
+          "offset_fs": [
+            -19364,
+            11957
+          ],
+          "input_setup_fs": 1443215,
+          "input_hold_fs": 1511351,
+          "batch": 4,
+          "sample_errors": 0,
+          "aperture_errors": 0,
+          "setup_min_fs": 572583,
+          "hold_min_fs": 587719,
+          "transitions": 4499859,
+          "cancellations": 229616,
+          "passed": true
+        },
+        "late_2": {
+          "delta_percent": 2,
+          "period_ps": 3091,
+          "shift_fs": 20000,
+          "offset_fs": [
+            674,
+            32621
+          ],
+          "input_setup_fs": 1458758,
+          "input_hold_fs": 1486186,
+          "batch": 4,
+          "sample_errors": 0,
+          "aperture_errors": 0,
+          "setup_min_fs": 423227,
+          "hold_min_fs": 690885,
+          "transitions": 4499859,
+          "cancellations": 229617,
+          "passed": true
+        },
+        "late_5": {
+          "delta_percent": 5,
+          "period_ps": 3091,
+          "shift_fs": 20000,
+          "offset_fs": [
+            731,
+            33618
+          ],
+          "input_setup_fs": 1458823,
+          "input_hold_fs": 1485188,
+          "batch": 4,
+          "sample_errors": 0,
+          "aperture_errors": 0,
+          "setup_min_fs": 256192,
+          "hold_min_fs": 802135,
+          "transitions": 4499823,
+          "cancellations": 229617,
+          "passed": true
+        },
+        "late_extra": {
+          "delta_percent": 5,
+          "period_ps": 3091,
+          "shift_fs": 20969,
+          "offset_fs": [
+            1700,
+            34587
+          ],
+          "input_setup_fs": 1459792,
+          "input_hold_fs": 1484219,
+          "batch": 4,
+          "sample_errors": 0,
+          "aperture_errors": 0,
+          "setup_min_fs": 255223,
+          "hold_min_fs": 803104,
+          "transitions": 4499823,
+          "cancellations": 229617,
+          "passed": true
+        },
+        "early_2": {
+          "delta_percent": -2,
+          "period_ps": 3109,
+          "shift_fs": -20000,
+          "offset_fs": [
+            -39402,
+            -8707
+          ],
+          "input_setup_fs": 1427672,
+          "input_hold_fs": 1536516,
+          "batch": 4,
+          "sample_errors": 0,
+          "aperture_errors": 0,
+          "setup_min_fs": 721938,
+          "hold_min_fs": 484554,
+          "transitions": 4499823,
+          "cancellations": 229614,
+          "passed": true
+        },
+        "early_5": {
+          "delta_percent": -5,
+          "period_ps": 3109,
+          "shift_fs": -20000,
+          "offset_fs": [
+            -39459,
+            -9704
+          ],
+          "input_setup_fs": 1427607,
+          "input_hold_fs": 1537514,
+          "batch": 4,
+          "sample_errors": 0,
+          "aperture_errors": 0,
+          "setup_min_fs": 888973,
+          "hold_min_fs": 373304,
+          "transitions": 4499863,
+          "cancellations": 229615,
+          "passed": true
+        },
+        "early_extra": {
+          "delta_percent": -5,
+          "period_ps": 3109,
+          "shift_fs": -20969,
+          "offset_fs": [
+            -40428,
+            -10673
+          ],
+          "input_setup_fs": 1426638,
+          "input_hold_fs": 1538483,
+          "batch": 4,
+          "sample_errors": 0,
+          "aperture_errors": 0,
+          "setup_min_fs": 889942,
+          "hold_min_fs": 372335,
+          "transitions": 4499863,
+          "cancellations": 229615,
+          "passed": true
+        }
+      }
+    },
+    "ff": {
+      "sdf_sha256": "d5c9f64447b5bc777da16532270b2667565df2edb20aec3de0487f88b4615eca",
+      "clock_floor_fs": 425000,
+      "reference_fs": 440534,
+      "runs": {
+        "nominal": {
+          "delta_percent": 0,
+          "period_ps": 2000,
+          "shift_fs": 0,
+          "offset_fs": [
+            -14500,
+            9538
+          ],
+          "input_setup_fs": 913917,
+          "input_hold_fs": 982862,
+          "batch": 4,
+          "sample_errors": 0,
+          "aperture_errors": 0,
+          "setup_min_fs": 283299,
+          "hold_min_fs": 376706,
+          "transitions": 4521125,
+          "cancellations": 229110,
+          "passed": true
+        },
+        "late_2": {
+          "delta_percent": 2,
+          "period_ps": 1993,
+          "shift_fs": 20000,
+          "offset_fs": [
+            5521,
+            30039
+          ],
+          "input_setup_fs": 930443,
+          "input_hold_fs": 958860,
+          "batch": 4,
+          "sample_errors": 0,
+          "aperture_errors": 0,
+          "setup_min_fs": 175751,
+          "hold_min_fs": 451568,
+          "transitions": 4521137,
+          "cancellations": 229109,
+          "passed": true
+        },
+        "late_5": {
+          "delta_percent": 5,
+          "period_ps": 1993,
+          "shift_fs": 20000,
+          "offset_fs": [
+            5552,
+            30792
+          ],
+          "input_setup_fs": 930482,
+          "input_hold_fs": 958106,
+          "batch": 4,
+          "sample_errors": 0,
+          "aperture_errors": 0,
+          "setup_min_fs": 65429,
+          "hold_min_fs": 523363,
+          "transitions": 4521101,
+          "cancellations": 229109,
+          "passed": true
+        },
+        "late_extra": {
+          "delta_percent": 5,
+          "period_ps": 1993,
+          "shift_fs": 20725,
+          "offset_fs": [
+            6277,
+            31517
+          ],
+          "input_setup_fs": 931207,
+          "input_hold_fs": 957381,
+          "batch": 4,
+          "sample_errors": 0,
+          "aperture_errors": 0,
+          "setup_min_fs": 64704,
+          "hold_min_fs": 524088,
+          "transitions": 4521101,
+          "cancellations": 229109,
+          "passed": true
+        },
+        "early_2": {
+          "delta_percent": -2,
+          "period_ps": 2007,
+          "shift_fs": -20000,
+          "offset_fs": [
+            -34521,
+            -10963
+          ],
+          "input_setup_fs": 897391,
+          "input_hold_fs": 1006864,
+          "batch": 4,
+          "sample_errors": 0,
+          "aperture_errors": 0,
+          "setup_min_fs": 390845,
+          "hold_min_fs": 301844,
+          "transitions": 4521107,
+          "cancellations": 229109,
+          "passed": true
+        },
+        "early_5": {
+          "delta_percent": -5,
+          "period_ps": 2007,
+          "shift_fs": -20000,
+          "offset_fs": [
+            -34552,
+            -11716
+          ],
+          "input_setup_fs": 897352,
+          "input_hold_fs": 1007618,
+          "batch": 4,
+          "sample_errors": 0,
+          "aperture_errors": 0,
+          "setup_min_fs": 501169,
+          "hold_min_fs": 230050,
+          "transitions": 4521137,
+          "cancellations": 229109,
+          "passed": true
+        },
+        "early_extra": {
+          "delta_percent": -5,
+          "period_ps": 2007,
+          "shift_fs": -20725,
+          "offset_fs": [
+            -35277,
+            -12441
+          ],
+          "input_setup_fs": 896627,
+          "input_hold_fs": 1008343,
+          "batch": 4,
+          "sample_errors": 0,
+          "aperture_errors": 0,
+          "setup_min_fs": 501894,
+          "hold_min_fs": 229325,
+          "transitions": 4521137,
+          "cancellations": 229109,
+          "passed": true
+        }
+      }
+    },
+    "ss": {
+      "sdf_sha256": "2d39ad75ea18ba27e255da92cec2263294d3449fa97d9efeb1671bfe8ab1bb62",
+      "clock_floor_fs": 2181000,
+      "reference_fs": 2257420,
+      "runs": {
+        "nominal": {
+          "delta_percent": 0,
+          "period_ps": 12500,
+          "shift_fs": 0,
+          "offset_fs": [
+            -74843,
+            44604
+          ],
+          "input_setup_fs": 5608751,
+          "input_hold_fs": 6051066,
+          "batch": 4,
+          "sample_errors": 0,
+          "aperture_errors": 0,
+          "setup_min_fs": 2096518,
+          "hold_min_fs": 1128801,
+          "transitions": 4946513,
+          "cancellations": 230238,
+          "passed": true
+        },
+        "late_2": {
+          "delta_percent": 2,
+          "period_ps": 12482,
+          "shift_fs": 20000,
+          "offset_fs": [
+            -54811,
+            67024
+          ],
+          "input_setup_fs": 5619788,
+          "input_hold_fs": 6019644,
+          "batch": 4,
+          "sample_errors": 0,
+          "aperture_errors": 0,
+          "setup_min_fs": 1591105,
+          "hold_min_fs": 1440585,
+          "transitions": 4946513,
+          "cancellations": 230238,
+          "passed": true
+        },
+        "late_5": {
+          "delta_percent": 5,
+          "period_ps": 12482,
+          "shift_fs": 20000,
+          "offset_fs": [
+            -54764,
+            70655
+          ],
+          "input_setup_fs": 5619842,
+          "input_hold_fs": 6016013,
+          "batch": 4,
+          "sample_errors": 0,
+          "aperture_errors": 0,
+          "setup_min_fs": 916980,
+          "hold_min_fs": 1851265,
+          "transitions": 4946513,
+          "cancellations": 230238,
+          "passed": true
+        },
+        "late_extra": {
+          "delta_percent": 5,
+          "period_ps": 12482,
+          "shift_fs": 23743,
+          "offset_fs": [
+            -51021,
+            74398
+          ],
+          "input_setup_fs": 5623585,
+          "input_hold_fs": 6012270,
+          "batch": 4,
+          "sample_errors": 0,
+          "aperture_errors": 0,
+          "setup_min_fs": 913237,
+          "hold_min_fs": 1855008,
+          "transitions": 4946513,
+          "cancellations": 230238,
+          "passed": true
+        },
+        "early_2": {
+          "delta_percent": -2,
+          "period_ps": 12518,
+          "shift_fs": -20000,
+          "offset_fs": [
+            -94875,
+            22184
+          ],
+          "input_setup_fs": 5597714,
+          "input_hold_fs": 6082488,
+          "batch": 4,
+          "sample_errors": 0,
+          "aperture_errors": 0,
+          "setup_min_fs": 2601930,
+          "hold_min_fs": 817017,
+          "transitions": 4946513,
+          "cancellations": 230238,
+          "passed": true
+        },
+        "early_5": {
+          "delta_percent": -5,
+          "period_ps": 12518,
+          "shift_fs": -20000,
+          "offset_fs": [
+            -94922,
+            18553
+          ],
+          "input_setup_fs": 5597660,
+          "input_hold_fs": 6086119,
+          "batch": 4,
+          "sample_errors": 0,
+          "aperture_errors": 0,
+          "setup_min_fs": 3276053,
+          "hold_min_fs": 406339,
+          "transitions": 4946513,
+          "cancellations": 230238,
+          "passed": true
+        },
+        "early_extra": {
+          "delta_percent": -5,
+          "period_ps": 12518,
+          "shift_fs": -23743,
+          "offset_fs": [
+            -98665,
+            14810
+          ],
+          "input_setup_fs": 5593917,
+          "input_hold_fs": 6089862,
+          "batch": 4,
+          "sample_errors": 0,
+          "aperture_errors": 0,
+          "setup_min_fs": 3279796,
+          "hold_min_fs": 402596,
+          "transitions": 4946513,
+          "cancellations": 230238,
+          "passed": true
+        }
+      }
+    }
+  }
+}

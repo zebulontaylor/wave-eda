@@ -1,0 +1,54 @@
+{
+  "mode": "neighbors",
+  "trial": "tile_k3phase",
+  "corner": "tt",
+  "route_sha256": {
+    "tt.sdf": "70f86c85f79c9c4511f76bc4fe85960ac0e788fc0a970fd0c8d8d99d94d9ca4f",
+    "timing.json": "618c38b66c090fedb0dbbe97c6bde08b917787e422da1f8649ed58f22d432cbe",
+    "routed.v": "deb8da3b517bfc4d4472ea53a4773f1364cdf77f4600872b717553b5d82b0a01",
+    "trial": "aec604f46356956d9e882af63e6d009e9a39b6f1318e8af80893b87946946394"
+  },
+  "streams": 8324,
+  "launches_per_stream": 2,
+  "capacity": 24,
+  "overflow": 0,
+  "cpu_checked": "all",
+  "window": {
+    "min_period_ps": 1345,
+    "max_period_ps": 1278,
+    "feasible": false,
+    "pulse_floor_ps": 1101,
+    "data_floor_ps": 1345
+  },
+  "words_sha256": "d29f1f58c715e5a5cfc78a8e7ce1ce3bf0cef614e293bc23a04bb895c17499bc",
+  "results": [
+    {
+      "period_ps": 1345,
+      "k": 3,
+      "phase_ps": 0,
+      "sample_errors": 0,
+      "aperture_errors": 0,
+      "setup_min_fs": 3204,
+      "hold_min_fs": 24328
+    },
+    {
+      "period_ps": 1350,
+      "k": 3,
+      "phase_ps": 0,
+      "sample_errors": 0,
+      "aperture_errors": 0,
+      "setup_min_fs": 18204,
+      "hold_min_fs": 14328
+    },
+    {
+      "period_ps": 1355,
+      "k": 3,
+      "phase_ps": 0,
+      "sample_errors": 0,
+      "aperture_errors": 0,
+      "setup_min_fs": 33204,
+      "hold_min_fs": 4328
+    }
+  ],
+  "drive_launch": true
+}
