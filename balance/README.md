@@ -1,5 +1,9 @@
 # Balance short branches in a routed wave region
 
+For automatic period and phase selection, use the [incremental planner](incremental.md).
+It learns from earlier extractions and proposes a complete replacement plan
+for the same mapping. The commands below set explicit targets at zero phase.
+
 Choose a target launch period for a two-cycle receiver with zero capture phase.
 The planner chooses individual load pins for noninverting delay chains. For
 example, delaying `g/A` leaves other loads on that net connected to the original

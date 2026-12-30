@@ -69,7 +69,7 @@ class WordStreams:
             raise OverflowError(f"Word stream overflow at capacity {batch.capacity}")
 
 
-def _layout(circuit: Circuit):
+def _layout(circuit: Circuit, *, names=None):
     # The inputs are D values sampled at the launch clock, before CLK->Q.
     # Include CLK->Q as an ordinary inertial delay on each source.
     ids = {key: i for i, key in enumerate(circuit.sources)}
@@ -84,6 +84,8 @@ def _layout(circuit: Circuit):
         depth[gate.name] = 1 + max(depth[pin] for pin in gate.inputs)
         nodes.append(gate)
     nodes.sort(key=lambda gate: depth[gate.name])
+    if names is not None:
+        names.extend(gate.name for gate in nodes)
     gates = (Node * len(nodes))()
     levels, arcs = [0], []
     for i, gate in enumerate(nodes):

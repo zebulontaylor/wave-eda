@@ -1,5 +1,7 @@
 """Match the routed variation constraints and check sensor capture under delay stress."""
 
+from hashlib import sha256
+import json
 from pathlib import Path
 
 from timing import window
@@ -9,7 +11,7 @@ RESULTS = Path(__file__).resolve().parents[1] / "variation/results"
 SKEW_PS = 20
 
 
-def load(summary, timing, pulses, directional, ppm, path=None):
+def load(summary, timing, pulses, directional, ppm, path=None, *, extract=None):
     """Match the extraction by its route, timing, library and SDF digests."""
     window.integer(ppm, "ocv_ppm", 1)
     if ppm >= bounds.PPM:
@@ -21,14 +23,19 @@ def load(summary, timing, pulses, directional, ppm, path=None):
         report = bounds.read(candidate)
         if report["sha256"] == hashes:
             matches.append((candidate, report))
-    if len(matches) != 1:
+    if not matches and path is None and extract is not None:
+        report = extract()
+        digest = sha256((json.dumps(report, indent=2) + "\n").encode()).hexdigest()
+    elif len(matches) == 1:
+        path, report = matches[0]
+        digest = bounds.digest(path)
+    else:
         raise ValueError("need one matching routed two-cycle variation report")
-    path, report = matches[0]
     if (report["top"] != summary["top"]
             or report["clock"] != dict(jitter_ps=5, drift_ppm=1000, skew_ps=SKEW_PS)):
         raise ValueError("variation report does not match the timing model")
     corners = bounds.validate_report(report, hashes, timing, pulses, directional, flops=summary["flops"])
-    return corners, bounds.digest(path)
+    return corners, digest
 
 
 def checks(rows, period, ppm, jitter_ps, drift_ppm):

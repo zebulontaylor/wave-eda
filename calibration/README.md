@@ -6,6 +6,128 @@ selects a preset from the [delay sensor](../../wave-physical/sensor/delay_sensor
 without a corner input. For a fixed divider or a comparison using known
 corners, see [the divider sweep](#sweep-even-divisors).
 
+## Select a period and a capture delay
+
+Use [programmable.py](programmable.py) after a gate `--preflight` export.
+It tests each measured code from the [routed strobe](../../wave-physical/strobe/results.json)
+at each source period, choosing the shortest passing period in each corner.
+At that period it chooses the largest minimum slack, then the lowest code.
+Use `--sample-at-edge` for gate simulation. This clamps the
+combined library requirement and uncertainty to zero when negative,
+so the next wave cannot change D before the sampling edge.
+[Waveflow](../../wave-lab/reports/waveflow/README.md) applies this rule to
+both fixed and programmable candidates.
+Run from `wave-eda` with Python 3.10+ and substitute the trial name and top
+of your routed design.
+
+```sh
+trial=tile_r3
+route=../wave-physical/build/trials/$trial/route/tiledcompact_wave
+gate=../wave-physical/build/gate/$trial
+strobe=../wave-physical/strobe/results.json
+sensor=../wave-physical/sensor/results.json
+mkdir -p build
+python3 -B -m calibration.programmable "$route" --gate "$gate" --strobe "$strobe" --sensor "$sensor" > build/programmable.json
+python3 -B -m calibration.programmable "$route" --gate "$gate" --strobe "$strobe" --sensor "$sensor" --check build/programmable.json
+```
+
+Use `--capture-cycles 3` to screen a three-cycle receiver. The default
+is two cycles. The period grid and duration guards match
+[the preset generator](#generate-and-verify-the-sensor-table).
+The external drive stays half a cycle after the original capture bit zero
+clock in the launch domain. Both launch checks therefore depend on the
+period alone. The strobe adds its measured capture rise minus launch rise
+to the existing clock skew. Positive phase helps setup and spends hold.
+The shortest period must keep the guarded offset in
+`[−T/2, T/2)` so that each edge has a unique index.
+
+The selector reserves 1 ps for rounding two clock edges. It shortens each
+half-period by the largest rise-to-fall distortion on either strobe
+output before checking the routed pulse floor. It also checks the strobe's
+own source widths. With `--ocv-ppm 50000` and [matching bounds](#reserve-margin-for-on-chip-variation),
+the model adds 5% of the sum of the two relevant clock path delays to
+the rounding allowance. The data, launch and sensor checks use the same
+stress policy as the launch-aware presets.
+
+To screen a fresh route with ±5% local variation and 25 ps of reserve,
+run the same selector with the following options. Omit `--strobe` to
+select only zero added phase. Under variation the reserve also applies
+to each clock half-cycle and to sensor capture and pulse timing.
+
+```sh
+python3 -B -m calibration.programmable "$route" --gate "$gate" --strobe "$strobe" \
+  --sensor "$sensor" --sample-at-edge --ocv-ppm 50000 --margin-ps 25 --step-ps 10 \
+  > build/guarded.json
+```
+
+The selector uses `--ocv-bounds` when supplied, then checks for
+`bounds.json` in the gate export or a matching report in
+[`variation/results`](../variation/results/). For a new route it runs
+[the variation extraction](../variation/README.md#reproduce-the-sweep)
+with OpenSTA, the matching SKY130 HD libraries and the GPURTL readers.
+To reuse the extraction, save the JSON from `python3 -B -m variation.bounds
+"$gate" --periods 1000 1000 1000` and pass it with `--ocv-bounds`.
+The reference periods only affect the diagnostic sweep. An exit code of
+1 means at least one reference period failed, and the extracted bounds
+still cover the full grid.
+
+With both options the selector clamps each setup or hold requirement
+plus uncertainty before adding 20 ps of differential skew and the
+data variation allowance. A pin omitted from the signed timing envelope
+can limit edge sampling. For these pins the selector uses the verified
+SDF clock insertion to bound the path delay. The 25 ps reserve applies
+to the candidate's checks. The sensor has its own reference window and
+must retain its tap readings under the same variation.
+
+Read `scenarios[tag].point` for the selected setting and `fixed` for the
+fastest zero-phase setting without a strobe. Omitting `--strobe` selects
+the latter. The minimum of `margins_fs` gives `margin_fs` after subtracting
+1 fs from each strict launch and directional check. Use `--margin-ps`
+to require additional reserve on every check. A null point means the grid
+failed. Inspect `closest` for the highest minimum slack, the limiting
+check and the remaining deficit. `fixed_closest` gives the same diagnostic
+for zero added phase.
+
+With `--sensor`, the program contains an entry for each distinct reading
+only if all three corners pass and periods increase from FF to TT to SS.
+Each entry binds a period and a strobe code to the two taps. Without a
+sensor the report gives per-corner settings and leaves `entries` empty.
+Exit 1 retains a rejected table. Exit 2 indicates invalid or inconsistent
+inputs.
+
+### Compare the archived wave layouts
+
+Reproduce the [432 settings](phase_sweep.json) for 36 layouts, three
+corners, two capture indices and two variation budgets.
+
+```sh
+python3 -B -m calibration.phase_sweep --check calibration/phase_sweep.json
+```
+
+Each row compares the fastest 100 ps grid periods at zero added phase,
+with the eight strobe codes and with an unrestricted centered phase.
+`free_ps` keeps the drive fixed as in the gate bench. `archive_free_ps`
+preserves the [original sweep's drive convention](../variation/pareto/README.md#timing-model).
+The archived stress includes an additional launch-bank displacement.
+If `strobe_ps` is null, `code`, `phase_ps` and `margin_fs` describe the
+closest rejected period in `closest_ps`.
+
+| Capture index | Data variation | Zero phase | Strobe | Free phase with fixed drive |
+| --- | --- | ---: | ---: | ---: |
+| 2 | Nominal | 23 | 22 | 32 |
+| 2 | ±5% | 8 | 5 | 30 |
+| 3 | Nominal | 1 | 1 | 3 |
+| 3 | ±5% | 0 | 0 | 1 |
+
+The counts require one layout to pass all corners with independent
+settings. The strobe reduces the nominal three-wave launch interval on
+`tile_k4` from 2300 / 1500 / 9000 ps to 2100 / 1300 / 8800 ps at
+TT / FF / SS. On `tile_k3c` at SS the closest two-wave setting misses
+the clock pulse requirement by 54 ps. The sweep adds strobe timing
+measured at 100 ps input slew and 10 fF load to the original routed
+clocks. It assumes unchanged tree delays and uses no sensor or gate
+simulation. A joint route can change clock load, slew and insertion.
+
 ## Generate and verify the sensor table
 
 Run from `wave-eda` with Python 3.10+ after the [gate exporter](../../wave-physical/gate/trial.py)

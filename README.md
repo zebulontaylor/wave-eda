@@ -1,5 +1,8 @@
 # Wave timing tools
 
+Use [Waveflow](../wave-lab/reports/waveflow/README.md) to run the RTL
+checker, incremental balancer, physical clock search and gate checks together.
+
 Find where a newer launch can overtake an older one, propose delays for the
 short branches and replay the routed circuit with overlapping inputs.
 The [lab guide](../wave-lab/README.md) connects the tools to the SKY130
@@ -12,6 +15,7 @@ arithmetic experiments.
 | [Automatic path balancing](balance/README.md) | Mapped connectivity, extracted timing and target periods | Delay chains assigned to individual load pins |
 | [Clock selection](calibration/README.md) | Timing windows, pulse limits and clock settings | Fixed and per-corner periods or a preset table indexed by sensor taps |
 | [Variation bounds](variation/README.md) | Routed delays, skew, jitter and drift allowances | Tolerance to opposing changes in early and late arrivals |
+| [Wave width](width/README.md) | Routed SDF and input words | Single-launch and pooled widths, path bounds and input pairs for transistor simulation |
 | [Continuous replay](replay/README.md) | Propagation SDF, stimulus and optional VCS logs | CPU and CUDA pin transitions and launch-index checks in fs |
 | [Pulse timing](surfing/README.md) | Arithmetic graph, input words and cell delays | Pulse arrival times and the launch sampled at each receiver |
 | [Compiled graph screen](surfing/transfer/compiled/README.md) | Lowered circuit and test vectors | Candidate read times for connected SPICE tests |

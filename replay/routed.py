@@ -131,10 +131,11 @@ def load(sdf: Path) -> Circuit:
     return _region(*read_raw(sdf))
 
 
-def read_raw(sdf: Path):
+def read_raw(sdf: Path, *, text=None):
     """Return timed gates and wires, flop delays and ports before choosing register banks."""
     reader, liberty, library = _readers()
-    text = sdf.read_text()
+    if text is None:
+        text = sdf.read_text()
     # Some exports omit negative IOPATHs on dummy clock loads. Preserve
     # their input wires only when the netlist confirms the output is open.
     netlist = sdf.with_name("routed.v")

@@ -10,6 +10,7 @@ check: surfing-tests
 	python3 -B -m unittest discover -s balance
 	python3 -B -m unittest discover -s frontend
 	python3 -B -m unittest discover -s replay
+	python3 -B -m unittest discover -s width -t .
 	python3 -B -m unittest discover -s variation
 
 # Pass module paths so tests can use package-relative imports in surfing.gpu.
