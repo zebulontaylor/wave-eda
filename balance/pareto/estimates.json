@@ -1,0 +1,398 @@
+{
+  "kh3-1600-320": {
+    "stage": "TT data estimate",
+    "cycles": 3,
+    "target_ps": 1600,
+    "delay_cells": 1460,
+    "delay_area_um2": 8658.304,
+    "checks": {
+      "feedback": {
+        "setup_ps": 1625,
+        "hold_ps": 1613,
+        "directional_ps": 1599,
+        "internal_ps": 1413,
+        "data_window_ps": [
+          1625,
+          1613
+        ],
+        "seed_clock_floor_ps": 1082
+      },
+      "tile_k3b-tt": {
+        "setup_ps": 1607,
+        "hold_ps": 1655,
+        "directional_ps": 1526,
+        "internal_ps": 1357,
+        "data_window_ps": [
+          1607,
+          1655
+        ],
+        "seed_clock_floor_ps": 1418
+      }
+    }
+  },
+  "kh4-1450-250": {
+    "stage": "TT data estimate",
+    "cycles": 4,
+    "target_ps": 1450,
+    "delay_cells": 1720,
+    "delay_area_um2": 10585.152,
+    "checks": {
+      "feedback": {
+        "setup_ps": 1487,
+        "hold_ps": 1407,
+        "directional_ps": 1662,
+        "internal_ps": 1443,
+        "data_window_ps": [
+          1662,
+          1407
+        ],
+        "seed_clock_floor_ps": 1082
+      },
+      "tile_k3b-tt": {
+        "setup_ps": 1473,
+        "hold_ps": 1449,
+        "directional_ps": 1563,
+        "internal_ps": 1357,
+        "data_window_ps": [
+          1563,
+          1449
+        ],
+        "seed_clock_floor_ps": 1418
+      }
+    }
+  },
+  "kj3-1475-270-270": {
+    "stage": "TT data estimate",
+    "cycles": 3,
+    "target_ps": 1475,
+    "delay_cells": 1332,
+    "delay_area_um2": 7902.5792,
+    "checks": {
+      "feedback": {
+        "setup_ps": 1532,
+        "hold_ps": 1464,
+        "directional_ps": 1577,
+        "internal_ps": 1425,
+        "data_window_ps": [
+          1577,
+          1464
+        ],
+        "seed_clock_floor_ps": 1082
+      },
+      "tile_k3b-tt": {
+        "setup_ps": 1516,
+        "hold_ps": 1519,
+        "directional_ps": 1540,
+        "internal_ps": 1360,
+        "data_window_ps": [
+          1540,
+          1519
+        ],
+        "seed_clock_floor_ps": 1418
+      },
+      "tile_k4-tt": {
+        "setup_ps": 1491,
+        "hold_ps": 1504,
+        "directional_ps": 1460,
+        "internal_ps": 1273,
+        "data_window_ps": [
+          1491,
+          1504
+        ],
+        "seed_clock_floor_ps": 1167
+      }
+    }
+  },
+  "km3-1450--35": {
+    "stage": "TT data estimate",
+    "cycles": 3,
+    "target_ps": 1450,
+    "delay_cells": 1240,
+    "delay_area_um2": 7281.984,
+    "checks": {
+      "drive-tile_k3b": {
+        "setup_ps": 1455,
+        "hold_ps": 1514,
+        "directional_ps": 1438,
+        "internal_ps": 1225,
+        "data_window_ps": [
+          1455,
+          1514
+        ],
+        "seed_clock_floor_ps": 1418
+      },
+      "drive-tile_k4": {
+        "setup_ps": 1448,
+        "hold_ps": 1488,
+        "directional_ps": 1410,
+        "internal_ps": 1223,
+        "data_window_ps": [
+          1448,
+          1488
+        ],
+        "seed_clock_floor_ps": 1167
+      }
+    }
+  },
+  "km3-1390--35": {
+    "stage": "TT data estimate",
+    "cycles": 3,
+    "target_ps": 1390,
+    "delay_cells": 1212,
+    "delay_area_um2": 7001.7152,
+    "checks": {
+      "drive-tile_k3b": {
+        "setup_ps": 1401,
+        "hold_ps": 1421,
+        "directional_ps": 1444,
+        "internal_ps": 1238,
+        "data_window_ps": [
+          1444,
+          1421
+        ],
+        "seed_clock_floor_ps": 1418
+      },
+      "drive-tile_k4": {
+        "setup_ps": 1395,
+        "hold_ps": 1398,
+        "directional_ps": 1415,
+        "internal_ps": 1243,
+        "data_window_ps": [
+          1415,
+          1398
+        ],
+        "seed_clock_floor_ps": 1167
+      }
+    }
+  },
+  "km4-1350--35": {
+    "stage": "TT data estimate",
+    "cycles": 4,
+    "target_ps": 1350,
+    "delay_cells": 1468,
+    "delay_area_um2": 9389.0048,
+    "checks": {
+      "drive-tile_k3b": {
+        "setup_ps": 1367,
+        "hold_ps": 1368,
+        "directional_ps": 1473,
+        "internal_ps": 1250,
+        "data_window_ps": [
+          1473,
+          1368
+        ],
+        "seed_clock_floor_ps": 1418
+      },
+      "drive-tile_k4": {
+        "setup_ps": 1357,
+        "hold_ps": 1353,
+        "directional_ps": 1429,
+        "internal_ps": 1244,
+        "data_window_ps": [
+          1429,
+          1353
+        ],
+        "seed_clock_floor_ps": 1167
+      }
+    }
+  },
+  "kl3-1400-a": {
+    "stage": "TT data estimate",
+    "cycles": 3,
+    "target_ps": 1400,
+    "delay_cells": 1392,
+    "delay_area_um2": 7652.3392,
+    "checks": {
+      "drive-tile_k3b": {
+        "setup_ps": 1382,
+        "hold_ps": 1439,
+        "directional_ps": 1340,
+        "internal_ps": 1133,
+        "data_window_ps": [
+          1382,
+          1439
+        ],
+        "seed_clock_floor_ps": 1418
+      },
+      "drive-tile_k4": {
+        "setup_ps": 1378,
+        "hold_ps": 1426,
+        "directional_ps": 1335,
+        "internal_ps": 1137,
+        "data_window_ps": [
+          1378,
+          1426
+        ],
+        "seed_clock_floor_ps": 1167
+      }
+    }
+  },
+  "kl3-1420-b": {
+    "stage": "TT data estimate",
+    "cycles": 3,
+    "target_ps": 1420,
+    "delay_cells": 1708,
+    "delay_area_um2": 8438.0928,
+    "checks": {
+      "drive-tile_k3b": {
+        "setup_ps": 1384,
+        "hold_ps": 1473,
+        "directional_ps": 1316,
+        "internal_ps": 1106,
+        "data_window_ps": [
+          1384,
+          1473
+        ],
+        "seed_clock_floor_ps": 1418
+      },
+      "drive-tile_k4": {
+        "setup_ps": 1388,
+        "hold_ps": 1437,
+        "directional_ps": 1333,
+        "internal_ps": 1132,
+        "data_window_ps": [
+          1388,
+          1437
+        ],
+        "seed_clock_floor_ps": 1167
+      },
+      "tile_k3f-tt": {
+        "setup_ps": 1411,
+        "hold_ps": 1463,
+        "directional_ps": 1353,
+        "internal_ps": 1175,
+        "data_window_ps": [
+          1411,
+          1463
+        ],
+        "seed_clock_floor_ps": 1147
+      }
+    }
+  },
+  "kl3-1450-c": {
+    "stage": "TT data estimate",
+    "cycles": 3,
+    "target_ps": 1450,
+    "delay_cells": 1940,
+    "delay_area_um2": 9183.808,
+    "checks": {
+      "drive-tile_k3b": {
+        "setup_ps": 1412,
+        "hold_ps": 1512,
+        "directional_ps": 1331,
+        "internal_ps": 1091,
+        "data_window_ps": [
+          1412,
+          1512
+        ],
+        "seed_clock_floor_ps": 1418
+      },
+      "drive-tile_k4": {
+        "setup_ps": 1417,
+        "hold_ps": 1478,
+        "directional_ps": 1314,
+        "internal_ps": 1158,
+        "data_window_ps": [
+          1417,
+          1478
+        ],
+        "seed_clock_floor_ps": 1167
+      },
+      "tile_k3f-tt": {
+        "setup_ps": 1436,
+        "hold_ps": 1515,
+        "directional_ps": 1355,
+        "internal_ps": 1221,
+        "data_window_ps": [
+          1436,
+          1515
+        ],
+        "seed_clock_floor_ps": 1147
+      }
+    }
+  },
+  "kl3-1460-d": {
+    "stage": "TT data estimate",
+    "cycles": 3,
+    "target_ps": 1460,
+    "delay_cells": 2072,
+    "delay_area_um2": 9328.9472,
+    "checks": {
+      "drive-tile_k3b": {
+        "setup_ps": 1410,
+        "hold_ps": 1494,
+        "directional_ps": 1347,
+        "internal_ps": 1120,
+        "data_window_ps": [
+          1410,
+          1494
+        ],
+        "seed_clock_floor_ps": 1418
+      },
+      "drive-tile_k4": {
+        "setup_ps": 1412,
+        "hold_ps": 1478,
+        "directional_ps": 1282,
+        "internal_ps": 1150,
+        "data_window_ps": [
+          1412,
+          1478
+        ],
+        "seed_clock_floor_ps": 1167
+      },
+      "tile_k3f-tt": {
+        "setup_ps": 1436,
+        "hold_ps": 1504,
+        "directional_ps": 1392,
+        "internal_ps": 1173,
+        "data_window_ps": [
+          1436,
+          1504
+        ],
+        "seed_clock_floor_ps": 1147
+      },
+      "tile_k3g-tt": {
+        "setup_ps": 1460,
+        "hold_ps": 1477,
+        "directional_ps": 1383,
+        "internal_ps": 1250,
+        "data_window_ps": [
+          1460,
+          1477
+        ],
+        "seed_clock_floor_ps": 1179
+      }
+    }
+  },
+  "kl4-1390-a": {
+    "stage": "TT data estimate",
+    "cycles": 4,
+    "target_ps": 1390,
+    "delay_cells": 1940,
+    "delay_area_um2": 10234.816,
+    "checks": {
+      "drive-tile_k3b": {
+        "setup_ps": 1381,
+        "hold_ps": 1420,
+        "directional_ps": 1363,
+        "internal_ps": 1173,
+        "data_window_ps": [
+          1381,
+          1420
+        ],
+        "seed_clock_floor_ps": 1418
+      },
+      "drive-tile_k4": {
+        "setup_ps": 1376,
+        "hold_ps": 1402,
+        "directional_ps": 1334,
+        "internal_ps": 1157,
+        "data_window_ps": [
+          1376,
+          1402
+        ],
+        "seed_clock_floor_ps": 1167
+      }
+    }
+  }
+}

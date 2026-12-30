@@ -1,0 +1,102 @@
+{
+  "stage": "estimate",
+  "cycles": 3,
+  "target_ps": 2020,
+  "margin_ps": 350,
+  "delay_cells": 667,
+  "delay_um2": 4774.5792,
+  "tt_min_ps": 1901,
+  "tt_max_ps": 2090,
+  "tt_target_met": true,
+  "checks": [
+    {
+      "seed_sha256": "7959ba6ee88501029e996c1370f1b80fe1426ce59c2855ac69ef98cc5e5f6e4e",
+      "corners": {
+        "tt_025C_1v80": {
+          "min_ps": 1901,
+          "max_ps": 2090,
+          "feasible": true,
+          "clock_floor_ps": 1069,
+          "directional_floor_ps": 1901,
+          "directional_sink": "wp_delay_293_2/A",
+          "internal_floor_ps": 1391,
+          "setup_span_ps": 5664,
+          "hold_span_ps": 4180,
+          "checks_at_min": {
+            "setup": {
+              "corner": "tt_025C_1v80",
+              "node": "d11_176_/D:fall",
+              "slack_ps": 39
+            },
+            "hold": {
+              "corner": "tt_025C_1v80",
+              "node": "d11_184_/D:rise",
+              "slack_ps": 378
+            },
+            "internal": {
+              "corner": "tt_025C_1v80",
+              "node": "wp_delay_293_2/X",
+              "slack_ps": 510
+            }
+          }
+        },
+        "ff_n40C_1v95": {
+          "min_ps": 1353,
+          "max_ps": 1286,
+          "feasible": false,
+          "clock_floor_ps": 733,
+          "directional_floor_ps": 1353,
+          "directional_sink": "wp_delay_293_2/A",
+          "internal_floor_ps": 1021,
+          "setup_span_ps": 3679,
+          "hold_span_ps": 2572,
+          "checks_at_min": {
+            "setup": {
+              "corner": "ff_n40C_1v95",
+              "node": "d10_180_/D:rise",
+              "slack_ps": 380
+            },
+            "hold": {
+              "corner": "ff_n40C_1v95",
+              "node": "d11_180_/D:fall",
+              "slack_ps": -134
+            },
+            "internal": {
+              "corner": "ff_n40C_1v95",
+              "node": "wp_delay_398_1/X",
+              "slack_ps": 332
+            }
+          }
+        },
+        "ss_n40C_1v40": {
+          "min_ps": 9722,
+          "max_ps": 7345,
+          "feasible": false,
+          "clock_floor_ps": 5252,
+          "directional_floor_ps": 9722,
+          "directional_sink": "wp_delay_191_2/A",
+          "internal_floor_ps": 7827,
+          "setup_span_ps": 23428,
+          "hold_span_ps": 14691,
+          "checks_at_min": {
+            "setup": {
+              "corner": "ss_n40C_1v40",
+              "node": "d01_180_/D:fall",
+              "slack_ps": 5738
+            },
+            "hold": {
+              "corner": "ss_n40C_1v40",
+              "node": "d11_184_/D:rise",
+              "slack_ps": -4753
+            },
+            "internal": {
+              "corner": "ss_n40C_1v40",
+              "node": "wp_delay_192_0/X",
+              "slack_ps": 1895
+            }
+          }
+        }
+      }
+    }
+  ]
+}

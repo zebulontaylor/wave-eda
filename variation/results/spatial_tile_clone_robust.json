@@ -1,0 +1,2065 @@
+{
+  "layout": "tile_clone_robust",
+  "top": "tiledcsa_wave",
+  "seed": 9421,
+  "numpy": "2.2.6",
+  "sha256": {
+    "trial.json": "376cbcbd4de1ad555a635f0b1e8fa202146560f0db0c5b8bfaf65190bd51903c",
+    "routed.def": "1ebd87649d491a0eba95618d699c1301287d38b94f0a40d3a9597b5b543f0559",
+    "routed.v": "c89d0a488000184c36e284c8ac55221cea7710904c2f94af3a63abfce6ed5338",
+    "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+    "sky130_fd_sc_hd__ff_n40C_1v95.lib": "3924c861014075fd5bcd9807317a895bf39419a86213154e02818d0d629f9336",
+    "sky130_fd_sc_hd__ss_n40C_1v40.lib": "bbc8d07174ef50a2734607df0ea0d1c64236f32d2e0bd4cb55a3a4640204ff46",
+    "mapped.v": "6cc318ee0d05ce6a9f662d92afc8e4612cc69b27bd45eb07e0200fb50a1ecbb5",
+    "routed.spef": "f26dacffee13584cbeccd1f4ebda4f7208ee2654013eaa0544dbb0f78bbdc6cb",
+    "timing.json": "381940603a1579be2268f76e4dbf5edf84310a8fc29b2baf2154f90a235bb2f4",
+    "mapped.json": "c9a76dcf4af0367eaa622618d95bafb2219637c62d40bb25cda8aa94aa8e29cf",
+    "plan.json": "0d1489fad3e058a3527bc751ff00293dccc2689503cba7392abce58c2077c55d",
+    "tt_025C_1v80/pulse.rpt": "0b99832a20e9794cccd605c9ebd2da0f33015d18caace017d9738d0466f8b0be",
+    "tt_025C_1v80/paths.tsv": "5e52ad3cb388dfd0fabd08071ab3807a0d25c3513d898e73f3a3352475115f9f",
+    "tt_025C_1v80/internal.tsv": "3e57b031073fa534812790efda2facf5e879c2b53dc722742d2214e0b12dc35d",
+    "ff_n40C_1v95/pulse.rpt": "083fcb29e8631a850b24c8633c61680e686a5c583442fb7a23e1a1a92f428d4c",
+    "ff_n40C_1v95/paths.tsv": "38f5e8c72905e0fd4be4a406182c2fffb0d54fa1224968c38b70f3ec4992f2be",
+    "ff_n40C_1v95/internal.tsv": "b05d4690a3b5145d132b2b6bb4c9cd79673da5ce8f8c3108d5222cba5309f804",
+    "ss_n40C_1v40/pulse.rpt": "1d273acbd2188bb222d64900faa2a13e3c6efaa5994a3224fbc8706639169570",
+    "ss_n40C_1v40/paths.tsv": "0aeecfbec313550e3b3a4ad55dbdbb563daf918057189c0144b78da690ae56ec",
+    "ss_n40C_1v40/internal.tsv": "ba9049df449d875ca7f312dcc11bd90b32791a317bf45294fff397ec8a9b054e"
+  },
+  "tools": {
+    "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+    "openroad": "OpenROAD v2.0-27801-ge06ca0f5f2",
+    "sta": "OpenSTA 2.7.0 9c9b5659d6"
+  },
+  "router_seed": -1,
+  "internal_guards_ps": [
+    20
+  ],
+  "grid_step_ps": 100,
+  "max_ps": 25600,
+  "jitter_ps": 5,
+  "drift_ppm": 1000,
+  "uncertainty_ps": 20,
+  "length_um": 50,
+  "monitor_stages": 21,
+  "monitor_sites_fraction": [
+    [
+      0.5,
+      0.5
+    ],
+    [
+      0.25,
+      0.25
+    ],
+    [
+      0.25,
+      0.75
+    ],
+    [
+      0.75,
+      0.25
+    ],
+    [
+      0.75,
+      0.75
+    ]
+  ],
+  "sigma_common_regional_independent": {
+    "common": [
+      0.05,
+      0,
+      0
+    ],
+    "independent": [
+      0,
+      0,
+      0.05
+    ],
+    "regional": [
+      0,
+      0.05,
+      0
+    ],
+    "mixed": [
+      0.05,
+      0.02,
+      0.02
+    ]
+  },
+  "corners": {
+    "tt_025C_1v80": {
+      "preset_ps": 4500,
+      "deterministic": {
+        "nominal": {
+          "bounds_ps": {
+            "setup": 4146,
+            "hold": 4954,
+            "internal": 2960,
+            "directional": 3191,
+            "clock": 1128
+          },
+          "codes_ps": [
+            4200,
+            4300,
+            4400,
+            4500,
+            4600,
+            4700,
+            4800,
+            4900
+          ],
+          "selected_ps": {
+            "preset": 4500,
+            "center": 4500,
+            "four_mean": 4500,
+            "four_guard": 4500
+          },
+          "failed_checks": {
+            "preset": [],
+            "center": [],
+            "four_mean": [],
+            "four_guard": []
+          },
+          "limiting_endpoints": {
+            "setup": {
+              "pin": "d01_511_/D:rise",
+              "xy_um": [
+                257.14,
+                16.32
+              ]
+            },
+            "hold": {
+              "pin": "d10_507_/D:fall",
+              "xy_um": [
+                42.78,
+                16.32
+              ]
+            }
+          },
+          "fine_codes_ps": [
+            4200,
+            4250,
+            4300,
+            4350,
+            4400,
+            4450,
+            4500,
+            4550,
+            4600,
+            4650,
+            4700,
+            4750,
+            4800,
+            4850,
+            4900
+          ],
+          "replay_aperture_ps": {
+            "setup": 4146,
+            "hold": 4954
+          }
+        },
+        "+x": {
+          "bounds_ps": {
+            "setup": 4269,
+            "hold": 4765,
+            "internal": 3052,
+            "directional": 3273,
+            "clock": 1150
+          },
+          "codes_ps": [
+            4300,
+            4400,
+            4500,
+            4600,
+            4700
+          ],
+          "selected_ps": {
+            "preset": 4500,
+            "center": 4500,
+            "four_mean": 4500,
+            "four_guard": 4500
+          },
+          "failed_checks": {
+            "preset": [],
+            "center": [],
+            "four_mean": [],
+            "four_guard": []
+          },
+          "limiting_endpoints": {
+            "setup": {
+              "pin": "d01_511_/D:rise",
+              "xy_um": [
+                257.14,
+                16.32
+              ]
+            },
+            "hold": {
+              "pin": "d10_507_/D:fall",
+              "xy_um": [
+                42.78,
+                16.32
+              ]
+            }
+          },
+          "fine_codes_ps": [
+            4300,
+            4350,
+            4400,
+            4450,
+            4500,
+            4550,
+            4600,
+            4650,
+            4700,
+            4750
+          ],
+          "replay_aperture_ps": {
+            "setup": 4269,
+            "hold": 4765
+          }
+        },
+        "+y": {
+          "bounds_ps": {
+            "setup": 4090,
+            "hold": 4783,
+            "internal": 3037,
+            "directional": 3216,
+            "clock": 1170
+          },
+          "codes_ps": [
+            4100,
+            4200,
+            4300,
+            4400,
+            4500,
+            4600,
+            4700
+          ],
+          "selected_ps": {
+            "preset": 4500,
+            "center": 4500,
+            "four_mean": 4500,
+            "four_guard": 4500
+          },
+          "failed_checks": {
+            "preset": [],
+            "center": [],
+            "four_mean": [],
+            "four_guard": []
+          },
+          "limiting_endpoints": {
+            "setup": {
+              "pin": "d00_511_/D:rise",
+              "xy_um": [
+                222.18,
+                261.12
+              ]
+            },
+            "hold": {
+              "pin": "d10_507_/D:fall",
+              "xy_um": [
+                42.78,
+                16.32
+              ]
+            }
+          },
+          "fine_codes_ps": [
+            4100,
+            4150,
+            4200,
+            4250,
+            4300,
+            4350,
+            4400,
+            4450,
+            4500,
+            4550,
+            4600,
+            4650,
+            4700,
+            4750
+          ],
+          "replay_aperture_ps": {
+            "setup": 4090,
+            "hold": 4783
+          }
+        },
+        "-x": {
+          "bounds_ps": {
+            "setup": 4108,
+            "hold": 4940,
+            "internal": 2914,
+            "directional": 3249,
+            "clock": 1163
+          },
+          "codes_ps": [
+            4200,
+            4300,
+            4400,
+            4500,
+            4600,
+            4700,
+            4800,
+            4900
+          ],
+          "selected_ps": {
+            "preset": 4500,
+            "center": 4500,
+            "four_mean": 4500,
+            "four_guard": 4500
+          },
+          "failed_checks": {
+            "preset": [],
+            "center": [],
+            "four_mean": [],
+            "four_guard": []
+          },
+          "limiting_endpoints": {
+            "setup": {
+              "pin": "d00_506_/D:rise",
+              "xy_um": [
+                70.84,
+                261.12
+              ]
+            },
+            "hold": {
+              "pin": "d01_510_/D:fall",
+              "xy_um": [
+                260.36,
+                13.6
+              ]
+            }
+          },
+          "fine_codes_ps": [
+            4150,
+            4200,
+            4250,
+            4300,
+            4350,
+            4400,
+            4450,
+            4500,
+            4550,
+            4600,
+            4650,
+            4700,
+            4750,
+            4800,
+            4850,
+            4900
+          ],
+          "replay_aperture_ps": {
+            "setup": 4108,
+            "hold": 4940
+          }
+        },
+        "-y": {
+          "bounds_ps": {
+            "setup": 4222,
+            "hold": 5012,
+            "internal": 2944,
+            "directional": 3205,
+            "clock": 1119
+          },
+          "codes_ps": [
+            4300,
+            4400,
+            4500,
+            4600,
+            4700,
+            4800,
+            4900,
+            5000
+          ],
+          "selected_ps": {
+            "preset": 4500,
+            "center": 4500,
+            "four_mean": 4500,
+            "four_guard": 4500
+          },
+          "failed_checks": {
+            "preset": [],
+            "center": [],
+            "four_mean": [],
+            "four_guard": []
+          },
+          "limiting_endpoints": {
+            "setup": {
+              "pin": "d01_511_/D:rise",
+              "xy_um": [
+                257.14,
+                16.32
+              ]
+            },
+            "hold": {
+              "pin": "d00_506_/D:fall",
+              "xy_um": [
+                70.84,
+                261.12
+              ]
+            }
+          },
+          "fine_codes_ps": [
+            4250,
+            4300,
+            4350,
+            4400,
+            4450,
+            4500,
+            4550,
+            4600,
+            4650,
+            4700,
+            4750,
+            4800,
+            4850,
+            4900,
+            4950,
+            5000
+          ],
+          "replay_aperture_ps": {
+            "setup": 4222,
+            "hold": 5012
+          }
+        },
+        "upper_fast": {
+          "bounds_ps": {
+            "setup": 4070,
+            "hold": 4932,
+            "internal": 2809,
+            "directional": 3155,
+            "clock": 1100
+          },
+          "codes_ps": [
+            4100,
+            4200,
+            4300,
+            4400,
+            4500,
+            4600,
+            4700,
+            4800,
+            4900
+          ],
+          "selected_ps": {
+            "preset": 4500,
+            "center": 4500,
+            "four_mean": 4400,
+            "four_guard": 4400
+          },
+          "failed_checks": {
+            "preset": [],
+            "center": [],
+            "four_mean": [],
+            "four_guard": []
+          },
+          "limiting_endpoints": {
+            "setup": {
+              "pin": "d01_511_/D:rise",
+              "xy_um": [
+                257.14,
+                16.32
+              ]
+            },
+            "hold": {
+              "pin": "d00_506_/D:fall",
+              "xy_um": [
+                70.84,
+                261.12
+              ]
+            }
+          },
+          "fine_codes_ps": [
+            4100,
+            4150,
+            4200,
+            4250,
+            4300,
+            4350,
+            4400,
+            4450,
+            4500,
+            4550,
+            4600,
+            4650,
+            4700,
+            4750,
+            4800,
+            4850,
+            4900
+          ],
+          "replay_aperture_ps": {
+            "setup": 4070,
+            "hold": 4932
+          }
+        },
+        "split": {
+          "bounds_ps": {
+            "setup": 4229,
+            "hold": 4947,
+            "internal": 2935,
+            "directional": 3286,
+            "clock": 1148
+          },
+          "codes_ps": [
+            4300,
+            4400,
+            4500,
+            4600,
+            4700,
+            4800,
+            4900
+          ],
+          "selected_ps": {
+            "preset": 4500,
+            "center": 4700,
+            "four_mean": 4500,
+            "four_guard": 4500
+          },
+          "failed_checks": {
+            "preset": [],
+            "center": [],
+            "four_mean": [],
+            "four_guard": []
+          },
+          "limiting_endpoints": {
+            "setup": {
+              "pin": "d01_506_/D:rise",
+              "xy_um": [
+                260.36,
+                108.8
+              ]
+            },
+            "hold": {
+              "pin": "d00_506_/D:fall",
+              "xy_um": [
+                70.84,
+                261.12
+              ]
+            }
+          },
+          "fine_codes_ps": [
+            4250,
+            4300,
+            4350,
+            4400,
+            4450,
+            4500,
+            4550,
+            4600,
+            4650,
+            4700,
+            4750,
+            4800,
+            4850,
+            4900
+          ],
+          "replay_aperture_ps": {
+            "setup": 4229,
+            "hold": 4947
+          }
+        }
+      },
+      "random": {
+        "common": {
+          "samples": 512,
+          "oracle_pass": 512,
+          "crossed_bounds": 0,
+          "no_guarded_code": 0,
+          "width_ps": {
+            "min": 677,
+            "median": 806.0,
+            "max": 944
+          },
+          "controllers": {
+            "preset": {
+              "pass_count": 469,
+              "failed": 43,
+              "failed_checks": {
+                "hold": 19,
+                "setup": 24
+              },
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "center": {
+              "pass_count": 512,
+              "failed": 0,
+              "failed_checks": {},
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "four_mean": {
+              "pass_count": 512,
+              "failed": 0,
+              "failed_checks": {},
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "four_guard": {
+              "pass_count": 512,
+              "failed": 0,
+              "failed_checks": {},
+              "rejected": 0,
+              "rejected_with_code": 0
+            }
+          }
+        },
+        "independent": {
+          "samples": 512,
+          "oracle_pass": 512,
+          "crossed_bounds": 0,
+          "no_guarded_code": 0,
+          "width_ps": {
+            "min": 525,
+            "median": 788.5,
+            "max": 995
+          },
+          "controllers": {
+            "preset": {
+              "pass_count": 512,
+              "failed": 0,
+              "failed_checks": {},
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "center": {
+              "pass_count": 512,
+              "failed": 0,
+              "failed_checks": {},
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "four_mean": {
+              "pass_count": 512,
+              "failed": 0,
+              "failed_checks": {},
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "four_guard": {
+              "pass_count": 512,
+              "failed": 0,
+              "failed_checks": {},
+              "rejected": 0,
+              "rejected_with_code": 0
+            }
+          }
+        },
+        "regional": {
+          "samples": 512,
+          "oracle_pass": 511,
+          "crossed_bounds": 1,
+          "no_guarded_code": 0,
+          "width_ps": {
+            "min": -19,
+            "median": 623.5,
+            "max": 963
+          },
+          "controllers": {
+            "preset": {
+              "pass_count": 494,
+              "failed": 18,
+              "failed_checks": {
+                "hold": 14,
+                "setup": 4
+              },
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "center": {
+              "pass_count": 382,
+              "failed": 130,
+              "failed_checks": {
+                "hold": 64,
+                "setup": 66
+              },
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "four_mean": {
+              "pass_count": 501,
+              "failed": 11,
+              "failed_checks": {
+                "setup": 3,
+                "hold": 8
+              },
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "four_guard": {
+              "pass_count": 439,
+              "failed": 9,
+              "failed_checks": {
+                "setup": 2,
+                "hold": 7
+              },
+              "rejected": 64,
+              "rejected_with_code": 63
+            }
+          }
+        },
+        "mixed": {
+          "samples": 512,
+          "oracle_pass": 512,
+          "crossed_bounds": 0,
+          "no_guarded_code": 0,
+          "width_ps": {
+            "min": 487,
+            "median": 785.5,
+            "max": 1062
+          },
+          "controllers": {
+            "preset": {
+              "pass_count": 462,
+              "failed": 50,
+              "failed_checks": {
+                "hold": 27,
+                "setup": 23
+              },
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "center": {
+              "pass_count": 511,
+              "failed": 1,
+              "failed_checks": {
+                "setup": 1
+              },
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "four_mean": {
+              "pass_count": 512,
+              "failed": 0,
+              "failed_checks": {},
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "four_guard": {
+              "pass_count": 512,
+              "failed": 0,
+              "failed_checks": {},
+              "rejected": 0,
+              "rejected_with_code": 0
+            }
+          }
+        }
+      }
+    },
+    "ff_n40C_1v95": {
+      "preset_ps": 2900,
+      "deterministic": {
+        "nominal": {
+          "bounds_ps": {
+            "setup": 2630,
+            "hold": 3224,
+            "internal": 1882,
+            "directional": 2053,
+            "clock": 793
+          },
+          "codes_ps": [
+            2700,
+            2800,
+            2900,
+            3000,
+            3100,
+            3200
+          ],
+          "selected_ps": {
+            "preset": 2900,
+            "center": 2900,
+            "four_mean": 2900,
+            "four_guard": 2900
+          },
+          "failed_checks": {
+            "preset": [],
+            "center": [],
+            "four_mean": [],
+            "four_guard": []
+          },
+          "limiting_endpoints": {
+            "setup": {
+              "pin": "d01_511_/D:rise",
+              "xy_um": [
+                257.14,
+                16.32
+              ]
+            },
+            "hold": {
+              "pin": "d10_507_/D:fall",
+              "xy_um": [
+                42.78,
+                16.32
+              ]
+            }
+          },
+          "fine_codes_ps": [
+            2650,
+            2700,
+            2750,
+            2800,
+            2850,
+            2900,
+            2950,
+            3000,
+            3050,
+            3100,
+            3150,
+            3200
+          ],
+          "replay_aperture_ps": {
+            "setup": 2630,
+            "hold": 3217
+          }
+        },
+        "+x": {
+          "bounds_ps": {
+            "setup": 2705,
+            "hold": 3102,
+            "internal": 1926,
+            "directional": 2070,
+            "clock": 803
+          },
+          "codes_ps": [
+            2800,
+            2900,
+            3000
+          ],
+          "selected_ps": {
+            "preset": 2900,
+            "center": 2900,
+            "four_mean": 2900,
+            "four_guard": 2900
+          },
+          "failed_checks": {
+            "preset": [],
+            "center": [],
+            "four_mean": [],
+            "four_guard": []
+          },
+          "limiting_endpoints": {
+            "setup": {
+              "pin": "d01_509_/D:rise",
+              "xy_um": [
+                260.36,
+                32.64
+              ]
+            },
+            "hold": {
+              "pin": "d10_507_/D:fall",
+              "xy_um": [
+                42.78,
+                16.32
+              ]
+            }
+          },
+          "fine_codes_ps": [
+            2750,
+            2800,
+            2850,
+            2900,
+            2950,
+            3000,
+            3050
+          ],
+          "replay_aperture_ps": {
+            "setup": 2705,
+            "hold": 3096
+          }
+        },
+        "+y": {
+          "bounds_ps": {
+            "setup": 2611,
+            "hold": 3116,
+            "internal": 1899,
+            "directional": 2045,
+            "clock": 822
+          },
+          "codes_ps": [
+            2700,
+            2800,
+            2900,
+            3000,
+            3100
+          ],
+          "selected_ps": {
+            "preset": 2900,
+            "center": 2900,
+            "four_mean": 2900,
+            "four_guard": 2900
+          },
+          "failed_checks": {
+            "preset": [],
+            "center": [],
+            "four_mean": [],
+            "four_guard": []
+          },
+          "limiting_endpoints": {
+            "setup": {
+              "pin": "d00_506_/D:rise",
+              "xy_um": [
+                70.84,
+                261.12
+              ]
+            },
+            "hold": {
+              "pin": "d10_507_/D:fall",
+              "xy_um": [
+                42.78,
+                16.32
+              ]
+            }
+          },
+          "fine_codes_ps": [
+            2650,
+            2700,
+            2750,
+            2800,
+            2850,
+            2900,
+            2950,
+            3000,
+            3050,
+            3100
+          ],
+          "replay_aperture_ps": {
+            "setup": 2611,
+            "hold": 3110
+          }
+        },
+        "-x": {
+          "bounds_ps": {
+            "setup": 2637,
+            "hold": 3167,
+            "internal": 1853,
+            "directional": 2089,
+            "clock": 817
+          },
+          "codes_ps": [
+            2700,
+            2800,
+            2900,
+            3000,
+            3100
+          ],
+          "selected_ps": {
+            "preset": 2900,
+            "center": 2900,
+            "four_mean": 2900,
+            "four_guard": 2900
+          },
+          "failed_checks": {
+            "preset": [],
+            "center": [],
+            "four_mean": [],
+            "four_guard": []
+          },
+          "limiting_endpoints": {
+            "setup": {
+              "pin": "d00_506_/D:rise",
+              "xy_um": [
+                70.84,
+                261.12
+              ]
+            },
+            "hold": {
+              "pin": "d01_510_/D:fall",
+              "xy_um": [
+                260.36,
+                13.6
+              ]
+            }
+          },
+          "fine_codes_ps": [
+            2650,
+            2700,
+            2750,
+            2800,
+            2850,
+            2900,
+            2950,
+            3000,
+            3050,
+            3100,
+            3150
+          ],
+          "replay_aperture_ps": {
+            "setup": 2637,
+            "hold": 3162
+          }
+        },
+        "-y": {
+          "bounds_ps": {
+            "setup": 2678,
+            "hold": 3223,
+            "internal": 1866,
+            "directional": 2066,
+            "clock": 786
+          },
+          "codes_ps": [
+            2700,
+            2800,
+            2900,
+            3000,
+            3100,
+            3200
+          ],
+          "selected_ps": {
+            "preset": 2900,
+            "center": 2900,
+            "four_mean": 2900,
+            "four_guard": 2900
+          },
+          "failed_checks": {
+            "preset": [],
+            "center": [],
+            "four_mean": [],
+            "four_guard": []
+          },
+          "limiting_endpoints": {
+            "setup": {
+              "pin": "d01_511_/D:rise",
+              "xy_um": [
+                257.14,
+                16.32
+              ]
+            },
+            "hold": {
+              "pin": "d00_506_/D:fall",
+              "xy_um": [
+                70.84,
+                261.12
+              ]
+            }
+          },
+          "fine_codes_ps": [
+            2700,
+            2750,
+            2800,
+            2850,
+            2900,
+            2950,
+            3000,
+            3050,
+            3100,
+            3150,
+            3200
+          ],
+          "replay_aperture_ps": {
+            "setup": 2678,
+            "hold": 3219
+          }
+        },
+        "upper_fast": {
+          "bounds_ps": {
+            "setup": 2588,
+            "hold": 3171,
+            "internal": 1799,
+            "directional": 2034,
+            "clock": 771
+          },
+          "codes_ps": [
+            2600,
+            2700,
+            2800,
+            2900,
+            3000,
+            3100
+          ],
+          "selected_ps": {
+            "preset": 2900,
+            "center": 2900,
+            "four_mean": 2800,
+            "four_guard": 2800
+          },
+          "failed_checks": {
+            "preset": [],
+            "center": [],
+            "four_mean": [],
+            "four_guard": []
+          },
+          "limiting_endpoints": {
+            "setup": {
+              "pin": "d01_506_/D:rise",
+              "xy_um": [
+                260.36,
+                108.8
+              ]
+            },
+            "hold": {
+              "pin": "d00_506_/D:fall",
+              "xy_um": [
+                70.84,
+                261.12
+              ]
+            }
+          },
+          "fine_codes_ps": [
+            2600,
+            2650,
+            2700,
+            2750,
+            2800,
+            2850,
+            2900,
+            2950,
+            3000,
+            3050,
+            3100,
+            3150
+          ],
+          "replay_aperture_ps": {
+            "setup": 2588,
+            "hold": 3168
+          }
+        },
+        "split": {
+          "bounds_ps": {
+            "setup": 2722,
+            "hold": 3180,
+            "internal": 1882,
+            "directional": 2116,
+            "clock": 805
+          },
+          "codes_ps": [
+            2800,
+            2900,
+            3000,
+            3100
+          ],
+          "selected_ps": {
+            "preset": 2900,
+            "center": 3000,
+            "four_mean": 2900,
+            "four_guard": 2900
+          },
+          "failed_checks": {
+            "preset": [],
+            "center": [],
+            "four_mean": [],
+            "four_guard": []
+          },
+          "limiting_endpoints": {
+            "setup": {
+              "pin": "d01_506_/D:rise",
+              "xy_um": [
+                260.36,
+                108.8
+              ]
+            },
+            "hold": {
+              "pin": "d00_506_/D:fall",
+              "xy_um": [
+                70.84,
+                261.12
+              ]
+            }
+          },
+          "fine_codes_ps": [
+            2750,
+            2800,
+            2850,
+            2900,
+            2950,
+            3000,
+            3050,
+            3100,
+            3150
+          ],
+          "replay_aperture_ps": {
+            "setup": 2722,
+            "hold": 3177
+          }
+        }
+      },
+      "random": {
+        "common": {
+          "samples": 512,
+          "oracle_pass": 512,
+          "crossed_bounds": 0,
+          "no_guarded_code": 0,
+          "width_ps": {
+            "min": 497,
+            "median": 593.0,
+            "max": 696
+          },
+          "controllers": {
+            "preset": {
+              "pass_count": 491,
+              "failed": 21,
+              "failed_checks": {
+                "hold": 10,
+                "setup": 11
+              },
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "center": {
+              "pass_count": 512,
+              "failed": 0,
+              "failed_checks": {},
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "four_mean": {
+              "pass_count": 512,
+              "failed": 0,
+              "failed_checks": {},
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "four_guard": {
+              "pass_count": 512,
+              "failed": 0,
+              "failed_checks": {},
+              "rejected": 0,
+              "rejected_with_code": 0
+            }
+          }
+        },
+        "independent": {
+          "samples": 512,
+          "oracle_pass": 512,
+          "crossed_bounds": 0,
+          "no_guarded_code": 0,
+          "width_ps": {
+            "min": 348,
+            "median": 556.0,
+            "max": 692
+          },
+          "controllers": {
+            "preset": {
+              "pass_count": 512,
+              "failed": 0,
+              "failed_checks": {},
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "center": {
+              "pass_count": 512,
+              "failed": 0,
+              "failed_checks": {},
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "four_mean": {
+              "pass_count": 512,
+              "failed": 0,
+              "failed_checks": {},
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "four_guard": {
+              "pass_count": 512,
+              "failed": 0,
+              "failed_checks": {},
+              "rejected": 0,
+              "rejected_with_code": 0
+            }
+          }
+        },
+        "regional": {
+          "samples": 512,
+          "oracle_pass": 511,
+          "crossed_bounds": 0,
+          "no_guarded_code": 1,
+          "width_ps": {
+            "min": 21,
+            "median": 443.0,
+            "max": 648
+          },
+          "controllers": {
+            "preset": {
+              "pass_count": 500,
+              "failed": 12,
+              "failed_checks": {
+                "hold": 10,
+                "setup": 2
+              },
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "center": {
+              "pass_count": 401,
+              "failed": 111,
+              "failed_checks": {
+                "hold": 57,
+                "setup": 54
+              },
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "four_mean": {
+              "pass_count": 505,
+              "failed": 7,
+              "failed_checks": {
+                "setup": 1,
+                "hold": 6
+              },
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "four_guard": {
+              "pass_count": 477,
+              "failed": 3,
+              "failed_checks": {
+                "setup": 2,
+                "hold": 1
+              },
+              "rejected": 32,
+              "rejected_with_code": 31
+            }
+          }
+        },
+        "mixed": {
+          "samples": 512,
+          "oracle_pass": 512,
+          "crossed_bounds": 0,
+          "no_guarded_code": 0,
+          "width_ps": {
+            "min": 341,
+            "median": 556.5,
+            "max": 734
+          },
+          "controllers": {
+            "preset": {
+              "pass_count": 474,
+              "failed": 38,
+              "failed_checks": {
+                "hold": 22,
+                "setup": 16
+              },
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "center": {
+              "pass_count": 512,
+              "failed": 0,
+              "failed_checks": {},
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "four_mean": {
+              "pass_count": 512,
+              "failed": 0,
+              "failed_checks": {},
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "four_guard": {
+              "pass_count": 512,
+              "failed": 0,
+              "failed_checks": {},
+              "rejected": 0,
+              "rejected_with_code": 0
+            }
+          }
+        }
+      }
+    },
+    "ss_n40C_1v40": {
+      "preset_ps": 17300,
+      "deterministic": {
+        "nominal": {
+          "bounds_ps": {
+            "setup": 16609,
+            "hold": 17939,
+            "internal": 14231,
+            "directional": 15070,
+            "clock": 5482
+          },
+          "codes_ps": [
+            16700,
+            16800,
+            16900,
+            17000,
+            17100,
+            17200,
+            17300,
+            17400,
+            17500,
+            17600,
+            17700,
+            17800,
+            17900
+          ],
+          "selected_ps": {
+            "preset": 17300,
+            "center": 17300,
+            "four_mean": 17300,
+            "four_guard": 17300
+          },
+          "failed_checks": {
+            "preset": [],
+            "center": [],
+            "four_mean": [],
+            "four_guard": []
+          },
+          "limiting_endpoints": {
+            "setup": {
+              "pin": "d01_511_/D:fall",
+              "xy_um": [
+                257.14,
+                16.32
+              ]
+            },
+            "hold": {
+              "pin": "d01_510_/D:fall",
+              "xy_um": [
+                260.36,
+                13.6
+              ]
+            }
+          },
+          "fine_codes_ps": [
+            16650,
+            16700,
+            16750,
+            16800,
+            16850,
+            16900,
+            16950,
+            17000,
+            17050,
+            17100,
+            17150,
+            17200,
+            17250,
+            17300,
+            17350,
+            17400,
+            17450,
+            17500,
+            17550,
+            17600,
+            17650,
+            17700,
+            17750,
+            17800,
+            17850,
+            17900
+          ],
+          "replay_aperture_ps": {
+            "setup": 16609,
+            "hold": 17939
+          }
+        },
+        "+x": {
+          "bounds_ps": {
+            "setup": 17046,
+            "hold": 17728,
+            "internal": 14554,
+            "directional": 15432,
+            "clock": 5605
+          },
+          "codes_ps": [
+            17100,
+            17200,
+            17300,
+            17400,
+            17500,
+            17600,
+            17700
+          ],
+          "selected_ps": {
+            "preset": 17300,
+            "center": 17300,
+            "four_mean": 17300,
+            "four_guard": 17200
+          },
+          "failed_checks": {
+            "preset": [],
+            "center": [],
+            "four_mean": [],
+            "four_guard": []
+          },
+          "limiting_endpoints": {
+            "setup": {
+              "pin": "d01_511_/D:fall",
+              "xy_um": [
+                257.14,
+                16.32
+              ]
+            },
+            "hold": {
+              "pin": "d00_506_/D:fall",
+              "xy_um": [
+                70.84,
+                261.12
+              ]
+            }
+          },
+          "fine_codes_ps": [
+            17100,
+            17150,
+            17200,
+            17250,
+            17300,
+            17350,
+            17400,
+            17450,
+            17500,
+            17550,
+            17600,
+            17650,
+            17700
+          ],
+          "replay_aperture_ps": {
+            "setup": 17046,
+            "hold": 17728
+          }
+        },
+        "+y": {
+          "bounds_ps": {
+            "setup": 16456,
+            "hold": 17361,
+            "internal": 14330,
+            "directional": 15191,
+            "clock": 5669
+          },
+          "codes_ps": [
+            16500,
+            16600,
+            16700,
+            16800,
+            16900,
+            17000,
+            17100,
+            17200,
+            17300
+          ],
+          "selected_ps": {
+            "preset": 17300,
+            "center": 17300,
+            "four_mean": 17300,
+            "four_guard": 17200
+          },
+          "failed_checks": {
+            "preset": [],
+            "center": [],
+            "four_mean": [],
+            "four_guard": []
+          },
+          "limiting_endpoints": {
+            "setup": {
+              "pin": "d00_505_/D:fall",
+              "xy_um": [
+                47.38,
+                258.4
+              ]
+            },
+            "hold": {
+              "pin": "d01_510_/D:fall",
+              "xy_um": [
+                260.36,
+                13.6
+              ]
+            }
+          },
+          "fine_codes_ps": [
+            16500,
+            16550,
+            16600,
+            16650,
+            16700,
+            16750,
+            16800,
+            16850,
+            16900,
+            16950,
+            17000,
+            17050,
+            17100,
+            17150,
+            17200,
+            17250,
+            17300
+          ],
+          "replay_aperture_ps": {
+            "setup": 16456,
+            "hold": 17361
+          }
+        },
+        "-x": {
+          "bounds_ps": {
+            "setup": 16711,
+            "hold": 17355,
+            "internal": 13959,
+            "directional": 15404,
+            "clock": 5647
+          },
+          "codes_ps": [
+            16800,
+            16900,
+            17000,
+            17100,
+            17200,
+            17300
+          ],
+          "selected_ps": {
+            "preset": 17300,
+            "center": 17300,
+            "four_mean": 17300,
+            "four_guard": 17200
+          },
+          "failed_checks": {
+            "preset": [],
+            "center": [],
+            "four_mean": [],
+            "four_guard": []
+          },
+          "limiting_endpoints": {
+            "setup": {
+              "pin": "d00_505_/D:fall",
+              "xy_um": [
+                47.38,
+                258.4
+              ]
+            },
+            "hold": {
+              "pin": "d01_510_/D:fall",
+              "xy_um": [
+                260.36,
+                13.6
+              ]
+            }
+          },
+          "fine_codes_ps": [
+            16750,
+            16800,
+            16850,
+            16900,
+            16950,
+            17000,
+            17050,
+            17100,
+            17150,
+            17200,
+            17250,
+            17300
+          ],
+          "replay_aperture_ps": {
+            "setup": 16711,
+            "hold": 17355
+          }
+        },
+        "-y": {
+          "bounds_ps": {
+            "setup": 16890,
+            "hold": 17751,
+            "internal": 14171,
+            "directional": 15130,
+            "clock": 5432
+          },
+          "codes_ps": [
+            17000,
+            17100,
+            17200,
+            17300,
+            17400,
+            17500,
+            17600,
+            17700
+          ],
+          "selected_ps": {
+            "preset": 17300,
+            "center": 17300,
+            "four_mean": 17300,
+            "four_guard": 17200
+          },
+          "failed_checks": {
+            "preset": [],
+            "center": [],
+            "four_mean": [],
+            "four_guard": []
+          },
+          "limiting_endpoints": {
+            "setup": {
+              "pin": "d01_511_/D:fall",
+              "xy_um": [
+                257.14,
+                16.32
+              ]
+            },
+            "hold": {
+              "pin": "d00_506_/D:fall",
+              "xy_um": [
+                70.84,
+                261.12
+              ]
+            }
+          },
+          "fine_codes_ps": [
+            16950,
+            17000,
+            17050,
+            17100,
+            17150,
+            17200,
+            17250,
+            17300,
+            17350,
+            17400,
+            17450,
+            17500,
+            17550,
+            17600,
+            17650,
+            17700
+          ],
+          "replay_aperture_ps": {
+            "setup": 16890,
+            "hold": 17751
+          }
+        },
+        "upper_fast": {
+          "bounds_ps": {
+            "setup": 16287,
+            "hold": 17464,
+            "internal": 13586,
+            "directional": 14900,
+            "clock": 5330
+          },
+          "codes_ps": [
+            16400,
+            16500,
+            16600,
+            16700,
+            16800,
+            16900,
+            17000,
+            17100,
+            17200,
+            17300,
+            17400
+          ],
+          "selected_ps": {
+            "preset": 17300,
+            "center": 17300,
+            "four_mean": 16900,
+            "four_guard": 16800
+          },
+          "failed_checks": {
+            "preset": [],
+            "center": [],
+            "four_mean": [],
+            "four_guard": []
+          },
+          "limiting_endpoints": {
+            "setup": {
+              "pin": "d01_511_/D:fall",
+              "xy_um": [
+                257.14,
+                16.32
+              ]
+            },
+            "hold": {
+              "pin": "d00_506_/D:fall",
+              "xy_um": [
+                70.84,
+                261.12
+              ]
+            }
+          },
+          "fine_codes_ps": [
+            16350,
+            16400,
+            16450,
+            16500,
+            16550,
+            16600,
+            16650,
+            16700,
+            16750,
+            16800,
+            16850,
+            16900,
+            16950,
+            17000,
+            17050,
+            17100,
+            17150,
+            17200,
+            17250,
+            17300,
+            17350,
+            17400
+          ],
+          "replay_aperture_ps": {
+            "setup": 16287,
+            "hold": 17464
+          }
+        },
+        "split": {
+          "bounds_ps": {
+            "setup": 16859,
+            "hold": 17523,
+            "internal": 14149,
+            "directional": 15486,
+            "clock": 5548
+          },
+          "codes_ps": [
+            16900,
+            17000,
+            17100,
+            17200,
+            17300,
+            17400,
+            17500
+          ],
+          "selected_ps": {
+            "preset": 17300,
+            "center": 18200,
+            "four_mean": 17300,
+            "four_guard": null
+          },
+          "failed_checks": {
+            "preset": [],
+            "center": [
+              "hold"
+            ],
+            "four_mean": []
+          },
+          "limiting_endpoints": {
+            "setup": {
+              "pin": "d01_506_/D:rise",
+              "xy_um": [
+                260.36,
+                108.8
+              ]
+            },
+            "hold": {
+              "pin": "d00_506_/D:fall",
+              "xy_um": [
+                70.84,
+                261.12
+              ]
+            }
+          },
+          "fine_codes_ps": [
+            16900,
+            16950,
+            17000,
+            17050,
+            17100,
+            17150,
+            17200,
+            17250,
+            17300,
+            17350,
+            17400,
+            17450,
+            17500
+          ],
+          "replay_aperture_ps": {
+            "setup": 16859,
+            "hold": 17523
+          }
+        }
+      },
+      "random": {
+        "common": {
+          "samples": 512,
+          "oracle_pass": 512,
+          "crossed_bounds": 0,
+          "no_guarded_code": 0,
+          "width_ps": {
+            "min": 1121,
+            "median": 1326.5,
+            "max": 1548
+          },
+          "controllers": {
+            "preset": {
+              "pass_count": 275,
+              "failed": 237,
+              "failed_checks": {
+                "hold": 132,
+                "setup": 105,
+                "directional": 2
+              },
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "center": {
+              "pass_count": 512,
+              "failed": 0,
+              "failed_checks": {},
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "four_mean": {
+              "pass_count": 512,
+              "failed": 0,
+              "failed_checks": {},
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "four_guard": {
+              "pass_count": 512,
+              "failed": 0,
+              "failed_checks": {},
+              "rejected": 0,
+              "rejected_with_code": 0
+            }
+          }
+        },
+        "independent": {
+          "samples": 512,
+          "oracle_pass": 512,
+          "crossed_bounds": 0,
+          "no_guarded_code": 0,
+          "width_ps": {
+            "min": 582,
+            "median": 1231.5,
+            "max": 1819
+          },
+          "controllers": {
+            "preset": {
+              "pass_count": 509,
+              "failed": 3,
+              "failed_checks": {
+                "hold": 3
+              },
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "center": {
+              "pass_count": 502,
+              "failed": 10,
+              "failed_checks": {
+                "hold": 10
+              },
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "four_mean": {
+              "pass_count": 510,
+              "failed": 2,
+              "failed_checks": {
+                "hold": 2
+              },
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "four_guard": {
+              "pass_count": 512,
+              "failed": 0,
+              "failed_checks": {},
+              "rejected": 0,
+              "rejected_with_code": 0
+            }
+          }
+        },
+        "regional": {
+          "samples": 512,
+          "oracle_pass": 383,
+          "crossed_bounds": 109,
+          "no_guarded_code": 20,
+          "width_ps": {
+            "min": -1554,
+            "median": 495.5,
+            "max": 1526
+          },
+          "controllers": {
+            "preset": {
+              "pass_count": 205,
+              "failed": 307,
+              "failed_checks": {
+                "setup": 107,
+                "hold": 229
+              },
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "center": {
+              "pass_count": 108,
+              "failed": 404,
+              "failed_checks": {
+                "setup": 180,
+                "hold": 243,
+                "directional": 14
+              },
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "four_mean": {
+              "pass_count": 223,
+              "failed": 289,
+              "failed_checks": {
+                "hold": 245,
+                "setup": 82
+              },
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "four_guard": {
+              "pass_count": 80,
+              "failed": 42,
+              "failed_checks": {
+                "hold": 28,
+                "setup": 17
+              },
+              "rejected": 390,
+              "rejected_with_code": 272
+            }
+          }
+        },
+        "mixed": {
+          "samples": 512,
+          "oracle_pass": 512,
+          "crossed_bounds": 0,
+          "no_guarded_code": 0,
+          "width_ps": {
+            "min": 594,
+            "median": 1225.0,
+            "max": 1842
+          },
+          "controllers": {
+            "preset": {
+              "pass_count": 251,
+              "failed": 261,
+              "failed_checks": {
+                "hold": 151,
+                "setup": 110,
+                "directional": 3
+              },
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "center": {
+              "pass_count": 426,
+              "failed": 86,
+              "failed_checks": {
+                "hold": 54,
+                "setup": 32
+              },
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "four_mean": {
+              "pass_count": 507,
+              "failed": 5,
+              "failed_checks": {
+                "hold": 5
+              },
+              "rejected": 0,
+              "rejected_with_code": 0
+            },
+            "four_guard": {
+              "pass_count": 460,
+              "failed": 3,
+              "failed_checks": {
+                "hold": 3
+              },
+              "rejected": 49,
+              "rejected_with_code": 49
+            }
+          }
+        }
+      }
+    }
+  },
+  "die_um": 280,
+  "instances": 1840,
+  "clock_buffers": 9
+}

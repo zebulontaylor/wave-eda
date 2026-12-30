@@ -1,0 +1,1060 @@
+{
+  "fixed_ps": 13500,
+  "groups": [
+    {
+      "counts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "corners": [
+        "ff_100C_1v95",
+        "ff_n40C_1v95"
+      ],
+      "pipe_ps": 2000,
+      "pipe_shifted_ps": 2000,
+      "r3_ps": 2000,
+      "r3_shifted_ps": 2000,
+      "programmed_ps": 2000
+    },
+    {
+      "counts": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "corners": [
+        "ff_n40C_1v76"
+      ],
+      "pipe_ps": 2500,
+      "pipe_shifted_ps": 2500,
+      "r3_ps": 2400,
+      "r3_shifted_ps": 2400,
+      "programmed_ps": 2500
+    },
+    {
+      "counts": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "corners": [
+        "ff_100C_1v65"
+      ],
+      "pipe_ps": 2500,
+      "pipe_shifted_ps": 2500,
+      "r3_ps": 2500,
+      "r3_shifted_ps": 2500,
+      "programmed_ps": 2600
+    },
+    {
+      "counts": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "corners": [
+        "ff_n40C_1v65"
+      ],
+      "pipe_ps": 2900,
+      "pipe_shifted_ps": 2900,
+      "r3_ps": 2700,
+      "r3_shifted_ps": 2700,
+      "programmed_ps": 2800
+    },
+    {
+      "counts": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "corners": [
+        "ff_n40C_1v56",
+        "tt_025C_1v80",
+        "tt_100C_1v80"
+      ],
+      "pipe_ps": 3300,
+      "pipe_shifted_ps": 3300,
+      "r3_ps": 3100,
+      "r3_shifted_ps": 3200,
+      "programmed_ps": 3200
+    },
+    {
+      "counts": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "corners": [
+        "ss_n40C_1v76"
+      ],
+      "pipe_ps": 5400,
+      "pipe_shifted_ps": 5400,
+      "r3_ps": 4900,
+      "r3_shifted_ps": 4900,
+      "programmed_ps": 5000
+    },
+    {
+      "counts": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "corners": [
+        "ss_100C_1v60"
+      ],
+      "pipe_ps": 6000,
+      "pipe_shifted_ps": 6000,
+      "r3_ps": 5800,
+      "r3_shifted_ps": 5800,
+      "programmed_ps": 6200
+    },
+    {
+      "counts": [
+        3,
+        3,
+        3,
+        4
+      ],
+      "corners": [
+        "ss_n40C_1v60"
+      ],
+      "pipe_ps": 7400,
+      "pipe_shifted_ps": 7400,
+      "r3_ps": 6700,
+      "r3_shifted_ps": 6800,
+      "programmed_ps": 7000
+    },
+    {
+      "counts": [
+        4,
+        4,
+        4,
+        5
+      ],
+      "corners": [
+        "ss_100C_1v40"
+      ],
+      "pipe_ps": 8800,
+      "pipe_shifted_ps": 8800,
+      "r3_ps": 8300,
+      "r3_shifted_ps": 8400,
+      "programmed_ps": 8900
+    },
+    {
+      "counts": [
+        4,
+        4,
+        5,
+        5
+      ],
+      "corners": [
+        "ss_n40C_1v44"
+      ],
+      "pipe_ps": 11700,
+      "pipe_shifted_ps": 11700,
+      "r3_ps": 10800,
+      "r3_shifted_ps": 10900,
+      "programmed_ps": 11100
+    },
+    {
+      "counts": [
+        4,
+        5,
+        5,
+        6
+      ],
+      "corners": [
+        "ss_n40C_1v40"
+      ],
+      "pipe_ps": 13500,
+      "pipe_shifted_ps": 13500,
+      "r3_ps": 12400,
+      "r3_shifted_ps": 12500,
+      "programmed_ps": 12700
+    }
+  ],
+  "launch_bits": 64,
+  "midpoint_bits": 60,
+  "capture_bits": 40,
+  "pins_per_transition": 100,
+  "clock_width_checks": 328,
+  "data_ppm": 50000,
+  "skew_ps": 20,
+  "jitter_ps": 5,
+  "drift_ppm": 1000,
+  "step_ps": 100,
+  "uncertainty_ps": 20,
+  "sha256": {
+    "manifest": "e3226b8e9e8696db281064b675d3a063d292f4d6c2b5bc4f812f0885c1f047a4",
+    "anchors": "455e45b4557c5190cf667c4f8c909586d3c06c5ebd47eb595e0e9964936e7c41",
+    "libraries": "30101c2c956bf2b6ace2dd0ca8e0f5e40e62effa6e1d12bc1bf42c71a5d45fed",
+    "table": "1d6f27bc90a5c327ddb3dd6382b7bc575e9fab7d1325825b3fc24c886e309da7",
+    "results": "159dee96c739fcef6a611b55f7836b8f08043927d2a26a97d5a28c63dcf1d665",
+    "export": "703ce25e207fd6adc5c60ec2c13311ac747eee989d4ba7cb98d6484f8d137d3e",
+    "timing": "de92ed59a5ebef116b20aacde29b2b202372ad9b436ccbdaee4cd40e03a300d7"
+  },
+  "corners": {
+    "ff_100C_1v65": {
+      "pipe_ps": 2500,
+      "pipe_shifted_ps": 2500,
+      "shifted_slack_fs": {
+        "launch_setup": 1141003,
+        "launch_hold": 1177865,
+        "pulse": 1710000,
+        "mid_setup": 8404,
+        "out_setup": 1144200,
+        "mid_hold": 674804,
+        "out_hold": 224450
+      },
+      "lib_sha256": "913e67fc551be7e4e97fc031f3e72e5ef3251438ceeb44753f73b68df58f5650",
+      "bank_offset_fs": 26918,
+      "clock_floor_ps": 604,
+      "raw_sdf_sha256": "0b9697cc3f3ad97d6e825542e22ada176a3d14e7a1dbb21449f92edafcc64b21",
+      "rows": {
+        "launch_setup": {
+          "node": "d00_102_/D:negedge",
+          "offset_fs": -72613,
+          "early_fs": 0,
+          "late_fs": 755
+        },
+        "launch_hold": {
+          "node": "d01_102_/D:negedge",
+          "offset_fs": -43751,
+          "early_fs": 755,
+          "late_fs": 0
+        },
+        "pulse": {
+          "node": "mid_57/CLK:high",
+          "offset_fs": -776000,
+          "early_fs": 0,
+          "late_fs": 0
+        },
+        "mid_setup": {
+          "node": "mid_48/D:rise",
+          "offset_fs": -2348000,
+          "early_fs": 0,
+          "late_fs": 2285000
+        },
+        "out_setup": {
+          "node": "d00_180_/D:fall",
+          "offset_fs": -1268000,
+          "early_fs": 0,
+          "late_fs": 1196000
+        },
+        "mid_hold": {
+          "node": "mid_39/D:rise",
+          "offset_fs": 733000,
+          "early_fs": 737000,
+          "late_fs": 0
+        },
+        "out_hold": {
+          "node": "d11_212_/D:rise",
+          "offset_fs": 258000,
+          "early_fs": 271000,
+          "late_fs": 0
+        }
+      }
+    },
+    "ff_100C_1v95": {
+      "pipe_ps": 2000,
+      "pipe_shifted_ps": 2000,
+      "shifted_slack_fs": {
+        "launch_setup": 904199,
+        "launch_hold": 940437,
+        "pulse": 1357000,
+        "mid_setup": 70773,
+        "out_setup": 928350,
+        "mid_hold": 538023,
+        "out_hold": 169150
+      },
+      "lib_sha256": "15c9ccefec536ff35d694314af5812e7c03b4e5a356ec8ea28f2e40bbeec04e7",
+      "bank_offset_fs": 21540,
+      "clock_floor_ps": 487,
+      "raw_sdf_sha256": "0c94a32f2d0e795708e709140c5217840f2cb891a51046de77700dcb640b9a18",
+      "rows": {
+        "launch_setup": {
+          "node": "d00_102_/D:negedge",
+          "offset_fs": -61686,
+          "early_fs": 0,
+          "late_fs": 760
+        },
+        "launch_hold": {
+          "node": "d01_102_/D:negedge",
+          "offset_fs": -32448,
+          "early_fs": 760,
+          "late_fs": 0
+        },
+        "pulse": {
+          "node": "mid_57/CLK:high",
+          "offset_fs": -631000,
+          "early_fs": 0,
+          "late_fs": 0
+        },
+        "mid_setup": {
+          "node": "mid_48/D:rise",
+          "offset_fs": -1813000,
+          "early_fs": 0,
+          "late_fs": 1763000
+        },
+        "out_setup": {
+          "node": "d01_180_/D:fall",
+          "offset_fs": -998000,
+          "early_fs": 0,
+          "late_fs": 933000
+        },
+        "mid_hold": {
+          "node": "mid_39/D:rise",
+          "offset_fs": 589000,
+          "early_fs": 598000,
+          "late_fs": 0
+        },
+        "out_hold": {
+          "node": "d01_200_/D:rise",
+          "offset_fs": 200000,
+          "early_fs": 217000,
+          "late_fs": 0
+        }
+      }
+    },
+    "ff_n40C_1v56": {
+      "pipe_ps": 3300,
+      "pipe_shifted_ps": 3300,
+      "shifted_slack_fs": {
+        "launch_setup": 1509335,
+        "launch_hold": 1559733,
+        "pulse": 2142000,
+        "mid_setup": 8264,
+        "out_setup": 1604400,
+        "mid_hold": 773164,
+        "out_hold": 270450
+      },
+      "lib_sha256": "d64f38f3e67f8adab818531901385dbd29c6a4805e6166f7166bcc3e9370ef88",
+      "bank_offset_fs": 35718,
+      "clock_floor_ps": 767,
+      "raw_sdf_sha256": "210a9759bd3373462984d7e818320e07feab0148870fda5634aab579235ae51b",
+      "rows": {
+        "launch_setup": {
+          "node": "d00_102_/D:negedge",
+          "offset_fs": -102841,
+          "early_fs": 0,
+          "late_fs": 747
+        },
+        "launch_hold": {
+          "node": "d01_102_/D:posedge",
+          "offset_fs": -61443,
+          "early_fs": 747,
+          "late_fs": 0
+        },
+        "pulse": {
+          "node": "mid_57/CLK:high",
+          "offset_fs": -1144000,
+          "early_fs": 0,
+          "late_fs": 0
+        },
+        "mid_setup": {
+          "node": "mid_48/D:rise",
+          "offset_fs": -3109000,
+          "early_fs": 0,
+          "late_fs": 3039000
+        },
+        "out_setup": {
+          "node": "d00_180_/D:fall",
+          "offset_fs": -1592000,
+          "early_fs": 0,
+          "late_fs": 1492000
+        },
+        "mid_hold": {
+          "node": "mid_39/D:rise",
+          "offset_fs": 837000,
+          "early_fs": 841000,
+          "late_fs": 0
+        },
+        "out_hold": {
+          "node": "d11_212_/D:rise",
+          "offset_fs": 307000,
+          "early_fs": 331000,
+          "late_fs": 0
+        }
+      }
+    },
+    "ff_n40C_1v65": {
+      "pipe_ps": 2900,
+      "pipe_shifted_ps": 2900,
+      "shifted_slack_fs": {
+        "launch_setup": 1321546,
+        "launch_hold": 1371115,
+        "pulse": 1914000,
+        "mid_setup": 56370,
+        "out_setup": 1415950,
+        "mid_hold": 687720,
+        "out_hold": 235500
+      },
+      "lib_sha256": "dd777cb159bf2fc853773d74a3c3e8269b73869d25aae49d0f80f117df9631ee",
+      "bank_offset_fs": 31585,
+      "clock_floor_ps": 671,
+      "raw_sdf_sha256": "74f6f72da1dcc81ef20a565987736441a7e9d8f337bd31cc133f96a589abd871",
+      "rows": {
+        "launch_setup": {
+          "node": "d00_102_/D:negedge",
+          "offset_fs": -91836,
+          "early_fs": 0,
+          "late_fs": 749
+        },
+        "launch_hold": {
+          "node": "d01_102_/D:posedge",
+          "offset_fs": -50267,
+          "early_fs": 749,
+          "late_fs": 0
+        },
+        "pulse": {
+          "node": "mid_57/CLK:high",
+          "offset_fs": -972000,
+          "early_fs": 0,
+          "late_fs": 0
+        },
+        "mid_setup": {
+          "node": "mid_48/D:rise",
+          "offset_fs": -2683000,
+          "early_fs": 0,
+          "late_fs": 2621000
+        },
+        "out_setup": {
+          "node": "d00_180_/D:fall",
+          "offset_fs": -1391000,
+          "early_fs": 0,
+          "late_fs": 1301000
+        },
+        "mid_hold": {
+          "node": "mid_39/D:rise",
+          "offset_fs": 747000,
+          "early_fs": 754000,
+          "late_fs": 0
+        },
+        "out_hold": {
+          "node": "d11_212_/D:rise",
+          "offset_fs": 270000,
+          "early_fs": 290000,
+          "late_fs": 0
+        }
+      }
+    },
+    "ff_n40C_1v76": {
+      "pipe_ps": 2500,
+      "pipe_shifted_ps": 2500,
+      "shifted_slack_fs": {
+        "launch_setup": 1131266,
+        "launch_hold": 1181664,
+        "pulse": 1642000,
+        "mid_setup": 57372,
+        "out_setup": 1210800,
+        "mid_hold": 610022,
+        "out_hold": 204250
+      },
+      "lib_sha256": "0f5b7ceef23114c3834870f86c2f90ea24d597622fcd5abd2916b1fb604e8a26",
+      "bank_offset_fs": 27545,
+      "clock_floor_ps": 591,
+      "raw_sdf_sha256": "87ee91ddf1556b5610351aaa7854bbf7ae8fc1181029cccffa66f9ca78a8d2de",
+      "rows": {
+        "launch_setup": {
+          "node": "d00_102_/D:negedge",
+          "offset_fs": -82318,
+          "early_fs": 0,
+          "late_fs": 752
+        },
+        "launch_hold": {
+          "node": "d01_102_/D:posedge",
+          "offset_fs": -39920,
+          "early_fs": 752,
+          "late_fs": 0
+        },
+        "pulse": {
+          "node": "mid_57/CLK:high",
+          "offset_fs": -844000,
+          "early_fs": 0,
+          "late_fs": 0
+        },
+        "mid_setup": {
+          "node": "mid_48/D:rise",
+          "offset_fs": -2301000,
+          "early_fs": 0,
+          "late_fs": 2245000
+        },
+        "out_setup": {
+          "node": "d00_180_/D:fall",
+          "offset_fs": -1205000,
+          "early_fs": 0,
+          "late_fs": 1124000
+        },
+        "mid_hold": {
+          "node": "mid_39/D:rise",
+          "offset_fs": 665000,
+          "early_fs": 672000,
+          "late_fs": 0
+        },
+        "out_hold": {
+          "node": "d01_208_/D:rise",
+          "offset_fs": 237000,
+          "early_fs": 255000,
+          "late_fs": 0
+        }
+      }
+    },
+    "ff_n40C_1v95": {
+      "pipe_ps": 2000,
+      "pipe_shifted_ps": 2000,
+      "shifted_slack_fs": {
+        "launch_setup": 893321,
+        "launch_hold": 942585,
+        "pulse": 1298000,
+        "mid_setup": 8641,
+        "out_setup": 927550,
+        "mid_hold": 516091,
+        "out_hold": 164550
+      },
+      "lib_sha256": "fb61d91c55a7f85b1989e8149d040b13ba5e7f5478f5bf0c3c16c5da30720139",
+      "bank_offset_fs": 23169,
+      "clock_floor_ps": 494,
+      "raw_sdf_sha256": "dc7373e8f37bc0b118f1d9f19f3aa04a20271d51a59cbb7d1b4ca00e273d6e02",
+      "rows": {
+        "launch_setup": {
+          "node": "d00_102_/D:negedge",
+          "offset_fs": -72482,
+          "early_fs": 0,
+          "late_fs": 756
+        },
+        "launch_hold": {
+          "node": "d01_102_/D:posedge",
+          "offset_fs": -30218,
+          "early_fs": 756,
+          "late_fs": 0
+        },
+        "pulse": {
+          "node": "mid_57/CLK:high",
+          "offset_fs": -690000,
+          "early_fs": 0,
+          "late_fs": 0
+        },
+        "mid_setup": {
+          "node": "mid_48/D:rise",
+          "offset_fs": -1872000,
+          "early_fs": 0,
+          "late_fs": 1824000
+        },
+        "out_setup": {
+          "node": "d00_180_/D:fall",
+          "offset_fs": -999000,
+          "early_fs": 0,
+          "late_fs": 929000
+        },
+        "mid_hold": {
+          "node": "mid_39/D:rise",
+          "offset_fs": 566000,
+          "early_fs": 575000,
+          "late_fs": 0
+        },
+        "out_hold": {
+          "node": "d11_212_/D:rise",
+          "offset_fs": 195000,
+          "early_fs": 209000,
+          "late_fs": 0
+        }
+      }
+    },
+    "ss_100C_1v40": {
+      "pipe_ps": 8800,
+      "pipe_shifted_ps": 8800,
+      "shifted_slack_fs": {
+        "launch_setup": 3967519,
+        "launch_hold": 4296033,
+        "pulse": 5911000,
+        "mid_setup": 54021,
+        "out_setup": 3768050,
+        "mid_hold": 2284371,
+        "out_hold": 886250
+      },
+      "lib_sha256": "88c8ce95b6a7f333bd9e618fc765c3005fbeccfca2727226bd821c0d16fcaac8",
+      "bank_offset_fs": 70570,
+      "clock_floor_ps": 1770,
+      "raw_sdf_sha256": "04129e1ee0b3ec62062e1a75b535c1bceb61aae0e3bf44fb50588a5c6fd1bba7",
+      "rows": {
+        "launch_setup": {
+          "node": "d00_102_/D:negedge",
+          "offset_fs": -384915,
+          "early_fs": 0,
+          "late_fs": 738
+        },
+        "launch_hold": {
+          "node": "d01_102_/D:posedge",
+          "offset_fs": -70401,
+          "early_fs": 738,
+          "late_fs": 0
+        },
+        "pulse": {
+          "node": "mid_57/CLK:high",
+          "offset_fs": -2869000,
+          "early_fs": 0,
+          "late_fs": 0
+        },
+        "mid_setup": {
+          "node": "mid_48/D:fall",
+          "offset_fs": -8315000,
+          "early_fs": 0,
+          "late_fs": 7869000
+        },
+        "out_setup": {
+          "node": "d11_180_/D:fall",
+          "offset_fs": -4780000,
+          "early_fs": 0,
+          "late_fs": 4359000
+        },
+        "mid_hold": {
+          "node": "mid_59/D:fall",
+          "offset_fs": 2426000,
+          "early_fs": 2362000,
+          "late_fs": 0
+        },
+        "out_hold": {
+          "node": "d11_212_/D:fall",
+          "offset_fs": 952000,
+          "early_fs": 915000,
+          "late_fs": 0
+        }
+      }
+    },
+    "ss_100C_1v60": {
+      "pipe_ps": 6000,
+      "pipe_shifted_ps": 6000,
+      "shifted_slack_fs": {
+        "launch_setup": 2731969,
+        "launch_hold": 2918185,
+        "pulse": 4056000,
+        "mid_setup": 281,
+        "out_setup": 2494650,
+        "mid_hold": 1617481,
+        "out_hold": 618600
+      },
+      "lib_sha256": "9b24f0db3967ac67b4cae1f74bb480fd47922d18d0ed577e3c121739b412c361",
+      "bank_offset_fs": 51380,
+      "clock_floor_ps": 1264,
+      "raw_sdf_sha256": "67ff37cb05db22b51f9ff5669bd3b84660aac090423d1467e250dbc5f48fdf60",
+      "rows": {
+        "launch_setup": {
+          "node": "d00_102_/D:negedge",
+          "offset_fs": -226424,
+          "early_fs": 0,
+          "late_fs": 744
+        },
+        "launch_hold": {
+          "node": "d01_102_/D:posedge",
+          "offset_fs": -51208,
+          "early_fs": 744,
+          "late_fs": 0
+        },
+        "pulse": {
+          "node": "mid_57/CLK:high",
+          "offset_fs": -1928000,
+          "early_fs": 0,
+          "late_fs": 0
+        },
+        "mid_setup": {
+          "node": "mid_48/D:fall",
+          "offset_fs": -5695000,
+          "early_fs": 0,
+          "late_fs": 5423000
+        },
+        "out_setup": {
+          "node": "d11_180_/D:fall",
+          "offset_fs": -3321000,
+          "early_fs": 0,
+          "late_fs": 3067000
+        },
+        "mid_hold": {
+          "node": "mid_59/D:fall",
+          "offset_fs": 1724000,
+          "early_fs": 1679000,
+          "late_fs": 0
+        },
+        "out_hold": {
+          "node": "d00_204_/D:fall",
+          "offset_fs": 670000,
+          "early_fs": 628000,
+          "late_fs": 0
+        }
+      }
+    },
+    "ss_n40C_1v40": {
+      "pipe_ps": 13500,
+      "pipe_shifted_ps": 13500,
+      "shifted_slack_fs": {
+        "launch_setup": 6075449,
+        "launch_hold": 6466101,
+        "pulse": 8031000,
+        "mid_setup": 78656,
+        "out_setup": 6149650,
+        "mid_hold": 2701306,
+        "out_hold": 1102250
+      },
+      "lib_sha256": "2c6c61b165c313a6eb18d805431f981cebf9cf138cec39a67d01ea99f63a4717",
+      "bank_offset_fs": 124872,
+      "clock_floor_ps": 2669,
+      "raw_sdf_sha256": "671e66c20f4e68aaefbe83e121fba88f1c67f349ef637fe20891254b307f1387",
+      "rows": {
+        "launch_setup": {
+          "node": "d00_102_/D:negedge",
+          "offset_fs": -617270,
+          "early_fs": 0,
+          "late_fs": 729
+        },
+        "launch_hold": {
+          "node": "d01_102_/D:posedge",
+          "offset_fs": -245618,
+          "early_fs": 729,
+          "late_fs": 0
+        },
+        "pulse": {
+          "node": "mid_57/CLK:high",
+          "offset_fs": -5445000,
+          "early_fs": 0,
+          "late_fs": 0
+        },
+        "mid_setup": {
+          "node": "mid_48/D:fall",
+          "offset_fs": -12772000,
+          "early_fs": 0,
+          "late_fs": 12082000
+        },
+        "out_setup": {
+          "node": "d11_180_/D:fall",
+          "offset_fs": -6994000,
+          "early_fs": 0,
+          "late_fs": 6347000
+        },
+        "mid_hold": {
+          "node": "mid_29/D:rise",
+          "offset_fs": 2872000,
+          "early_fs": 2889000,
+          "late_fs": 0
+        },
+        "out_hold": {
+          "node": "d11_212_/D:fall",
+          "offset_fs": 1181000,
+          "early_fs": 1175000,
+          "late_fs": 0
+        }
+      }
+    },
+    "ss_n40C_1v44": {
+      "pipe_ps": 11700,
+      "pipe_shifted_ps": 11700,
+      "shifted_slack_fs": {
+        "launch_setup": 5299492,
+        "launch_hold": 5595634,
+        "pulse": 7194000,
+        "mid_setup": 69226,
+        "out_setup": 5366900,
+        "mid_hold": 2407726,
+        "out_hold": 965550
+      },
+      "lib_sha256": "88814187f8226bb6e7ad394a1afef161eb1c4006ed1f095cc31ab0da7dae1f0f",
+      "bank_offset_fs": 110469,
+      "clock_floor_ps": 2325,
+      "raw_sdf_sha256": "f309fee74bd7b474f649514dd04c3793b784f667ca513f8ccddc7c27669e4d2f",
+      "rows": {
+        "launch_setup": {
+          "node": "d00_102_/D:negedge",
+          "offset_fs": -496947,
+          "early_fs": 0,
+          "late_fs": 729
+        },
+        "launch_hold": {
+          "node": "d01_102_/D:posedge",
+          "offset_fs": -217805,
+          "early_fs": 729,
+          "late_fs": 0
+        },
+        "pulse": {
+          "node": "mid_57/CLK:high",
+          "offset_fs": -4484000,
+          "early_fs": 0,
+          "late_fs": 0
+        },
+        "mid_setup": {
+          "node": "mid_48/D:rise",
+          "offset_fs": -11047000,
+          "early_fs": 0,
+          "late_fs": 10825000
+        },
+        "out_setup": {
+          "node": "d11_180_/D:fall",
+          "offset_fs": -6021000,
+          "early_fs": 0,
+          "late_fs": 5502000
+        },
+        "mid_hold": {
+          "node": "mid_29/D:rise",
+          "offset_fs": 2562000,
+          "early_fs": 2575000,
+          "late_fs": 0
+        },
+        "out_hold": {
+          "node": "d11_212_/D:fall",
+          "offset_fs": 1037000,
+          "early_fs": 1029000,
+          "late_fs": 0
+        }
+      }
+    },
+    "ss_n40C_1v60": {
+      "pipe_ps": 7400,
+      "pipe_shifted_ps": 7400,
+      "shifted_slack_fs": {
+        "launch_setup": 3371709,
+        "launch_hold": 3556600,
+        "pulse": 4611000,
+        "mid_setup": 33479,
+        "out_setup": 3314600,
+        "mid_hold": 1623579,
+        "out_hold": 641700
+      },
+      "lib_sha256": "23cba893b985a950a7951e3f29ae66ae6a639aaef75c1478e2306fb68d4a7ee5",
+      "bank_offset_fs": 70403,
+      "clock_floor_ps": 1530,
+      "raw_sdf_sha256": "25b68390171dc350c4a25e29b788e79f5221c1ecf51be54f6a18da2be0b97b01",
+      "rows": {
+        "launch_setup": {
+          "node": "d00_102_/D:negedge",
+          "offset_fs": -282733,
+          "early_fs": 0,
+          "late_fs": 734
+        },
+        "launch_hold": {
+          "node": "d01_102_/D:posedge",
+          "offset_fs": -110842,
+          "early_fs": 734,
+          "late_fs": 0
+        },
+        "pulse": {
+          "node": "mid_57/CLK:high",
+          "offset_fs": -2771000,
+          "early_fs": 0,
+          "late_fs": 0
+        },
+        "mid_setup": {
+          "node": "mid_48/D:rise",
+          "offset_fs": -6988000,
+          "early_fs": 0,
+          "late_fs": 6840000
+        },
+        "out_setup": {
+          "node": "d11_180_/D:rise",
+          "offset_fs": -3865000,
+          "early_fs": 0,
+          "late_fs": 3748000
+        },
+        "mid_hold": {
+          "node": "mid_59/D:fall",
+          "offset_fs": 1732000,
+          "early_fs": 1698000,
+          "late_fs": 0
+        },
+        "out_hold": {
+          "node": "d11_212_/D:fall",
+          "offset_fs": 696000,
+          "early_fs": 686000,
+          "late_fs": 0
+        }
+      }
+    },
+    "ss_n40C_1v76": {
+      "pipe_ps": 5400,
+      "pipe_shifted_ps": 5400,
+      "shifted_slack_fs": {
+        "launch_setup": 2497689,
+        "launch_hold": 2576059,
+        "pulse": 3628000,
+        "mid_setup": 75879,
+        "out_setup": 2404100,
+        "mid_hold": 1217829,
+        "out_hold": 461350
+      },
+      "lib_sha256": "f4f16d4f7040623afb60d0480a035e4128c5c1212361ae3bd13c3a52d9692a84",
+      "bank_offset_fs": 51408,
+      "clock_floor_ps": 1148,
+      "raw_sdf_sha256": "cd4fa4e2ac67332716f823a2f99c25d0f2de19ccc2e43b64f6a1479b31281a6d",
+      "rows": {
+        "launch_setup": {
+          "node": "d00_102_/D:negedge",
+          "offset_fs": -160703,
+          "early_fs": 0,
+          "late_fs": 740
+        },
+        "launch_hold": {
+          "node": "d01_102_/D:posedge",
+          "offset_fs": -93333,
+          "early_fs": 740,
+          "late_fs": 0
+        },
+        "pulse": {
+          "node": "mid_57/CLK:high",
+          "offset_fs": -1756000,
+          "early_fs": 0,
+          "late_fs": 0
+        },
+        "mid_setup": {
+          "node": "mid_48/D:rise",
+          "offset_fs": -5044000,
+          "early_fs": 0,
+          "late_fs": 4931000
+        },
+        "out_setup": {
+          "node": "d11_180_/D:rise",
+          "offset_fs": -2828000,
+          "early_fs": 0,
+          "late_fs": 2738000
+        },
+        "mid_hold": {
+          "node": "mid_59/D:fall",
+          "offset_fs": 1305000,
+          "early_fs": 1292000,
+          "late_fs": 0
+        },
+        "out_hold": {
+          "node": "d11_212_/D:fall",
+          "offset_fs": 507000,
+          "early_fs": 513000,
+          "late_fs": 0
+        }
+      }
+    },
+    "tt_025C_1v80": {
+      "pipe_ps": 3200,
+      "pipe_shifted_ps": 3200,
+      "shifted_slack_fs": {
+        "launch_setup": 1470809,
+        "launch_hold": 1524885,
+        "pulse": 2175000,
+        "mid_setup": 50339,
+        "out_setup": 1344000,
+        "mid_hold": 827939,
+        "out_hold": 285550
+      },
+      "lib_sha256": "8e78e14442062dba34d414fca6490b2f6b96038d4510d1438ca44fee31487135",
+      "bank_offset_fs": 32208,
+      "clock_floor_ps": 720,
+      "raw_sdf_sha256": "4f4c0b6a92173b0eea3b51516404b5a9290d7bb7df269e479021d245731f4438",
+      "rows": {
+        "launch_setup": {
+          "node": "d00_102_/D:negedge",
+          "offset_fs": -91542,
+          "early_fs": 0,
+          "late_fs": 749
+        },
+        "launch_hold": {
+          "node": "d01_102_/D:posedge",
+          "offset_fs": -46466,
+          "early_fs": 749,
+          "late_fs": 0
+        },
+        "pulse": {
+          "node": "mid_57/CLK:high",
+          "offset_fs": -1011000,
+          "early_fs": 0,
+          "late_fs": 0
+        },
+        "mid_setup": {
+          "node": "mid_48/D:rise",
+          "offset_fs": -2974000,
+          "early_fs": 0,
+          "late_fs": 2901000
+        },
+        "out_setup": {
+          "node": "d11_180_/D:rise",
+          "offset_fs": -1743000,
+          "early_fs": 0,
+          "late_fs": 1680000
+        },
+        "mid_hold": {
+          "node": "mid_59/D:fall",
+          "offset_fs": 894000,
+          "early_fs": 889000,
+          "late_fs": 0
+        },
+        "out_hold": {
+          "node": "d11_212_/D:fall",
+          "offset_fs": 322000,
+          "early_fs": 329000,
+          "late_fs": 0
+        }
+      }
+    },
+    "tt_100C_1v80": {
+      "pipe_ps": 3100,
+      "pipe_shifted_ps": 3100,
+      "shifted_slack_fs": {
+        "launch_setup": 1428435,
+        "launch_hold": 1474025,
+        "pulse": 2152000,
+        "mid_setup": 61768,
+        "out_setup": 1275600,
+        "mid_hold": 844868,
+        "out_hold": 284100
+      },
+      "lib_sha256": "7c6b9fc62d7e83b8317cdca883d79107d8f2ff1061b04519fda7d3088560015b",
+      "bank_offset_fs": 30630,
+      "clock_floor_ps": 698,
+      "raw_sdf_sha256": "9c07e50950945fc9fc5560ba209175b1ef1da4864b3800362f69f83397d634c6",
+      "rows": {
+        "launch_setup": {
+          "node": "d00_102_/D:negedge",
+          "offset_fs": -83995,
+          "early_fs": 0,
+          "late_fs": 752
+        },
+        "launch_hold": {
+          "node": "d01_102_/D:negedge",
+          "offset_fs": -47405,
+          "early_fs": 752,
+          "late_fs": 0
+        },
+        "pulse": {
+          "node": "mid_57/CLK:high",
+          "offset_fs": -934000,
+          "early_fs": 0,
+          "late_fs": 0
+        },
+        "mid_setup": {
+          "node": "mid_48/D:rise",
+          "offset_fs": -2868000,
+          "early_fs": 0,
+          "late_fs": 2794000
+        },
+        "out_setup": {
+          "node": "d11_180_/D:rise",
+          "offset_fs": -1713000,
+          "early_fs": 0,
+          "late_fs": 1648000
+        },
+        "mid_hold": {
+          "node": "mid_59/D:fall",
+          "offset_fs": 912000,
+          "early_fs": 912000,
+          "late_fs": 0
+        },
+        "out_hold": {
+          "node": "d01_200_/D:fall",
+          "offset_fs": 321000,
+          "early_fs": 338000,
+          "late_fs": 0
+        }
+      }
+    }
+  }
+}

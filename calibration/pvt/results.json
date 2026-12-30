@@ -1,0 +1,1542 @@
+{
+  "design": "tile_cm3100",
+  "reference_ps": 10000,
+  "hold_cycles": 8,
+  "mismatch_ppm": 0,
+  "step_ps": 100,
+  "jitter_ps": 5,
+  "drift_ppm": 1000,
+  "sha256": {
+    "datapath": "45bb2fe1951188d07eb3b2e6e9c7c37d08a434136527e41d815939af90e8a094",
+    "taps": "2600e747ae5523a9271173068fc03b87fa3bda54124c2b3724aa76b4b7b800a6"
+  },
+  "feasible": false,
+  "entries": [],
+  "corners": {
+    "ff_100C_1v65": {
+      "rise": 1,
+      "fall": 2,
+      "decision": "request",
+      "possible_codes": [
+        2
+      ],
+      "clk_code": 2,
+      "first_pairs": [
+        [
+          1,
+          2
+        ]
+      ],
+      "pulse_ok": true,
+      "interior_clear": true,
+      "settled_margin_ps": 39058
+    },
+    "ff_100C_1v95": {
+      "rise": 3,
+      "fall": 0,
+      "decision": "request",
+      "possible_codes": [
+        1
+      ],
+      "clk_code": 1,
+      "first_pairs": [
+        [
+          3,
+          0
+        ]
+      ],
+      "pulse_ok": true,
+      "interior_clear": true,
+      "settled_margin_ps": 41576
+    },
+    "ff_n40C_1v56": {
+      "rise": 1,
+      "fall": 2,
+      "decision": "request",
+      "possible_codes": [
+        2
+      ],
+      "clk_code": 2,
+      "first_pairs": [
+        [
+          1,
+          2
+        ]
+      ],
+      "pulse_ok": true,
+      "interior_clear": true,
+      "settled_margin_ps": 35946
+    },
+    "ff_n40C_1v65": {
+      "rise": 1,
+      "fall": 2,
+      "decision": "request",
+      "possible_codes": [
+        2
+      ],
+      "clk_code": 2,
+      "first_pairs": [
+        [
+          1,
+          2
+        ]
+      ],
+      "pulse_ok": true,
+      "interior_clear": true,
+      "settled_margin_ps": 38070
+    },
+    "ff_n40C_1v76": {
+      "rise": null,
+      "fall": null,
+      "decision": "unresolved",
+      "possible_codes": [
+        1,
+        2
+      ],
+      "clk_code": null,
+      "first_pairs": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "pulse_ok": true,
+      "interior_clear": true,
+      "settled_margin_ps": 39874
+    },
+    "ff_n40C_1v95": {
+      "rise": 3,
+      "fall": 0,
+      "decision": "request",
+      "possible_codes": [
+        1
+      ],
+      "clk_code": 1,
+      "first_pairs": [
+        [
+          3,
+          0
+        ]
+      ],
+      "pulse_ok": true,
+      "interior_clear": true,
+      "settled_margin_ps": 41849
+    },
+    "ss_100C_1v40": {
+      "rise": 0,
+      "fall": 3,
+      "decision": "request",
+      "possible_codes": [
+        3
+      ],
+      "clk_code": 3,
+      "first_pairs": [
+        [
+          0,
+          3
+        ]
+      ],
+      "pulse_ok": true,
+      "interior_clear": true,
+      "settled_margin_ps": 14369
+    },
+    "ss_100C_1v60": {
+      "rise": 1,
+      "fall": 2,
+      "decision": "request",
+      "possible_codes": [
+        2
+      ],
+      "clk_code": 2,
+      "first_pairs": [
+        [
+          1,
+          2
+        ]
+      ],
+      "pulse_ok": true,
+      "interior_clear": true,
+      "settled_margin_ps": 25969
+    },
+    "ss_n40C_1v40": {
+      "rise": 0,
+      "fall": 3,
+      "decision": "request",
+      "possible_codes": [
+        3
+      ],
+      "clk_code": 3,
+      "first_pairs": [
+        [
+          0,
+          3
+        ]
+      ],
+      "pulse_ok": true,
+      "interior_clear": true,
+      "settled_margin_ps": 5246
+    },
+    "ss_n40C_1v44": {
+      "rise": 0,
+      "fall": 3,
+      "decision": "request",
+      "possible_codes": [
+        3
+      ],
+      "clk_code": 3,
+      "first_pairs": [
+        [
+          0,
+          3
+        ]
+      ],
+      "pulse_ok": true,
+      "interior_clear": true,
+      "settled_margin_ps": 11756
+    },
+    "ss_n40C_1v60": {
+      "rise": 1,
+      "fall": 2,
+      "decision": "request",
+      "possible_codes": [
+        2
+      ],
+      "clk_code": 2,
+      "first_pairs": [
+        [
+          1,
+          2
+        ]
+      ],
+      "pulse_ok": true,
+      "interior_clear": true,
+      "settled_margin_ps": 26568
+    },
+    "ss_n40C_1v76": {
+      "rise": 1,
+      "fall": 2,
+      "decision": "request",
+      "possible_codes": [
+        2
+      ],
+      "clk_code": 2,
+      "first_pairs": [
+        [
+          1,
+          2
+        ]
+      ],
+      "pulse_ok": true,
+      "interior_clear": true,
+      "settled_margin_ps": 33513
+    },
+    "tt_025C_1v80": {
+      "rise": 1,
+      "fall": 2,
+      "decision": "request",
+      "possible_codes": [
+        2
+      ],
+      "clk_code": 2,
+      "first_pairs": [
+        [
+          1,
+          2
+        ]
+      ],
+      "pulse_ok": true,
+      "interior_clear": true,
+      "settled_margin_ps": 37987
+    },
+    "tt_100C_1v80": {
+      "rise": 1,
+      "fall": 2,
+      "decision": "request",
+      "possible_codes": [
+        2
+      ],
+      "clk_code": 2,
+      "first_pairs": [
+        [
+          1,
+          2
+        ]
+      ],
+      "pulse_ok": true,
+      "interior_clear": true,
+      "settled_margin_ps": 37662
+    }
+  },
+  "unclassified": [
+    "ff_n40C_1v76"
+  ],
+  "observations": {
+    "1": {
+      "rise": 3,
+      "fall": 0,
+      "corners": [
+        "ff_100C_1v95",
+        "ff_n40C_1v76",
+        "ff_n40C_1v95"
+      ],
+      "grid_ps": [],
+      "period_ps": null,
+      "margin_fs": null,
+      "conflict": [
+        "ff_n40C_1v76",
+        "ff_n40C_1v95"
+      ]
+    },
+    "2": {
+      "rise": 1,
+      "fall": 2,
+      "corners": [
+        "ff_100C_1v65",
+        "ff_n40C_1v56",
+        "ff_n40C_1v65",
+        "ff_n40C_1v76",
+        "ss_100C_1v60",
+        "ss_n40C_1v60",
+        "ss_n40C_1v76",
+        "tt_025C_1v80",
+        "tt_100C_1v80"
+      ],
+      "grid_ps": [],
+      "period_ps": null,
+      "margin_fs": null,
+      "conflict": [
+        "ss_n40C_1v76",
+        "tt_100C_1v80"
+      ]
+    },
+    "3": {
+      "rise": 0,
+      "fall": 3,
+      "corners": [
+        "ss_100C_1v40",
+        "ss_n40C_1v40",
+        "ss_n40C_1v44"
+      ],
+      "grid_ps": [],
+      "period_ps": null,
+      "margin_fs": null,
+      "conflict": [
+        "ss_n40C_1v40",
+        "ss_n40C_1v44"
+      ]
+    }
+  },
+  "ideal_cover_ps": [
+    1900,
+    2400,
+    2800,
+    3200,
+    4500,
+    6300,
+    10000,
+    11600
+  ],
+  "alternatives": {
+    "feasible": true,
+    "candidates": 140,
+    "entries": [
+      {
+        "counts": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "corners": [
+          "ff_100C_1v95",
+          "ff_n40C_1v95"
+        ],
+        "grid_ps": [
+          1900,
+          2000,
+          2100,
+          2200
+        ],
+        "period_ps": 2100,
+        "margin_fs": 160000,
+        "conflict": []
+      },
+      {
+        "counts": [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "corners": [
+          "ff_n40C_1v76"
+        ],
+        "grid_ps": [
+          2400,
+          2500,
+          2600,
+          2700
+        ],
+        "period_ps": 2500,
+        "margin_fs": 184000,
+        "conflict": []
+      },
+      {
+        "counts": [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "corners": [
+          "ff_100C_1v65",
+          "ff_n40C_1v65",
+          "tt_025C_1v80",
+          "tt_100C_1v80"
+        ],
+        "grid_ps": [
+          2900
+        ],
+        "period_ps": 2900,
+        "margin_fs": 44000,
+        "conflict": []
+      },
+      {
+        "counts": [
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "corners": [
+          "ff_n40C_1v56"
+        ],
+        "grid_ps": [
+          3200,
+          3300,
+          3400,
+          3500,
+          3600
+        ],
+        "period_ps": 3400,
+        "margin_fs": 209000,
+        "conflict": []
+      },
+      {
+        "counts": [
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "corners": [
+          "ss_n40C_1v76"
+        ],
+        "grid_ps": [
+          4500,
+          4600,
+          4700,
+          4800,
+          4900,
+          5000,
+          5100,
+          5200
+        ],
+        "period_ps": 4800,
+        "margin_fs": 313000,
+        "conflict": []
+      },
+      {
+        "counts": [
+          [
+            2,
+            6
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "corners": [
+          "ss_100C_1v60",
+          "ss_n40C_1v60"
+        ],
+        "grid_ps": [
+          6300,
+          6400,
+          6500,
+          6600,
+          6700,
+          6800,
+          6900,
+          7000,
+          7100
+        ],
+        "period_ps": 6700,
+        "margin_fs": 401000,
+        "conflict": []
+      },
+      {
+        "counts": [
+          [
+            3,
+            8
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "corners": [
+          "ss_100C_1v40"
+        ],
+        "grid_ps": [
+          8300,
+          8400,
+          8500,
+          8600,
+          8700,
+          8800,
+          8900,
+          9000,
+          9100,
+          9200,
+          9300,
+          9400,
+          9500,
+          9600,
+          9700,
+          9800,
+          9900,
+          10000,
+          10100,
+          10200,
+          10300
+        ],
+        "period_ps": 9300,
+        "margin_fs": 1015000,
+        "conflict": []
+      },
+      {
+        "counts": [
+          [
+            3,
+            9
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "corners": [
+          "ss_n40C_1v44"
+        ],
+        "grid_ps": [
+          10000,
+          10100,
+          10200,
+          10300,
+          10400,
+          10500,
+          10600,
+          10700,
+          10800,
+          10900,
+          11000,
+          11100,
+          11200,
+          11300,
+          11400
+        ],
+        "period_ps": 10700,
+        "margin_fs": 740000,
+        "conflict": []
+      },
+      {
+        "counts": [
+          [
+            4,
+            10
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "corners": [
+          "ss_n40C_1v40"
+        ],
+        "grid_ps": [
+          11600,
+          11700,
+          11800,
+          11900,
+          12000,
+          12100,
+          12200,
+          12300,
+          12400,
+          12500,
+          12600,
+          12700,
+          12800,
+          12900,
+          13000,
+          13100,
+          13200
+        ],
+        "period_ps": 12400,
+        "margin_fs": 838000,
+        "conflict": []
+      }
+    ],
+    "reference_ps": [
+      4500,
+      10400
+    ],
+    "margin_ps": [
+      124,
+      333
+    ],
+    "hold_cycles": [
+      13,
+      8
+    ]
+  },
+  "all_cases": {
+    "feasible": false,
+    "entries": [],
+    "corners": {
+      "ff_100C_1v65": {
+        "rise": 1,
+        "fall": 2,
+        "decision": "request",
+        "possible_codes": [
+          2
+        ],
+        "clk_code": 2,
+        "first_pairs": [
+          [
+            1,
+            2
+          ]
+        ],
+        "pulse_ok": true,
+        "interior_clear": true,
+        "settled_margin_ps": 39058
+      },
+      "ff_100C_1v95": {
+        "rise": 3,
+        "fall": 0,
+        "decision": "request",
+        "possible_codes": [
+          1
+        ],
+        "clk_code": 1,
+        "first_pairs": [
+          [
+            3,
+            0
+          ]
+        ],
+        "pulse_ok": true,
+        "interior_clear": true,
+        "settled_margin_ps": 41576
+      },
+      "ff_n40C_1v56": {
+        "rise": 1,
+        "fall": 2,
+        "decision": "request",
+        "possible_codes": [
+          2
+        ],
+        "clk_code": 2,
+        "first_pairs": [
+          [
+            1,
+            2
+          ]
+        ],
+        "pulse_ok": true,
+        "interior_clear": true,
+        "settled_margin_ps": 35946
+      },
+      "ff_n40C_1v65": {
+        "rise": 1,
+        "fall": 2,
+        "decision": "request",
+        "possible_codes": [
+          2
+        ],
+        "clk_code": 2,
+        "first_pairs": [
+          [
+            1,
+            2
+          ]
+        ],
+        "pulse_ok": true,
+        "interior_clear": true,
+        "settled_margin_ps": 38070
+      },
+      "ff_n40C_1v76": {
+        "rise": null,
+        "fall": null,
+        "decision": "unresolved",
+        "possible_codes": [
+          1,
+          2
+        ],
+        "clk_code": null,
+        "first_pairs": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "pulse_ok": true,
+        "interior_clear": true,
+        "settled_margin_ps": 39874
+      },
+      "ff_n40C_1v95": {
+        "rise": 3,
+        "fall": 0,
+        "decision": "request",
+        "possible_codes": [
+          1
+        ],
+        "clk_code": 1,
+        "first_pairs": [
+          [
+            3,
+            0
+          ]
+        ],
+        "pulse_ok": true,
+        "interior_clear": true,
+        "settled_margin_ps": 41849
+      },
+      "ss_100C_1v40": {
+        "rise": 0,
+        "fall": 3,
+        "decision": "request",
+        "possible_codes": [
+          3
+        ],
+        "clk_code": 3,
+        "first_pairs": [
+          [
+            0,
+            3
+          ]
+        ],
+        "pulse_ok": true,
+        "interior_clear": true,
+        "settled_margin_ps": 14369
+      },
+      "ss_100C_1v60": {
+        "rise": 1,
+        "fall": 2,
+        "decision": "request",
+        "possible_codes": [
+          2
+        ],
+        "clk_code": 2,
+        "first_pairs": [
+          [
+            1,
+            2
+          ]
+        ],
+        "pulse_ok": true,
+        "interior_clear": true,
+        "settled_margin_ps": 25969
+      },
+      "ss_n40C_1v28": {
+        "rise": 0,
+        "fall": 3,
+        "decision": "fault",
+        "possible_codes": [],
+        "clk_code": null,
+        "first_pairs": [
+          [
+            0,
+            3
+          ]
+        ],
+        "pulse_ok": true,
+        "interior_clear": true,
+        "settled_margin_ps": -32408
+      },
+      "ss_n40C_1v35": {
+        "rise": 0,
+        "fall": 3,
+        "decision": "fault",
+        "possible_codes": [],
+        "clk_code": null,
+        "first_pairs": [
+          [
+            0,
+            3
+          ]
+        ],
+        "pulse_ok": true,
+        "interior_clear": true,
+        "settled_margin_ps": -6009
+      },
+      "ss_n40C_1v40": {
+        "rise": 0,
+        "fall": 3,
+        "decision": "request",
+        "possible_codes": [
+          3
+        ],
+        "clk_code": 3,
+        "first_pairs": [
+          [
+            0,
+            3
+          ]
+        ],
+        "pulse_ok": true,
+        "interior_clear": true,
+        "settled_margin_ps": 5246
+      },
+      "ss_n40C_1v44": {
+        "rise": 0,
+        "fall": 3,
+        "decision": "request",
+        "possible_codes": [
+          3
+        ],
+        "clk_code": 3,
+        "first_pairs": [
+          [
+            0,
+            3
+          ]
+        ],
+        "pulse_ok": true,
+        "interior_clear": true,
+        "settled_margin_ps": 11756
+      },
+      "ss_n40C_1v60": {
+        "rise": 1,
+        "fall": 2,
+        "decision": "request",
+        "possible_codes": [
+          2
+        ],
+        "clk_code": 2,
+        "first_pairs": [
+          [
+            1,
+            2
+          ]
+        ],
+        "pulse_ok": true,
+        "interior_clear": true,
+        "settled_margin_ps": 26568
+      },
+      "ss_n40C_1v76": {
+        "rise": 1,
+        "fall": 2,
+        "decision": "request",
+        "possible_codes": [
+          2
+        ],
+        "clk_code": 2,
+        "first_pairs": [
+          [
+            1,
+            2
+          ]
+        ],
+        "pulse_ok": true,
+        "interior_clear": true,
+        "settled_margin_ps": 33513
+      },
+      "tt_025C_1v80": {
+        "rise": 1,
+        "fall": 2,
+        "decision": "request",
+        "possible_codes": [
+          2
+        ],
+        "clk_code": 2,
+        "first_pairs": [
+          [
+            1,
+            2
+          ]
+        ],
+        "pulse_ok": true,
+        "interior_clear": true,
+        "settled_margin_ps": 37987
+      },
+      "tt_100C_1v80": {
+        "rise": 1,
+        "fall": 2,
+        "decision": "request",
+        "possible_codes": [
+          2
+        ],
+        "clk_code": 2,
+        "first_pairs": [
+          [
+            1,
+            2
+          ]
+        ],
+        "pulse_ok": true,
+        "interior_clear": true,
+        "settled_margin_ps": 37662
+      }
+    },
+    "unclassified": [
+      "ff_n40C_1v76",
+      "ss_n40C_1v28",
+      "ss_n40C_1v35"
+    ],
+    "observations": {
+      "1": {
+        "rise": 3,
+        "fall": 0,
+        "corners": [
+          "ff_100C_1v95",
+          "ff_n40C_1v76",
+          "ff_n40C_1v95"
+        ],
+        "grid_ps": [],
+        "period_ps": null,
+        "margin_fs": null,
+        "conflict": [
+          "ff_n40C_1v76",
+          "ff_n40C_1v95"
+        ]
+      },
+      "2": {
+        "rise": 1,
+        "fall": 2,
+        "corners": [
+          "ff_100C_1v65",
+          "ff_n40C_1v56",
+          "ff_n40C_1v65",
+          "ff_n40C_1v76",
+          "ss_100C_1v60",
+          "ss_n40C_1v60",
+          "ss_n40C_1v76",
+          "tt_025C_1v80",
+          "tt_100C_1v80"
+        ],
+        "grid_ps": [],
+        "period_ps": null,
+        "margin_fs": null,
+        "conflict": [
+          "ss_n40C_1v76",
+          "tt_100C_1v80"
+        ]
+      },
+      "3": {
+        "rise": 0,
+        "fall": 3,
+        "corners": [
+          "ss_100C_1v40",
+          "ss_n40C_1v40",
+          "ss_n40C_1v44"
+        ],
+        "grid_ps": [],
+        "period_ps": null,
+        "margin_fs": null,
+        "conflict": [
+          "ss_n40C_1v40",
+          "ss_n40C_1v44"
+        ]
+      }
+    },
+    "ideal_cover_ps": [
+      1900,
+      2400,
+      2800,
+      3200,
+      4500,
+      6300,
+      10000,
+      11600,
+      14400,
+      21100
+    ],
+    "alternatives": {
+      "feasible": true,
+      "candidates": 94,
+      "entries": [
+        {
+          "counts": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "corners": [
+            "ff_100C_1v95",
+            "ff_n40C_1v95"
+          ],
+          "grid_ps": [
+            1900,
+            2000,
+            2100,
+            2200
+          ],
+          "period_ps": 2100,
+          "margin_fs": 160000,
+          "conflict": []
+        },
+        {
+          "counts": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "corners": [
+            "ff_n40C_1v76"
+          ],
+          "grid_ps": [
+            2400,
+            2500,
+            2600,
+            2700
+          ],
+          "period_ps": 2500,
+          "margin_fs": 184000,
+          "conflict": []
+        },
+        {
+          "counts": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "corners": [
+            "ff_100C_1v65",
+            "ff_n40C_1v65",
+            "tt_025C_1v80",
+            "tt_100C_1v80"
+          ],
+          "grid_ps": [
+            2900
+          ],
+          "period_ps": 2900,
+          "margin_fs": 44000,
+          "conflict": []
+        },
+        {
+          "counts": [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "corners": [
+            "ff_n40C_1v56"
+          ],
+          "grid_ps": [
+            3200,
+            3300,
+            3400,
+            3500,
+            3600
+          ],
+          "period_ps": 3400,
+          "margin_fs": 209000,
+          "conflict": []
+        },
+        {
+          "counts": [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "corners": [
+            "ss_n40C_1v76"
+          ],
+          "grid_ps": [
+            4500,
+            4600,
+            4700,
+            4800,
+            4900,
+            5000,
+            5100,
+            5200
+          ],
+          "period_ps": 4800,
+          "margin_fs": 313000,
+          "conflict": []
+        },
+        {
+          "counts": [
+            [
+              2,
+              4
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "corners": [
+            "ss_100C_1v60",
+            "ss_n40C_1v60"
+          ],
+          "grid_ps": [
+            6300,
+            6400,
+            6500,
+            6600,
+            6700,
+            6800,
+            6900,
+            7000,
+            7100
+          ],
+          "period_ps": 6700,
+          "margin_fs": 401000,
+          "conflict": []
+        },
+        {
+          "counts": [
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "corners": [
+            "ss_100C_1v40",
+            "ss_n40C_1v44"
+          ],
+          "grid_ps": [
+            10000,
+            10100,
+            10200,
+            10300
+          ],
+          "period_ps": 10100,
+          "margin_fs": 140000,
+          "conflict": []
+        },
+        {
+          "counts": [
+            [
+              3,
+              7
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "corners": [
+            "ss_n40C_1v40"
+          ],
+          "grid_ps": [
+            11600,
+            11700,
+            11800,
+            11900,
+            12000,
+            12100,
+            12200,
+            12300,
+            12400,
+            12500,
+            12600,
+            12700,
+            12800,
+            12900,
+            13000,
+            13100,
+            13200
+          ],
+          "period_ps": 12400,
+          "margin_fs": 838000,
+          "conflict": []
+        },
+        {
+          "counts": [
+            [
+              3,
+              9
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "corners": [
+            "ss_n40C_1v35"
+          ],
+          "grid_ps": [
+            14400,
+            14500,
+            14600,
+            14700,
+            14800,
+            14900,
+            15000,
+            15100,
+            15200,
+            15300,
+            15400,
+            15500,
+            15600,
+            15700,
+            15800,
+            15900,
+            16000,
+            16100,
+            16200
+          ],
+          "period_ps": 15300,
+          "margin_fs": 953000,
+          "conflict": []
+        },
+        {
+          "counts": [
+            [
+              4,
+              13
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              2,
+              6
+            ]
+          ],
+          "corners": [
+            "ss_n40C_1v28"
+          ],
+          "grid_ps": [
+            21100,
+            21200,
+            21300,
+            21400,
+            21500,
+            21600,
+            21700,
+            21800,
+            21900,
+            22000,
+            22100,
+            22200,
+            22300,
+            22400,
+            22500,
+            22600,
+            22700,
+            22800,
+            22900
+          ],
+          "period_ps": 22000,
+          "margin_fs": 901000,
+          "conflict": []
+        }
+      ],
+      "reference_ps": [
+        6700,
+        9700,
+        10400,
+        15300
+      ],
+      "margin_ps": [
+        235,
+        223,
+        333,
+        914
+      ],
+      "hold_cycles": [
+        16,
+        12,
+        11,
+        9
+      ]
+    }
+  },
+  "constrained_reference": [
+    {
+      "mismatch_ppm": 0,
+      "period_ps": [
+        2100,
+        2500,
+        2900,
+        3400,
+        4800,
+        6700,
+        9300,
+        10700,
+        12400
+      ],
+      "feasible": true,
+      "candidates": 124,
+      "reference_ps": [
+        9100,
+        10400,
+        13000,
+        15300
+      ],
+      "margin_ps": [
+        736,
+        333,
+        641,
+        914
+      ],
+      "hold_cycles": [
+        8,
+        8,
+        7,
+        6
+      ]
+    },
+    {
+      "mismatch_ppm": 10000,
+      "period_ps": [
+        2100,
+        2500,
+        2900,
+        3400,
+        4800,
+        6700,
+        9300,
+        10700,
+        12400
+      ],
+      "feasible": true,
+      "candidates": 85,
+      "reference_ps": [
+        9200,
+        10400,
+        13100,
+        15300
+      ],
+      "margin_ps": [
+        423,
+        233,
+        405,
+        718
+      ],
+      "hold_cycles": [
+        8,
+        8,
+        7,
+        6
+      ]
+    },
+    {
+      "mismatch_ppm": 20000,
+      "period_ps": [
+        2100,
+        2500,
+        2900,
+        3400,
+        4800,
+        6700,
+        9300,
+        10700,
+        12400
+      ],
+      "feasible": true,
+      "candidates": 55,
+      "reference_ps": [
+        9200,
+        10400,
+        13100,
+        15400
+      ],
+      "margin_ps": [
+        48,
+        134,
+        270,
+        490
+      ],
+      "hold_cycles": [
+        8,
+        8,
+        7,
+        6
+      ]
+    },
+    {
+      "mismatch_ppm": 30000,
+      "period_ps": [],
+      "feasible": false,
+      "candidates": 33,
+      "conflicts": [
+        [
+          "ff_n40C_1v76",
+          "ff_n40C_1v95"
+        ]
+      ]
+    },
+    {
+      "mismatch_ppm": 50000,
+      "period_ps": [],
+      "feasible": false,
+      "candidates": 14,
+      "conflicts": [
+        [
+          "ss_n40C_1v76",
+          "tt_100C_1v80"
+        ]
+      ]
+    }
+  ]
+}

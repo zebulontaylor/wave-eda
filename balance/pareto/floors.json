@@ -1,0 +1,64 @@
+{
+  "tile_cm2700": {
+    "stage": "continuous TT relaxation",
+    "seed_sha256": "7959ba6ee88501029e996c1370f1b80fe1426ce59c2855ac69ef98cc5e5f6e4e",
+    "rows": [
+      {
+        "cycles": 2,
+        "model_ps": 2004.698969,
+        "including_seed_clock_ps": 2005
+      },
+      {
+        "cycles": 3,
+        "model_ps": 1336.46598,
+        "including_seed_clock_ps": 1337
+      },
+      {
+        "cycles": 4,
+        "model_ps": 1107.17358,
+        "including_seed_clock_ps": 1108
+      },
+      {
+        "cycles": 5,
+        "model_ps": 1107.17358,
+        "including_seed_clock_ps": 1108
+      },
+      {
+        "cycles": 6,
+        "model_ps": 1107.17358,
+        "including_seed_clock_ps": 1108
+      }
+    ]
+  },
+  "tile_k3": {
+    "stage": "continuous TT relaxation",
+    "seed_sha256": "6ccc37eec57febbb67cceb69d8e51dddc594c6dec88e5d6b07b36227b769498e",
+    "rows": [
+      {
+        "cycles": 2,
+        "model_ps": 2065.355378,
+        "including_seed_clock_ps": 2066
+      },
+      {
+        "cycles": 3,
+        "model_ps": 1376.903585,
+        "including_seed_clock_ps": 1377
+      },
+      {
+        "cycles": 4,
+        "model_ps": 1185.586526,
+        "including_seed_clock_ps": 1186
+      },
+      {
+        "cycles": 5,
+        "model_ps": 1185.586526,
+        "including_seed_clock_ps": 1186
+      },
+      {
+        "cycles": 6,
+        "model_ps": 1185.586526,
+        "including_seed_clock_ps": 1186
+      }
+    ]
+  }
+}

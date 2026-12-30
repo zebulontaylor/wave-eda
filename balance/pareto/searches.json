@@ -1,0 +1,17 @@
+{
+  "replicas": ["d00", "d01", "d10", "d11"],
+  "kernel": "kernel",
+  "cases": {
+    "kh3-1600-320": {"cycles": 3, "period": 1600, "seeds": ["feedback", "tile_k3b-tt", "tile_k3b-tt", "tile_k3b-tt"], "margin": 320, "reserve": 330},
+    "kh4-1450-250": {"cycles": 4, "period": 1450, "seeds": ["feedback", "tile_k3b-tt", "tile_k3b-tt", "tile_k3b-tt"], "margin": 250, "reserve": 260},
+    "kj3-1475-270-270": {"cycles": 3, "period": 1475, "seeds": ["feedback", "tile_k3b-tt", "tile_k4-tt", "tile_k4-tt"], "margin": 270, "reserve": 270},
+    "km3-1450--35": {"cycles": 3, "period": 1450, "seeds": ["drive-tile_k3b", "drive-tile_k4"], "reserve_delta": -35},
+    "km3-1390--35": {"cycles": 3, "period": 1390, "seeds": ["drive-tile_k3b", "drive-tile_k4"], "reserve_delta": -35},
+    "km4-1350--35": {"cycles": 4, "period": 1350, "seeds": ["drive-tile_k3b", "drive-tile_k4"], "reserve_delta": -35},
+    "kl3-1400-a": {"cycles": 3, "period": 1400, "seeds": ["drive-tile_k3b", "drive-tile_k4"], "initial": "km3-1390--35", "iterations": 63},
+    "kl3-1420-b": {"cycles": 3, "period": 1420, "seeds": ["drive-tile_k3b", "drive-tile_k4", "tile_k3f-tt"], "initial": "kl3-1400-a", "iterations": 63},
+    "kl3-1450-c": {"cycles": 3, "period": 1450, "seeds": ["drive-tile_k3b", "drive-tile_k4", "tile_k3f-tt"], "initial": "kl3-1420-b", "iterations": 63},
+    "kl3-1460-d": {"cycles": 3, "period": 1460, "seeds": ["drive-tile_k3b", "drive-tile_k4", "tile_k3f-tt", "tile_k3g-tt"], "initial": "kl3-1450-c", "iterations": 46},
+    "kl4-1390-a": {"cycles": 4, "period": 1390, "seeds": ["drive-tile_k3b", "drive-tile_k4"], "initial": "km4-1350--35", "iterations": 63}
+  }
+}

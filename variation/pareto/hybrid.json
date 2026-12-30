@@ -1,0 +1,1873 @@
+{
+  "hybrid3": {
+    "corners": {
+      "tt": {
+        "control_ps": [
+          1687,
+          1647
+        ],
+        "rows": {
+          "launch_setup": [
+            {
+              "node": "d00_94_/D:negedge",
+              "offset_fs": -126703,
+              "early_fs": 0,
+              "late_fs": 1897
+            }
+          ],
+          "launch_hold": [
+            {
+              "node": "d10_145_/D:negedge",
+              "offset_fs": -28672,
+              "early_fs": 1897,
+              "late_fs": 0
+            }
+          ],
+          "pulse": [
+            {
+              "node": "d10_145_/CLK:high",
+              "offset_fs": -1015000,
+              "early_fs": 0,
+              "late_fs": 0
+            }
+          ],
+          "directional": [
+            {
+              "node": "wp_delay_690_7/X->wp_delay_691_0/A:rise",
+              "offset_fs": -1846121,
+              "early_fs": 3018953,
+              "late_fs": 4845074
+            }
+          ],
+          "internal": [
+            {
+              "node": "wp_delay_694_2/X",
+              "offset_fs": -1499000,
+              "early_fs": 3575000,
+              "late_fs": 5034000
+            }
+          ],
+          "rest_setup": [
+            {
+              "node": "d10_200_/D:fall",
+              "offset_fs": -468000,
+              "early_fs": 0,
+              "late_fs": 371000
+            }
+          ],
+          "age1_setup": [
+            {
+              "node": "m1_2/D:rise",
+              "offset_fs": -1244000,
+              "early_fs": 0,
+              "late_fs": 1156000
+            }
+          ],
+          "age2_setup": [
+            {
+              "node": "m2_9/D:rise",
+              "offset_fs": -3112000,
+              "early_fs": 0,
+              "late_fs": 3046000
+            }
+          ],
+          "age3_setup": [
+            {
+              "node": "d01_180_/D:rise",
+              "offset_fs": -5061000,
+              "early_fs": 0,
+              "late_fs": 5034000
+            }
+          ],
+          "rest_hold": [
+            {
+              "node": "d11_196_/D:fall",
+              "offset_fs": 301000,
+              "early_fs": 346000,
+              "late_fs": 0
+            }
+          ],
+          "age1_hold": [
+            {
+              "node": "m1_0/D:fall",
+              "offset_fs": 760000,
+              "early_fs": 766000,
+              "late_fs": 0
+            }
+          ],
+          "age2_hold": [
+            {
+              "node": "m2_3/D:rise",
+              "offset_fs": 1698000,
+              "early_fs": 1704000,
+              "late_fs": 0
+            }
+          ],
+          "age3_hold": [
+            {
+              "node": "d00_184_/D:fall",
+              "offset_fs": 3294000,
+              "early_fs": 3308000,
+              "late_fs": 0
+            }
+          ]
+        },
+        "bank_offset_fs": 30382,
+        "checks": {
+          "launch_setup": 128,
+          "launch_hold": 128,
+          "pulse": 256,
+          "directional": 5536,
+          "internal": 1896,
+          "rest_setup": 48,
+          "age1_setup": 8,
+          "age2_setup": 32,
+          "age3_setup": 40,
+          "rest_hold": 48,
+          "age1_hold": 8,
+          "age2_hold": 32,
+          "age3_hold": 40
+        },
+        "clock_floor_ps": 725,
+        "sdf_sha256": "bd7135d0bcb3e7959367d3592fad346364e81ab1944743e6fb419179d220b486",
+        "raw_sdf_sha256": "a0db371453db4d758e7aac438ed75b87a2dc5310c615870ba90785f70f2c84df",
+        "internal_sha256": "d9b655c5afb8a8a7e91daab3d8718668dec862d2f7052a556f4f02e346a7950a",
+        "results": {
+          "0": {
+            "checks_ps": {
+              "launch_setup": 278,
+              "launch_hold": 70,
+              "pulse": 1027,
+              "directional": 1854,
+              "internal": 1506,
+              "rest_setup": 474
+            },
+            "intervals_ps": {
+              "alignment": [
+                [
+                  1854,
+                  null
+                ]
+              ],
+              "1": [
+                [
+                  1251,
+                  null
+                ]
+              ],
+              "2": [
+                [
+                  1563,
+                  1691
+                ]
+              ],
+              "3": []
+            },
+            "common_ps": [],
+            "grid_ps": []
+          },
+          "50000": {
+            "checks_ps": {
+              "launch_setup": 321,
+              "launch_hold": 113,
+              "pulse": 1027,
+              "directional": 2268,
+              "internal": 1957,
+              "rest_setup": 513
+            },
+            "intervals_ps": {
+              "alignment": [
+                [
+                  2268,
+                  null
+                ]
+              ],
+              "1": [
+                [
+                  1331,
+                  null
+                ]
+              ],
+              "2": [],
+              "3": []
+            },
+            "common_ps": [],
+            "grid_ps": []
+          }
+        }
+      },
+      "ff": {
+        "control_ps": [
+          1049,
+          1005
+        ],
+        "rows": {
+          "launch_setup": [
+            {
+              "node": "d00_94_/D:negedge",
+              "offset_fs": -95672,
+              "early_fs": 0,
+              "late_fs": 1895
+            }
+          ],
+          "launch_hold": [
+            {
+              "node": "d10_145_/D:posedge",
+              "offset_fs": -14494,
+              "early_fs": 1895,
+              "late_fs": 0
+            }
+          ],
+          "pulse": [
+            {
+              "node": "d10_145_/CLK:high",
+              "offset_fs": -681000,
+              "early_fs": 0,
+              "late_fs": 0
+            }
+          ],
+          "directional": [
+            {
+              "node": "wp_delay_695_0/X->wp_delay_696_0/A:rise",
+              "offset_fs": -1268781,
+              "early_fs": 1828701,
+              "late_fs": 3077482
+            }
+          ],
+          "internal": [
+            {
+              "node": "wp_delay_691_0/X",
+              "offset_fs": -1017000,
+              "early_fs": 2120000,
+              "late_fs": 3097000
+            }
+          ],
+          "rest_setup": [
+            {
+              "node": "d10_200_/D:fall",
+              "offset_fs": -312000,
+              "early_fs": 0,
+              "late_fs": 239000
+            }
+          ],
+          "age1_setup": [
+            {
+              "node": "m1_2/D:rise",
+              "offset_fs": -786000,
+              "early_fs": 0,
+              "late_fs": 733000
+            }
+          ],
+          "age2_setup": [
+            {
+              "node": "m2_9/D:rise",
+              "offset_fs": -1950000,
+              "early_fs": 0,
+              "late_fs": 1909000
+            }
+          ],
+          "age3_setup": [
+            {
+              "node": "d01_180_/D:rise",
+              "offset_fs": -3145000,
+              "early_fs": 0,
+              "late_fs": 3121000
+            }
+          ],
+          "rest_hold": [
+            {
+              "node": "d11_196_/D:rise",
+              "offset_fs": 183000,
+              "early_fs": 220000,
+              "late_fs": 0
+            }
+          ],
+          "age1_hold": [
+            {
+              "node": "m1_0/D:rise",
+              "offset_fs": 492000,
+              "early_fs": 506000,
+              "late_fs": 0
+            }
+          ],
+          "age2_hold": [
+            {
+              "node": "m2_3/D:rise",
+              "offset_fs": 1050000,
+              "early_fs": 1059000,
+              "late_fs": 0
+            }
+          ],
+          "age3_hold": [
+            {
+              "node": "d00_184_/D:fall",
+              "offset_fs": 2010000,
+              "early_fs": 2017000,
+              "late_fs": 0
+            }
+          ]
+        },
+        "bank_offset_fs": 21363,
+        "checks": {
+          "launch_setup": 128,
+          "launch_hold": 128,
+          "pulse": 256,
+          "directional": 5536,
+          "internal": 1896,
+          "rest_setup": 48,
+          "age1_setup": 8,
+          "age2_setup": 32,
+          "age3_setup": 40,
+          "rest_hold": 48,
+          "age1_hold": 8,
+          "age2_hold": 32,
+          "age3_hold": 40
+        },
+        "clock_floor_ps": 496,
+        "sdf_sha256": "24071bf8640f4d9f15cb8e8e333a98e6a160214d0a31fc74368678cc841f883a",
+        "raw_sdf_sha256": "bda1ec94e1cd03b0fc0157fa225a56197eea9692ad4ff65fc5383f235211fa57",
+        "internal_sha256": "6de2fc471d32d2629e9becd80f911eb00075b33eb28eeb3c170d2e432e575fc5",
+        "results": {
+          "0": {
+            "checks_ps": {
+              "launch_setup": 216,
+              "launch_hold": 41,
+              "pulse": 693,
+              "directional": 1276,
+              "internal": 1024,
+              "rest_setup": 318
+            },
+            "intervals_ps": {
+              "alignment": [
+                [
+                  1276,
+                  null
+                ]
+              ],
+              "1": [
+                [
+                  792,
+                  null
+                ]
+              ],
+              "2": [
+                [
+                  981,
+                  1043
+                ]
+              ],
+              "3": []
+            },
+            "common_ps": [],
+            "grid_ps": []
+          },
+          "50000": {
+            "checks_ps": {
+              "launch_setup": 258,
+              "launch_hold": 84,
+              "pulse": 693,
+              "directional": 1542,
+              "internal": 1305,
+              "rest_setup": 350
+            },
+            "intervals_ps": {
+              "alignment": [
+                [
+                  1542,
+                  null
+                ]
+              ],
+              "1": [
+                [
+                  850,
+                  null
+                ]
+              ],
+              "2": [],
+              "3": []
+            },
+            "common_ps": [],
+            "grid_ps": []
+          }
+        }
+      },
+      "ss": {
+        "control_ps": [
+          8285,
+          5928
+        ],
+        "rows": {
+          "launch_setup": [
+            {
+              "node": "d00_94_/D:negedge",
+              "offset_fs": -753954,
+              "early_fs": 0,
+              "late_fs": 1873
+            }
+          ],
+          "launch_hold": [
+            {
+              "node": "d10_145_/D:posedge",
+              "offset_fs": -152039,
+              "early_fs": 1873,
+              "late_fs": 0
+            }
+          ],
+          "pulse": [
+            {
+              "node": "d10_145_/CLK:high",
+              "offset_fs": -5552000,
+              "early_fs": 0,
+              "late_fs": 0
+            }
+          ],
+          "directional": [
+            {
+              "node": "wp_delay_692_5/X->wp_delay_693_0/A:rise",
+              "offset_fs": -9667946,
+              "early_fs": 10958272,
+              "late_fs": 20606218
+            }
+          ],
+          "internal": [
+            {
+              "node": "wp_delay_693_0/X",
+              "offset_fs": -8285000,
+              "early_fs": 12362000,
+              "late_fs": 20607000
+            }
+          ],
+          "rest_setup": [
+            {
+              "node": "d10_200_/D:fall",
+              "offset_fs": -2036000,
+              "early_fs": 0,
+              "late_fs": 1388000
+            }
+          ],
+          "age1_setup": [
+            {
+              "node": "m1_1/D:fall",
+              "offset_fs": -5478000,
+              "early_fs": 0,
+              "late_fs": 4795000
+            }
+          ],
+          "age2_setup": [
+            {
+              "node": "m2_9/D:fall",
+              "offset_fs": -13456000,
+              "early_fs": 0,
+              "late_fs": 12792000
+            }
+          ],
+          "age3_setup": [
+            {
+              "node": "d01_180_/D:rise",
+              "offset_fs": -20959000,
+              "early_fs": 0,
+              "late_fs": 20955000
+            }
+          ],
+          "rest_hold": [
+            {
+              "node": "d00_212_/D:fall",
+              "offset_fs": 1098000,
+              "early_fs": 1211000,
+              "late_fs": 0
+            }
+          ],
+          "age1_hold": [
+            {
+              "node": "m1_0/D:rise",
+              "offset_fs": 2575000,
+              "early_fs": 2575000,
+              "late_fs": 0
+            }
+          ],
+          "age2_hold": [
+            {
+              "node": "m2_3/D:fall",
+              "offset_fs": 5928000,
+              "early_fs": 5887000,
+              "late_fs": 0
+            }
+          ],
+          "age3_hold": [
+            {
+              "node": "d01_192_/D:fall",
+              "offset_fs": 12002000,
+              "early_fs": 11959000,
+              "late_fs": 0
+            }
+          ]
+        },
+        "bank_offset_fs": 118901,
+        "checks": {
+          "launch_setup": 128,
+          "launch_hold": 128,
+          "pulse": 256,
+          "directional": 5536,
+          "internal": 1896,
+          "rest_setup": 48,
+          "age1_setup": 8,
+          "age2_setup": 32,
+          "age3_setup": 40,
+          "rest_hold": 48,
+          "age1_hold": 8,
+          "age2_hold": 32,
+          "age3_hold": 40
+        },
+        "clock_floor_ps": 2706,
+        "sdf_sha256": "2992a106ac8bdc5f567a98dcd1aa0b4b7e79ee08a28b96dbb1639e53a49b7304",
+        "raw_sdf_sha256": "a2217f9f8db54e3ada50da59c7e544607627cd5d79a1da53756f080c433e71fe",
+        "internal_sha256": "4378c22022012e4d7dd4bf261881b73d23a9d6102b5eec921cf2f923d4fbd422",
+        "results": {
+          "0": {
+            "checks_ps": {
+              "launch_setup": 1534,
+              "launch_hold": 317,
+              "pulse": 5568,
+              "directional": 9683,
+              "internal": 8299,
+              "rest_setup": 2044
+            },
+            "intervals_ps": {
+              "alignment": [
+                [
+                  9683,
+                  null
+                ]
+              ],
+              "1": [
+                [
+                  5489,
+                  null
+                ]
+              ],
+              "2": [],
+              "3": []
+            },
+            "common_ps": [],
+            "grid_ps": []
+          },
+          "50000": {
+            "checks_ps": {
+              "launch_setup": 1586,
+              "launch_hold": 369,
+              "pulse": 5568,
+              "directional": 11284,
+              "internal": 9969,
+              "rest_setup": 2134
+            },
+            "intervals_ps": {
+              "alignment": [
+                [
+                  11284,
+                  null
+                ]
+              ],
+              "1": [
+                [
+                  5755,
+                  null
+                ]
+              ],
+              "2": [],
+              "3": []
+            },
+            "common_ps": [],
+            "grid_ps": []
+          }
+        }
+      }
+    },
+    "area_um2": 15708.0,
+    "sha256": {
+      "routed.v": "d8b0568fbf38af0e9cda31feaa1268cb711d51119b9ce92367d461c5220b4972",
+      "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "sky130_fd_sc_hd__ff_n40C_1v95.lib": "3924c861014075fd5bcd9807317a895bf39419a86213154e02818d0d629f9336",
+      "sky130_fd_sc_hd__ss_n40C_1v40.lib": "bbc8d07174ef50a2734607df0ea0d1c64236f32d2e0bd4cb55a3a4640204ff46",
+      "mapped.v": "8b4a55a27ee9493d14a3790fc1e97e4b11a13228ddeb6bc3cf0f792a1798aaf2",
+      "routed.spef": "aa3e6036ebb138d4897727ef74aab8a3e7516d084113e1bd20838cc05a446547",
+      "timing.json": "849f4b706ba04a4f39b756dd234927956fdc9c15977d7d85b523fdb83159c0a7"
+    },
+    "map_sha256": "ddf3f26c6c7fe59425d7dddfa4bbb6ab876675459013368cece302d80b82b237",
+    "mixed_sha256": "d643cfed784f8b52ff7056e03809ed8d4e863d2561d67e9075cd4fd447748441"
+  },
+  "hybrid3b": {
+    "corners": {
+      "tt": {
+        "control_ps": [
+          1688,
+          1693
+        ],
+        "rows": {
+          "launch_setup": [
+            {
+              "node": "d01_55_/D:negedge",
+              "offset_fs": -111136,
+              "early_fs": 0,
+              "late_fs": 751
+            }
+          ],
+          "launch_hold": [
+            {
+              "node": "d10_137_/D:negedge",
+              "offset_fs": -61438,
+              "early_fs": 751,
+              "late_fs": 0
+            }
+          ],
+          "pulse": [
+            {
+              "node": "d10_137_/CLK:high",
+              "offset_fs": -1117000,
+              "early_fs": 0,
+              "late_fs": 0
+            }
+          ],
+          "directional": [
+            {
+              "node": "d01_197_/Y->d01_209_/B2:rise",
+              "offset_fs": -1668245,
+              "early_fs": 2412357,
+              "late_fs": 4060602
+            },
+            {
+              "node": "wp_delay_697_4/X->wp_delay_697_5/A:rise",
+              "offset_fs": -1630517,
+              "early_fs": 3323906,
+              "late_fs": 4934423
+            }
+          ],
+          "internal": [
+            {
+              "node": "wp_delay_700_8/X",
+              "offset_fs": -1461000,
+              "early_fs": 3516000,
+              "late_fs": 4937000
+            }
+          ],
+          "rest_setup": [
+            {
+              "node": "m2_10/D:rise",
+              "offset_fs": -575000,
+              "early_fs": 0,
+              "late_fs": 493000
+            }
+          ],
+          "age1_setup": [
+            {
+              "node": "m1_0/D:rise",
+              "offset_fs": -1207000,
+              "early_fs": 0,
+              "late_fs": 1156000
+            }
+          ],
+          "age2_setup": [
+            {
+              "node": "m2_9/D:rise",
+              "offset_fs": -3375000,
+              "early_fs": 0,
+              "late_fs": 3296000
+            }
+          ],
+          "age3_setup": [
+            {
+              "node": "d01_192_/D:rise",
+              "offset_fs": -4987000,
+              "early_fs": 0,
+              "late_fs": 4936000
+            }
+          ],
+          "rest_hold": [
+            {
+              "node": "d11_200_/D:fall",
+              "offset_fs": 275000,
+              "early_fs": 322000,
+              "late_fs": 0
+            }
+          ],
+          "age1_hold": [
+            {
+              "node": "m1_2/D:fall",
+              "offset_fs": 704000,
+              "early_fs": 763000,
+              "late_fs": 0
+            }
+          ],
+          "age2_hold": [
+            {
+              "node": "m2_18/D:rise",
+              "offset_fs": 1811000,
+              "early_fs": 1818000,
+              "late_fs": 0
+            }
+          ],
+          "age3_hold": [
+            {
+              "node": "d10_184_/D:fall",
+              "offset_fs": 3387000,
+              "early_fs": 3412000,
+              "late_fs": 0
+            }
+          ]
+        },
+        "bank_offset_fs": 35477,
+        "checks": {
+          "launch_setup": 128,
+          "launch_hold": 128,
+          "pulse": 256,
+          "directional": 5742,
+          "internal": 1999,
+          "rest_setup": 48,
+          "age1_setup": 8,
+          "age2_setup": 32,
+          "age3_setup": 40,
+          "rest_hold": 48,
+          "age1_hold": 8,
+          "age2_hold": 32,
+          "age3_hold": 40
+        },
+        "clock_floor_ps": 728,
+        "sdf_sha256": "d4dc2bab17df73f7b6a05b81c8f6e837c15e5f06cc7eaa5515298b551fef6823",
+        "raw_sdf_sha256": "e8df748d6137fc5539b36349fd654b23245c87b2467b941a09f3e040611f699e",
+        "internal_sha256": "db228f045bc7cf88313f1a11ccedcc979d6b23167987e033f1bcbbce7b72a1de",
+        "results": {
+          "0": {
+            "checks_ps": {
+              "launch_setup": 247,
+              "launch_hold": 135,
+              "pulse": 1129,
+              "directional": 1676,
+              "internal": 1468,
+              "rest_setup": 581
+            },
+            "intervals_ps": {
+              "alignment": [
+                [
+                  1676,
+                  null
+                ]
+              ],
+              "1": [
+                [
+                  1214,
+                  null
+                ]
+              ],
+              "2": [
+                [
+                  1695,
+                  1804
+                ]
+              ],
+              "3": [
+                [
+                  1670,
+                  1686
+                ]
+              ]
+            },
+            "common_ps": [],
+            "grid_ps": []
+          },
+          "50000": {
+            "checks_ps": {
+              "launch_setup": 290,
+              "launch_hold": 179,
+              "pulse": 1129,
+              "directional": 2072,
+              "internal": 1911,
+              "rest_setup": 626
+            },
+            "intervals_ps": {
+              "alignment": [
+                [
+                  2072,
+                  null
+                ]
+              ],
+              "1": [
+                [
+                  1294,
+                  null
+                ]
+              ],
+              "2": [],
+              "3": []
+            },
+            "common_ps": [],
+            "grid_ps": []
+          }
+        }
+      },
+      "ff": {
+        "control_ps": [
+          1060,
+          1051
+        ],
+        "rows": {
+          "launch_setup": [
+            {
+              "node": "d01_55_/D:negedge",
+              "offset_fs": -87531,
+              "early_fs": 0,
+              "late_fs": 751
+            }
+          ],
+          "launch_hold": [
+            {
+              "node": "d10_137_/D:posedge",
+              "offset_fs": -33073,
+              "early_fs": 751,
+              "late_fs": 0
+            }
+          ],
+          "pulse": [
+            {
+              "node": "d10_137_/CLK:high",
+              "offset_fs": -764000,
+              "early_fs": 0,
+              "late_fs": 0
+            }
+          ],
+          "directional": [
+            {
+              "node": "d11_197_/Y->d11_209_/B2:rise",
+              "offset_fs": -1102190,
+              "early_fs": 1421613,
+              "late_fs": 2503803
+            },
+            {
+              "node": "wp_delay_697_4/X->wp_delay_697_5/A:rise",
+              "offset_fs": -1062881,
+              "early_fs": 2092286,
+              "late_fs": 3135167
+            }
+          ],
+          "internal": [
+            {
+              "node": "wp_delay_713_14/X",
+              "offset_fs": -984000,
+              "early_fs": 2148000,
+              "late_fs": 3092000
+            }
+          ],
+          "rest_setup": [
+            {
+              "node": "m2_10/D:fall",
+              "offset_fs": -379000,
+              "early_fs": 0,
+              "late_fs": 290000
+            }
+          ],
+          "age1_setup": [
+            {
+              "node": "m1_0/D:rise",
+              "offset_fs": -768000,
+              "early_fs": 0,
+              "late_fs": 734000
+            }
+          ],
+          "age2_setup": [
+            {
+              "node": "m2_9/D:rise",
+              "offset_fs": -2120000,
+              "early_fs": 0,
+              "late_fs": 2072000
+            }
+          ],
+          "age3_setup": [
+            {
+              "node": "d01_192_/D:rise",
+              "offset_fs": -3176000,
+              "early_fs": 0,
+              "late_fs": 3136000
+            }
+          ],
+          "rest_hold": [
+            {
+              "node": "d11_200_/D:rise",
+              "offset_fs": 165000,
+              "early_fs": 202000,
+              "late_fs": 0
+            }
+          ],
+          "age1_hold": [
+            {
+              "node": "m1_2/D:fall",
+              "offset_fs": 458000,
+              "early_fs": 493000,
+              "late_fs": 0
+            }
+          ],
+          "age2_hold": [
+            {
+              "node": "m2_18/D:rise",
+              "offset_fs": 1120000,
+              "early_fs": 1128000,
+              "late_fs": 0
+            }
+          ],
+          "age3_hold": [
+            {
+              "node": "d11_184_/D:fall",
+              "offset_fs": 2103000,
+              "early_fs": 2130000,
+              "late_fs": 0
+            }
+          ]
+        },
+        "bank_offset_fs": 25773,
+        "checks": {
+          "launch_setup": 128,
+          "launch_hold": 128,
+          "pulse": 256,
+          "directional": 5742,
+          "internal": 1999,
+          "rest_setup": 48,
+          "age1_setup": 8,
+          "age2_setup": 32,
+          "age3_setup": 40,
+          "rest_hold": 48,
+          "age1_hold": 8,
+          "age2_hold": 32,
+          "age3_hold": 40
+        },
+        "clock_floor_ps": 499,
+        "sdf_sha256": "f8bc72d072fcb62a6bb34b44db027eb9a4dc662a88c50065221faeadeea594e2",
+        "raw_sdf_sha256": "d601e630f4cf59f63161ffa724e8bf38505da789748faae364452fa8052c734d",
+        "internal_sha256": "ea7eaccb002a54cc97e00ffad12cac6bed024c376a12d6799d5484caa308b6c9",
+        "results": {
+          "0": {
+            "checks_ps": {
+              "launch_setup": 200,
+              "launch_hold": 79,
+              "pulse": 776,
+              "directional": 1110,
+              "internal": 990,
+              "rest_setup": 385
+            },
+            "intervals_ps": {
+              "alignment": [
+                [
+                  1110,
+                  null
+                ]
+              ],
+              "1": [
+                [
+                  774,
+                  null
+                ]
+              ],
+              "2": [
+                [
+                  1067,
+                  1113
+                ]
+              ],
+              "3": []
+            },
+            "common_ps": [],
+            "grid_ps": []
+          },
+          "50000": {
+            "checks_ps": {
+              "launch_setup": 242,
+              "launch_hold": 121,
+              "pulse": 776,
+              "directional": 1352,
+              "internal": 1273,
+              "rest_setup": 420
+            },
+            "intervals_ps": {
+              "alignment": [
+                [
+                  1352,
+                  null
+                ]
+              ],
+              "1": [
+                [
+                  832,
+                  null
+                ]
+              ],
+              "2": [],
+              "3": []
+            },
+            "common_ps": [],
+            "grid_ps": []
+          }
+        }
+      },
+      "ss": {
+        "control_ps": [
+          8385,
+          6016
+        ],
+        "rows": {
+          "launch_setup": [
+            {
+              "node": "d01_59_/D:negedge",
+              "offset_fs": -671195,
+              "early_fs": 0,
+              "late_fs": 728
+            }
+          ],
+          "launch_hold": [
+            {
+              "node": "d10_137_/D:posedge",
+              "offset_fs": -296845,
+              "early_fs": 728,
+              "late_fs": 0
+            }
+          ],
+          "pulse": [
+            {
+              "node": "d10_122_/CLK:high",
+              "offset_fs": -5976000,
+              "early_fs": 0,
+              "late_fs": 0
+            }
+          ],
+          "directional": [
+            {
+              "node": "d01_197_/Y->d01_209_/B2:rise",
+              "offset_fs": -8953013,
+              "early_fs": 8372336,
+              "late_fs": 17305349
+            },
+            {
+              "node": "wp_delay_697_4/X->wp_delay_697_5/A:rise",
+              "offset_fs": -8698691,
+              "early_fs": 11789720,
+              "late_fs": 20468411
+            }
+          ],
+          "internal": [
+            {
+              "node": "wp_delay_698_13/X",
+              "offset_fs": -8385000,
+              "early_fs": 12148000,
+              "late_fs": 20493000
+            },
+            {
+              "node": "wp_delay_700_8/X",
+              "offset_fs": -8384000,
+              "early_fs": 12520000,
+              "late_fs": 20864000
+            }
+          ],
+          "rest_setup": [
+            {
+              "node": "m2_10/D:rise",
+              "offset_fs": -2388000,
+              "early_fs": 0,
+              "late_fs": 2081000
+            }
+          ],
+          "age1_setup": [
+            {
+              "node": "m1_0/D:fall",
+              "offset_fs": -5352000,
+              "early_fs": 0,
+              "late_fs": 4728000
+            }
+          ],
+          "age2_setup": [
+            {
+              "node": "m2_9/D:rise",
+              "offset_fs": -14784000,
+              "early_fs": 0,
+              "late_fs": 14472000
+            }
+          ],
+          "age3_setup": [
+            {
+              "node": "d01_176_/D:fall",
+              "offset_fs": -20977000,
+              "early_fs": 0,
+              "late_fs": 20348000
+            }
+          ],
+          "rest_hold": [
+            {
+              "node": "d11_200_/D:fall",
+              "offset_fs": 993000,
+              "early_fs": 1157000,
+              "late_fs": 0
+            }
+          ],
+          "age1_hold": [
+            {
+              "node": "m1_2/D:fall",
+              "offset_fs": 2328000,
+              "early_fs": 2551000,
+              "late_fs": 0
+            }
+          ],
+          "age2_hold": [
+            {
+              "node": "m2_18/D:fall",
+              "offset_fs": 6335000,
+              "early_fs": 6297000,
+              "late_fs": 0
+            },
+            {
+              "node": "m2_18/D:rise",
+              "offset_fs": 6335000,
+              "early_fs": 6370000,
+              "late_fs": 0
+            }
+          ],
+          "age3_hold": [
+            {
+              "node": "d10_184_/D:rise",
+              "offset_fs": 12033000,
+              "early_fs": 12163000,
+              "late_fs": 0
+            }
+          ]
+        },
+        "bank_offset_fs": 143927,
+        "checks": {
+          "launch_setup": 128,
+          "launch_hold": 128,
+          "pulse": 256,
+          "directional": 5742,
+          "internal": 1999,
+          "rest_setup": 48,
+          "age1_setup": 8,
+          "age2_setup": 32,
+          "age3_setup": 40,
+          "rest_hold": 48,
+          "age1_hold": 8,
+          "age2_hold": 32,
+          "age3_hold": 40
+        },
+        "clock_floor_ps": 2718,
+        "sdf_sha256": "fc74d661499676328cef741c5c4aa81eea6c5b3ab862a8214ae2cebc5cdbba1a",
+        "raw_sdf_sha256": "e568d8eed5385654598c9588b44b66824a1860e53c994df0fcd52f22607fa20a",
+        "internal_sha256": "a842762552326b4f516448a0bfd7d97cc03a987ac313a163cc4f4dc14db067a2",
+        "results": {
+          "0": {
+            "checks_ps": {
+              "launch_setup": 1369,
+              "launch_hold": 606,
+              "pulse": 5992,
+              "directional": 8968,
+              "internal": 8399,
+              "rest_setup": 2396
+            },
+            "intervals_ps": {
+              "alignment": [
+                [
+                  8968,
+                  null
+                ]
+              ],
+              "1": [
+                [
+                  5363,
+                  null
+                ]
+              ],
+              "2": [],
+              "3": []
+            },
+            "common_ps": [],
+            "grid_ps": []
+          },
+          "50000": {
+            "checks_ps": {
+              "launch_setup": 1423,
+              "launch_hold": 661,
+              "pulse": 5992,
+              "directional": 10348,
+              "internal": 10090,
+              "rest_setup": 2521
+            },
+            "intervals_ps": {
+              "alignment": [
+                [
+                  10348,
+                  null
+                ]
+              ],
+              "1": [
+                [
+                  5627,
+                  null
+                ]
+              ],
+              "2": [],
+              "3": []
+            },
+            "common_ps": [],
+            "grid_ps": []
+          }
+        }
+      }
+    },
+    "area_um2": 15833.0,
+    "sha256": {
+      "routed.v": "b15ac11cecffbff6e02792711416d7781a0ef531c2c5d0d3cc1b3c0a81689759",
+      "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "sky130_fd_sc_hd__ff_n40C_1v95.lib": "3924c861014075fd5bcd9807317a895bf39419a86213154e02818d0d629f9336",
+      "sky130_fd_sc_hd__ss_n40C_1v40.lib": "bbc8d07174ef50a2734607df0ea0d1c64236f32d2e0bd4cb55a3a4640204ff46",
+      "mapped.v": "2357f428db6d182b1603d526d68ad093b38fa6bce13b8a8a4e6a0e0df7ac0f4b",
+      "routed.spef": "3c307b6aad0926684f28a30b07760db2e31be49bda91aeca6b3dda5c63e59a49",
+      "timing.json": "2656d249602be9cb27a5e42d9252f94886fae10d13ea344632653b27e66ddcd7"
+    },
+    "map_sha256": "ff769ba70c5a13b4b7234413f84c87f5c0d28dd3d3f891f7905cd032b969fa37",
+    "mixed_sha256": "1ed14869ca46b674095007dbfa49f350db56f5f3a4f38de8bb0aaf9296fe1ee2"
+  },
+  "hybrid3c": {
+    "corners": {
+      "tt": {
+        "control_ps": [
+          1786,
+          1708
+        ],
+        "rows": {
+          "launch_setup": [
+            {
+              "node": "d01_55_/D:negedge",
+              "offset_fs": -129926,
+              "early_fs": 0,
+              "late_fs": 625
+            }
+          ],
+          "launch_hold": [
+            {
+              "node": "d01_83_/D:negedge",
+              "offset_fs": -67208,
+              "early_fs": 625,
+              "late_fs": 0
+            }
+          ],
+          "pulse": [
+            {
+              "node": "d10_153_/CLK:high",
+              "offset_fs": -1143000,
+              "early_fs": 0,
+              "late_fs": 0
+            }
+          ],
+          "directional": [
+            {
+              "node": "d01_168_/X->wp_delay_697_0/A:rise",
+              "offset_fs": -1671927,
+              "early_fs": 2084009,
+              "late_fs": 3735936
+            },
+            {
+              "node": "wp_delay_697_4/X->wp_delay_697_5/A:rise",
+              "offset_fs": -1603215,
+              "early_fs": 3418714,
+              "late_fs": 5001929
+            }
+          ],
+          "internal": [
+            {
+              "node": "wp_delay_700_7/X",
+              "offset_fs": -1424000,
+              "early_fs": 3549000,
+              "late_fs": 4933000
+            },
+            {
+              "node": "wp_delay_700_8/X",
+              "offset_fs": -1423000,
+              "early_fs": 3622000,
+              "late_fs": 5005000
+            }
+          ],
+          "rest_setup": [
+            {
+              "node": "m2_10/D:fall",
+              "offset_fs": -458000,
+              "early_fs": 0,
+              "late_fs": 373000
+            }
+          ],
+          "age1_setup": [
+            {
+              "node": "m1_2/D:rise",
+              "offset_fs": -1411000,
+              "early_fs": 0,
+              "late_fs": 1341000
+            }
+          ],
+          "age2_setup": [
+            {
+              "node": "m2_9/D:rise",
+              "offset_fs": -3571000,
+              "early_fs": 0,
+              "late_fs": 3432000
+            }
+          ],
+          "age3_setup": [
+            {
+              "node": "d01_192_/D:rise",
+              "offset_fs": -5033000,
+              "early_fs": 0,
+              "late_fs": 5003000
+            }
+          ],
+          "rest_hold": [
+            {
+              "node": "d11_200_/D:fall",
+              "offset_fs": 252000,
+              "early_fs": 345000,
+              "late_fs": 0
+            }
+          ],
+          "age1_hold": [
+            {
+              "node": "m1_1/D:rise",
+              "offset_fs": 782000,
+              "early_fs": 803000,
+              "late_fs": 0
+            }
+          ],
+          "age2_hold": [
+            {
+              "node": "m2_18/D:rise",
+              "offset_fs": 1811000,
+              "early_fs": 1839000,
+              "late_fs": 0
+            },
+            {
+              "node": "m2_19/D:fall",
+              "offset_fs": 1811000,
+              "early_fs": 1899000,
+              "late_fs": 0
+            }
+          ],
+          "age3_hold": [
+            {
+              "node": "d11_184_/D:fall",
+              "offset_fs": 3416000,
+              "early_fs": 3508000,
+              "late_fs": 0
+            }
+          ]
+        },
+        "bank_offset_fs": 38860,
+        "checks": {
+          "launch_setup": 128,
+          "launch_hold": 128,
+          "pulse": 256,
+          "directional": 5748,
+          "internal": 2002,
+          "rest_setup": 48,
+          "age1_setup": 8,
+          "age2_setup": 32,
+          "age3_setup": 40,
+          "rest_hold": 48,
+          "age1_hold": 8,
+          "age2_hold": 32,
+          "age3_hold": 40
+        },
+        "clock_floor_ps": 718,
+        "sdf_sha256": "cfb576068edf14645293ad8ce731fa73a6c8d5a7d62b4f257d48c68f9a44d507",
+        "raw_sdf_sha256": "06aa0da16d8fa8a4b6f5da72ced70ad26be69e4f78eddfecdab70ac75ff45b4a",
+        "internal_sha256": "50c147248ef489cd1d9f647cd3f610ce4d05a39816b74c08f81bfd92d724a8e4",
+        "results": {
+          "0": {
+            "checks_ps": {
+              "launch_setup": 284,
+              "launch_hold": 147,
+              "pulse": 1155,
+              "directional": 1679,
+              "internal": 1431,
+              "rest_setup": 464
+            },
+            "intervals_ps": {
+              "alignment": [
+                [
+                  1679,
+                  null
+                ]
+              ],
+              "1": [
+                [
+                  1418,
+                  null
+                ]
+              ],
+              "2": [
+                [
+                  1793,
+                  1804
+                ]
+              ],
+              "3": [
+                [
+                  1685,
+                  1701
+                ]
+              ]
+            },
+            "common_ps": [],
+            "grid_ps": []
+          },
+          "50000": {
+            "checks_ps": {
+              "launch_setup": 328,
+              "launch_hold": 191,
+              "pulse": 1155,
+              "directional": 2053,
+              "internal": 1882,
+              "rest_setup": 503
+            },
+            "intervals_ps": {
+              "alignment": [
+                [
+                  2053,
+                  null
+                ]
+              ],
+              "1": [
+                [
+                  1507,
+                  null
+                ]
+              ],
+              "2": [],
+              "3": []
+            },
+            "common_ps": [],
+            "grid_ps": []
+          }
+        }
+      },
+      "ff": {
+        "control_ps": [
+          1126,
+          1045
+        ],
+        "rows": {
+          "launch_setup": [
+            {
+              "node": "d01_55_/D:negedge",
+              "offset_fs": -98901,
+              "early_fs": 0,
+              "late_fs": 626
+            }
+          ],
+          "launch_hold": [
+            {
+              "node": "d01_83_/D:negedge",
+              "offset_fs": -37201,
+              "early_fs": 626,
+              "late_fs": 0
+            }
+          ],
+          "pulse": [
+            {
+              "node": "d10_153_/CLK:high",
+              "offset_fs": -787000,
+              "early_fs": 0,
+              "late_fs": 0
+            }
+          ],
+          "directional": [
+            {
+              "node": "d01_168_/X->wp_delay_697_0/A:rise",
+              "offset_fs": -1113897,
+              "early_fs": 1270230,
+              "late_fs": 2364127
+            },
+            {
+              "node": "wp_delay_697_4/X->wp_delay_697_5/A:rise",
+              "offset_fs": -1060316,
+              "early_fs": 2142960,
+              "late_fs": 3183276
+            }
+          ],
+          "internal": [
+            {
+              "node": "d01_97_/X",
+              "offset_fs": -955000,
+              "early_fs": 1279000,
+              "late_fs": 2194000
+            },
+            {
+              "node": "wp_delay_708_9/X",
+              "offset_fs": -951000,
+              "early_fs": 2105000,
+              "late_fs": 3016000
+            }
+          ],
+          "rest_setup": [
+            {
+              "node": "m2_10/D:fall",
+              "offset_fs": -305000,
+              "early_fs": 0,
+              "late_fs": 240000
+            }
+          ],
+          "age1_setup": [
+            {
+              "node": "m1_2/D:rise",
+              "offset_fs": -906000,
+              "early_fs": 0,
+              "late_fs": 876000
+            }
+          ],
+          "age2_setup": [
+            {
+              "node": "m2_9/D:rise",
+              "offset_fs": -2252000,
+              "early_fs": 0,
+              "late_fs": 2196000
+            }
+          ],
+          "age3_setup": [
+            {
+              "node": "d01_192_/D:rise",
+              "offset_fs": -3209000,
+              "early_fs": 0,
+              "late_fs": 3185000
+            }
+          ],
+          "rest_hold": [
+            {
+              "node": "d11_200_/D:rise",
+              "offset_fs": 151000,
+              "early_fs": 219000,
+              "late_fs": 0
+            }
+          ],
+          "age1_hold": [
+            {
+              "node": "m1_1/D:rise",
+              "offset_fs": 503000,
+              "early_fs": 528000,
+              "late_fs": 0
+            }
+          ],
+          "age2_hold": [
+            {
+              "node": "m2_18/D:rise",
+              "offset_fs": 1119000,
+              "early_fs": 1144000,
+              "late_fs": 0
+            },
+            {
+              "node": "m2_19/D:rise",
+              "offset_fs": 1120000,
+              "early_fs": 1185000,
+              "late_fs": 0
+            }
+          ],
+          "age3_hold": [
+            {
+              "node": "d10_176_/D:fall",
+              "offset_fs": 2090000,
+              "early_fs": 2094000,
+              "late_fs": 0
+            }
+          ]
+        },
+        "bank_offset_fs": 29221,
+        "checks": {
+          "launch_setup": 128,
+          "launch_hold": 128,
+          "pulse": 256,
+          "directional": 5748,
+          "internal": 2002,
+          "rest_setup": 48,
+          "age1_setup": 8,
+          "age2_setup": 32,
+          "age3_setup": 40,
+          "rest_hold": 48,
+          "age1_hold": 8,
+          "age2_hold": 32,
+          "age3_hold": 40
+        },
+        "clock_floor_ps": 490,
+        "sdf_sha256": "51681e92ef938f6deca368f2280ea5d33ad669ba60da3bfaf096c28b94ea78c0",
+        "raw_sdf_sha256": "c25e2a395eddd7fbaa9dacadef83b7236acaca955a6c61dfa731a08ac5af6f1c",
+        "internal_sha256": "267ee9ea6584a63999723ded29eb10af887277f18014050c0739d36428a11b3a",
+        "results": {
+          "0": {
+            "checks_ps": {
+              "launch_setup": 222,
+              "launch_hold": 87,
+              "pulse": 799,
+              "directional": 1121,
+              "internal": 961,
+              "rest_setup": 311
+            },
+            "intervals_ps": {
+              "alignment": [
+                [
+                  1121,
+                  null
+                ]
+              ],
+              "1": [
+                [
+                  912,
+                  null
+                ]
+              ],
+              "2": [],
+              "3": []
+            },
+            "common_ps": [],
+            "grid_ps": []
+          },
+          "50000": {
+            "checks_ps": {
+              "launch_setup": 265,
+              "launch_hold": 130,
+              "pulse": 799,
+              "directional": 1354,
+              "internal": 1235,
+              "rest_setup": 343
+            },
+            "intervals_ps": {
+              "alignment": [
+                [
+                  1354,
+                  null
+                ]
+              ],
+              "1": [
+                [
+                  978,
+                  null
+                ]
+              ],
+              "2": [],
+              "3": []
+            },
+            "common_ps": [],
+            "grid_ps": []
+          }
+        }
+      },
+      "ss": {
+        "control_ps": [
+          7759,
+          6183
+        ],
+        "rows": {
+          "launch_setup": [
+            {
+              "node": "d01_55_/D:negedge",
+              "offset_fs": -759167,
+              "early_fs": 0,
+              "late_fs": 611
+            }
+          ],
+          "launch_hold": [
+            {
+              "node": "d01_83_/D:posedge",
+              "offset_fs": -317512,
+              "early_fs": 611,
+              "late_fs": 0
+            }
+          ],
+          "pulse": [
+            {
+              "node": "d10_153_/CLK:high",
+              "offset_fs": -6163000,
+              "early_fs": 0,
+              "late_fs": 0
+            }
+          ],
+          "directional": [
+            {
+              "node": "wp_delay_697_0/X->wp_delay_697_1/A:rise",
+              "offset_fs": -8341321,
+              "early_fs": 8445781,
+              "late_fs": 16767102
+            },
+            {
+              "node": "wp_delay_697_4/X->wp_delay_697_5/A:rise",
+              "offset_fs": -8304622,
+              "early_fs": 12005638,
+              "late_fs": 20290260
+            }
+          ],
+          "internal": [
+            {
+              "node": "wp_delay_699_11/X",
+              "offset_fs": -7759000,
+              "early_fs": 12647000,
+              "late_fs": 20366000
+            }
+          ],
+          "rest_setup": [
+            {
+              "node": "m2_10/D:fall",
+              "offset_fs": -1970000,
+              "early_fs": 0,
+              "late_fs": 1377000
+            }
+          ],
+          "age1_setup": [
+            {
+              "node": "m1_2/D:rise",
+              "offset_fs": -6033000,
+              "early_fs": 0,
+              "late_fs": 5684000
+            }
+          ],
+          "age2_setup": [
+            {
+              "node": "m2_9/D:rise",
+              "offset_fs": -15165000,
+              "early_fs": 0,
+              "late_fs": 14265000
+            }
+          ],
+          "age3_setup": [
+            {
+              "node": "d01_184_/D:rise",
+              "offset_fs": -20483000,
+              "early_fs": 0,
+              "late_fs": 20366000
+            }
+          ],
+          "rest_hold": [
+            {
+              "node": "d11_200_/D:fall",
+              "offset_fs": 887000,
+              "early_fs": 1246000,
+              "late_fs": 0
+            }
+          ],
+          "age1_hold": [
+            {
+              "node": "m1_1/D:rise",
+              "offset_fs": 2560000,
+              "early_fs": 2614000,
+              "late_fs": 0
+            }
+          ],
+          "age2_hold": [
+            {
+              "node": "m2_19/D:rise",
+              "offset_fs": 6242000,
+              "early_fs": 6589000,
+              "late_fs": 0
+            }
+          ],
+          "age3_hold": [
+            {
+              "node": "d11_192_/D:fall",
+              "offset_fs": 12367000,
+              "early_fs": 12395000,
+              "late_fs": 0
+            },
+            {
+              "node": "d11_184_/D:fall",
+              "offset_fs": 12377000,
+              "early_fs": 12734000,
+              "late_fs": 0
+            }
+          ]
+        },
+        "bank_offset_fs": 152907,
+        "checks": {
+          "launch_setup": 128,
+          "launch_hold": 128,
+          "pulse": 256,
+          "directional": 5748,
+          "internal": 2002,
+          "rest_setup": 48,
+          "age1_setup": 8,
+          "age2_setup": 32,
+          "age3_setup": 40,
+          "rest_hold": 48,
+          "age1_hold": 8,
+          "age2_hold": 32,
+          "age3_hold": 40
+        },
+        "clock_floor_ps": 2694,
+        "sdf_sha256": "1510ccc00b759d5668442b9f42409490c4644821d2fe6ce4931fde3fb868a850",
+        "raw_sdf_sha256": "eab3113dc5e3b9e54bd9cea88c4541577ca44cb9026c38858ea54ef5dfbd077d",
+        "internal_sha256": "bba251f067009d5b2b300c2ffa4b208d9503494aa54b1e1d22f20ff469bfd655",
+        "results": {
+          "0": {
+            "checks_ps": {
+              "launch_setup": 1545,
+              "launch_hold": 648,
+              "pulse": 6181,
+              "directional": 8356,
+              "internal": 7772,
+              "rest_setup": 1977
+            },
+            "intervals_ps": {
+              "alignment": [
+                [
+                  8356,
+                  null
+                ]
+              ],
+              "1": [
+                [
+                  6045,
+                  null
+                ]
+              ],
+              "2": [],
+              "3": []
+            },
+            "common_ps": [],
+            "grid_ps": []
+          },
+          "50000": {
+            "checks_ps": {
+              "launch_setup": 1600,
+              "launch_hold": 703,
+              "pulse": 6181,
+              "directional": 9955,
+              "internal": 9445,
+              "rest_setup": 2067
+            },
+            "intervals_ps": {
+              "alignment": [
+                [
+                  9955,
+                  null
+                ]
+              ],
+              "1": [
+                [
+                  6357,
+                  null
+                ]
+              ],
+              "2": [],
+              "3": []
+            },
+            "common_ps": [],
+            "grid_ps": []
+          }
+        }
+      }
+    },
+    "area_um2": 15850.0,
+    "sha256": {
+      "routed.v": "b766b06989a52a62f473900dcf46f7f3cb9d6e200a5631f1853f9804d08c1852",
+      "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+      "sky130_fd_sc_hd__ff_n40C_1v95.lib": "3924c861014075fd5bcd9807317a895bf39419a86213154e02818d0d629f9336",
+      "sky130_fd_sc_hd__ss_n40C_1v40.lib": "bbc8d07174ef50a2734607df0ea0d1c64236f32d2e0bd4cb55a3a4640204ff46",
+      "mapped.v": "4e4e57a7f210b8543aed6fa7a9f9b4cbbba2ac191f23bd13ebe4087bab1579e9",
+      "routed.spef": "30c00ff9d0463629ccd5aff55b4281bc0e26451330ada7859531788f19cc3f7e",
+      "timing.json": "d65a0751d5a4dc2e4afe6c7d1ae689465ecff8e319af3f3f001706bae59c86d6"
+    },
+    "map_sha256": "66b28de5fcec198b979936e15ad34b5a07df7aaa9c25d051bbc26280fcd4dc30",
+    "mixed_sha256": "e74f8993fff882d9e2ce974cf8274c2daec17f7e3fb4409a677985f29a036cf9"
+  }
+}

@@ -1,0 +1,565 @@
+{
+  "layout": "tiled_pipe",
+  "top": "tiled_pipe",
+  "sha256": {
+    "routed.v": "9b6b120fc24d3ce36c0c3c095ccae49fc237bfdfe616468a465d37ffe7c5276c",
+    "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+    "sky130_fd_sc_hd__ff_n40C_1v95.lib": "3924c861014075fd5bcd9807317a895bf39419a86213154e02818d0d629f9336",
+    "sky130_fd_sc_hd__ss_n40C_1v40.lib": "bbc8d07174ef50a2734607df0ea0d1c64236f32d2e0bd4cb55a3a4640204ff46",
+    "mapped.v": "52305678ca527d56c8f988acbbd3483dbcb826ea07cc78c7b2da4ec402644e43",
+    "routed.spef": "d56c2df361206e271b011da5a888f01d863765c4b29e2b216266a9d00634e23a",
+    "timing.json": "ed64cf1cd6af6c01d9cef0ef648075b8a8fc5d49320bfbcdc8576dfe897e8e31"
+  },
+  "cycles": 1,
+  "uncertainty_ps": 20,
+  "clock": {
+    "jitter_ps": 5,
+    "drift_ppm": 1000,
+    "skew_ps": 20
+  },
+  "corners": {
+    "tt": {
+      "clock_floor_ps": 764,
+      "checks": {
+        "setup": 256,
+        "hold": 256,
+        "pulse": 384
+      },
+      "rows": {
+        "setup": [
+          {
+            "node": "_2549_/D:rise",
+            "offset_fs": -3968000,
+            "early_fs": 0,
+            "late_fs": 3851000
+          }
+        ],
+        "hold": [
+          {
+            "node": "_2566_/D:fall",
+            "offset_fs": 328000,
+            "early_fs": 367000,
+            "late_fs": 0
+          },
+          {
+            "node": "_2567_/D:fall",
+            "offset_fs": 328000,
+            "early_fs": 372000,
+            "late_fs": 0
+          },
+          {
+            "node": "_2575_/D:rise",
+            "offset_fs": 704000,
+            "early_fs": 754000,
+            "late_fs": 0
+          },
+          {
+            "node": "_2573_/D:rise",
+            "offset_fs": 920000,
+            "early_fs": 976000,
+            "late_fs": 0
+          }
+        ],
+        "pulse": [
+          {
+            "node": "_2557_/CLK:high",
+            "offset_fs": -1194000,
+            "early_fs": 0,
+            "late_fs": 0
+          }
+        ]
+      },
+      "calibrated": {
+        "period_ps": 4000,
+        "max_skew_ps": 23,
+        "guarded_slack_fs": 3000,
+        "symmetric": {
+          "ppm": 779,
+          "check": "setup",
+          "node": "_2549_/D:rise"
+        },
+        "fast_only": {
+          "ppm": 827956,
+          "check": "hold",
+          "node": "_2567_/D:fall"
+        },
+        "slow_only": {
+          "ppm": 779,
+          "check": "setup",
+          "node": "_2549_/D:rise"
+        },
+        "nominal": {
+          "setup": {
+            "node": "_2549_/D:rise",
+            "slack_fs": 32000,
+            "passed": true
+          },
+          "hold": {
+            "node": "_2566_/D:fall",
+            "slack_fs": 328000,
+            "passed": true
+          },
+          "pulse": {
+            "node": "_2557_/CLK:high",
+            "slack_fs": 2806000,
+            "passed": true
+          }
+        },
+        "guarded": {
+          "setup": {
+            "node": "_2549_/D:rise",
+            "slack_fs": 3000,
+            "passed": true
+          },
+          "hold": {
+            "node": "_2566_/D:fall",
+            "slack_fs": 308000,
+            "passed": true
+          },
+          "pulse": {
+            "node": "_2557_/CLK:high",
+            "slack_fs": 2792000,
+            "passed": true
+          }
+        },
+        "stress": {
+          "0": {
+            "check": "setup",
+            "max_skew_ps": 23,
+            "node": "_2549_/D:rise",
+            "slack_fs": 3000,
+            "passed": true
+          },
+          "10000": {
+            "check": "setup",
+            "max_skew_ps": null,
+            "node": "_2549_/D:rise",
+            "slack_fs": -35510,
+            "passed": false
+          },
+          "20000": {
+            "check": "setup",
+            "max_skew_ps": null,
+            "node": "_2549_/D:rise",
+            "slack_fs": -74020,
+            "passed": false
+          },
+          "30000": {
+            "check": "setup",
+            "max_skew_ps": null,
+            "node": "_2549_/D:rise",
+            "slack_fs": -112530,
+            "passed": false
+          },
+          "50000": {
+            "check": "setup",
+            "max_skew_ps": null,
+            "node": "_2549_/D:rise",
+            "slack_fs": -189550,
+            "passed": false
+          }
+        }
+      },
+      "fastest": {
+        "period_ps": 4000,
+        "max_skew_ps": 23,
+        "guarded_slack_fs": 3000,
+        "symmetric": {
+          "ppm": 779,
+          "check": "setup",
+          "node": "_2549_/D:rise"
+        },
+        "fast_only": {
+          "ppm": 827956,
+          "check": "hold",
+          "node": "_2567_/D:fall"
+        },
+        "slow_only": {
+          "ppm": 779,
+          "check": "setup",
+          "node": "_2549_/D:rise"
+        }
+      },
+      "best": null,
+      "fastest_ps_by_ppm": {
+        "0": 4000,
+        "10000": 4100,
+        "20000": 4100,
+        "30000": 4200,
+        "50000": 4200
+      }
+    },
+    "ff": {
+      "clock_floor_ps": 524,
+      "checks": {
+        "setup": 256,
+        "hold": 256,
+        "pulse": 384
+      },
+      "rows": {
+        "setup": [
+          {
+            "node": "_2549_/D:rise",
+            "offset_fs": -2370000,
+            "early_fs": 0,
+            "late_fs": 2322000
+          }
+        ],
+        "hold": [
+          {
+            "node": "_2472_/D:rise",
+            "offset_fs": 204000,
+            "early_fs": 235000,
+            "late_fs": 0
+          },
+          {
+            "node": "_2567_/D:rise",
+            "offset_fs": 204000,
+            "early_fs": 238000,
+            "late_fs": 0
+          },
+          {
+            "node": "_2575_/D:rise",
+            "offset_fs": 434000,
+            "early_fs": 471000,
+            "late_fs": 0
+          },
+          {
+            "node": "_2573_/D:rise",
+            "offset_fs": 580000,
+            "early_fs": 622000,
+            "late_fs": 0
+          }
+        ],
+        "pulse": [
+          {
+            "node": "_2557_/CLK:high",
+            "offset_fs": -843000,
+            "early_fs": 0,
+            "late_fs": 0
+          }
+        ]
+      },
+      "calibrated": {
+        "period_ps": 2400,
+        "max_skew_ps": 22,
+        "guarded_slack_fs": 2000,
+        "symmetric": {
+          "ppm": 861,
+          "check": "setup",
+          "node": "_2549_/D:rise"
+        },
+        "fast_only": {
+          "ppm": 773109,
+          "check": "hold",
+          "node": "_2567_/D:rise"
+        },
+        "slow_only": {
+          "ppm": 861,
+          "check": "setup",
+          "node": "_2549_/D:rise"
+        },
+        "nominal": {
+          "setup": {
+            "node": "_2549_/D:rise",
+            "slack_fs": 30000,
+            "passed": true
+          },
+          "hold": {
+            "node": "_2472_/D:rise",
+            "slack_fs": 204000,
+            "passed": true
+          },
+          "pulse": {
+            "node": "_2557_/CLK:high",
+            "slack_fs": 1557000,
+            "passed": true
+          }
+        },
+        "guarded": {
+          "setup": {
+            "node": "_2549_/D:rise",
+            "slack_fs": 2000,
+            "passed": true
+          },
+          "hold": {
+            "node": "_2472_/D:rise",
+            "slack_fs": 184000,
+            "passed": true
+          },
+          "pulse": {
+            "node": "_2557_/CLK:high",
+            "slack_fs": 1543000,
+            "passed": true
+          }
+        },
+        "stress": {
+          "0": {
+            "check": "setup",
+            "max_skew_ps": 22,
+            "node": "_2549_/D:rise",
+            "slack_fs": 2000,
+            "passed": true
+          },
+          "10000": {
+            "check": "setup",
+            "max_skew_ps": null,
+            "node": "_2549_/D:rise",
+            "slack_fs": -21220,
+            "passed": false
+          },
+          "20000": {
+            "check": "setup",
+            "max_skew_ps": null,
+            "node": "_2549_/D:rise",
+            "slack_fs": -44440,
+            "passed": false
+          },
+          "30000": {
+            "check": "setup",
+            "max_skew_ps": null,
+            "node": "_2549_/D:rise",
+            "slack_fs": -67660,
+            "passed": false
+          },
+          "50000": {
+            "check": "setup",
+            "max_skew_ps": null,
+            "node": "_2549_/D:rise",
+            "slack_fs": -114100,
+            "passed": false
+          }
+        }
+      },
+      "fastest": {
+        "period_ps": 2400,
+        "max_skew_ps": 22,
+        "guarded_slack_fs": 2000,
+        "symmetric": {
+          "ppm": 861,
+          "check": "setup",
+          "node": "_2549_/D:rise"
+        },
+        "fast_only": {
+          "ppm": 773109,
+          "check": "hold",
+          "node": "_2567_/D:rise"
+        },
+        "slow_only": {
+          "ppm": 861,
+          "check": "setup",
+          "node": "_2549_/D:rise"
+        }
+      },
+      "best": null,
+      "fastest_ps_by_ppm": {
+        "0": 2400,
+        "10000": 2500,
+        "20000": 2500,
+        "30000": 2500,
+        "50000": 2600
+      }
+    },
+    "ss": {
+      "clock_floor_ps": 2846,
+      "checks": {
+        "setup": 256,
+        "hold": 256,
+        "pulse": 384
+      },
+      "rows": {
+        "setup": [
+          {
+            "node": "_2549_/D:rise",
+            "offset_fs": -18187000,
+            "early_fs": 0,
+            "late_fs": 17482000
+          }
+        ],
+        "hold": [
+          {
+            "node": "_2566_/D:fall",
+            "offset_fs": 1231000,
+            "early_fs": 1357000,
+            "late_fs": 0
+          },
+          {
+            "node": "_2472_/D:fall",
+            "offset_fs": 1246000,
+            "early_fs": 1379000,
+            "late_fs": 0
+          },
+          {
+            "node": "_2567_/D:fall",
+            "offset_fs": 1246000,
+            "early_fs": 1395000,
+            "late_fs": 0
+          },
+          {
+            "node": "_2472_/D:rise",
+            "offset_fs": 1435000,
+            "early_fs": 1633000,
+            "late_fs": 0
+          },
+          {
+            "node": "_2567_/D:rise",
+            "offset_fs": 1435000,
+            "early_fs": 1648000,
+            "late_fs": 0
+          },
+          {
+            "node": "_2575_/D:rise",
+            "offset_fs": 2798000,
+            "early_fs": 3050000,
+            "late_fs": 0
+          },
+          {
+            "node": "_2590_/D:rise",
+            "offset_fs": 3041000,
+            "early_fs": 3297000,
+            "late_fs": 0
+          },
+          {
+            "node": "_2582_/D:rise",
+            "offset_fs": 3068000,
+            "early_fs": 3348000,
+            "late_fs": 0
+          },
+          {
+            "node": "_2580_/D:rise",
+            "offset_fs": 3211000,
+            "early_fs": 3505000,
+            "late_fs": 0
+          }
+        ],
+        "pulse": [
+          {
+            "node": "_2557_/CLK:high",
+            "offset_fs": -6289000,
+            "early_fs": 0,
+            "late_fs": 0
+          }
+        ]
+      },
+      "calibrated": {
+        "period_ps": 18300,
+        "max_skew_ps": 89,
+        "guarded_slack_fs": 69000,
+        "symmetric": {
+          "ppm": 3946,
+          "check": "setup",
+          "node": "_2549_/D:rise"
+        },
+        "fast_only": {
+          "ppm": 858616,
+          "check": "hold",
+          "node": "_2567_/D:rise"
+        },
+        "slow_only": {
+          "ppm": 3946,
+          "check": "setup",
+          "node": "_2549_/D:rise"
+        },
+        "nominal": {
+          "setup": {
+            "node": "_2549_/D:rise",
+            "slack_fs": 113000,
+            "passed": true
+          },
+          "hold": {
+            "node": "_2566_/D:fall",
+            "slack_fs": 1231000,
+            "passed": true
+          },
+          "pulse": {
+            "node": "_2557_/CLK:high",
+            "slack_fs": 12011000,
+            "passed": true
+          }
+        },
+        "guarded": {
+          "setup": {
+            "node": "_2549_/D:rise",
+            "slack_fs": 69000,
+            "passed": true
+          },
+          "hold": {
+            "node": "_2566_/D:fall",
+            "slack_fs": 1211000,
+            "passed": true
+          },
+          "pulse": {
+            "node": "_2557_/CLK:high",
+            "slack_fs": 11981000,
+            "passed": true
+          }
+        },
+        "stress": {
+          "0": {
+            "check": "setup",
+            "max_skew_ps": 89,
+            "node": "_2549_/D:rise",
+            "slack_fs": 69000,
+            "passed": true
+          },
+          "10000": {
+            "check": "setup",
+            "max_skew_ps": null,
+            "node": "_2549_/D:rise",
+            "slack_fs": -105820,
+            "passed": false
+          },
+          "20000": {
+            "check": "setup",
+            "max_skew_ps": null,
+            "node": "_2549_/D:rise",
+            "slack_fs": -280640,
+            "passed": false
+          },
+          "30000": {
+            "check": "setup",
+            "max_skew_ps": null,
+            "node": "_2549_/D:rise",
+            "slack_fs": -455460,
+            "passed": false
+          },
+          "50000": {
+            "check": "setup",
+            "max_skew_ps": null,
+            "node": "_2549_/D:rise",
+            "slack_fs": -805100,
+            "passed": false
+          }
+        }
+      },
+      "fastest": {
+        "period_ps": 18300,
+        "max_skew_ps": 89,
+        "guarded_slack_fs": 69000,
+        "symmetric": {
+          "ppm": 3946,
+          "check": "setup",
+          "node": "_2549_/D:rise"
+        },
+        "fast_only": {
+          "ppm": 858616,
+          "check": "hold",
+          "node": "_2567_/D:rise"
+        },
+        "slow_only": {
+          "ppm": 3946,
+          "check": "setup",
+          "node": "_2549_/D:rise"
+        }
+      },
+      "best": null,
+      "fastest_ps_by_ppm": {
+        "0": 18300,
+        "10000": 18500,
+        "20000": 18600,
+        "30000": 18800,
+        "50000": 19200
+      }
+    }
+  }
+}

@@ -1,0 +1,823 @@
+{
+  "layout": "tile_compact_robust",
+  "top": "tiledcompact_wave",
+  "sha256": {
+    "routed.v": "71f6b17fa59c95980c53acec401eb839f5b90cc4dbbababdb6f753cb1717cf96",
+    "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+    "sky130_fd_sc_hd__ff_n40C_1v95.lib": "3924c861014075fd5bcd9807317a895bf39419a86213154e02818d0d629f9336",
+    "sky130_fd_sc_hd__ss_n40C_1v40.lib": "bbc8d07174ef50a2734607df0ea0d1c64236f32d2e0bd4cb55a3a4640204ff46",
+    "mapped.v": "ad17eb88b14d4c7c71479da2e16ec1b5ef49fc5a64365b963640f27e2f79310b",
+    "routed.spef": "3cbdbc970bc4e0e8ae99bb437659b698d103d3c95639e326aa15d6d31ca6ca3d",
+    "timing.json": "4377e5b14a899f650a7c314450f161b6fd120f64211fde899512c6e3125d90e1",
+    "tt.sdf": "abcd9ec5a4eab44fdb7430b2d5aec620a10022c7d8a19671307a3b9062d0cb55",
+    "ff.sdf": "37ab0da7c76a8a2226d51393da48a68ed74b16be2777c71529a915c9f2f9872d",
+    "ss.sdf": "8f223215bcb030c81e321e616863d44acf9d1ab2c0e894a4a083be1d3e4cf804"
+  },
+  "cycles": 2,
+  "uncertainty_ps": 20,
+  "clock": {
+    "jitter_ps": 5,
+    "drift_ppm": 1000,
+    "skew_ps": 20
+  },
+  "corners": {
+    "tt": {
+      "clock_floor_ps": 628,
+      "checks": {
+        "setup": 80,
+        "hold": 80,
+        "pulse": 208,
+        "internal": 1398,
+        "directional": 4540
+      },
+      "rows": {
+        "setup": [
+          {
+            "node": "d10_192_/D:rise",
+            "offset_fs": -6662000,
+            "early_fs": 0,
+            "late_fs": 6635000
+          }
+        ],
+        "hold": [
+          {
+            "node": "d11_180_/D:fall",
+            "offset_fs": 4202000,
+            "early_fs": 4234000,
+            "late_fs": 0
+          },
+          {
+            "node": "d00_176_/D:fall",
+            "offset_fs": 4240000,
+            "early_fs": 4275000,
+            "late_fs": 0
+          },
+          {
+            "node": "d01_180_/D:fall",
+            "offset_fs": 4262000,
+            "early_fs": 4298000,
+            "late_fs": 0
+          },
+          {
+            "node": "d00_208_/D:rise",
+            "offset_fs": 4284000,
+            "early_fs": 4343000,
+            "late_fs": 0
+          },
+          {
+            "node": "d00_204_/D:rise",
+            "offset_fs": 4484000,
+            "early_fs": 4544000,
+            "late_fs": 0
+          }
+        ],
+        "pulse": [
+          {
+            "node": "d00_63_/CLK:high",
+            "offset_fs": -1188000,
+            "early_fs": 0,
+            "late_fs": 0
+          }
+        ],
+        "internal": [
+          {
+            "node": "wp_delay_7_8/X",
+            "offset_fs": -2257000,
+            "early_fs": 4309000,
+            "late_fs": 6526000
+          },
+          {
+            "node": "wp_delay_55_11/X",
+            "offset_fs": -1973000,
+            "early_fs": 4624000,
+            "late_fs": 6557000
+          },
+          {
+            "node": "wp_delay_47_11/X",
+            "offset_fs": -1948000,
+            "early_fs": 4726000,
+            "late_fs": 6634000
+          }
+        ],
+        "directional": [
+          {
+            "node": "wp_delay_7_7/X->wp_delay_7_8/A:rise",
+            "offset_fs": -2469418,
+            "early_fs": 4076310,
+            "late_fs": 6525728
+          },
+          {
+            "node": "wp_delay_55_10/X->wp_delay_55_11/A:rise",
+            "offset_fs": -2192740,
+            "early_fs": 4384177,
+            "late_fs": 6556917
+          },
+          {
+            "node": "wp_delay_47_10/X->wp_delay_47_11/A:rise",
+            "offset_fs": -2164724,
+            "early_fs": 4489041,
+            "late_fs": 6633765
+          }
+        ]
+      },
+      "calibrated": {
+        "period_ps": 3800,
+        "max_skew_ps": 393,
+        "guarded_slack_fs": 373000,
+        "symmetric": {
+          "ppm": 88096,
+          "check": "hold",
+          "node": "d11_180_/D:fall"
+        },
+        "fast_only": {
+          "ppm": 88096,
+          "check": "hold",
+          "node": "d11_180_/D:fall"
+        },
+        "slow_only": {
+          "ppm": 135644,
+          "check": "setup",
+          "node": "d10_192_/D:rise"
+        },
+        "nominal": {
+          "setup": {
+            "node": "d10_192_/D:rise",
+            "slack_fs": 938000,
+            "passed": true
+          },
+          "hold": {
+            "node": "d11_180_/D:fall",
+            "slack_fs": 402000,
+            "passed": true
+          },
+          "pulse": {
+            "node": "d00_63_/CLK:high",
+            "slack_fs": 2612000,
+            "passed": true
+          },
+          "internal": {
+            "node": "wp_delay_7_8/X",
+            "slack_fs": 1543000,
+            "passed": true
+          },
+          "directional": {
+            "node": "wp_delay_7_7/X->wp_delay_7_8/A:rise",
+            "slack_fs": 1330582,
+            "passed": true
+          }
+        },
+        "guarded": {
+          "setup": {
+            "node": "d10_192_/D:rise",
+            "slack_fs": 900000,
+            "passed": true
+          },
+          "hold": {
+            "node": "d11_180_/D:fall",
+            "slack_fs": 373000,
+            "passed": true
+          },
+          "pulse": {
+            "node": "d00_63_/CLK:high",
+            "slack_fs": 2598000,
+            "passed": true
+          },
+          "internal": {
+            "node": "wp_delay_7_8/X",
+            "slack_fs": 1514000,
+            "passed": true
+          },
+          "directional": {
+            "node": "wp_delay_7_7/X->wp_delay_7_8/A:rise",
+            "slack_fs": 1301582,
+            "passed": true
+          }
+        },
+        "stress": {
+          "0": {
+            "check": "hold",
+            "max_skew_ps": 393,
+            "node": "d11_180_/D:fall",
+            "slack_fs": 373000,
+            "passed": true
+          },
+          "10000": {
+            "check": "hold",
+            "max_skew_ps": 350,
+            "node": "d11_180_/D:fall",
+            "slack_fs": 330660,
+            "passed": true
+          },
+          "20000": {
+            "check": "hold",
+            "max_skew_ps": 308,
+            "node": "d11_180_/D:fall",
+            "slack_fs": 288320,
+            "passed": true
+          },
+          "30000": {
+            "check": "hold",
+            "max_skew_ps": 265,
+            "node": "d11_180_/D:fall",
+            "slack_fs": 245980,
+            "passed": true
+          },
+          "50000": {
+            "check": "hold",
+            "max_skew_ps": 181,
+            "node": "d11_180_/D:fall",
+            "slack_fs": 161300,
+            "passed": true
+          }
+        }
+      },
+      "fastest": {
+        "period_ps": 3400,
+        "max_skew_ps": 120,
+        "guarded_slack_fs": 100000,
+        "symmetric": {
+          "ppm": 15071,
+          "check": "setup",
+          "node": "d10_192_/D:rise"
+        },
+        "fast_only": {
+          "ppm": 182569,
+          "check": "hold",
+          "node": "d11_180_/D:fall"
+        },
+        "slow_only": {
+          "ppm": 15071,
+          "check": "setup",
+          "node": "d10_192_/D:rise"
+        }
+      },
+      "best": {
+        "period_ps": 3700,
+        "max_skew_ps": 493,
+        "guarded_slack_fs": 473000,
+        "symmetric": {
+          "ppm": 105501,
+          "check": "setup",
+          "node": "d10_192_/D:rise"
+        },
+        "fast_only": {
+          "ppm": 111714,
+          "check": "hold",
+          "node": "d11_180_/D:fall"
+        },
+        "slow_only": {
+          "ppm": 105501,
+          "check": "setup",
+          "node": "d10_192_/D:rise"
+        }
+      },
+      "fastest_ps_by_ppm": {
+        "0": 3400,
+        "10000": 3400,
+        "20000": 3500,
+        "30000": 3500,
+        "50000": 3600
+      }
+    },
+    "ff": {
+      "clock_floor_ps": 433,
+      "checks": {
+        "setup": 80,
+        "hold": 80,
+        "pulse": 208,
+        "internal": 1398,
+        "directional": 4540
+      },
+      "rows": {
+        "setup": [
+          {
+            "node": "d10_192_/D:rise",
+            "offset_fs": -4211000,
+            "early_fs": 0,
+            "late_fs": 4184000
+          }
+        ],
+        "hold": [
+          {
+            "node": "d11_180_/D:fall",
+            "offset_fs": 2571000,
+            "early_fs": 2584000,
+            "late_fs": 0
+          },
+          {
+            "node": "d11_176_/D:fall",
+            "offset_fs": 2576000,
+            "early_fs": 2590000,
+            "late_fs": 0
+          },
+          {
+            "node": "d00_176_/D:fall",
+            "offset_fs": 2645000,
+            "early_fs": 2661000,
+            "late_fs": 0
+          },
+          {
+            "node": "d11_180_/D:rise",
+            "offset_fs": 2650000,
+            "early_fs": 2674000,
+            "late_fs": 0
+          },
+          {
+            "node": "d11_176_/D:rise",
+            "offset_fs": 2706000,
+            "early_fs": 2731000,
+            "late_fs": 0
+          },
+          {
+            "node": "d01_176_/D:rise",
+            "offset_fs": 2735000,
+            "early_fs": 2763000,
+            "late_fs": 0
+          },
+          {
+            "node": "d00_208_/D:fall",
+            "offset_fs": 2837000,
+            "early_fs": 2868000,
+            "late_fs": 0
+          },
+          {
+            "node": "d00_208_/D:rise",
+            "offset_fs": 2906000,
+            "early_fs": 2950000,
+            "late_fs": 0
+          }
+        ],
+        "pulse": [
+          {
+            "node": "d00_63_/CLK:high",
+            "offset_fs": -853000,
+            "early_fs": 0,
+            "late_fs": 0
+          }
+        ],
+        "internal": [
+          {
+            "node": "wp_delay_6_8/X",
+            "offset_fs": -1430000,
+            "early_fs": 2660000,
+            "late_fs": 4050000
+          },
+          {
+            "node": "wp_delay_7_8/X",
+            "offset_fs": -1429000,
+            "early_fs": 2669000,
+            "late_fs": 4058000
+          },
+          {
+            "node": "wp_delay_23_9/X",
+            "offset_fs": -1428000,
+            "early_fs": 2732000,
+            "late_fs": 4120000
+          },
+          {
+            "node": "wp_delay_55_11/X",
+            "offset_fs": -1287000,
+            "early_fs": 2925000,
+            "late_fs": 4172000
+          },
+          {
+            "node": "wp_delay_47_11/X",
+            "offset_fs": -1225000,
+            "early_fs": 2999000,
+            "late_fs": 4184000
+          }
+        ],
+        "directional": [
+          {
+            "node": "wp_delay_23_7/X->wp_delay_23_8/A:rise",
+            "offset_fs": -1561803,
+            "early_fs": 2420806,
+            "late_fs": 3962609
+          },
+          {
+            "node": "wp_delay_23_8/X->wp_delay_23_9/A:rise",
+            "offset_fs": -1561495,
+            "early_fs": 2578257,
+            "late_fs": 4119752
+          },
+          {
+            "node": "wp_delay_55_10/X->wp_delay_55_11/A:rise",
+            "offset_fs": -1422568,
+            "early_fs": 2768605,
+            "late_fs": 4171173
+          },
+          {
+            "node": "wp_delay_47_10/X->wp_delay_47_11/A:rise",
+            "offset_fs": -1358313,
+            "early_fs": 2844819,
+            "late_fs": 4183132
+          }
+        ]
+      },
+      "calibrated": {
+        "period_ps": 2300,
+        "max_skew_ps": 263,
+        "guarded_slack_fs": 243000,
+        "symmetric": {
+          "ppm": 84369,
+          "check": "setup",
+          "node": "d10_192_/D:rise"
+        },
+        "fast_only": {
+          "ppm": 94040,
+          "check": "hold",
+          "node": "d11_180_/D:fall"
+        },
+        "slow_only": {
+          "ppm": 84369,
+          "check": "setup",
+          "node": "d10_192_/D:rise"
+        },
+        "nominal": {
+          "setup": {
+            "node": "d10_192_/D:rise",
+            "slack_fs": 389000,
+            "passed": true
+          },
+          "hold": {
+            "node": "d11_180_/D:fall",
+            "slack_fs": 271000,
+            "passed": true
+          },
+          "pulse": {
+            "node": "d00_63_/CLK:high",
+            "slack_fs": 1447000,
+            "passed": true
+          },
+          "internal": {
+            "node": "wp_delay_6_8/X",
+            "slack_fs": 870000,
+            "passed": true
+          },
+          "directional": {
+            "node": "wp_delay_23_7/X->wp_delay_23_8/A:rise",
+            "slack_fs": 738197,
+            "passed": true
+          }
+        },
+        "guarded": {
+          "setup": {
+            "node": "d10_192_/D:rise",
+            "slack_fs": 353000,
+            "passed": true
+          },
+          "hold": {
+            "node": "d11_180_/D:fall",
+            "slack_fs": 243000,
+            "passed": true
+          },
+          "pulse": {
+            "node": "d00_63_/CLK:high",
+            "slack_fs": 1433000,
+            "passed": true
+          },
+          "internal": {
+            "node": "wp_delay_6_8/X",
+            "slack_fs": 842000,
+            "passed": true
+          },
+          "directional": {
+            "node": "wp_delay_23_7/X->wp_delay_23_8/A:rise",
+            "slack_fs": 710197,
+            "passed": true
+          }
+        },
+        "stress": {
+          "0": {
+            "check": "hold",
+            "max_skew_ps": 263,
+            "node": "d11_180_/D:fall",
+            "slack_fs": 243000,
+            "passed": true
+          },
+          "10000": {
+            "check": "hold",
+            "max_skew_ps": 237,
+            "node": "d11_180_/D:fall",
+            "slack_fs": 217160,
+            "passed": true
+          },
+          "20000": {
+            "check": "hold",
+            "max_skew_ps": 211,
+            "node": "d11_180_/D:fall",
+            "slack_fs": 191320,
+            "passed": true
+          },
+          "30000": {
+            "check": "hold",
+            "max_skew_ps": 185,
+            "node": "d11_180_/D:fall",
+            "slack_fs": 165480,
+            "passed": true
+          },
+          "50000": {
+            "check": "hold",
+            "max_skew_ps": 133,
+            "node": "d11_180_/D:fall",
+            "slack_fs": 113800,
+            "passed": true
+          }
+        }
+      },
+      "fastest": {
+        "period_ps": 2200,
+        "max_skew_ps": 173,
+        "guarded_slack_fs": 153000,
+        "symmetric": {
+          "ppm": 36567,
+          "check": "setup",
+          "node": "d10_192_/D:rise"
+        },
+        "fast_only": {
+          "ppm": 132739,
+          "check": "hold",
+          "node": "d11_180_/D:fall"
+        },
+        "slow_only": {
+          "ppm": 36567,
+          "check": "setup",
+          "node": "d10_192_/D:rise"
+        }
+      },
+      "best": {
+        "period_ps": 2300,
+        "max_skew_ps": 263,
+        "guarded_slack_fs": 243000,
+        "symmetric": {
+          "ppm": 84369,
+          "check": "setup",
+          "node": "d10_192_/D:rise"
+        },
+        "fast_only": {
+          "ppm": 94040,
+          "check": "hold",
+          "node": "d11_180_/D:fall"
+        },
+        "slow_only": {
+          "ppm": 84369,
+          "check": "setup",
+          "node": "d10_192_/D:rise"
+        }
+      },
+      "fastest_ps_by_ppm": {
+        "0": 2200,
+        "10000": 2200,
+        "20000": 2200,
+        "30000": 2200,
+        "50000": 2300
+      }
+    },
+    "ss": {
+      "clock_floor_ps": 2196,
+      "checks": {
+        "setup": 80,
+        "hold": 80,
+        "pulse": 208,
+        "internal": 1398,
+        "directional": 4540
+      },
+      "rows": {
+        "setup": [
+          {
+            "node": "d10_192_/D:rise",
+            "offset_fs": -26564000,
+            "early_fs": 0,
+            "late_fs": 26587000
+          }
+        ],
+        "hold": [
+          {
+            "node": "d01_188_/D:fall",
+            "offset_fs": 14946000,
+            "early_fs": 15100000,
+            "late_fs": 0
+          },
+          {
+            "node": "d11_208_/D:rise",
+            "offset_fs": 15047000,
+            "early_fs": 15213000,
+            "late_fs": 0
+          },
+          {
+            "node": "d11_180_/D:rise",
+            "offset_fs": 15137000,
+            "early_fs": 15342000,
+            "late_fs": 0
+          },
+          {
+            "node": "d00_208_/D:rise",
+            "offset_fs": 15149000,
+            "early_fs": 15456000,
+            "late_fs": 0
+          },
+          {
+            "node": "d00_204_/D:rise",
+            "offset_fs": 15585000,
+            "early_fs": 15894000,
+            "late_fs": 0
+          }
+        ],
+        "pulse": [
+          {
+            "node": "d00_63_/CLK:high",
+            "offset_fs": -5659000,
+            "early_fs": 0,
+            "late_fs": 0
+          }
+        ],
+        "internal": [
+          {
+            "node": "wp_delay_23_9/X",
+            "offset_fs": -10976000,
+            "early_fs": 15488000,
+            "late_fs": 26424000
+          },
+          {
+            "node": "wp_delay_47_11/X",
+            "offset_fs": -10190000,
+            "early_fs": 16437000,
+            "late_fs": 26587000
+          }
+        ],
+        "directional": [
+          {
+            "node": "wp_delay_23_8/X->wp_delay_23_9/A:rise",
+            "offset_fs": -11804010,
+            "early_fs": 14639043,
+            "late_fs": 26423053
+          },
+          {
+            "node": "wp_delay_47_10/X->wp_delay_47_11/A:rise",
+            "offset_fs": -11019803,
+            "early_fs": 15586631,
+            "late_fs": 26586434
+          }
+        ]
+      },
+      "calibrated": {
+        "period_ps": 14100,
+        "max_skew_ps": 826,
+        "guarded_slack_fs": 806000,
+        "symmetric": {
+          "ppm": 53377,
+          "check": "hold",
+          "node": "d01_188_/D:fall"
+        },
+        "fast_only": {
+          "ppm": 53377,
+          "check": "hold",
+          "node": "d01_188_/D:fall"
+        },
+        "slow_only": {
+          "ppm": 59277,
+          "check": "setup",
+          "node": "d10_192_/D:rise"
+        },
+        "nominal": {
+          "setup": {
+            "node": "d10_192_/D:rise",
+            "slack_fs": 1636000,
+            "passed": true
+          },
+          "hold": {
+            "node": "d01_188_/D:fall",
+            "slack_fs": 846000,
+            "passed": true
+          },
+          "pulse": {
+            "node": "d00_63_/CLK:high",
+            "slack_fs": 8441000,
+            "passed": true
+          },
+          "internal": {
+            "node": "wp_delay_23_9/X",
+            "slack_fs": 3124000,
+            "passed": true
+          },
+          "directional": {
+            "node": "wp_delay_23_8/X->wp_delay_23_9/A:rise",
+            "slack_fs": 2295990,
+            "passed": true
+          }
+        },
+        "guarded": {
+          "setup": {
+            "node": "d10_192_/D:rise",
+            "slack_fs": 1576000,
+            "passed": true
+          },
+          "hold": {
+            "node": "d01_188_/D:fall",
+            "slack_fs": 806000,
+            "passed": true
+          },
+          "pulse": {
+            "node": "d00_63_/CLK:high",
+            "slack_fs": 8415000,
+            "passed": true
+          },
+          "internal": {
+            "node": "wp_delay_23_9/X",
+            "slack_fs": 3084000,
+            "passed": true
+          },
+          "directional": {
+            "node": "wp_delay_23_8/X->wp_delay_23_9/A:rise",
+            "slack_fs": 2255990,
+            "passed": true
+          }
+        },
+        "stress": {
+          "0": {
+            "check": "hold",
+            "max_skew_ps": 826,
+            "node": "d01_188_/D:fall",
+            "slack_fs": 806000,
+            "passed": true
+          },
+          "10000": {
+            "check": "hold",
+            "max_skew_ps": 675,
+            "node": "d01_188_/D:fall",
+            "slack_fs": 655000,
+            "passed": true
+          },
+          "20000": {
+            "check": "hold",
+            "max_skew_ps": 524,
+            "node": "d01_188_/D:fall",
+            "slack_fs": 504000,
+            "passed": true
+          },
+          "30000": {
+            "check": "hold",
+            "max_skew_ps": 373,
+            "node": "d01_188_/D:fall",
+            "slack_fs": 353000,
+            "passed": true
+          },
+          "50000": {
+            "check": "hold",
+            "max_skew_ps": 71,
+            "node": "d01_188_/D:fall",
+            "slack_fs": 51000,
+            "passed": true
+          }
+        }
+      },
+      "fastest": {
+        "period_ps": 13400,
+        "max_skew_ps": 198,
+        "guarded_slack_fs": 178000,
+        "symmetric": {
+          "ppm": 6695,
+          "check": "setup",
+          "node": "d10_192_/D:rise"
+        },
+        "fast_only": {
+          "ppm": 99801,
+          "check": "hold",
+          "node": "d01_188_/D:fall"
+        },
+        "slow_only": {
+          "ppm": 6695,
+          "check": "setup",
+          "node": "d10_192_/D:rise"
+        }
+      },
+      "best": {
+        "period_ps": 14100,
+        "max_skew_ps": 826,
+        "guarded_slack_fs": 806000,
+        "symmetric": {
+          "ppm": 53377,
+          "check": "hold",
+          "node": "d01_188_/D:fall"
+        },
+        "fast_only": {
+          "ppm": 53377,
+          "check": "hold",
+          "node": "d01_188_/D:fall"
+        },
+        "slow_only": {
+          "ppm": 59277,
+          "check": "setup",
+          "node": "d10_192_/D:rise"
+        }
+      },
+      "fastest_ps_by_ppm": {
+        "0": 13400,
+        "10000": 13500,
+        "20000": 13600,
+        "30000": 13800,
+        "50000": 14000
+      }
+    }
+  }
+}

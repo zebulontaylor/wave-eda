@@ -1,0 +1,228 @@
+{
+  "design": "tile_r3",
+  "reference_ps": 10000,
+  "hold_cycles": 13,
+  "mismatch_ppm": 0,
+  "step_ps": 100,
+  "jitter_ps": 5,
+  "drift_ppm": 1000,
+  "sha256": {
+    "datapath": "a1997e2a8aaff6af16f0375b66f1ba4474c1734d73f804d3abc7622f09a12d53",
+    "taps": "d01259ede231ae44488beee6dc2ad2199ba5f147aed7be466dadbab8afef9732",
+    "variation": "2db9c769e95c95b8555d761a3e949c5f4226fd5a132b32a89e8f67bad837d9af"
+  },
+  "monitor": "mixed4",
+  "data_ocv_ppm": 50000,
+  "skew_ps": 20,
+  "launch_bank_ppm": 50000,
+  "feasible": false,
+  "entries": [],
+  "conflicts": [
+    {
+      "counts": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "clk_code": 7,
+      "corners": [
+        "ss_100C_1v60",
+        "ss_n40C_1v60"
+      ],
+      "grid_ps": [],
+      "period_ps": null,
+      "margin_fs": null,
+      "conflict": [
+        "ss_100C_1v60",
+        "ss_n40C_1v60"
+      ],
+      "aliases_rejected": []
+    }
+  ],
+  "rejected": [
+    "ss_n40C_1v28",
+    "ss_n40C_1v35"
+  ],
+  "ideal_cover_ps": [
+    2000,
+    2400,
+    2700,
+    3200,
+    4900,
+    5800,
+    6800,
+    8400,
+    10900,
+    12500
+  ],
+  "sufficient_taps": null,
+  "corners": {
+    "ff_100C_1v65": {
+      "counts": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "guarded_margin_ps": 218,
+      "mismatch_limit_ppm": 22546
+    },
+    "ff_100C_1v95": {
+      "counts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "guarded_margin_ps": 692,
+      "mismatch_limit_ppm": 75070
+    },
+    "ff_n40C_1v56": {
+      "counts": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "guarded_margin_ps": 159,
+      "mismatch_limit_ppm": 15675
+    },
+    "ff_n40C_1v65": {
+      "counts": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "guarded_margin_ps": 141,
+      "mismatch_limit_ppm": 13921
+    },
+    "ff_n40C_1v76": {
+      "counts": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "guarded_margin_ps": 174,
+      "mismatch_limit_ppm": 17925
+    },
+    "ff_n40C_1v95": {
+      "counts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "guarded_margin_ps": 957,
+      "mismatch_limit_ppm": 107011
+    },
+    "ss_100C_1v40": {
+      "counts": [
+        4,
+        4,
+        4,
+        5
+      ],
+      "guarded_margin_ps": 415,
+      "mismatch_limit_ppm": 10279
+    },
+    "ss_100C_1v60": {
+      "counts": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "guarded_margin_ps": 1098,
+      "mismatch_limit_ppm": 52161
+    },
+    "ss_n40C_1v28": {
+      "counts": [
+        7,
+        8,
+        8,
+        9
+      ],
+      "guarded_margin_ps": 750,
+      "mismatch_limit_ppm": 9664
+    },
+    "ss_n40C_1v35": {
+      "counts": [
+        5,
+        6,
+        6,
+        7
+      ],
+      "guarded_margin_ps": 1406,
+      "mismatch_limit_ppm": 22928
+    },
+    "ss_n40C_1v40": {
+      "counts": [
+        4,
+        5,
+        5,
+        6
+      ],
+      "guarded_margin_ps": 535,
+      "mismatch_limit_ppm": 10600
+    },
+    "ss_n40C_1v44": {
+      "counts": [
+        4,
+        4,
+        5,
+        5
+      ],
+      "guarded_margin_ps": 407,
+      "mismatch_limit_ppm": 10091
+    },
+    "ss_n40C_1v60": {
+      "counts": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "guarded_margin_ps": 1016,
+      "mismatch_limit_ppm": 35272
+    },
+    "ss_n40C_1v76": {
+      "counts": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "guarded_margin_ps": 373,
+      "mismatch_limit_ppm": 19145
+    },
+    "tt_025C_1v80": {
+      "counts": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "guarded_margin_ps": 327,
+      "mismatch_limit_ppm": 31701
+    },
+    "tt_100C_1v80": {
+      "counts": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "guarded_margin_ps": 402,
+      "mismatch_limit_ppm": 38664
+    }
+  },
+  "unstable": [],
+  "mismatch_limit_ppm": 9664,
+  "supported_limit_ppm": 10091,
+  "possible_false_accepts": [],
+  "data_limit_ppm": null,
+  "unshifted_limit_ppm": null
+}
