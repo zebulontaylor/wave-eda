@@ -1,0 +1,25 @@
+balance/four_wave/README.md
+  s_1a46a985fe60f7::t_803efaf0805e25 1-28
+balance/four_wave/__init__.py
+  s_1a46a985fe60f7::t_31477b9b777f93 1-23
+balance/four_wave/mid21.json
+  s_1a46a985fe60f7::t_0af01cce1f7640 1-1716
+balance/four_wave/test_archive.py
+  s_1a46a985fe60f7::t_c4e34f11f8ee48 1-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "336c33dcd2f7b1cec215d827dba00bf5270fecec",
+  "prompts": {},
+  "sessions": {
+    "s_1a46a985fe60f7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c834-757b-7512-aa94-7ebb13ee83d2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Zeb Taylor <zceboys@gmail.com>"
+    }
+  }
+}
