@@ -1,0 +1,18 @@
+{
+  "reference_sha256": [
+    "50e2e2be6dc281511464aa3b8c41da42536f6c6990462fba4bf6205b3fccdd9c",
+    "9f8b7ad69f49d8fda779297dd071082a7d9e34e7e48fa425a778ec35e7ad1347"
+  ],
+  "case": "tile650_coupled",
+  "q_ps": [
+    1887.99,
+    1978.724
+  ],
+  "read_ps": 1950,
+  "worst_pin": "n574",
+  "pulse_index": 5,
+  "log_interp_v": 0.16983,
+  "linear_v": 0.18539,
+  "reset_prediction": "pass",
+  "near_limit": true
+}

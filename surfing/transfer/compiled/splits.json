@@ -1,0 +1,14 @@
+[
+ ["add8_wave_tt_holdout","add8_wave","add8_wave_holdout","tt",720,"add8_wave_tt"],
+ ["add8_wave_ff_holdout","add8_wave","add8_wave_holdout","ff",500,"add8_wave_ff"],
+ ["add8_wave_ss_holdout","add8_wave","add8_wave_holdout","ss",2400,"add8_wave_ss"],
+ ["small_hd_wave_tt_holdout","small_hd_wave","small_hd_wave_holdout","tt",720,"small_hd_wave_tt"],
+ ["small_hd_wave_ff_holdout","small_hd_wave","small_hd_wave_holdout","ff",500,"small_hd_wave_ff"],
+ ["small_hd_wave_ss_holdout","small_hd_wave","small_hd_wave_holdout","ss",2400,"small_hd_wave_ss"],
+ ["parity_wave_tt_holdout","parity_wave","parity_wave_holdout","tt",720,"parity_wave_tt"],
+ ["opt/add8_wave_tt_holdout","opt/add8_wave","add8_wave_holdout","tt",720,"opt/add8_wave_tt"],
+ ["opt/small_hd_wave_tt_holdout","opt/small_hd_wave","small_hd_wave_holdout","tt",720,"opt/small_hd_wave_tt"],
+ ["stress/add8_wave_tt","add8_wave","add8_wave","tt",580,null],
+ ["stress/add8_wave_tt_holdout","add8_wave","add8_wave_holdout","tt",580,null],
+ ["stress/add8_wave_tt_540","add8_wave","add8_wave","tt",540,null]
+]

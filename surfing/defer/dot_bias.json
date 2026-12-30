@@ -1,0 +1,6 @@
+{
+  "top": "dot_bias",
+  "clock": "clk",
+  "launch": ["a", "b", "bias"],
+  "capture": ["sum"]
+}

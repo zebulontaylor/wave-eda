@@ -1,0 +1,10 @@
+{
+  "case": "tail460",
+  "source": "nominal_split",
+  "q_ps": [
+    1455.027,
+    1562.984
+  ],
+  "edges_fs_sha256": "537e14eeeb078494309a64b13fb7643700156de8af894b12cf336a325709f048",
+  "warnings": 0
+}

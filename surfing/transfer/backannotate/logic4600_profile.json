@@ -1,0 +1,274 @@
+{
+  "graph_sha256": "8419f1cce50e0e28a527fa993b2ea242122196952828f2f0b72b3fe45c5a3543",
+  "source": "Cross-graph TT estimate, 4600 ps. HD insertion from c0476f649da96f24, compiled cell library. No physical qualification of this graph.",
+  "period_ps": 4600,
+  "latency": 1,
+  "input_ps": 211,
+  "tx_ps": [
+    510,
+    788
+  ],
+  "receiver_ps": 2999,
+  "levels": [
+    {
+      "assist_ps": [
+        561,
+        874
+      ],
+      "pulse_ps": [
+        576,
+        982
+      ]
+    },
+    {
+      "assist_ps": [
+        650,
+        979
+      ],
+      "pulse_ps": [
+        651,
+        1084
+      ]
+    },
+    {
+      "assist_ps": [
+        729,
+        1064
+      ],
+      "pulse_ps": [
+        730,
+        1174
+      ]
+    },
+    {
+      "assist_ps": [
+        811,
+        1150
+      ],
+      "pulse_ps": [
+        812,
+        1262
+      ]
+    },
+    {
+      "assist_ps": [
+        893,
+        1236
+      ],
+      "pulse_ps": [
+        894,
+        1349
+      ]
+    },
+    {
+      "assist_ps": [
+        976,
+        1322
+      ],
+      "pulse_ps": [
+        977,
+        1435
+      ]
+    },
+    {
+      "assist_ps": [
+        1061,
+        1408
+      ],
+      "pulse_ps": [
+        1062,
+        1525
+      ]
+    },
+    {
+      "assist_ps": [
+        1152,
+        1528
+      ],
+      "pulse_ps": [
+        1153,
+        1643
+      ]
+    },
+    {
+      "assist_ps": [
+        1240,
+        1611
+      ],
+      "pulse_ps": [
+        1241,
+        1729
+      ]
+    },
+    {
+      "assist_ps": [
+        1337,
+        1693
+      ],
+      "pulse_ps": [
+        1338,
+        1820
+      ]
+    },
+    {
+      "assist_ps": [
+        1424,
+        1776
+      ],
+      "pulse_ps": [
+        1425,
+        1895
+      ]
+    },
+    {
+      "assist_ps": [
+        1510,
+        1859
+      ],
+      "pulse_ps": [
+        1511,
+        1978
+      ]
+    },
+    {
+      "assist_ps": [
+        1600,
+        1941
+      ],
+      "pulse_ps": [
+        1601,
+        2059
+      ]
+    },
+    {
+      "assist_ps": [
+        1686,
+        2024
+      ],
+      "pulse_ps": [
+        1687,
+        2145
+      ]
+    },
+    {
+      "assist_ps": [
+        1780,
+        2107
+      ],
+      "pulse_ps": [
+        1781,
+        2225
+      ]
+    },
+    {
+      "assist_ps": [
+        1859,
+        2189
+      ],
+      "pulse_ps": [
+        1860,
+        2306
+      ]
+    },
+    {
+      "assist_ps": [
+        1947,
+        2272
+      ],
+      "pulse_ps": [
+        1948,
+        2388
+      ]
+    },
+    {
+      "assist_ps": [
+        2026,
+        2355
+      ],
+      "pulse_ps": [
+        2027,
+        2472
+      ]
+    },
+    {
+      "assist_ps": [
+        2119,
+        2437
+      ],
+      "pulse_ps": [
+        2120,
+        2559
+      ]
+    },
+    {
+      "assist_ps": [
+        2203,
+        2520
+      ],
+      "pulse_ps": [
+        2204,
+        2641
+      ]
+    },
+    {
+      "assist_ps": [
+        2294,
+        2603
+      ],
+      "pulse_ps": [
+        2295,
+        2726
+      ]
+    },
+    {
+      "assist_ps": [
+        2379,
+        2685
+      ],
+      "pulse_ps": [
+        2380,
+        2810
+      ]
+    },
+    {
+      "assist_ps": [
+        2461,
+        2768
+      ],
+      "pulse_ps": [
+        2462,
+        2890
+      ]
+    },
+    {
+      "assist_ps": [
+        2563,
+        2817
+      ],
+      "pulse_ps": [
+        2564,
+        2950
+      ]
+    },
+    {
+      "assist_ps": [
+        2659,
+        2883
+      ],
+      "pulse_ps": [
+        2660,
+        3014
+      ]
+    },
+    {
+      "assist_ps": [
+        2726,
+        2948
+      ],
+      "pulse_ps": [
+        2727,
+        3088
+      ]
+    }
+  ]
+}

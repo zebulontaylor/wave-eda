@@ -1,0 +1,898 @@
+{
+  "small_hd_wave": {
+    "nominal": {
+      "prediction": "pass",
+      "period_ps": 720,
+      "corner": "tt",
+      "profile": "folded",
+      "graph_sha256": "3e9ebd79d976438d628058ab63e0656420404fbea194eea8097de6124c2f4782",
+      "stimulus_sha256": "28a4ec72617a83cabf7807edff525b5a860352c823a6fc0bb9c34a453e4510d4",
+      "training_sha256": null,
+      "same_calibration_words": false,
+      "layout": {
+        "method": "extracted",
+        "rc_sha256": "220041aafbc4e8d282c888b4c76c547ecd87fa5fd87a71d805e2ed4e40600fd8"
+      },
+      "launches": 6,
+      "pairs": 56,
+      "read_ps": 1161,
+      "q_ps": [
+        863.959,
+        1457.182
+      ],
+      "settle": [
+        48,
+        1
+      ],
+      "next_change": [
+        54,
+        2
+      ],
+      "warnings": {
+        "storage": 0,
+        "reset": 0,
+        "width": 0,
+        "input_overlap": 0,
+        "input_gap": 0
+      },
+      "input_overlap": {
+        "gate": 29,
+        "launch": 0,
+        "ps": 230.063
+      },
+      "input_gap": {
+        "gate": 51,
+        "launch": 5,
+        "ps": 285.233
+      },
+      "min_gap_ps": 295.3,
+      "min_width_ps": 262.455,
+      "worst_reset": {
+        "gate": 28,
+        "launch": 1,
+        "fraction_of_supply": 0.00414
+      },
+      "isolated_fallback": [],
+      "edges_fs_sha256": "be16b1f8b395ae1472b773ea2f373f0501185e2e189eccb48171a6cee6808594"
+    },
+    "holdout": {
+      "prediction": "pass",
+      "period_ps": 720,
+      "corner": "tt",
+      "profile": "folded",
+      "graph_sha256": "3e9ebd79d976438d628058ab63e0656420404fbea194eea8097de6124c2f4782",
+      "stimulus_sha256": "57f818d76eba4702e49394b37d3a38532c2e97d264a52fbe49e5798bd13c3d72",
+      "training_sha256": null,
+      "same_calibration_words": false,
+      "layout": {
+        "method": "extracted",
+        "rc_sha256": "220041aafbc4e8d282c888b4c76c547ecd87fa5fd87a71d805e2ed4e40600fd8"
+      },
+      "launches": 6,
+      "pairs": 56,
+      "read_ps": 1160,
+      "q_ps": [
+        863.407,
+        1455.659
+      ],
+      "settle": [
+        48,
+        4
+      ],
+      "next_change": [
+        55,
+        4
+      ],
+      "warnings": {
+        "storage": 0,
+        "reset": 0,
+        "width": 0,
+        "input_overlap": 0,
+        "input_gap": 0
+      },
+      "input_overlap": {
+        "gate": 29,
+        "launch": 0,
+        "ps": 230.063
+      },
+      "input_gap": {
+        "gate": 51,
+        "launch": 4,
+        "ps": 284.786
+      },
+      "min_gap_ps": 296.074,
+      "min_width_ps": 262.393,
+      "worst_reset": {
+        "gate": 28,
+        "launch": 3,
+        "fraction_of_supply": 0.004149
+      },
+      "isolated_fallback": [],
+      "edges_fs_sha256": "5f539b160adde704e98713b79e3200d4f2fd5e35e7182adc2a194f2aed32e1ea"
+    }
+  },
+  "add8_wave": {
+    "nominal": {
+      "prediction": "pass",
+      "period_ps": 720,
+      "corner": "tt",
+      "profile": "folded",
+      "graph_sha256": "a1e5a5631fcfc38bcfde3174c4220fbdd8e160cf70a9f466349fd7c43c998a25",
+      "stimulus_sha256": "839ca18e37ed21f6f94343c8fb40df45e63e476136f8f98fc470e134ded86e14",
+      "training_sha256": null,
+      "same_calibration_words": false,
+      "layout": {
+        "method": "extracted",
+        "rc_sha256": "1f6b566404cfd9053892f31411ca0285bad4dcb0dee533ff26108cd96e95131d"
+      },
+      "launches": 6,
+      "pairs": 159,
+      "read_ps": 1619,
+      "q_ps": [
+        1366.142,
+        1871.408
+      ],
+      "settle": [
+        151,
+        3
+      ],
+      "next_change": [
+        153,
+        2
+      ],
+      "warnings": {
+        "storage": 0,
+        "reset": 0,
+        "width": 0,
+        "input_overlap": 0,
+        "input_gap": 0
+      },
+      "input_overlap": {
+        "gate": 28,
+        "launch": 2,
+        "ps": 271.146
+      },
+      "input_gap": {
+        "gate": 90,
+        "launch": 1,
+        "ps": 191.328
+      },
+      "min_gap_ps": 204.24,
+      "min_width_ps": 274.799,
+      "worst_reset": {
+        "gate": 67,
+        "launch": 1,
+        "fraction_of_supply": 0.025675
+      },
+      "isolated_fallback": [],
+      "edges_fs_sha256": "73a6e2cedc0a8f7afdb556e2de66b9f2cf147da02049bd5347dec0caa8fabd85"
+    },
+    "holdout": {
+      "prediction": "pass",
+      "period_ps": 720,
+      "corner": "tt",
+      "profile": "folded",
+      "graph_sha256": "a1e5a5631fcfc38bcfde3174c4220fbdd8e160cf70a9f466349fd7c43c998a25",
+      "stimulus_sha256": "bf77ce6488d0690ed95c1a3ec090cc5785ce1a6cdd9ac1c39b4da3a0d3e4e85a",
+      "training_sha256": null,
+      "same_calibration_words": false,
+      "layout": {
+        "method": "extracted",
+        "rc_sha256": "1f6b566404cfd9053892f31411ca0285bad4dcb0dee533ff26108cd96e95131d"
+      },
+      "launches": 6,
+      "pairs": 159,
+      "read_ps": 1610,
+      "q_ps": [
+        1362.445,
+        1857.26
+      ],
+      "settle": [
+        151,
+        2
+      ],
+      "next_change": [
+        152,
+        5
+      ],
+      "warnings": {
+        "storage": 0,
+        "reset": 0,
+        "width": 0,
+        "input_overlap": 0,
+        "input_gap": 0
+      },
+      "input_overlap": {
+        "gate": 28,
+        "launch": 4,
+        "ps": 269.477
+      },
+      "input_gap": {
+        "gate": 90,
+        "launch": 1,
+        "ps": 172.248
+      },
+      "min_gap_ps": 208.511,
+      "min_width_ps": 273.886,
+      "worst_reset": {
+        "gate": 67,
+        "launch": 1,
+        "fraction_of_supply": 0.026501
+      },
+      "isolated_fallback": [],
+      "edges_fs_sha256": "22ec838ab73cace10b63e7bf3df81faaa9822b77e19155d9a96a0ad243377a96"
+    }
+  },
+  "small_hd_wave_both": {
+    "nominal": {
+      "prediction": "pass",
+      "period_ps": 720,
+      "corner": "tt",
+      "profile": "folded",
+      "graph_sha256": "3e9ebd79d976438d628058ab63e0656420404fbea194eea8097de6124c2f4782",
+      "stimulus_sha256": "28a4ec72617a83cabf7807edff525b5a860352c823a6fc0bb9c34a453e4510d4",
+      "training_sha256": null,
+      "same_calibration_words": false,
+      "layout": {
+        "method": "extracted",
+        "rc_sha256": "cf676af5b4b8d805fa208d93cdb9339941d832b2e6e1f247e25390b05c16f555"
+      },
+      "launches": 6,
+      "pairs": 56,
+      "read_ps": 1164,
+      "q_ps": [
+        868.469,
+        1459.088
+      ],
+      "settle": [
+        49,
+        5
+      ],
+      "next_change": [
+        54,
+        2
+      ],
+      "warnings": {
+        "storage": 0,
+        "reset": 0,
+        "width": 0,
+        "input_overlap": 0,
+        "input_gap": 0
+      },
+      "input_overlap": {
+        "gate": 28,
+        "launch": 5,
+        "ps": 228.23
+      },
+      "input_gap": {
+        "gate": 51,
+        "launch": 5,
+        "ps": 286.652
+      },
+      "min_gap_ps": 297.863,
+      "min_width_ps": 262.204,
+      "worst_reset": {
+        "gate": 28,
+        "launch": 2,
+        "fraction_of_supply": 0.003851
+      },
+      "isolated_fallback": [],
+      "edges_fs_sha256": "ec7b1385359e8ba6b8203de451970c382cae88c6b161cc7f145f49b9ead5b5c4"
+    },
+    "holdout": {
+      "prediction": "pass",
+      "period_ps": 720,
+      "corner": "tt",
+      "profile": "folded",
+      "graph_sha256": "3e9ebd79d976438d628058ab63e0656420404fbea194eea8097de6124c2f4782",
+      "stimulus_sha256": "57f818d76eba4702e49394b37d3a38532c2e97d264a52fbe49e5798bd13c3d72",
+      "training_sha256": null,
+      "same_calibration_words": false,
+      "layout": {
+        "method": "extracted",
+        "rc_sha256": "cf676af5b4b8d805fa208d93cdb9339941d832b2e6e1f247e25390b05c16f555"
+      },
+      "launches": 6,
+      "pairs": 56,
+      "read_ps": 1163,
+      "q_ps": [
+        868.222,
+        1458.525
+      ],
+      "settle": [
+        49,
+        4
+      ],
+      "next_change": [
+        55,
+        4
+      ],
+      "warnings": {
+        "storage": 0,
+        "reset": 0,
+        "width": 0,
+        "input_overlap": 0,
+        "input_gap": 0
+      },
+      "input_overlap": {
+        "gate": 28,
+        "launch": 1,
+        "ps": 227.952
+      },
+      "input_gap": {
+        "gate": 50,
+        "launch": 5,
+        "ps": 285.871
+      },
+      "min_gap_ps": 297.354,
+      "min_width_ps": 262.204,
+      "worst_reset": {
+        "gate": 28,
+        "launch": 2,
+        "fraction_of_supply": 0.003936
+      },
+      "isolated_fallback": [],
+      "edges_fs_sha256": "08e3fa66b21343b827a45d406a7c47038a8a5e9418cf7e84fbd0e2daed4b3639"
+    }
+  },
+  "small_hd_wave_place": {
+    "nominal": {
+      "prediction": "pass",
+      "period_ps": 720,
+      "corner": "tt",
+      "profile": "folded",
+      "graph_sha256": "3e9ebd79d976438d628058ab63e0656420404fbea194eea8097de6124c2f4782",
+      "stimulus_sha256": "28a4ec72617a83cabf7807edff525b5a860352c823a6fc0bb9c34a453e4510d4",
+      "training_sha256": null,
+      "same_calibration_words": false,
+      "layout": {
+        "method": "extracted",
+        "rc_sha256": "b5cbcd1003db283bfe42cf0e962fc9f848b0d4cc20554f8ddb117ddc48fb59fd"
+      },
+      "launches": 6,
+      "pairs": 56,
+      "read_ps": 1164,
+      "q_ps": [
+        868.307,
+        1459.381
+      ],
+      "settle": [
+        49,
+        5
+      ],
+      "next_change": [
+        54,
+        2
+      ],
+      "warnings": {
+        "storage": 0,
+        "reset": 0,
+        "width": 0,
+        "input_overlap": 0,
+        "input_gap": 0
+      },
+      "input_overlap": {
+        "gate": 35,
+        "launch": 1,
+        "ps": 228.908
+      },
+      "input_gap": {
+        "gate": 51,
+        "launch": 5,
+        "ps": 286.082
+      },
+      "min_gap_ps": 298.446,
+      "min_width_ps": 262.539,
+      "worst_reset": {
+        "gate": 25,
+        "launch": 2,
+        "fraction_of_supply": 0.003016
+      },
+      "isolated_fallback": [],
+      "edges_fs_sha256": "a76ee95beaa9d8629068966ee7af8542c053d8ffbb60039f90368f3093909086"
+    },
+    "holdout": {
+      "prediction": "pass",
+      "period_ps": 720,
+      "corner": "tt",
+      "profile": "folded",
+      "graph_sha256": "3e9ebd79d976438d628058ab63e0656420404fbea194eea8097de6124c2f4782",
+      "stimulus_sha256": "57f818d76eba4702e49394b37d3a38532c2e97d264a52fbe49e5798bd13c3d72",
+      "training_sha256": null,
+      "same_calibration_words": false,
+      "layout": {
+        "method": "extracted",
+        "rc_sha256": "b5cbcd1003db283bfe42cf0e962fc9f848b0d4cc20554f8ddb117ddc48fb59fd"
+      },
+      "launches": 6,
+      "pairs": 56,
+      "read_ps": 1163,
+      "q_ps": [
+        868.13,
+        1458.202
+      ],
+      "settle": [
+        49,
+        4
+      ],
+      "next_change": [
+        55,
+        4
+      ],
+      "warnings": {
+        "storage": 0,
+        "reset": 0,
+        "width": 0,
+        "input_overlap": 0,
+        "input_gap": 0
+      },
+      "input_overlap": {
+        "gate": 35,
+        "launch": 5,
+        "ps": 228.446
+      },
+      "input_gap": {
+        "gate": 50,
+        "launch": 5,
+        "ps": 284.829
+      },
+      "min_gap_ps": 297.949,
+      "min_width_ps": 262.504,
+      "worst_reset": {
+        "gate": 25,
+        "launch": 2,
+        "fraction_of_supply": 0.003022
+      },
+      "isolated_fallback": [],
+      "edges_fs_sha256": "d0afbd07a09c925f7de29c01644c46a9ea2afb275cf6eabb6fba754fbb9ccff5"
+    }
+  },
+  "small_hd_wave_guides": {
+    "nominal": {
+      "prediction": "pass",
+      "period_ps": 720,
+      "corner": "tt",
+      "profile": "folded",
+      "graph_sha256": "3e9ebd79d976438d628058ab63e0656420404fbea194eea8097de6124c2f4782",
+      "stimulus_sha256": "28a4ec72617a83cabf7807edff525b5a860352c823a6fc0bb9c34a453e4510d4",
+      "training_sha256": null,
+      "same_calibration_words": false,
+      "layout": {
+        "method": "extracted",
+        "rc_sha256": "fc57a8ab260c914bf802a06411fe95389f20421fae36ee8ecc519ec23b967713"
+      },
+      "launches": 6,
+      "pairs": 56,
+      "read_ps": 1161,
+      "q_ps": [
+        864.12,
+        1457.91
+      ],
+      "settle": [
+        48,
+        1
+      ],
+      "next_change": [
+        54,
+        2
+      ],
+      "warnings": {
+        "storage": 0,
+        "reset": 0,
+        "width": 0,
+        "input_overlap": 0,
+        "input_gap": 0
+      },
+      "input_overlap": {
+        "gate": 31,
+        "launch": 1,
+        "ps": 229.795
+      },
+      "input_gap": {
+        "gate": 50,
+        "launch": 3,
+        "ps": 284.555
+      },
+      "min_gap_ps": 295.092,
+      "min_width_ps": 262.446,
+      "worst_reset": {
+        "gate": 28,
+        "launch": 1,
+        "fraction_of_supply": 0.004115
+      },
+      "isolated_fallback": [],
+      "edges_fs_sha256": "70996795833dda9265de08951547c38966efdfa7d7674fbae9032849b51f16ff"
+    },
+    "holdout": {
+      "prediction": "pass",
+      "period_ps": 720,
+      "corner": "tt",
+      "profile": "folded",
+      "graph_sha256": "3e9ebd79d976438d628058ab63e0656420404fbea194eea8097de6124c2f4782",
+      "stimulus_sha256": "57f818d76eba4702e49394b37d3a38532c2e97d264a52fbe49e5798bd13c3d72",
+      "training_sha256": null,
+      "same_calibration_words": false,
+      "layout": {
+        "method": "extracted",
+        "rc_sha256": "fc57a8ab260c914bf802a06411fe95389f20421fae36ee8ecc519ec23b967713"
+      },
+      "launches": 6,
+      "pairs": 56,
+      "read_ps": 1160,
+      "q_ps": [
+        863.572,
+        1456.31
+      ],
+      "settle": [
+        48,
+        4
+      ],
+      "next_change": [
+        55,
+        4
+      ],
+      "warnings": {
+        "storage": 0,
+        "reset": 0,
+        "width": 0,
+        "input_overlap": 0,
+        "input_gap": 0
+      },
+      "input_overlap": {
+        "gate": 31,
+        "launch": 5,
+        "ps": 229.333
+      },
+      "input_gap": {
+        "gate": 50,
+        "launch": 5,
+        "ps": 283.145
+      },
+      "min_gap_ps": 295.925,
+      "min_width_ps": 262.389,
+      "worst_reset": {
+        "gate": 28,
+        "launch": 3,
+        "fraction_of_supply": 0.004124
+      },
+      "isolated_fallback": [],
+      "edges_fs_sha256": "fc34533d79898982b6efd801f29875f497e51c738d7ed4419b31af887084e7ee"
+    }
+  },
+  "add8_wave_guides": {
+    "nominal": {
+      "prediction": "pass",
+      "period_ps": 720,
+      "corner": "tt",
+      "profile": "folded",
+      "graph_sha256": "a1e5a5631fcfc38bcfde3174c4220fbdd8e160cf70a9f466349fd7c43c998a25",
+      "stimulus_sha256": "839ca18e37ed21f6f94343c8fb40df45e63e476136f8f98fc470e134ded86e14",
+      "training_sha256": null,
+      "same_calibration_words": false,
+      "layout": {
+        "method": "extracted",
+        "rc_sha256": "c11ff89d454acf61a2fb6044e3308385d36042ffdd896e73c055a8d39eb63533"
+      },
+      "launches": 6,
+      "pairs": 159,
+      "read_ps": 1621,
+      "q_ps": [
+        1368.673,
+        1873.787
+      ],
+      "settle": [
+        151,
+        3
+      ],
+      "next_change": [
+        153,
+        2
+      ],
+      "warnings": {
+        "storage": 0,
+        "reset": 0,
+        "width": 0,
+        "input_overlap": 0,
+        "input_gap": 0
+      },
+      "input_overlap": {
+        "gate": 22,
+        "launch": 2,
+        "ps": 269.228
+      },
+      "input_gap": {
+        "gate": 90,
+        "launch": 1,
+        "ps": 185.674
+      },
+      "min_gap_ps": 203.963,
+      "min_width_ps": 274.852,
+      "worst_reset": {
+        "gate": 67,
+        "launch": 1,
+        "fraction_of_supply": 0.034297
+      },
+      "isolated_fallback": [],
+      "edges_fs_sha256": "2ace6c811d4982ad16a91a120b83e2b82403bc1ce2d5f1ec2d1efca1cef423a1"
+    },
+    "holdout": {
+      "prediction": "pass",
+      "period_ps": 720,
+      "corner": "tt",
+      "profile": "folded",
+      "graph_sha256": "a1e5a5631fcfc38bcfde3174c4220fbdd8e160cf70a9f466349fd7c43c998a25",
+      "stimulus_sha256": "bf77ce6488d0690ed95c1a3ec090cc5785ce1a6cdd9ac1c39b4da3a0d3e4e85a",
+      "training_sha256": null,
+      "same_calibration_words": false,
+      "layout": {
+        "method": "extracted",
+        "rc_sha256": "c11ff89d454acf61a2fb6044e3308385d36042ffdd896e73c055a8d39eb63533"
+      },
+      "launches": 6,
+      "pairs": 159,
+      "read_ps": 1612,
+      "q_ps": [
+        1364.693,
+        1858.497
+      ],
+      "settle": [
+        151,
+        2
+      ],
+      "next_change": [
+        152,
+        5
+      ],
+      "warnings": {
+        "storage": 0,
+        "reset": 0,
+        "width": 0,
+        "input_overlap": 0,
+        "input_gap": 0
+      },
+      "input_overlap": {
+        "gate": 27,
+        "launch": 4,
+        "ps": 268.937
+      },
+      "input_gap": {
+        "gate": 90,
+        "launch": 1,
+        "ps": 165.896
+      },
+      "min_gap_ps": 205.914,
+      "min_width_ps": 273.809,
+      "worst_reset": {
+        "gate": 67,
+        "launch": 1,
+        "fraction_of_supply": 0.032275
+      },
+      "isolated_fallback": [],
+      "edges_fs_sha256": "3c5fc886e3cf625a6514e5574ed33a7dc0658be61054c28102a7cb7b0635da79"
+    }
+  },
+  "add8_wave_place": {
+    "nominal": {
+      "prediction": "pass",
+      "period_ps": 720,
+      "corner": "tt",
+      "profile": "folded",
+      "graph_sha256": "a1e5a5631fcfc38bcfde3174c4220fbdd8e160cf70a9f466349fd7c43c998a25",
+      "stimulus_sha256": "839ca18e37ed21f6f94343c8fb40df45e63e476136f8f98fc470e134ded86e14",
+      "training_sha256": null,
+      "same_calibration_words": false,
+      "layout": {
+        "method": "extracted",
+        "rc_sha256": "292f6825dc4d901da0dc87734ad1289b0c9ea463871b615d42edff4290f87111"
+      },
+      "launches": 6,
+      "pairs": 159,
+      "read_ps": 1619,
+      "q_ps": [
+        1365.917,
+        1871.19
+      ],
+      "settle": [
+        151,
+        3
+      ],
+      "next_change": [
+        153,
+        2
+      ],
+      "warnings": {
+        "storage": 0,
+        "reset": 0,
+        "width": 0,
+        "input_overlap": 0,
+        "input_gap": 0
+      },
+      "input_overlap": {
+        "gate": 27,
+        "launch": 0,
+        "ps": 269.24
+      },
+      "input_gap": {
+        "gate": 90,
+        "launch": 1,
+        "ps": 191.677
+      },
+      "min_gap_ps": 209.583,
+      "min_width_ps": 274.898,
+      "worst_reset": {
+        "gate": 67,
+        "launch": 1,
+        "fraction_of_supply": 0.023524
+      },
+      "isolated_fallback": [],
+      "edges_fs_sha256": "61b665aa369487900f801d72e7aedde983024740115d87d39f46d8ee42339deb"
+    },
+    "holdout": {
+      "prediction": "pass",
+      "period_ps": 720,
+      "corner": "tt",
+      "profile": "folded",
+      "graph_sha256": "a1e5a5631fcfc38bcfde3174c4220fbdd8e160cf70a9f466349fd7c43c998a25",
+      "stimulus_sha256": "bf77ce6488d0690ed95c1a3ec090cc5785ce1a6cdd9ac1c39b4da3a0d3e4e85a",
+      "training_sha256": null,
+      "same_calibration_words": false,
+      "layout": {
+        "method": "extracted",
+        "rc_sha256": "292f6825dc4d901da0dc87734ad1289b0c9ea463871b615d42edff4290f87111"
+      },
+      "launches": 6,
+      "pairs": 159,
+      "read_ps": 1609,
+      "q_ps": [
+        1361.92,
+        1856.839
+      ],
+      "settle": [
+        151,
+        2
+      ],
+      "next_change": [
+        152,
+        5
+      ],
+      "warnings": {
+        "storage": 0,
+        "reset": 0,
+        "width": 0,
+        "input_overlap": 0,
+        "input_gap": 0
+      },
+      "input_overlap": {
+        "gate": 27,
+        "launch": 0,
+        "ps": 269.24
+      },
+      "input_gap": {
+        "gate": 90,
+        "launch": 1,
+        "ps": 170.102
+      },
+      "min_gap_ps": 212.242,
+      "min_width_ps": 274.436,
+      "worst_reset": {
+        "gate": 67,
+        "launch": 5,
+        "fraction_of_supply": 0.027295
+      },
+      "isolated_fallback": [],
+      "edges_fs_sha256": "28511eb15a6790c20db750c6a668530a2c4e90531f4050c5fbe2b4521f3b792e"
+    }
+  },
+  "add8_wave_both": {
+    "nominal": {
+      "prediction": "pass",
+      "period_ps": 720,
+      "corner": "tt",
+      "profile": "folded",
+      "graph_sha256": "a1e5a5631fcfc38bcfde3174c4220fbdd8e160cf70a9f466349fd7c43c998a25",
+      "stimulus_sha256": "839ca18e37ed21f6f94343c8fb40df45e63e476136f8f98fc470e134ded86e14",
+      "training_sha256": null,
+      "same_calibration_words": false,
+      "layout": {
+        "method": "extracted",
+        "rc_sha256": "e472c732fc60bd0dfeb5d3f9914d705f7ad12bc037ddc831332182d26785a5d4"
+      },
+      "launches": 6,
+      "pairs": 159,
+      "read_ps": 1618,
+      "q_ps": [
+        1367.202,
+        1869.636
+      ],
+      "settle": [
+        151,
+        3
+      ],
+      "next_change": [
+        153,
+        2
+      ],
+      "warnings": {
+        "storage": 0,
+        "reset": 0,
+        "width": 0,
+        "input_overlap": 0,
+        "input_gap": 0
+      },
+      "input_overlap": {
+        "gate": 22,
+        "launch": 2,
+        "ps": 269.685
+      },
+      "input_gap": {
+        "gate": 90,
+        "launch": 1,
+        "ps": 190.359
+      },
+      "min_gap_ps": 209.28,
+      "min_width_ps": 275.405,
+      "worst_reset": {
+        "gate": 67,
+        "launch": 1,
+        "fraction_of_supply": 0.022901
+      },
+      "isolated_fallback": [],
+      "edges_fs_sha256": "a3518851d09f5dd40a99d6ec0a9541ce60095782eddc3dffb718b0847c125725"
+    },
+    "holdout": {
+      "prediction": "pass",
+      "period_ps": 720,
+      "corner": "tt",
+      "profile": "folded",
+      "graph_sha256": "a1e5a5631fcfc38bcfde3174c4220fbdd8e160cf70a9f466349fd7c43c998a25",
+      "stimulus_sha256": "bf77ce6488d0690ed95c1a3ec090cc5785ce1a6cdd9ac1c39b4da3a0d3e4e85a",
+      "training_sha256": null,
+      "same_calibration_words": false,
+      "layout": {
+        "method": "extracted",
+        "rc_sha256": "e472c732fc60bd0dfeb5d3f9914d705f7ad12bc037ddc831332182d26785a5d4"
+      },
+      "launches": 6,
+      "pairs": 159,
+      "read_ps": 1610,
+      "q_ps": [
+        1362.947,
+        1857.067
+      ],
+      "settle": [
+        151,
+        2
+      ],
+      "next_change": [
+        152,
+        5
+      ],
+      "warnings": {
+        "storage": 0,
+        "reset": 0,
+        "width": 0,
+        "input_overlap": 0,
+        "input_gap": 0
+      },
+      "input_overlap": {
+        "gate": 22,
+        "launch": 5,
+        "ps": 269.852
+      },
+      "input_gap": {
+        "gate": 90,
+        "launch": 1,
+        "ps": 169.482
+      },
+      "min_gap_ps": 213.635,
+      "min_width_ps": 274.45,
+      "worst_reset": {
+        "gate": 67,
+        "launch": 5,
+        "fraction_of_supply": 0.031913
+      },
+      "isolated_fallback": [],
+      "edges_fs_sha256": "85dc42ff40650636fa8514d24c322222643d19cb55ae894e817f4365f2fdbba4"
+    }
+  }
+}

@@ -1,0 +1,393 @@
+{
+  "guide640_complement": {
+    "failed": [],
+    "first_two_v": {
+      "branches": [
+        0.00422,
+        -0.01049
+      ],
+      "input_reserve": [
+        -0.01049,
+        0.00414
+      ],
+      "loaded_gap": [
+        0.00422,
+        -0.01049
+      ],
+      "short_gap": [
+        0.00422,
+        0.00379
+      ],
+      "wire": [
+        0.00251,
+        0.00272
+      ]
+    },
+    "samples_sha256": "c98b2abba8fb12960e91af0b49e48ebc5fc255835967732eec5e946275d693f7",
+    "volts": 0.02312,
+    "worst": [
+      352,
+      6
+    ],
+    "worst_rank": {
+      "branches": 274,
+      "input_reserve": 145,
+      "loaded_gap": 121,
+      "short_gap": 293,
+      "wire": 80
+    }
+  },
+  "guide640_directed": {
+    "failed": [],
+    "first_two_v": {
+      "branches": [
+        0.03457,
+        0.02527
+      ],
+      "input_reserve": [
+        0.02762,
+        0.04599
+      ],
+      "loaded_gap": [
+        0.03457,
+        0.02527
+      ],
+      "short_gap": [
+        0.00086,
+        -0.0023
+      ],
+      "wire": [
+        0.03209,
+        0.01906
+      ]
+    },
+    "samples_sha256": "aee8efd8237b5984c5d3430dbc934a78b1fbb7bf0f03dac5b3c7d3db9420013f",
+    "volts": 0.04599,
+    "worst": [
+      863,
+      27
+    ],
+    "worst_rank": {
+      "branches": 388,
+      "input_reserve": 2,
+      "loaded_gap": 38,
+      "short_gap": 379,
+      "wire": 49
+    }
+  },
+  "guide640_extremes": {
+    "failed": [
+      [
+        331,
+        8,
+        0.2217
+      ],
+      [
+        331,
+        7,
+        0.21692
+      ]
+    ],
+    "first_two_v": {
+      "branches": [
+        0.2217,
+        0.21692
+      ],
+      "input_reserve": [
+        0.17391,
+        0.13439
+      ],
+      "loaded_gap": [
+        0.2217,
+        0.21692
+      ],
+      "short_gap": [
+        0.04364,
+        0.01046
+      ],
+      "wire": [
+        0.14619,
+        0.08329
+      ]
+    },
+    "samples_sha256": "554edde10908a9aa7cf28d41f2958d815183330ab2883a89eaf4aeb70958c98e",
+    "volts": 0.2217,
+    "worst": [
+      331,
+      8
+    ],
+    "worst_rank": {
+      "branches": 1,
+      "input_reserve": 56,
+      "loaded_gap": 1,
+      "short_gap": 286,
+      "wire": 5
+    }
+  },
+  "guide640_heldout": {
+    "failed": [],
+    "first_two_v": {
+      "branches": [
+        0.02762,
+        -0.00718
+      ],
+      "input_reserve": [
+        0.02762,
+        0.00286
+      ],
+      "loaded_gap": [
+        0.02762,
+        -0.00718
+      ],
+      "short_gap": [
+        0.01087,
+        0.00769
+      ],
+      "wire": [
+        0.01906,
+        0.00626
+      ]
+    },
+    "samples_sha256": "4870561373b94b5ad358a380bdd14f504d3bc25a711b182f27125f08958f96ba",
+    "volts": 0.02762,
+    "worst": [
+      863,
+      4
+    ],
+    "worst_rank": {
+      "branches": 1,
+      "input_reserve": 1,
+      "loaded_gap": 1,
+      "short_gap": 23,
+      "wire": 7
+    }
+  },
+  "tile650_extremes": {
+    "failed": [],
+    "first_two_v": {
+      "branches": [
+        0.05014,
+        0.03801
+      ],
+      "input_reserve": [
+        0.10215,
+        0.00496
+      ],
+      "loaded_gap": [
+        0.05014,
+        0.03801
+      ],
+      "short_gap": [
+        0.00129,
+        -0.00057
+      ],
+      "wire": [
+        0.00591,
+        0.00638
+      ]
+    },
+    "samples_sha256": "680569c1c4bd8101c75f67538f4ab903b78c9c9c31fd57444cec87fbb1750b6e",
+    "volts": 0.10215,
+    "worst": [
+      863,
+      3
+    ],
+    "worst_rank": {
+      "branches": 5,
+      "input_reserve": 1,
+      "loaded_gap": 5,
+      "short_gap": 55,
+      "wire": 13
+    }
+  },
+  "tile650_neighbor": {
+    "failed": [],
+    "first_two_v": {
+      "branches": [
+        0.04405,
+        -0.00879
+      ],
+      "input_reserve": [
+        0.01997,
+        0.00447
+      ],
+      "loaded_gap": [
+        0.04405,
+        -0.00879
+      ],
+      "short_gap": [
+        -0.00185,
+        0.01078
+      ],
+      "wire": [
+        0.00593,
+        0.00654
+      ]
+    },
+    "samples_sha256": "6a446a14759fcbb052394e693b741b1adebfdeac35c7d6a00a5d6e49e458a3c1",
+    "volts": 0.04405,
+    "worst": [
+      832,
+      5
+    ],
+    "worst_rank": {
+      "branches": 1,
+      "input_reserve": 56,
+      "loaded_gap": 1,
+      "short_gap": 5,
+      "wire": 59
+    }
+  },
+  "tile680_complement": {
+    "failed": [],
+    "first_two_v": {
+      "branches": [
+        0.00937,
+        -0.00123
+      ],
+      "input_reserve": [
+        0.00693,
+        0.00666
+      ],
+      "loaded_gap": [
+        0.00937,
+        -0.00123
+      ],
+      "short_gap": [
+        0.00305,
+        0.0017
+      ],
+      "wire": [
+        -0.00107,
+        -0.00217
+      ]
+    },
+    "samples_sha256": "fecde19617711525d426276951eb1f89d8486900933a8550fce381f403a7fd92",
+    "volts": 0.02795,
+    "worst": [
+      832,
+      1
+    ],
+    "worst_rank": {
+      "branches": 228,
+      "input_reserve": 32,
+      "loaded_gap": 49,
+      "short_gap": 196,
+      "wire": 69
+    }
+  },
+  "tile680_directed": {
+    "failed": [],
+    "first_two_v": {
+      "branches": [
+        0.02972,
+        0.0169
+      ],
+      "input_reserve": [
+        0.00876,
+        0.02843
+      ],
+      "loaded_gap": [
+        0.02972,
+        0.0169
+      ],
+      "short_gap": [
+        0.00125,
+        0.02972
+      ],
+      "wire": [
+        0.00436,
+        0.00156
+      ]
+    },
+    "samples_sha256": "f1789252b11990d08717843d472c806adaebf939b9033ac79504e50780d1ab9a",
+    "volts": 0.02972,
+    "worst": [
+      832,
+      9
+    ],
+    "worst_rank": {
+      "branches": 1,
+      "input_reserve": 139,
+      "loaded_gap": 1,
+      "short_gap": 2,
+      "wire": 346
+    }
+  },
+  "tile680_extremes": {
+    "failed": [],
+    "first_two_v": {
+      "branches": [
+        -0.01566,
+        0.03011
+      ],
+      "input_reserve": [
+        0.01269,
+        -1e-05
+      ],
+      "loaded_gap": [
+        -0.01566,
+        0.03011
+      ],
+      "short_gap": [
+        0.00386,
+        0.0034
+      ],
+      "wire": [
+        0.00408,
+        0.00533
+      ]
+    },
+    "samples_sha256": "bfccdb519c02e84e7b1b10e6f04959160fa7c207bff981729f70505c900ea37d",
+    "volts": 0.03095,
+    "worst": [
+      832,
+      1
+    ],
+    "worst_rank": {
+      "branches": 401,
+      "input_reserve": 128,
+      "loaded_gap": 102,
+      "short_gap": 262,
+      "wire": 149
+    }
+  },
+  "tile680_heldout": {
+    "failed": [],
+    "first_two_v": {
+      "branches": [
+        0.02972,
+        0.00876
+      ],
+      "input_reserve": [
+        0.00876,
+        0.00595
+      ],
+      "loaded_gap": [
+        0.02972,
+        0.00876
+      ],
+      "short_gap": [
+        0.02972,
+        -2e-05
+      ],
+      "wire": [
+        0.00517,
+        0.00238
+      ]
+    },
+    "samples_sha256": "357eced5b51d03f60739ec4f077ca9f1066be9900ed49b49720d880caf734f45",
+    "volts": 0.02972,
+    "worst": [
+      832,
+      4
+    ],
+    "worst_rank": {
+      "branches": 1,
+      "input_reserve": 19,
+      "loaded_gap": 1,
+      "short_gap": 1,
+      "wire": 60
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "launches": 9,
+  "word_sha256": "4aac29b4972c6e44f04e1f33dfcf70a21033e17fd7fafb27dfc63e1914cca380",
+  "edges_fs_sha256": "96ef55a049d082cc7184c8a8dd409a1402f15f4aab447e568139da9cf8e86e4b",
+  "reference_sha256": "9f8b7ad69f49d8fda779297dd071082a7d9e34e7e48fa425a778ec35e7ad1347",
+  "q_ps": [
+    1921.235,
+    2006.695
+  ],
+  "read_ps": 1950,
+  "settle": [
+    739,
+    2
+  ],
+  "next_change": [
+    1212,
+    5
+  ],
+  "q_guard": true,
+  "min_width_ps": 264.404,
+  "min_gap_ps": 155.362,
+  "reset": {
+    "volts": 0.11008,
+    "gate": 332,
+    "pin": "t332",
+    "pulse_index": 8
+  },
+  "warnings": {
+    "reset": 0,
+    "storage": 0,
+    "overlap": 0,
+    "invalid_width": 0
+  },
+  "prediction": "pass",
+  "words_hex": [
+    "8d1e2936f4013d2a",
+    "441bfa5fd5a335d0",
+    "7af268146b0907bb",
+    "8ed2ba3f746e4515",
+    "2411cd71200b7cdf",
+    "30c1c8bdd4c3bde6",
+    "2adfa82d728dd056",
+    "ba85d05c0dfa1e76",
+    "9a0e5c11e73cb7ca"
+  ],
+  "contexts": {
+    "setup": {
+      "gate": 739,
+      "long_index": 2226,
+      "burst_index": 2,
+      "long_edges_ps": [
+        1607.587,
+        1873.576
+      ],
+      "burst_edges_ps": [
+        1607.587,
+        1873.576
+      ]
+    },
+    "hold": {
+      "gate": 1212,
+      "long_index": 3553,
+      "burst_index": 5,
+      "long_edges_ps": [
+        1154.418,
+        1673.759
+      ],
+      "burst_edges_ps": [
+        1154.418,
+        1673.759
+      ]
+    },
+    "reset": {
+      "gate": 332,
+      "long_index": 5866,
+      "burst_index": 8,
+      "long_edges_ps": [
+        598.466,
+        1013.706
+      ],
+      "burst_edges_ps": [
+        598.466,
+        1013.706
+      ]
+    }
+  },
+  "deck_sha256": "9a6b695168edb97c45f8a9b9d03dad14fb2373ccb594a00c9eecae7181d000c2"
+}

@@ -1,0 +1,539 @@
+{
+  "cases": {
+    "add32": {
+      "base": {
+        "area_um2": 27376.256,
+        "capture_levels": [
+          [
+            11,
+            33
+          ]
+        ],
+        "depth": 11,
+        "drivers": 811,
+        "estimated_fj": 194631.210262,
+        "instances": 1171,
+        "pairs": 64,
+        "proof": "RTL SAT",
+        "relay_fj": 125274.312129,
+        "relays": 674,
+        "sha256": "c59f541e0a43a8b4d82ed67b9a85ad4a7f43db07a5d6fe7213bdc7e27f17c7af",
+        "spines": 2,
+        "timing_fj": 27891.279386,
+        "tx": 64,
+        "tx2": 0,
+        "tx_fj": 4605.675696
+      },
+      "lead1": {
+        "area_um2": 25304.2688,
+        "capture_levels": [
+          [
+            9,
+            23
+          ],
+          [
+            10,
+            10
+          ]
+        ],
+        "depth": 10,
+        "drivers": 727,
+        "estimated_fj": 176515.120924,
+        "instances": 1065,
+        "pairs": 78,
+        "proof": "RTL SAT and launch equivalence",
+        "relay_fj": 109661.489846,
+        "relays": 590,
+        "sha256": "c5d2277568ed941577b145d1712f5e7b05331c1611ada18b60758019309655ab",
+        "spines": 2,
+        "timing_fj": 25419.261014,
+        "tx": 50,
+        "tx2": 14,
+        "tx_fj": 5335.419163
+      },
+      "lead2": {
+        "area_um2": 25054.0288,
+        "capture_levels": [
+          [
+            8,
+            10
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            10,
+            10
+          ]
+        ],
+        "depth": 10,
+        "drivers": 717,
+        "estimated_fj": 174270.590575,
+        "instances": 1053,
+        "pairs": 78,
+        "proof": "RTL SAT and launch equivalence",
+        "relay_fj": 107802.820526,
+        "relays": 580,
+        "sha256": "0a13e6136d09b2c95fb18faa6c4d0102fe87b04508cbe337ce6526aafb7c098a",
+        "spines": 2,
+        "timing_fj": 25133.936212,
+        "tx": 50,
+        "tx2": 14,
+        "tx_fj": 5335.419163
+      },
+      "strict": {
+        "area_um2": 25859.8016,
+        "capture_levels": [
+          [
+            10,
+            33
+          ]
+        ],
+        "depth": 10,
+        "drivers": 750,
+        "estimated_fj": 181430.083497,
+        "instances": 1091,
+        "pairs": 78,
+        "proof": "RTL SAT and launch equivalence",
+        "relay_fj": 113936.42928,
+        "relays": 613,
+        "sha256": "ab9f22dc942967726ee11398b273f8a04098cedc9be42e9e7deda1b2de6b642f",
+        "spines": 2,
+        "timing_fj": 25847.248216,
+        "tx": 50,
+        "tx2": 14,
+        "tx_fj": 5335.419163
+      }
+    },
+    "add8": {
+      "base": {
+        "area_um2": 4286.6112,
+        "capture_levels": [
+          [
+            8,
+            9
+          ]
+        ],
+        "depth": 8,
+        "drivers": 100,
+        "estimated_fj": 27107.923927,
+        "instances": 189,
+        "pairs": 16,
+        "proof": "RTL SAT",
+        "relay_fj": 15612.822283,
+        "relays": 84,
+        "sha256": "e567aa8ae385cb2f131114ef494aab5b8d502b65df72cc661154a3759dbc972d",
+        "spines": 1,
+        "timing_fj": 5568.2634,
+        "tx": 16,
+        "tx2": 0,
+        "tx_fj": 1151.418924
+      },
+      "lead1": {
+        "area_um2": 4116.448,
+        "capture_levels": [
+          [
+            7,
+            7
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        "depth": 8,
+        "drivers": 93,
+        "estimated_fj": 25598.61699,
+        "instances": 181,
+        "pairs": 16,
+        "proof": "RTL SAT and launch equivalence",
+        "relay_fj": 14311.75376,
+        "relays": 77,
+        "sha256": "fb574a4a9c3ce07f6938cbaec0a0e19e7f5eca33ae33b7935896789ab40d352e",
+        "spines": 1,
+        "timing_fj": 5425.601,
+        "tx": 16,
+        "tx2": 0,
+        "tx_fj": 1151.418924
+      },
+      "lead2": {
+        "area_um2": 3968.8064,
+        "capture_levels": [
+          [
+            6,
+            6
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        "depth": 8,
+        "drivers": 87,
+        "estimated_fj": 24282.830934,
+        "instances": 174,
+        "pairs": 16,
+        "proof": "RTL SAT and launch equivalence",
+        "relay_fj": 13196.552168,
+        "relays": 71,
+        "sha256": "03de286a2e668d158dca662fd4cd2a1d848d0a04a31a7437311eeb240a7458e1",
+        "spines": 1,
+        "timing_fj": 5282.938599,
+        "tx": 16,
+        "tx2": 0,
+        "tx_fj": 1151.418924
+      },
+      "strict": {
+        "area_um2": 4286.6112,
+        "capture_levels": [
+          [
+            8,
+            9
+          ]
+        ],
+        "depth": 8,
+        "drivers": 100,
+        "estimated_fj": 27107.923927,
+        "instances": 189,
+        "pairs": 16,
+        "proof": "RTL SAT and launch equivalence",
+        "relay_fj": 15612.822283,
+        "relays": 84,
+        "sha256": "e567aa8ae385cb2f131114ef494aab5b8d502b65df72cc661154a3759dbc972d",
+        "spines": 1,
+        "timing_fj": 5568.2634,
+        "tx": 16,
+        "tx2": 0,
+        "tx_fj": 1151.418924
+      }
+    },
+    "dot4": {
+      "base": {
+        "area_um2": 13050.016,
+        "capture_levels": [
+          [
+            12,
+            10
+          ]
+        ],
+        "depth": 12,
+        "drivers": 335,
+        "estimated_fj": 81251.382723,
+        "instances": 497,
+        "pairs": 32,
+        "proof": "weighted arithmetic and cell SAT",
+        "relay_fj": 28065.906723,
+        "relays": 151,
+        "sha256": "919d11261c0af5ba249f6f188515391b479dd59c68230c79f802871c2a0e6a39",
+        "spines": 1,
+        "timing_fj": 12188.176942,
+        "tx": 32,
+        "tx2": 0,
+        "tx_fj": 2302.837848
+      },
+      "lead1": {
+        "area_um2": 11148.192,
+        "capture_levels": [
+          [
+            10,
+            8
+          ],
+          [
+            11,
+            2
+          ]
+        ],
+        "depth": 11,
+        "drivers": 249,
+        "estimated_fj": 64289.228775,
+        "instances": 395,
+        "pairs": 64,
+        "proof": "weighted arithmetic and cell SAT and launch equivalence",
+        "relay_fj": 12081.350576,
+        "relays": 65,
+        "sha256": "c79ff97a26f45bebb2194aa17fb435ba0aaf6186625a494059547ec9f2190902",
+        "spines": 1,
+        "timing_fj": 10238.855752,
+        "tx": 0,
+        "tx2": 32,
+        "tx_fj": 3970.822916
+      },
+      "lead2": {
+        "area_um2": 10978.0288,
+        "capture_levels": [
+          [
+            9,
+            7
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            2
+          ]
+        ],
+        "depth": 11,
+        "drivers": 242,
+        "estimated_fj": 62779.921838,
+        "instances": 387,
+        "pairs": 64,
+        "proof": "weighted arithmetic and cell SAT and launch equivalence",
+        "relay_fj": 10780.282053,
+        "relays": 58,
+        "sha256": "34bb5911c5eac0ccf6da19749ff7c8199d1f3a007cef01c3940bda1e00e47bf6",
+        "spines": 1,
+        "timing_fj": 10096.193351,
+        "tx": 0,
+        "tx2": 32,
+        "tx_fj": 3970.822916
+      },
+      "strict": {
+        "area_um2": 11340.8768,
+        "capture_levels": [
+          [
+            11,
+            10
+          ]
+        ],
+        "depth": 11,
+        "drivers": 257,
+        "estimated_fj": 65992.056593,
+        "instances": 404,
+        "pairs": 64,
+        "proof": "weighted arithmetic and cell SAT and launch equivalence",
+        "relay_fj": 13568.286032,
+        "relays": 73,
+        "sha256": "ebcf7a07a19d445d97f817157c90ea435b3d6b5c3509787ab751a59c80bff1ae",
+        "spines": 1,
+        "timing_fj": 10381.518152,
+        "tx": 0,
+        "tx2": 32,
+        "tx_fj": 3970.822916
+      }
+    },
+    "rv32": {
+      "base": {
+        "area_um2": 35806.8416,
+        "capture_levels": [
+          [
+            15,
+            32
+          ]
+        ],
+        "depth": 15,
+        "drivers": 1093,
+        "estimated_fj": 260368.987438,
+        "instances": 1579,
+        "pairs": 65,
+        "proof": "RTL SAT",
+        "relay_fj": 171926.912046,
+        "relays": 925,
+        "sha256": "e1c0ec23f433c0b30144e6be85f18f3940b6b607129824ca0a21b54cf8a17ed1",
+        "spines": 3,
+        "timing_fj": 38459.757728,
+        "tx": 65,
+        "tx2": 0,
+        "tx_fj": 4677.639379
+      },
+      "lead1": {
+        "area_um2": 31707.9104,
+        "capture_levels": [
+          [
+            12,
+            24
+          ],
+          [
+            13,
+            8
+          ]
+        ],
+        "depth": 13,
+        "drivers": 935,
+        "estimated_fj": 225036.172407,
+        "instances": 1377,
+        "pairs": 68,
+        "proof": "RTL SAT and launch equivalence",
+        "relay_fj": 142559.936799,
+        "relays": 767,
+        "sha256": "210e4266a9fcd4d397184ad317f320cad438a61a1f4ecf9a55329bdca9889bcf",
+        "spines": 3,
+        "timing_fj": 33823.180946,
+        "tx": 64,
+        "tx2": 2,
+        "tx_fj": 4853.852128
+      },
+      "lead2": {
+        "area_um2": 31460.1728,
+        "capture_levels": [
+          [
+            11,
+            11
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            8
+          ]
+        ],
+        "depth": 13,
+        "drivers": 924,
+        "estimated_fj": 222907.442714,
+        "instances": 1366,
+        "pairs": 68,
+        "proof": "RTL SAT and launch equivalence",
+        "relay_fj": 140515.400548,
+        "relays": 756,
+        "sha256": "f5f897c77e79e1ad37dafcd2d26797ddc4b4a9313fec2023f72d42726c386697",
+        "spines": 3,
+        "timing_fj": 33823.180946,
+        "tx": 64,
+        "tx2": 2,
+        "tx_fj": 4853.852128
+      },
+      "strict": {
+        "area_um2": 32285.9648,
+        "capture_levels": [
+          [
+            13,
+            32
+          ]
+        ],
+        "depth": 13,
+        "drivers": 959,
+        "estimated_fj": 230144.65586,
+        "instances": 1404,
+        "pairs": 68,
+        "proof": "RTL SAT and launch equivalence",
+        "relay_fj": 147020.743166,
+        "relays": 791,
+        "sha256": "283e2dd7fbde2f8567b50a542aae032b47668181459dce886e91197cbf237f6b",
+        "spines": 3,
+        "timing_fj": 34251.168148,
+        "tx": 64,
+        "tx2": 2,
+        "tx_fj": 4853.852128
+      }
+    },
+    "tiled": {
+      "base": {
+        "area_um2": 51989.8624,
+        "capture_levels": [
+          [
+            13,
+            40
+          ]
+        ],
+        "depth": 13,
+        "drivers": 1432,
+        "estimated_fj": 337801.576466,
+        "instances": 2024,
+        "pairs": 64,
+        "proof": "weighted arithmetic and cell SAT",
+        "relay_fj": 129363.384631,
+        "relays": 696,
+        "sha256": "7ba1ec6613acaf9608ec3d688a81141155c1e38565ad43f75d464ace30fb85ba",
+        "spines": 4,
+        "timing_fj": 48849.474192,
+        "tx": 64,
+        "tx2": 0,
+        "tx_fj": 4605.675696
+      },
+      "lead1": {
+        "area_um2": 44592.768,
+        "capture_levels": [
+          [
+            10,
+            32
+          ],
+          [
+            11,
+            8
+          ]
+        ],
+        "depth": 11,
+        "drivers": 996,
+        "estimated_fj": 257156.9151,
+        "instances": 1580,
+        "pairs": 256,
+        "proof": "weighted arithmetic and cell SAT and launch equivalence",
+        "relay_fj": 48325.402305,
+        "relays": 260,
+        "sha256": "efeb9dd411d05709e25e98c66697d871ff86944621ff214c8d3310302d769a98",
+        "spines": 4,
+        "timing_fj": 40955.423007,
+        "tx": 0,
+        "tx2": 128,
+        "tx_fj": 15883.291664
+      },
+      "lead2": {
+        "area_um2": 43912.1152,
+        "capture_levels": [
+          [
+            9,
+            28
+          ],
+          [
+            10,
+            4
+          ],
+          [
+            11,
+            8
+          ]
+        ],
+        "depth": 11,
+        "drivers": 968,
+        "estimated_fj": 251119.687353,
+        "instances": 1548,
+        "pairs": 256,
+        "proof": "weighted arithmetic and cell SAT and launch equivalence",
+        "relay_fj": 43121.12821,
+        "relays": 232,
+        "sha256": "5f0e1e15bae245584c277a80175b33d94980759e646cad48d0a74d018acb7591",
+        "spines": 4,
+        "timing_fj": 40384.773404,
+        "tx": 0,
+        "tx2": 128,
+        "tx_fj": 15883.291664
+      },
+      "strict": {
+        "area_um2": 45363.5072,
+        "capture_levels": [
+          [
+            11,
+            40
+          ]
+        ],
+        "depth": 11,
+        "drivers": 1028,
+        "estimated_fj": 263968.226371,
+        "instances": 1616,
+        "pairs": 256,
+        "proof": "weighted arithmetic and cell SAT and launch equivalence",
+        "relay_fj": 54273.144127,
+        "relays": 292,
+        "sha256": "2d880f6ae3756bfedc2d2a7412953ace68dbc860db2f513396d4494675db5352",
+        "spines": 4,
+        "timing_fj": 41526.07261,
+        "tx": 0,
+        "tx2": 128,
+        "tx_fj": 15883.291664
+      }
+    }
+  },
+  "lef_sha256": {
+    "folded.lef": "667734e78e21c715287ecee7947e31e6e6216fd0a8900a8ff7e80cdd8ca288f7",
+    "narrow.lef": "e4e3a056e5ff40811cbc058c15877d2471beedda610fa341ce8b151462430e09"
+  },
+  "model_sha256": "60db7ca6a2ced3c99783e334b7d4132ffdf574a8b440f6922a7240c963f15ecb"
+}

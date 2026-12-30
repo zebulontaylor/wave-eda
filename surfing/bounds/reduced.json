@@ -1,0 +1,746 @@
+{
+  "cut": [
+    1553,
+    1554,
+    1602,
+    1603,
+    1604,
+    1648,
+    1649,
+    1650,
+    1651,
+    1652,
+    1696,
+    1697,
+    1698,
+    1699,
+    1740,
+    1751,
+    1752
+  ],
+  "words": [
+    0,
+    140475495365139
+  ],
+  "stream": [
+    0,
+    140475495365139,
+    18446744073709551615,
+    140475495365139,
+    0
+  ],
+  "fast_slow_sites": {
+    "nominal": [
+      [],
+      []
+    ],
+    "three": [
+      [
+        1495,
+        1554,
+        1604
+      ],
+      []
+    ],
+    "seven": [
+      [
+        1423,
+        1427,
+        1495
+      ],
+      [
+        1233,
+        1418,
+        1490,
+        1550
+      ]
+    ],
+    "data": [
+      [
+        1423,
+        1427,
+        1495,
+        1554,
+        1604
+      ],
+      [
+        513,
+        1233,
+        1334,
+        1418,
+        1490,
+        1550,
+        1602,
+        1649
+      ]
+    ]
+  },
+  "cases": [
+    {
+      "corner": "ss",
+      "profile": "fanout/1.15",
+      "period_ps": 2600,
+      "sha256": {
+        "graph": "12a2879446b6c22079a0afbb55c06bd7cfe235b7216236ee8c66226348bf9c9f",
+        "cells": "caa9c5e97cd48b7eadcdb0a7b440ecd5c8544bdc6e665a89ac810fa5cadf5d31",
+        "chain": "20031ae4c8d30852f5ceb45c6bd05ce7ef13673826c87b15b1d84b2bba9fd451",
+        "io": "1e29fb5331f0a512e4b62ce8807dea33d64f811cfb2b9bf4578c1d9d38274f67"
+      },
+      "tests": {
+        "nominal": {
+          "pair": {
+            "data_ppm": 0,
+            "timing_ppm": 0,
+            "passed": true,
+            "first_failure": null,
+            "outside_table": 0,
+            "pattern": "100",
+            "active_pins": [
+              1604,
+              1602
+            ],
+            "rise_ps": [
+              3176.512067,
+              3164.291382,
+              3334.573108
+            ],
+            "width_ps": [
+              513.927825,
+              513.865488,
+              570.320861
+            ],
+            "phase_ps": 90.764108,
+            "overlap_ps": 343.583762,
+            "required_ps": 212.0,
+            "margin_ps": 131.583762,
+            "min_setup_ps": 581.560408
+          },
+          "single_word_failure": null,
+          "target_skew_ps": 170.281726,
+          "skew_limit_ps": 118,
+          "clipped_head_start_ps": {
+            "1550": 126.223703,
+            "1602": 137.60245,
+            "1649": 170.281726
+          },
+          "five_word_stream": {
+            "errors": {},
+            "outside_table": 0,
+            "expected_1740": [
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        "three": {
+          "pair": {
+            "data_ppm": 50000,
+            "timing_ppm": 50000,
+            "passed": false,
+            "first_failure": {
+              "check": "overlap",
+              "launch": 1,
+              "node": 1649,
+              "margin_ps": -8.461663
+            },
+            "outside_table": 0,
+            "pattern": "100",
+            "active_pins": [
+              1604,
+              1602
+            ],
+            "rise_ps": [
+              3176.512067,
+              3050.035447,
+              3334.573108
+            ],
+            "width_ps": [
+              513.927825,
+              488.075999,
+              570.320861
+            ],
+            "phase_ps": 90.764108,
+            "overlap_ps": 203.538337,
+            "required_ps": 212.0,
+            "margin_ps": -8.461663,
+            "min_setup_ps": 581.560408
+          },
+          "single_word_failure": {
+            "check": "overlap",
+            "launch": 0,
+            "node": 1649,
+            "margin_ps": -8.459311
+          },
+          "target_skew_ps": 284.537662,
+          "skew_limit_ps": 118,
+          "clipped_head_start_ps": {
+            "1550": 126.223703,
+            "1602": 137.60245,
+            "1649": 284.537662
+          },
+          "five_word_stream": {
+            "errors": {
+              "overlap": 2
+            },
+            "outside_table": 0,
+            "expected_1740": [
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "passing_subsets": {
+            "count": 7,
+            "sizes": [
+              0,
+              1,
+              2
+            ],
+            "lowest_target_margin_ps": 16.037347
+          }
+        },
+        "seven": {
+          "pair": {
+            "data_ppm": 50000,
+            "timing_ppm": 50000,
+            "passed": false,
+            "first_failure": {
+              "check": "overlap",
+              "launch": 1,
+              "node": 1649,
+              "margin_ps": -4.032493
+            },
+            "outside_table": 0,
+            "pattern": "100",
+            "active_pins": [
+              1604,
+              1602
+            ],
+            "rise_ps": [
+              3176.512067,
+              3112.557363,
+              3417.711037
+            ],
+            "width_ps": [
+              513.927825,
+              513.121181,
+              556.68739
+            ],
+            "phase_ps": 173.902037,
+            "overlap_ps": 207.967507,
+            "required_ps": 212.0,
+            "margin_ps": -4.032493,
+            "min_setup_ps": 498.86242
+          },
+          "single_word_failure": {
+            "check": "overlap",
+            "launch": 0,
+            "node": 1649,
+            "margin_ps": -4.033427
+          },
+          "target_skew_ps": 305.153675,
+          "skew_limit_ps": 118,
+          "clipped_head_start_ps": {
+            "1418": 118.678721,
+            "1490": 141.310348,
+            "1550": 194.657827,
+            "1602": 223.565414,
+            "1649": 305.153675
+          },
+          "five_word_stream": {
+            "errors": {
+              "overlap": 2
+            },
+            "outside_table": 0,
+            "expected_1740": [
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "passing_subsets": {
+            "count": 127,
+            "sizes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "lowest_target_margin_ps": 10.162923
+          }
+        },
+        "data": {
+          "pair": {
+            "data_ppm": 50000,
+            "timing_ppm": 0,
+            "passed": false,
+            "first_failure": {
+              "check": "overlap",
+              "launch": 1,
+              "node": 1649,
+              "margin_ps": -2.020527
+            },
+            "outside_table": 0,
+            "pattern": "100",
+            "active_pins": [
+              1604,
+              1602
+            ],
+            "rise_ps": [
+              3176.512067,
+              3132.252417,
+              3399.620733
+            ],
+            "width_ps": [
+              513.927825,
+              487.94779,
+              590.167057
+            ],
+            "phase_ps": 155.811733,
+            "overlap_ps": 220.579473,
+            "required_ps": 222.6,
+            "margin_ps": -2.020527,
+            "min_setup_ps": 505.561229
+          },
+          "single_word_failure": {
+            "check": "overlap",
+            "launch": 0,
+            "node": 1649,
+            "margin_ps": -2.017419
+          },
+          "target_skew_ps": 267.368317,
+          "skew_limit_ps": 118,
+          "clipped_head_start_ps": {
+            "1490": 118.963407,
+            "1550": 167.973562,
+            "1602": 191.77396,
+            "1649": 267.368317
+          },
+          "five_word_stream": {
+            "errors": {
+              "overlap": 2
+            },
+            "outside_table": 0,
+            "expected_1740": [
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "passing_subsets": {
+            "count": 13,
+            "sizes": [
+              12
+            ],
+            "lowest_target_margin_ps": 0.414358
+          }
+        },
+        "strong": {
+          "pair": {
+            "data_ppm": 50000,
+            "timing_ppm": 50000,
+            "passed": false,
+            "first_failure": {
+              "check": "overlap",
+              "launch": 1,
+              "node": 1649,
+              "margin_ps": -113.738464
+            },
+            "outside_table": 0,
+            "pattern": "100",
+            "active_pins": [
+              1604,
+              1602
+            ],
+            "rise_ps": [
+              3227.849157,
+              3062.033956,
+              3475.622679
+            ],
+            "width_ps": [
+              513.610007,
+              511.85026,
+              546.193596
+            ],
+            "phase_ps": 231.813679,
+            "overlap_ps": 98.261536,
+            "required_ps": 212.0,
+            "margin_ps": -113.738464,
+            "min_setup_ps": 440.822602
+          },
+          "single_word_failure": {
+            "check": "overlap",
+            "launch": 0,
+            "node": 1649,
+            "margin_ps": -113.738858
+          },
+          "target_skew_ps": 413.588724,
+          "skew_limit_ps": 118,
+          "clipped_head_start_ps": {
+            "1550": 133.107365,
+            "1602": 298.174504,
+            "1649": 413.588724
+          },
+          "five_word_stream": {
+            "errors": {
+              "overlap": 2
+            },
+            "outside_table": 0,
+            "expected_1740": [
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "corner": "ss",
+      "profile": "fanout/1.15/2450",
+      "period_ps": 2450,
+      "sha256": {
+        "graph": "12a2879446b6c22079a0afbb55c06bd7cfe235b7216236ee8c66226348bf9c9f",
+        "cells": "caa9c5e97cd48b7eadcdb0a7b440ecd5c8544bdc6e665a89ac810fa5cadf5d31",
+        "chain": "b37b2757fd02bddd076e33780ccdb6601e65c07117de011439169bcfdedc8b11",
+        "io": "0a79cea1d147b7df1930544a74fd4049849fe95c59602df90d510b06aa6a2c09"
+      },
+      "tests": {
+        "nominal": {
+          "pair": {
+            "data_ppm": 0,
+            "timing_ppm": 0,
+            "passed": true,
+            "first_failure": null,
+            "outside_table": 0,
+            "pattern": "100",
+            "active_pins": [
+              1604,
+              1602
+            ],
+            "rise_ps": [
+              3176.499496,
+              3164.265247,
+              3334.49769
+            ],
+            "width_ps": [
+              513.927489,
+              513.86449,
+              570.326326
+            ],
+            "phase_ps": 90.70569,
+            "overlap_ps": 343.632046,
+            "required_ps": 212.0,
+            "margin_ps": 131.632046,
+            "min_setup_ps": 281.632303
+          },
+          "single_word_failure": null,
+          "target_skew_ps": 170.232443,
+          "skew_limit_ps": 118,
+          "clipped_head_start_ps": {
+            "1550": 126.196139,
+            "1602": 137.564822,
+            "1649": 170.232443
+          },
+          "five_word_stream": {
+            "errors": {},
+            "outside_table": 0,
+            "expected_1740": [
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        "three": {
+          "pair": {
+            "data_ppm": 50000,
+            "timing_ppm": 50000,
+            "passed": false,
+            "first_failure": {
+              "check": "overlap",
+              "launch": 1,
+              "node": 1649,
+              "margin_ps": -8.396782
+            },
+            "outside_table": 0,
+            "pattern": "100",
+            "active_pins": [
+              1604,
+              1602
+            ],
+            "rise_ps": [
+              3176.499496,
+              3050.024267,
+              3334.49769
+            ],
+            "width_ps": [
+              513.927489,
+              488.076641,
+              570.326326
+            ],
+            "phase_ps": 90.70569,
+            "overlap_ps": 203.603218,
+            "required_ps": 212.0,
+            "margin_ps": -8.396782,
+            "min_setup_ps": 281.632303
+          },
+          "single_word_failure": {
+            "check": "overlap",
+            "launch": 0,
+            "node": 1649,
+            "margin_ps": -8.395163
+          },
+          "target_skew_ps": 284.473423,
+          "skew_limit_ps": 118,
+          "clipped_head_start_ps": {
+            "1550": 126.196139,
+            "1602": 137.564822,
+            "1649": 284.473423
+          },
+          "five_word_stream": {
+            "errors": {
+              "overlap": 2
+            },
+            "outside_table": 0,
+            "expected_1740": [
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "passing_subsets": {
+            "count": 7,
+            "sizes": [
+              0,
+              1,
+              2
+            ],
+            "lowest_target_margin_ps": 16.079706
+          }
+        },
+        "seven": {
+          "pair": {
+            "data_ppm": 50000,
+            "timing_ppm": 50000,
+            "passed": false,
+            "first_failure": {
+              "check": "overlap",
+              "launch": 1,
+              "node": 1649,
+              "margin_ps": -4.083441
+            },
+            "outside_table": 0,
+            "pattern": "100",
+            "active_pins": [
+              1604,
+              1602
+            ],
+            "rise_ps": [
+              3176.499496,
+              3112.471172,
+              3417.672594
+            ],
+            "width_ps": [
+              513.927489,
+              513.117981,
+              556.705003
+            ],
+            "phase_ps": 173.880594,
+            "overlap_ps": 207.916559,
+            "required_ps": 212.0,
+            "margin_ps": -4.083441,
+            "min_setup_ps": 198.900988
+          },
+          "single_word_failure": {
+            "check": "overlap",
+            "launch": 0,
+            "node": 1649,
+            "margin_ps": -4.08521
+          },
+          "target_skew_ps": 305.201422,
+          "skew_limit_ps": 118,
+          "clipped_head_start_ps": {
+            "1418": 118.690135,
+            "1490": 141.342455,
+            "1550": 194.667716,
+            "1602": 223.569438,
+            "1649": 305.201422
+          },
+          "five_word_stream": {
+            "errors": {
+              "overlap": 2
+            },
+            "outside_table": 0,
+            "expected_1740": [
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "passing_subsets": {
+            "count": 127,
+            "sizes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "lowest_target_margin_ps": 10.113556
+          }
+        },
+        "data": {
+          "pair": {
+            "data_ppm": 50000,
+            "timing_ppm": 0,
+            "passed": false,
+            "first_failure": {
+              "check": "overlap",
+              "launch": 1,
+              "node": 1649,
+              "margin_ps": -1.944017
+            },
+            "outside_table": 0,
+            "pattern": "100",
+            "active_pins": [
+              1604,
+              1602
+            ],
+            "rise_ps": [
+              3176.499496,
+              3132.220645,
+              3399.511448
+            ],
+            "width_ps": [
+              513.927489,
+              487.946786,
+              590.198992
+            ],
+            "phase_ps": 155.719448,
+            "overlap_ps": 220.655983,
+            "required_ps": 222.6,
+            "margin_ps": -1.944017,
+            "min_setup_ps": 205.670889
+          },
+          "single_word_failure": {
+            "check": "overlap",
+            "launch": 0,
+            "node": 1649,
+            "margin_ps": -1.940403
+          },
+          "target_skew_ps": 267.290803,
+          "skew_limit_ps": 118,
+          "clipped_head_start_ps": {
+            "1490": 118.926998,
+            "1550": 167.913911,
+            "1602": 191.70391,
+            "1649": 267.290803
+          },
+          "five_word_stream": {
+            "errors": {
+              "overlap": 2
+            },
+            "outside_table": 0,
+            "expected_1740": [
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "passing_subsets": {
+            "count": 13,
+            "sizes": [
+              12
+            ],
+            "lowest_target_margin_ps": 0.503711
+          }
+        },
+        "strong": {
+          "pair": {
+            "data_ppm": 50000,
+            "timing_ppm": 50000,
+            "passed": false,
+            "first_failure": {
+              "check": "overlap",
+              "launch": 1,
+              "node": 1649,
+              "margin_ps": -113.765265
+            },
+            "outside_table": 0,
+            "pattern": "100",
+            "active_pins": [
+              1604,
+              1602
+            ],
+            "rise_ps": [
+              3227.824596,
+              3061.979592,
+              3475.591806
+            ],
+            "width_ps": [
+              513.610751,
+              511.846948,
+              546.210013
+            ],
+            "phase_ps": 231.799806,
+            "overlap_ps": 98.234735,
+            "required_ps": 212.0,
+            "margin_ps": -113.765265,
+            "min_setup_ps": 140.853541
+          },
+          "single_word_failure": {
+            "check": "overlap",
+            "launch": 0,
+            "node": 1649,
+            "margin_ps": -113.76652
+          },
+          "target_skew_ps": 413.612213,
+          "skew_limit_ps": 118,
+          "clipped_head_start_ps": {
+            "1550": 133.088342,
+            "1602": 298.230752,
+            "1649": 413.612213
+          },
+          "five_word_stream": {
+            "errors": {
+              "overlap": 2
+            },
+            "outside_table": 0,
+            "expected_1740": [
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

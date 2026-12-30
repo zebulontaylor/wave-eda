@@ -1,0 +1,288 @@
+{
+  "case": "tail440",
+  "words_hex": [
+    "eb8810be2935ded1",
+    "3c2bada7e192212c",
+    "976172cf1220ce6e",
+    "e0818ac3f71f74a9",
+    "5feaf4bad9b94000",
+    "a8da80668f5a3280",
+    "1009200b30034007",
+    "1009200b30034006"
+  ],
+  "selected": {
+    "setup": {
+      "stream": "long",
+      "index": 4639,
+      "trial_index": 2,
+      "gate": 1231,
+      "q_bit": 18,
+      "margin_ps": -14.439,
+      "changed": true,
+      "predicted_rise_ps": 1255.49,
+      "predicted_width_ps": 181.56,
+      "predicted_reset_margin_ps": -103.644
+    },
+    "hold": {
+      "stream": "long",
+      "index": 7705,
+      "trial_index": 5,
+      "gate": 1179,
+      "q_bit": 3,
+      "margin_ps": 61.232,
+      "changed": false,
+      "predicted_rise_ps": 979.641,
+      "predicted_width_ps": 280.973,
+      "predicted_reset_margin_ps": 34.917
+    }
+  },
+  "original_sha256": "b8cc51c1828c7a38f6817673073fa68b731fd3a3f1a2cf53cdb636c5f82d4aa9",
+  "deck_sha256": "66c00c59af35e5ff9474616289fcfc9cae040a6ff72488f5a05b995c3accafcf",
+  "predicted_read": {
+    "read_ps": 1500,
+    "wrong_index": 0,
+    "setup": {
+      "errors": 0,
+      "launches": 0,
+      "worst": {
+        "pin": 1231,
+        "launch": 2,
+        "packed_hex": [
+          "3c2bada7e192212c",
+          "976172cf1220ce6e"
+        ],
+        "ps": 24.51
+      }
+    },
+    "hold": {
+      "errors": 0,
+      "launches": 0,
+      "worst": {
+        "pin": 1179,
+        "launch": 5,
+        "packed_hex": [
+          "5feaf4bad9b94000",
+          "a8da80668f5a3280"
+        ],
+        "ps": 19.641
+      }
+    },
+    "within_20ps_guard": 1
+  },
+  "selection_case": "tail480",
+  "alternate_reads": [
+    {
+      "read_ps": 1480,
+      "wrong_index": 0,
+      "setup": {
+        "errors": 0,
+        "launches": 0,
+        "worst": {
+          "pin": 1231,
+          "launch": 2,
+          "packed_hex": [
+            "3c2bada7e192212c",
+            "976172cf1220ce6e"
+          ],
+          "ps": 4.51
+        }
+      },
+      "hold": {
+        "errors": 0,
+        "launches": 0,
+        "worst": {
+          "pin": 1179,
+          "launch": 5,
+          "packed_hex": [
+            "5feaf4bad9b94000",
+            "a8da80668f5a3280"
+          ],
+          "ps": 39.641
+        }
+      },
+      "within_20ps_guard": 1
+    },
+    {
+      "read_ps": 1490,
+      "wrong_index": 0,
+      "setup": {
+        "errors": 0,
+        "launches": 0,
+        "worst": {
+          "pin": 1231,
+          "launch": 2,
+          "packed_hex": [
+            "3c2bada7e192212c",
+            "976172cf1220ce6e"
+          ],
+          "ps": 14.51
+        }
+      },
+      "hold": {
+        "errors": 0,
+        "launches": 0,
+        "worst": {
+          "pin": 1179,
+          "launch": 5,
+          "packed_hex": [
+            "5feaf4bad9b94000",
+            "a8da80668f5a3280"
+          ],
+          "ps": 29.641
+        }
+      },
+      "within_20ps_guard": 1
+    },
+    {
+      "read_ps": 1510,
+      "wrong_index": 0,
+      "setup": {
+        "errors": 0,
+        "launches": 0,
+        "worst": {
+          "pin": 1231,
+          "launch": 2,
+          "packed_hex": [
+            "3c2bada7e192212c",
+            "976172cf1220ce6e"
+          ],
+          "ps": 34.51
+        }
+      },
+      "hold": {
+        "errors": 0,
+        "launches": 0,
+        "worst": {
+          "pin": 1179,
+          "launch": 5,
+          "packed_hex": [
+            "5feaf4bad9b94000",
+            "a8da80668f5a3280"
+          ],
+          "ps": 9.641
+        }
+      },
+      "within_20ps_guard": 5
+    },
+    {
+      "read_ps": 1520,
+      "wrong_index": 0,
+      "setup": {
+        "errors": 0,
+        "launches": 0,
+        "worst": {
+          "pin": 1231,
+          "launch": 2,
+          "packed_hex": [
+            "3c2bada7e192212c",
+            "976172cf1220ce6e"
+          ],
+          "ps": 44.51
+        }
+      },
+      "hold": {
+        "errors": 1,
+        "launches": 1,
+        "worst": {
+          "pin": 1179,
+          "launch": 5,
+          "packed_hex": [
+            "5feaf4bad9b94000",
+            "a8da80668f5a3280"
+          ],
+          "ps": -0.359
+        },
+        "first": {
+          "pin": 1179,
+          "launch": 5,
+          "packed_hex": [
+            "5feaf4bad9b94000",
+            "a8da80668f5a3280"
+          ],
+          "ps": -0.359
+        }
+      },
+      "within_20ps_guard": 25
+    },
+    {
+      "read_ps": 1538,
+      "wrong_index": 0,
+      "setup": {
+        "errors": 0,
+        "launches": 0,
+        "worst": {
+          "pin": 1231,
+          "launch": 2,
+          "packed_hex": [
+            "3c2bada7e192212c",
+            "976172cf1220ce6e"
+          ],
+          "ps": 62.51
+        }
+      },
+      "hold": {
+        "errors": 19,
+        "launches": 7,
+        "worst": {
+          "pin": 1179,
+          "launch": 5,
+          "packed_hex": [
+            "5feaf4bad9b94000",
+            "a8da80668f5a3280"
+          ],
+          "ps": -18.359
+        },
+        "first": {
+          "pin": 1191,
+          "launch": 1,
+          "packed_hex": [
+            "eb8810be2935ded1",
+            "3c2bada7e192212c"
+          ],
+          "ps": -0.795
+        }
+      },
+      "within_20ps_guard": 47
+    },
+    {
+      "read_ps": 1540,
+      "wrong_index": 0,
+      "setup": {
+        "errors": 0,
+        "launches": 0,
+        "worst": {
+          "pin": 1231,
+          "launch": 2,
+          "packed_hex": [
+            "3c2bada7e192212c",
+            "976172cf1220ce6e"
+          ],
+          "ps": 64.51
+        }
+      },
+      "hold": {
+        "errors": 25,
+        "launches": 7,
+        "worst": {
+          "pin": 1179,
+          "launch": 5,
+          "packed_hex": [
+            "5feaf4bad9b94000",
+            "a8da80668f5a3280"
+          ],
+          "ps": -20.359
+        },
+        "first": {
+          "pin": 1179,
+          "launch": 1,
+          "packed_hex": [
+            "eb8810be2935ded1",
+            "3c2bada7e192212c"
+          ],
+          "ps": -0.873
+        }
+      },
+      "within_20ps_guard": 56
+    }
+  ]
+}

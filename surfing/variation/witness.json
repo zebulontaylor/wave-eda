@@ -1,0 +1,261 @@
+[
+  {
+    "corner": "ss",
+    "period_ps": 2450,
+    "mode": "differential",
+    "percent": 5,
+    "target": 0,
+    "gate": {
+      "id": 1740,
+      "op": "sxor",
+      "level": 14,
+      "args": [
+        1697,
+        1699
+      ]
+    },
+    "frames": [
+      {
+        "launch": 0,
+        "word": "0x7f4a7c159e3779b9",
+        "root_ps": 300,
+        "inputs": [
+          {
+            "node": 1697,
+            "bit": 0,
+            "rise_ps": 3504.758321,
+            "width_ps": 515.588473
+          },
+          {
+            "node": 1699,
+            "bit": 0,
+            "rise_ps": 3807.38984,
+            "width_ps": 473.528394
+          }
+        ],
+        "output": {
+          "node": 1740,
+          "bit": 0,
+          "rise_ps": 3994.909643,
+          "width_ps": 492.331148
+        },
+        "fast_rise_ps": 3499.754793,
+        "measured_width_ps": 756.596,
+        "estimated_width_ps": 718.7662
+      },
+      {
+        "launch": 1,
+        "word": "0x8c30f18865f6590a",
+        "root_ps": 2750,
+        "inputs": [
+          {
+            "node": 1697,
+            "bit": 0,
+            "rise_ps": 3494.647068,
+            "width_ps": 516.258446
+          },
+          {
+            "node": 1699,
+            "bit": 0,
+            "rise_ps": 3761.098842,
+            "width_ps": 478.958569
+          }
+        ],
+        "output": {
+          "node": 1740,
+          "bit": 0,
+          "rise_ps": 3948.578101,
+          "width_ps": 499.704387
+        },
+        "fast_rise_ps": 3499.770793,
+        "measured_width_ps": 756.596,
+        "estimated_width_ps": 718.7662
+      }
+    ]
+  },
+  {
+    "corner": "ss",
+    "period_ps": 2450,
+    "mode": "common",
+    "percent": 5,
+    "target": 410,
+    "gate": {
+      "id": 1752,
+      "op": "sbuf",
+      "level": 14,
+      "args": [
+        1698
+      ]
+    },
+    "frames": [
+      {
+        "launch": 409,
+        "word": "0xbe054e4b82654542",
+        "root_ps": 1002350,
+        "inputs": [
+          {
+            "node": 1698,
+            "bit": 0,
+            "rise_ps": 3755.995827,
+            "width_ps": 568.375271
+          }
+        ],
+        "output": {
+          "node": 1752,
+          "bit": 0,
+          "rise_ps": 3980.592696,
+          "width_ps": 492.04151
+        },
+        "fast_rise_ps": 3868.147207,
+        "measured_width_ps": 756.629,
+        "estimated_width_ps": 794.46045
+      },
+      {
+        "launch": 410,
+        "word": "0x5b15ef4a1a089f48",
+        "root_ps": 1004800,
+        "inputs": [
+          {
+            "node": 1698,
+            "bit": 0,
+            "rise_ps": 3988.501722,
+            "width_ps": 569.567872
+          }
+        ],
+        "output": {
+          "node": 1752,
+          "bit": 0,
+          "rise_ps": 4173.48574,
+          "width_ps": 490.669434
+        },
+        "fast_rise_ps": 3868.147207,
+        "measured_width_ps": 756.629,
+        "estimated_width_ps": 794.46045
+      },
+      {
+        "launch": 411,
+        "word": "0x4d976ab7a71e5c76",
+        "root_ps": 1007250,
+        "inputs": [
+          {
+            "node": 1698,
+            "bit": 0,
+            "rise_ps": 3816.462004,
+            "width_ps": 563.383874
+          }
+        ],
+        "output": {
+          "node": 1752,
+          "bit": 0,
+          "rise_ps": 4024.267987,
+          "width_ps": 492.396181
+        },
+        "fast_rise_ps": 3868.147207,
+        "measured_width_ps": 756.629,
+        "estimated_width_ps": 794.46045
+      }
+    ]
+  },
+  {
+    "corner": "ff",
+    "period_ps": 550,
+    "mode": "differential",
+    "percent": -5,
+    "target": 10,
+    "gate": {
+      "id": 1740,
+      "op": "sxor",
+      "level": 14,
+      "args": [
+        1697,
+        1699
+      ]
+    },
+    "frames": [
+      {
+        "launch": 9,
+        "word": "0xae8955c0a02f94c4",
+        "root_ps": 5250,
+        "inputs": [
+          {
+            "node": 1697,
+            "bit": 0,
+            "rise_ps": 760.428465,
+            "width_ps": 84.425497
+          },
+          {
+            "node": 1699,
+            "bit": 0,
+            "rise_ps": 785.744708,
+            "width_ps": 95.31304
+          }
+        ],
+        "output": {
+          "node": 1740,
+          "bit": 0,
+          "rise_ps": 826.864891,
+          "width_ps": 84.412291
+        },
+        "fast_rise_ps": 836.854948,
+        "measured_width_ps": 135.393,
+        "estimated_width_ps": 142.16265
+      },
+      {
+        "launch": 10,
+        "word": "0xc3b493622dc87aed",
+        "root_ps": 5800,
+        "inputs": [
+          {
+            "node": 1697,
+            "bit": 0,
+            "rise_ps": 736.887568,
+            "width_ps": 90.53399
+          },
+          {
+            "node": 1699,
+            "bit": 0,
+            "rise_ps": 795.888578,
+            "width_ps": 96.443453
+          }
+        ],
+        "output": {
+          "node": 1740,
+          "bit": 0,
+          "rise_ps": 836.223807,
+          "width_ps": 84.329344
+        },
+        "fast_rise_ps": 836.854948,
+        "measured_width_ps": 135.393,
+        "estimated_width_ps": 142.16265
+      },
+      {
+        "launch": 11,
+        "word": "0x9f964ed77660f158",
+        "root_ps": 6350,
+        "inputs": [
+          {
+            "node": 1697,
+            "bit": 0,
+            "rise_ps": 736.396453,
+            "width_ps": 90.672424
+          },
+          {
+            "node": 1699,
+            "bit": 0,
+            "rise_ps": 791.501164,
+            "width_ps": 95.902857
+          }
+        ],
+        "output": {
+          "node": 1740,
+          "bit": 0,
+          "rise_ps": 832.170219,
+          "width_ps": 84.032609
+        },
+        "fast_rise_ps": 836.854948,
+        "measured_width_ps": 135.393,
+        "estimated_width_ps": 142.16265
+      }
+    ]
+  }
+]

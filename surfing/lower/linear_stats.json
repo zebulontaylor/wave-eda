@@ -1,0 +1,306 @@
+{
+  "capture_lead": 0,
+  "cases": {
+    "alpha_wave": {
+      "inputs": 10,
+      "outputs": 10,
+      "packed": {
+        "components_fj": {
+          "assist": 1018.650309,
+          "logic": 75.637462,
+          "relays": 760.035847,
+          "surf_rx": 551.983958,
+          "surf_tx": 719.636827,
+          "timing": 1514.216628,
+          "wire": 310.270824
+        },
+        "components_um2": {
+          "io": 775.744,
+          "logic": 35.0336,
+          "relays": 202.6944,
+          "timing": 252.7424
+        },
+        "core_area_um2": 1266.2144,
+        "counts": {
+          "sbuf": 9,
+          "sxor": 1
+        },
+        "depth": 1,
+        "energy_model_sha256": "60db7ca6a2ced3c99783e334b7d4132ffdf574a8b440f6922a7240c963f15ecb",
+        "estimated_fj": 4950.431856,
+        "graph_sha256": "0a8c8604bed8532bef4f9c2382979a85ecd4f83a18fc0567af50be0903b56f46",
+        "nodes": 10,
+        "physical_pairs": 10,
+        "registered_area_um2": 2135.7984,
+        "spines": 1
+      },
+      "shared": {
+        "components_fj": {
+          "assist": 1018.650309,
+          "logic": 75.637462,
+          "relays": 760.035847,
+          "surf_rx": 551.983958,
+          "surf_tx": 719.636827,
+          "timing": 1514.216628,
+          "wire": 310.270824
+        },
+        "components_um2": {
+          "io": 775.744,
+          "logic": 35.0336,
+          "relays": 202.6944,
+          "timing": 252.7424
+        },
+        "core_area_um2": 1266.2144,
+        "counts": {
+          "sbuf": 9,
+          "sxor": 1
+        },
+        "depth": 1,
+        "energy_model_sha256": "60db7ca6a2ced3c99783e334b7d4132ffdf574a8b440f6922a7240c963f15ecb",
+        "estimated_fj": 4950.431856,
+        "graph_sha256": "0a8c8604bed8532bef4f9c2382979a85ecd4f83a18fc0567af50be0903b56f46",
+        "nodes": 10,
+        "physical_pairs": 10,
+        "registered_area_um2": 2135.7984,
+        "spines": 1
+      },
+      "source_sha256": "1500accae0e20dd79f01db265a4117af45e5c1a5928f3a2428c70375c0f9c414"
+    },
+    "fec4_wave": {
+      "inputs": 40,
+      "outputs": 10,
+      "packed": {
+        "components_fj": {
+          "assist": 7171.991204,
+          "logic": 6083.876013,
+          "surf_rx": 551.983958,
+          "surf_tx": 1439.273655,
+          "surf_tx2": 3598.558268,
+          "timing": 6475.327621,
+          "wire": 1511.488901
+        },
+        "components_um2": {
+          "io": 2457.3568,
+          "logic": 2735.1232,
+          "timing": 938.4
+        },
+        "core_area_um2": 6130.88,
+        "counts": {
+          "sxor": 32,
+          "sxor3": 43
+        },
+        "depth": 3,
+        "energy_model_sha256": "60db7ca6a2ced3c99783e334b7d4132ffdf574a8b440f6922a7240c963f15ecb",
+        "estimated_fj": 26832.499618,
+        "graph_sha256": "ddd48ba97fa2fee4b1e3425ee01ed5132c4d4c833053d6c9ba3f389cee5383fa",
+        "nodes": 75,
+        "physical_pairs": 78,
+        "registered_area_um2": 8662.0576,
+        "spines": 2
+      },
+      "shared": {
+        "components_fj": {
+          "assist": 7907.283271,
+          "logic": 4947.634087,
+          "relays": 1520.071694,
+          "surf_rx": 551.983958,
+          "surf_tx": 2014.983117,
+          "surf_tx2": 1489.058593,
+          "timing": 6736.891608,
+          "wire": 1421.236368
+        },
+        "components_um2": {
+          "io": 1991.9104,
+          "logic": 2239.648,
+          "relays": 405.3888,
+          "timing": 1023.4816
+        },
+        "core_area_um2": 5660.4288,
+        "counts": {
+          "sbuf": 18,
+          "sxor": 35,
+          "sxor3": 27
+        },
+        "depth": 4,
+        "energy_model_sha256": "60db7ca6a2ced3c99783e334b7d4132ffdf574a8b440f6922a7240c963f15ecb",
+        "estimated_fj": 26589.142695,
+        "graph_sha256": "f0459e91e93778faad86bfd5de444ccdb48d78a864216f47eba16704172a58d3",
+        "nodes": 80,
+        "physical_pairs": 52,
+        "registered_area_um2": 8191.6064,
+        "spines": 2
+      },
+      "source_sha256": "5788da2e5757d3e4fc06dcd13e3f576e4b6fa4a476a7f3977e7903508890de22"
+    },
+    "fec8_wave": {
+      "inputs": 80,
+      "outputs": 10,
+      "packed": {
+        "components_fj": {
+          "assist": 16854.16935,
+          "logic": 15189.570804,
+          "surf_rx": 551.983958,
+          "surf_tx": 2806.583627,
+          "surf_tx2": 9182.527993,
+          "timing": 15613.719227,
+          "wire": 3548.269411
+        },
+        "components_um2": {
+          "io": 5197.4848,
+          "logic": 6763.9872,
+          "timing": 2234.6432
+        },
+        "core_area_um2": 14196.1152,
+        "counts": {
+          "sxor": 42,
+          "sxor3": 141
+        },
+        "depth": 4,
+        "energy_model_sha256": "60db7ca6a2ced3c99783e334b7d4132ffdf574a8b440f6922a7240c963f15ecb",
+        "estimated_fj": 63746.82437,
+        "graph_sha256": "3824f13f1bd2dc3f7123e9647c7ceb9ce9239e731cc2f8147ec34ce097622768",
+        "nodes": 183,
+        "physical_pairs": 187,
+        "registered_area_um2": 18966.9408,
+        "spines": 4
+      },
+      "shared": {
+        "components_fj": {
+          "assist": 17168.757923,
+          "logic": 11599.211065,
+          "relays": 2702.349678,
+          "surf_rx": 551.983958,
+          "surf_tx": 3454.256772,
+          "surf_tx2": 3970.822916,
+          "timing": 12851.613005,
+          "wire": 2917.652659
+        },
+        "components_um2": {
+          "io": 3643.4944,
+          "logic": 5230.016,
+          "relays": 720.6912,
+          "timing": 1869.2928
+        },
+        "core_area_um2": 11463.4944,
+        "counts": {
+          "sbuf": 32,
+          "sxor": 70,
+          "sxor3": 74
+        },
+        "depth": 5,
+        "energy_model_sha256": "60db7ca6a2ced3c99783e334b7d4132ffdf574a8b440f6922a7240c963f15ecb",
+        "estimated_fj": 55216.647976,
+        "graph_sha256": "f561aa3ec9de312cd5cc1a17aa533f18d78b7b793c027cac353ed9323ccf513d",
+        "nodes": 176,
+        "physical_pairs": 112,
+        "registered_area_um2": 16209.296,
+        "spines": 3
+      },
+      "source_sha256": "4e563caa37cc1375a3150dc3a6f2b468131dba5f29c51138b621686d19b261e6"
+    },
+    "fec8x30_wave": {
+      "inputs": 80,
+      "outputs": 300,
+      "packed": {
+        "components_fj": {
+          "assist": 1243983.766512,
+          "logic": 382771.288039,
+          "relays": 678374.217619,
+          "surf_rx": 16559.518733,
+          "surf_tx": 1655.164703,
+          "surf_tx2": 15262.850583,
+          "timing": 431553.168423,
+          "wire": 128072.954855
+        },
+        "components_um2": {
+          "io": 18415.1616,
+          "logic": 170731.2448,
+          "relays": 180916.0128,
+          "timing": 58130.752
+        },
+        "core_area_um2": 428193.1712,
+        "counts": {
+          "sbuf": 8033,
+          "sxor": 1223,
+          "sxor3": 3407
+        },
+        "depth": 8,
+        "energy_model_sha256": "60db7ca6a2ced3c99783e334b7d4132ffdf574a8b440f6922a7240c963f15ecb",
+        "estimated_fj": 2898232.929468,
+        "graph_sha256": "8d1c9775a63ae6c4e921fe3a5bf53114caa205ed16e02d23f0242c2e88cc10cb",
+        "nodes": 12663,
+        "physical_pairs": 269,
+        "registered_area_um2": 442682.0672,
+        "spines": 59
+      },
+      "shared": {
+        "components_fj": {
+          "assist": 701929.97121,
+          "logic": 219192.569937,
+          "relays": 362959.341133,
+          "surf_rx": 16559.518733,
+          "surf_tx": 2014.983117,
+          "surf_tx2": 6452.587238,
+          "timing": 237860.790349,
+          "wire": 71838.531385
+        },
+        "components_um2": {
+          "io": 15404.7744,
+          "logic": 99012.4608,
+          "relays": 96797.8368,
+          "timing": 31445.1584
+        },
+        "core_area_um2": 242660.2304,
+        "counts": {
+          "sbuf": 4298,
+          "sxor": 1428,
+          "sxor3": 1305
+        },
+        "depth": 9,
+        "energy_model_sha256": "60db7ca6a2ced3c99783e334b7d4132ffdf574a8b440f6922a7240c963f15ecb",
+        "estimated_fj": 1618808.293103,
+        "graph_sha256": "02d7d8408c2a5b8d473581e57d6d9eb431f15ed6c6180ee9c53d36c88eeff66e",
+        "nodes": 7031,
+        "physical_pairs": 132,
+        "registered_area_um2": 256373.3824,
+        "spines": 28
+      },
+      "source_sha256": "58bf8a5cdf779201f1ea0874cf0304a044cbe609331de511fe7df85eb83b202c"
+    },
+    "parity_wave": {
+      "inputs": 64,
+      "outputs": 1,
+      "packed": {
+        "components_fj": {
+          "assist": 3081.223673,
+          "logic": 2848.904504,
+          "surf_rx": 55.198396,
+          "surf_tx": 4605.675696,
+          "timing": 6915.626022,
+          "wire": 1179.646222
+        },
+        "components_um2": {
+          "io": 2442.3424,
+          "logic": 1263.712,
+          "timing": 1035.9936
+        },
+        "core_area_um2": 4742.048,
+        "counts": {
+          "sxor": 5,
+          "sxor3": 29
+        },
+        "depth": 4,
+        "energy_model_sha256": "60db7ca6a2ced3c99783e334b7d4132ffdf574a8b440f6922a7240c963f15ecb",
+        "estimated_fj": 18686.274512,
+        "graph_sha256": "3dbaebf87ad6f9eaacdf5cfbdb0bfbf90b59df12720b114b42d47171d4b8eb78",
+        "nodes": 34,
+        "physical_pairs": 64,
+        "registered_area_um2": 8336.7456,
+        "spines": 2
+      },
+      "source_sha256": "b762859d3ac7c136ac48e3d7e637de8fc2a9c441f4b016cb3d1175971dc2d6b0"
+    }
+  },
+  "duplicate": true,
+  "scheduler": "relay"
+}

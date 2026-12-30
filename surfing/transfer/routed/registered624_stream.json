@@ -1,0 +1,70 @@
+{
+  "reference_sha256": "7d58b90bc41c48ecf35652c6aff0e1bbd495b51e801439d5903204d028b76beb",
+  "launches": 10240,
+  "word_sha256": "cec78bbdb18a6a15904712f9031f7ca6c5e5f86321575e93dec4ca4ec11c0cdf",
+  "edges_fs_sha256": "195c7a6e98dbf64418ba335b96a5a7102639b41ac27337d8756fb999494bd919",
+  "capture": {
+    "setup": {
+      "margin_ps": 38.284,
+      "bit": 18,
+      "gate": 739,
+      "launch": 4727,
+      "clock_index": 4730,
+      "value": 1,
+      "warnings": 0,
+      "d_window_ps": [
+        2010.461,
+        2075.961
+      ]
+    },
+    "hold": {
+      "margin_ps": 1.681,
+      "bit": 30,
+      "gate": 1212,
+      "launch": 3553,
+      "clock_index": 3555,
+      "value": 0,
+      "warnings": 0,
+      "d_window_ps": [
+        1516.965,
+        1566.965
+      ]
+    },
+    "unseen_transitions": 0
+  },
+  "majority": {
+    "gate": 621,
+    "pulse_index": 23,
+    "score": 0.247378,
+    "gap_ps": 124.168
+  },
+  "min_gap_ps": 108.477,
+  "comparison": {
+    "device": "cuda",
+    "edges": 25067520,
+    "arithmetic_bits": 409600,
+    "max_abs_difference_ps": 0.0,
+    "same_rounded_fs": true
+  },
+  "reset": {
+    "unseen": 2230667,
+    "pooled": {
+      "worst": {
+        "volts": 0.20807,
+        "gate": 815,
+        "pin": "n815",
+        "pulse_index": 1944
+      },
+      "warnings": 174
+    },
+    "conditional": {
+      "worst": {
+        "volts": 0.17154,
+        "gate": 815,
+        "pin": "n815",
+        "pulse_index": 1944
+      },
+      "warnings": 0
+    }
+  }
+}

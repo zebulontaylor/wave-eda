@@ -1,0 +1,39 @@
+{
+  "case": "tail440",
+  "period_ps": 440,
+  "launches": 8,
+  "probe_sha256": "4613b021f29bd312271ed7bc4955a56accb528016a72f22c9c0e41da610e70d9",
+  "edges_fs_sha256": "29d24022deb123bac72abc493ec8a5af69943b4772f90cf354c88a1c9aa7b6a5",
+  "assist_fs_sha256": "95028879d15d653bbab74fb22b6069d0bbddc8fbb78656158552c2d04739f05c",
+  "q_ps": [
+    1500.812,
+    1546.097
+  ],
+  "q_guard": {
+    "1500": false,
+    "1538": false,
+    "1540": false
+  },
+  "warnings": 1,
+  "least_assist": {
+    "gate": 1055,
+    "launch": 2,
+    "margin_ps": -2.134
+  },
+  "selected": {
+    "setup": {
+      "gate": 1231,
+      "launch": 2,
+      "rise_ps": 1303.316,
+      "width_ps": 135.039,
+      "assist_margin_ps": 13.454
+    },
+    "hold": {
+      "gate": 1179,
+      "launch": 5,
+      "rise_ps": 979.821,
+      "width_ps": 274.428,
+      "assist_margin_ps": 150.008
+    }
+  }
+}

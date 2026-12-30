@@ -1,0 +1,1 @@
+{"chunk":192,"cpu_peak_rss_kib":1699116,"cuda":"13.0","cuda_peak_reserved_bytes":455081984,"device":"NVIDIA GeForce RTX 4060 Laptop GPU","replay_seconds":{"cpu":236.4077239249891,"cuda":17.066941587003384},"torch_version":"2.13.0+cu130"}

@@ -1,0 +1,1055 @@
+{
+  "seed": 9421,
+  "sigma_pct": 5,
+  "short": {
+    "count": 512,
+    "seed": "0xd1b54a32d192ed03",
+    "sha256": "9f5581a8a00436a9289fcbc9870775e71d84da82bf007ce59b8e66a266f14cd7"
+  },
+  "period_ps": 3000,
+  "variant": "grouped_faster",
+  "draws": [
+    {
+      "min_width": {
+        "limit_ps": 425.379096,
+        "observed_ps": 428.87097,
+        "rx_factor": 1.008209,
+        "bit": 12,
+        "launch": 361
+      },
+      "min_gap": {
+        "limit_ps": 2149.041173,
+        "observed_ps": 2397.807949,
+        "rx_factor": 1.115757,
+        "bit": 39,
+        "launch": 455
+      },
+      "settle_budget": {
+        "limit_ps": 1183.280763,
+        "observed_ps": 1320.253914,
+        "rx_factor": 1.115757,
+        "bit": 39,
+        "launch": 454
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1392.916198,
+        "observed_ps": 1554.156139,
+        "rx_factor": 1.115757,
+        "bit": 39,
+        "launch": 43
+      },
+      "errors": {}
+    },
+    {
+      "min_width": {
+        "limit_ps": 420.835606,
+        "observed_ps": 409.369781,
+        "rx_factor": 0.972755,
+        "bit": 22,
+        "launch": 242
+      },
+      "min_gap": {
+        "limit_ps": 2279.723911,
+        "observed_ps": 2486.061802,
+        "rx_factor": 1.09051,
+        "bit": 17,
+        "launch": 424
+      },
+      "settle_budget": {
+        "limit_ps": 1299.29061,
+        "observed_ps": 1416.889448,
+        "rx_factor": 1.09051,
+        "bit": 17,
+        "launch": 266
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1425.096031,
+        "observed_ps": 1466.515801,
+        "rx_factor": 1.029065,
+        "bit": 21,
+        "launch": 1
+      },
+      "errors": {
+        "rx_width": 512
+      }
+    },
+    {
+      "min_width": {
+        "limit_ps": 420.662707,
+        "observed_ps": 428.109169,
+        "rx_factor": 1.017702,
+        "bit": 10,
+        "launch": 5
+      },
+      "min_gap": {
+        "limit_ps": 2244.213854,
+        "observed_ps": 2413.159506,
+        "rx_factor": 1.075281,
+        "bit": 39,
+        "launch": 455
+      },
+      "settle_budget": {
+        "limit_ps": 1244.641003,
+        "observed_ps": 1338.338262,
+        "rx_factor": 1.075281,
+        "bit": 39,
+        "launch": 454
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1398.408395,
+        "observed_ps": 1515.586411,
+        "rx_factor": 1.083794,
+        "bit": 12,
+        "launch": 88
+      },
+      "errors": {
+        "rx_width": 1024
+      }
+    },
+    {
+      "min_width": {
+        "limit_ps": 419.549202,
+        "observed_ps": 443.948368,
+        "rx_factor": 1.058156,
+        "bit": 35,
+        "launch": 0
+      },
+      "min_gap": {
+        "limit_ps": 2309.119518,
+        "observed_ps": 2439.170064,
+        "rx_factor": 1.05632,
+        "bit": 38,
+        "launch": 238
+      },
+      "settle_budget": {
+        "limit_ps": 1217.226204,
+        "observed_ps": 1261.92928,
+        "rx_factor": 1.036725,
+        "bit": 18,
+        "launch": 266
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1436.806294,
+        "observed_ps": 1541.365608,
+        "rx_factor": 1.072772,
+        "bit": 23,
+        "launch": 1
+      },
+      "errors": {
+        "rx_width": 512
+      }
+    },
+    {
+      "min_width": {
+        "limit_ps": 428.517103,
+        "observed_ps": 433.483007,
+        "rx_factor": 1.011589,
+        "bit": 16,
+        "launch": 358
+      },
+      "min_gap": {
+        "limit_ps": 2331.363524,
+        "observed_ps": 2518.576513,
+        "rx_factor": 1.080302,
+        "bit": 0,
+        "launch": 81
+      },
+      "settle_budget": {
+        "limit_ps": 1326.92034,
+        "observed_ps": 1335.524134,
+        "rx_factor": 1.006484,
+        "bit": 29,
+        "launch": 473
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1404.251471,
+        "observed_ps": 1481.165715,
+        "rx_factor": 1.054772,
+        "bit": 36,
+        "launch": 2
+      },
+      "errors": {}
+    },
+    {
+      "min_width": {
+        "limit_ps": 418.513907,
+        "observed_ps": 452.047836,
+        "rx_factor": 1.080126,
+        "bit": 14,
+        "launch": 80
+      },
+      "min_gap": {
+        "limit_ps": 2264.261146,
+        "observed_ps": 2405.839887,
+        "rx_factor": 1.062528,
+        "bit": 29,
+        "launch": 474
+      },
+      "settle_budget": {
+        "limit_ps": 1275.199609,
+        "observed_ps": 1354.934738,
+        "rx_factor": 1.062528,
+        "bit": 29,
+        "launch": 473
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1437.10795,
+        "observed_ps": 1507.233666,
+        "rx_factor": 1.048796,
+        "bit": 32,
+        "launch": 479
+      },
+      "errors": {
+        "rx_width": 1024
+      }
+    },
+    {
+      "min_width": {
+        "limit_ps": 411.296343,
+        "observed_ps": 463.302735,
+        "rx_factor": 1.126445,
+        "bit": 25,
+        "launch": 1
+      },
+      "min_gap": {
+        "limit_ps": 2217.280505,
+        "observed_ps": 2482.071918,
+        "rx_factor": 1.119422,
+        "bit": 29,
+        "launch": 474
+      },
+      "settle_budget": {
+        "limit_ps": 1256.151298,
+        "observed_ps": 1406.163024,
+        "rx_factor": 1.119422,
+        "bit": 29,
+        "launch": 473
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1373.000641,
+        "observed_ps": 1536.966715,
+        "rx_factor": 1.119422,
+        "bit": 29,
+        "launch": 232
+      },
+      "errors": {
+        "rx_width": 1536
+      }
+    },
+    {
+      "min_width": {
+        "limit_ps": 394.453202,
+        "observed_ps": 429.387738,
+        "rx_factor": 1.088564,
+        "bit": 8,
+        "launch": 508
+      },
+      "min_gap": {
+        "limit_ps": 2257.378178,
+        "observed_ps": 2494.494163,
+        "rx_factor": 1.10504,
+        "bit": 6,
+        "launch": 275
+      },
+      "settle_budget": {
+        "limit_ps": 1259.913356,
+        "observed_ps": 1392.255203,
+        "rx_factor": 1.10504,
+        "bit": 6,
+        "launch": 272
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1357.288022,
+        "observed_ps": 1476.546191,
+        "rx_factor": 1.087865,
+        "bit": 13,
+        "launch": 2
+      },
+      "errors": {
+        "rx_width": 1024
+      }
+    },
+    {
+      "min_width": {
+        "limit_ps": 403.80319,
+        "observed_ps": 452.38521,
+        "rx_factor": 1.120311,
+        "bit": 10,
+        "launch": 87
+      },
+      "min_gap": {
+        "limit_ps": 2142.979621,
+        "observed_ps": 2498.103429,
+        "rx_factor": 1.165715,
+        "bit": 37,
+        "launch": 402
+      },
+      "settle_budget": {
+        "limit_ps": 1193.398532,
+        "observed_ps": 1391.162537,
+        "rx_factor": 1.165715,
+        "bit": 37,
+        "launch": 397
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1341.807484,
+        "observed_ps": 1503.241864,
+        "rx_factor": 1.120311,
+        "bit": 10,
+        "launch": 1
+      },
+      "errors": {
+        "rx_width": 512
+      }
+    },
+    {
+      "min_width": {
+        "limit_ps": 431.409151,
+        "observed_ps": 459.117328,
+        "rx_factor": 1.064227,
+        "bit": 15,
+        "launch": 194
+      },
+      "min_gap": {
+        "limit_ps": 2315.344831,
+        "observed_ps": 2472.847455,
+        "rx_factor": 1.068026,
+        "bit": 18,
+        "launch": 267
+      },
+      "settle_budget": {
+        "limit_ps": 1279.492254,
+        "observed_ps": 1313.953229,
+        "rx_factor": 1.026933,
+        "bit": 38,
+        "launch": 196
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1439.592664,
+        "observed_ps": 1512.772083,
+        "rx_factor": 1.050833,
+        "bit": 30,
+        "launch": 1
+      },
+      "errors": {}
+    },
+    {
+      "min_width": {
+        "limit_ps": 376.765009,
+        "observed_ps": 400.667906,
+        "rx_factor": 1.063442,
+        "bit": 31,
+        "launch": 97
+      },
+      "min_gap": {
+        "limit_ps": 2190.275679,
+        "observed_ps": 2476.038177,
+        "rx_factor": 1.130469,
+        "bit": 37,
+        "launch": 339
+      },
+      "settle_budget": {
+        "limit_ps": 1220.727813,
+        "observed_ps": 1379.994627,
+        "rx_factor": 1.130469,
+        "bit": 37,
+        "launch": 271
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1405.468366,
+        "observed_ps": 1494.634726,
+        "rx_factor": 1.063442,
+        "bit": 31,
+        "launch": 1
+      },
+      "errors": {
+        "rx_width": 1024
+      }
+    },
+    {
+      "min_width": {
+        "limit_ps": 411.554477,
+        "observed_ps": 396.975388,
+        "rx_factor": 0.964576,
+        "bit": 25,
+        "launch": 98
+      },
+      "min_gap": {
+        "limit_ps": 2248.356105,
+        "observed_ps": 2479.878167,
+        "rx_factor": 1.102974,
+        "bit": 4,
+        "launch": 383
+      },
+      "settle_budget": {
+        "limit_ps": 1231.047576,
+        "observed_ps": 1340.435652,
+        "rx_factor": 1.088858,
+        "bit": 7,
+        "launch": 266
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1459.254181,
+        "observed_ps": 1511.136401,
+        "rx_factor": 1.035554,
+        "bit": 14,
+        "launch": 2
+      },
+      "errors": {
+        "rx_width": 512
+      }
+    },
+    {
+      "min_width": {
+        "limit_ps": 426.654458,
+        "observed_ps": 445.544792,
+        "rx_factor": 1.044275,
+        "bit": 10,
+        "launch": 88
+      },
+      "min_gap": {
+        "limit_ps": 2316.896247,
+        "observed_ps": 2476.285046,
+        "rx_factor": 1.068794,
+        "bit": 31,
+        "launch": 362
+      },
+      "settle_budget": {
+        "limit_ps": 1301.439439,
+        "observed_ps": 1394.975292,
+        "rx_factor": 1.071871,
+        "bit": 16,
+        "launch": 355
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1454.398532,
+        "observed_ps": 1536.259632,
+        "rx_factor": 1.056285,
+        "bit": 21,
+        "launch": 179
+      },
+      "errors": {}
+    },
+    {
+      "min_width": {
+        "limit_ps": 408.08743,
+        "observed_ps": 412.459872,
+        "rx_factor": 1.010714,
+        "bit": 9,
+        "launch": 21
+      },
+      "min_gap": {
+        "limit_ps": 2211.963923,
+        "observed_ps": 2458.095457,
+        "rx_factor": 1.111273,
+        "bit": 14,
+        "launch": 221
+      },
+      "settle_budget": {
+        "limit_ps": 1162.039309,
+        "observed_ps": 1287.356195,
+        "rx_factor": 1.107842,
+        "bit": 18,
+        "launch": 266
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1401.405029,
+        "observed_ps": 1520.389529,
+        "rx_factor": 1.084904,
+        "bit": 30,
+        "launch": 1
+      },
+      "errors": {
+        "rx_width": 1024
+      }
+    },
+    {
+      "min_width": {
+        "limit_ps": 421.509879,
+        "observed_ps": 452.803564,
+        "rx_factor": 1.074242,
+        "bit": 7,
+        "launch": 2
+      },
+      "min_gap": {
+        "limit_ps": 2331.934486,
+        "observed_ps": 2532.520508,
+        "rx_factor": 1.086017,
+        "bit": 2,
+        "launch": 456
+      },
+      "settle_budget": {
+        "limit_ps": 1308.048516,
+        "observed_ps": 1389.367924,
+        "rx_factor": 1.062168,
+        "bit": 19,
+        "launch": 181
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1372.484222,
+        "observed_ps": 1490.541205,
+        "rx_factor": 1.086017,
+        "bit": 2,
+        "launch": 81
+      },
+      "errors": {
+        "rx_width": 512
+      }
+    },
+    {
+      "min_width": {
+        "limit_ps": 406.688886,
+        "observed_ps": 446.484505,
+        "rx_factor": 1.097853,
+        "bit": 0,
+        "launch": 348
+      },
+      "min_gap": {
+        "limit_ps": 2245.734811,
+        "observed_ps": 2486.802905,
+        "rx_factor": 1.107345,
+        "bit": 33,
+        "launch": 186
+      },
+      "settle_budget": {
+        "limit_ps": 1208.384149,
+        "observed_ps": 1297.596549,
+        "rx_factor": 1.073828,
+        "bit": 29,
+        "launch": 473
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1361.888537,
+        "observed_ps": 1495.153053,
+        "rx_factor": 1.097853,
+        "bit": 0,
+        "launch": 1
+      },
+      "errors": {
+        "rx_width": 512
+      }
+    },
+    {
+      "min_width": {
+        "limit_ps": 430.763942,
+        "observed_ps": 448.120693,
+        "rx_factor": 1.040293,
+        "bit": 9,
+        "launch": 426
+      },
+      "min_gap": {
+        "limit_ps": 2263.858722,
+        "observed_ps": 2516.207197,
+        "rx_factor": 1.111468,
+        "bit": 0,
+        "launch": 89
+      },
+      "settle_budget": {
+        "limit_ps": 1233.701286,
+        "observed_ps": 1282.682049,
+        "rx_factor": 1.039702,
+        "bit": 39,
+        "launch": 454
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1373.074717,
+        "observed_ps": 1526.129017,
+        "rx_factor": 1.111468,
+        "bit": 0,
+        "launch": 1
+      },
+      "errors": {}
+    },
+    {
+      "min_width": {
+        "limit_ps": 411.79203,
+        "observed_ps": 417.81023,
+        "rx_factor": 1.014615,
+        "bit": 24,
+        "launch": 111
+      },
+      "min_gap": {
+        "limit_ps": 2208.363304,
+        "observed_ps": 2415.675557,
+        "rx_factor": 1.093876,
+        "bit": 38,
+        "launch": 402
+      },
+      "settle_budget": {
+        "limit_ps": 1223.209381,
+        "observed_ps": 1338.039351,
+        "rx_factor": 1.093876,
+        "bit": 38,
+        "launch": 241
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1425.80872,
+        "observed_ps": 1501.021117,
+        "rx_factor": 1.052751,
+        "bit": 10,
+        "launch": 1
+      },
+      "errors": {
+        "rx_width": 1024
+      }
+    },
+    {
+      "min_width": {
+        "limit_ps": 379.193951,
+        "observed_ps": 409.385379,
+        "rx_factor": 1.07962,
+        "bit": 1,
+        "launch": 87
+      },
+      "min_gap": {
+        "limit_ps": 2270.308174,
+        "observed_ps": 2496.605442,
+        "rx_factor": 1.099677,
+        "bit": 4,
+        "launch": 446
+      },
+      "settle_budget": {
+        "limit_ps": 1228.398164,
+        "observed_ps": 1350.841079,
+        "rx_factor": 1.099677,
+        "bit": 4,
+        "launch": 165
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1364.019073,
+        "observed_ps": 1499.888061,
+        "rx_factor": 1.099609,
+        "bit": 10,
+        "launch": 1
+      },
+      "errors": {
+        "rx_width": 1536
+      }
+    },
+    {
+      "min_width": {
+        "limit_ps": 374.135235,
+        "observed_ps": 413.451687,
+        "rx_factor": 1.105086,
+        "bit": 32,
+        "launch": 97
+      },
+      "min_gap": {
+        "limit_ps": 2224.74589,
+        "observed_ps": 2510.952604,
+        "rx_factor": 1.128647,
+        "bit": 6,
+        "launch": 275
+      },
+      "settle_budget": {
+        "limit_ps": 1270.084625,
+        "observed_ps": 1433.477104,
+        "rx_factor": 1.128647,
+        "bit": 6,
+        "launch": 274
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1382.04249,
+        "observed_ps": 1559.838004,
+        "rx_factor": 1.128647,
+        "bit": 6,
+        "launch": 2
+      },
+      "errors": {
+        "rx_width": 2048
+      }
+    },
+    {
+      "min_width": {
+        "limit_ps": 434.149256,
+        "observed_ps": 463.743244,
+        "rx_factor": 1.068165,
+        "bit": 24,
+        "launch": 115
+      },
+      "min_gap": {
+        "limit_ps": 2315.076809,
+        "observed_ps": 2507.186791,
+        "rx_factor": 1.082982,
+        "bit": 32,
+        "launch": 356
+      },
+      "settle_budget": {
+        "limit_ps": 1268.592668,
+        "observed_ps": 1292.071483,
+        "rx_factor": 1.018508,
+        "bit": 9,
+        "launch": 181
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1369.569513,
+        "observed_ps": 1483.219295,
+        "rx_factor": 1.082982,
+        "bit": 32,
+        "launch": 1
+      },
+      "errors": {}
+    },
+    {
+      "min_width": {
+        "limit_ps": 409.086151,
+        "observed_ps": 414.926716,
+        "rx_factor": 1.014277,
+        "bit": 21,
+        "launch": 357
+      },
+      "min_gap": {
+        "limit_ps": 2273.904915,
+        "observed_ps": 2449.808996,
+        "rx_factor": 1.077358,
+        "bit": 29,
+        "launch": 474
+      },
+      "settle_budget": {
+        "limit_ps": 1260.391031,
+        "observed_ps": 1357.891998,
+        "rx_factor": 1.077358,
+        "bit": 29,
+        "launch": 473
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1410.718488,
+        "observed_ps": 1504.501046,
+        "rx_factor": 1.066479,
+        "bit": 10,
+        "launch": 1
+      },
+      "errors": {
+        "rx_width": 1024
+      }
+    },
+    {
+      "min_width": {
+        "limit_ps": 393.05736,
+        "observed_ps": 427.638958,
+        "rx_factor": 1.087981,
+        "bit": 31,
+        "launch": 501
+      },
+      "min_gap": {
+        "limit_ps": 2319.169506,
+        "observed_ps": 2462.523828,
+        "rx_factor": 1.061813,
+        "bit": 38,
+        "launch": 169
+      },
+      "settle_budget": {
+        "limit_ps": 1259.685423,
+        "observed_ps": 1311.762118,
+        "rx_factor": 1.041341,
+        "bit": 8,
+        "launch": 508
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1365.875746,
+        "observed_ps": 1486.046923,
+        "rx_factor": 1.087981,
+        "bit": 31,
+        "launch": 501
+      },
+      "errors": {
+        "rx_width": 512
+      }
+    },
+    {
+      "min_width": {
+        "limit_ps": 404.936205,
+        "observed_ps": 462.031357,
+        "rx_factor": 1.140998,
+        "bit": 17,
+        "launch": 2
+      },
+      "min_gap": {
+        "limit_ps": 2207.181494,
+        "observed_ps": 2518.389436,
+        "rx_factor": 1.140998,
+        "bit": 17,
+        "launch": 344
+      },
+      "settle_budget": {
+        "limit_ps": 1283.372198,
+        "observed_ps": 1464.324975,
+        "rx_factor": 1.140998,
+        "bit": 17,
+        "launch": 266
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1325.757802,
+        "observed_ps": 1512.68686,
+        "rx_factor": 1.140998,
+        "bit": 17,
+        "launch": 2
+      },
+      "errors": {
+        "rx_width": 1536
+      }
+    },
+    {
+      "min_width": {
+        "limit_ps": 421.12802,
+        "observed_ps": 439.855013,
+        "rx_factor": 1.044469,
+        "bit": 19,
+        "launch": 421
+      },
+      "min_gap": {
+        "limit_ps": 2318.851955,
+        "observed_ps": 2499.769488,
+        "rx_factor": 1.07802,
+        "bit": 15,
+        "launch": 233
+      },
+      "settle_budget": {
+        "limit_ps": 1340.441306,
+        "observed_ps": 1375.406666,
+        "rx_factor": 1.026085,
+        "bit": 9,
+        "launch": 181
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1424.179808,
+        "observed_ps": 1483.859237,
+        "rx_factor": 1.041904,
+        "bit": 10,
+        "launch": 1
+      },
+      "errors": {
+        "rx_width": 512
+      }
+    },
+    {
+      "min_width": {
+        "limit_ps": 399.211571,
+        "observed_ps": 457.105897,
+        "rx_factor": 1.145022,
+        "bit": 23,
+        "launch": 80
+      },
+      "min_gap": {
+        "limit_ps": 2216.585676,
+        "observed_ps": 2538.038616,
+        "rx_factor": 1.145022,
+        "bit": 23,
+        "launch": 416
+      },
+      "settle_budget": {
+        "limit_ps": 1246.310541,
+        "observed_ps": 1373.945054,
+        "rx_factor": 1.10241,
+        "bit": 6,
+        "launch": 411
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1359.710359,
+        "observed_ps": 1556.897816,
+        "rx_factor": 1.145022,
+        "bit": 23,
+        "launch": 1
+      },
+      "errors": {
+        "rx_width": 512
+      }
+    },
+    {
+      "min_width": {
+        "limit_ps": 413.146027,
+        "observed_ps": 470.446797,
+        "rx_factor": 1.138694,
+        "bit": 30,
+        "launch": 357
+      },
+      "min_gap": {
+        "limit_ps": 2219.889169,
+        "observed_ps": 2527.773916,
+        "rx_factor": 1.138694,
+        "bit": 30,
+        "launch": 357
+      },
+      "settle_budget": {
+        "limit_ps": 1255.790408,
+        "observed_ps": 1301.073695,
+        "rx_factor": 1.03606,
+        "bit": 37,
+        "launch": 414
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1375.991834,
+        "observed_ps": 1566.833297,
+        "rx_factor": 1.138694,
+        "bit": 30,
+        "launch": 1
+      },
+      "errors": {
+        "rx_width": 512
+      }
+    },
+    {
+      "min_width": {
+        "limit_ps": 417.981028,
+        "observed_ps": 465.693707,
+        "rx_factor": 1.11415,
+        "bit": 9,
+        "launch": 366
+      },
+      "min_gap": {
+        "limit_ps": 2216.541662,
+        "observed_ps": 2469.560659,
+        "rx_factor": 1.11415,
+        "bit": 9,
+        "launch": 421
+      },
+      "settle_budget": {
+        "limit_ps": 1174.416465,
+        "observed_ps": 1308.47651,
+        "rx_factor": 1.11415,
+        "bit": 9,
+        "launch": 471
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1365.663396,
+        "observed_ps": 1499.408148,
+        "rx_factor": 1.097934,
+        "bit": 14,
+        "launch": 2
+      },
+      "errors": {
+        "rx_width": 512
+      }
+    },
+    {
+      "min_width": {
+        "limit_ps": 424.815026,
+        "observed_ps": 436.04316,
+        "rx_factor": 1.026431,
+        "bit": 2,
+        "launch": 86
+      },
+      "min_gap": {
+        "limit_ps": 2293.166529,
+        "observed_ps": 2515.873466,
+        "rx_factor": 1.097118,
+        "bit": 23,
+        "launch": 469
+      },
+      "settle_budget": {
+        "limit_ps": 1287.20511,
+        "observed_ps": 1352.919207,
+        "rx_factor": 1.051052,
+        "bit": 7,
+        "launch": 437
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1371.042148,
+        "observed_ps": 1504.194535,
+        "rx_factor": 1.097118,
+        "bit": 23,
+        "launch": 473
+      },
+      "errors": {
+        "rx_width": 512
+      }
+    },
+    {
+      "min_width": {
+        "limit_ps": 371.270069,
+        "observed_ps": 416.893946,
+        "rx_factor": 1.122886,
+        "bit": 31,
+        "launch": 189
+      },
+      "min_gap": {
+        "limit_ps": 2193.150465,
+        "observed_ps": 2421.936045,
+        "rx_factor": 1.104318,
+        "bit": 19,
+        "launch": 182
+      },
+      "settle_budget": {
+        "limit_ps": 1183.754592,
+        "observed_ps": 1318.6369,
+        "rx_factor": 1.113944,
+        "bit": 38,
+        "launch": 167
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1364.244405,
+        "observed_ps": 1531.890881,
+        "rx_factor": 1.122886,
+        "bit": 31,
+        "launch": 189
+      },
+      "errors": {
+        "rx_width": 1536
+      }
+    },
+    {
+      "min_width": {
+        "limit_ps": 412.809054,
+        "observed_ps": 436.049296,
+        "rx_factor": 1.056298,
+        "bit": 3,
+        "launch": 1
+      },
+      "min_gap": {
+        "limit_ps": 2258.214611,
+        "observed_ps": 2396.829214,
+        "rx_factor": 1.061382,
+        "bit": 29,
+        "launch": 474
+      },
+      "settle_budget": {
+        "limit_ps": 1140.625401,
+        "observed_ps": 1237.485223,
+        "rx_factor": 1.084918,
+        "bit": 9,
+        "launch": 181
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1414.32069,
+        "observed_ps": 1540.923091,
+        "rx_factor": 1.089515,
+        "bit": 10,
+        "launch": 1
+      },
+      "errors": {
+        "rx_width": 1024
+      }
+    },
+    {
+      "min_width": {
+        "limit_ps": 431.107501,
+        "observed_ps": 466.042791,
+        "rx_factor": 1.081036,
+        "bit": 5,
+        "launch": 304
+      },
+      "min_gap": {
+        "limit_ps": 2157.253067,
+        "observed_ps": 2492.915493,
+        "rx_factor": 1.155597,
+        "bit": 22,
+        "launch": 364
+      },
+      "settle_budget": {
+        "limit_ps": 1262.569113,
+        "observed_ps": 1340.446956,
+        "rx_factor": 1.061682,
+        "bit": 7,
+        "launch": 266
+      },
+      "hold_before_contamination": {
+        "limit_ps": 1287.50299,
+        "observed_ps": 1487.834784,
+        "rx_factor": 1.155597,
+        "bit": 22,
+        "launch": 97
+      },
+      "errors": {}
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "launches": 324,
+  "word_sha256": "016a7f2cbdfbc66cd565e82ca883f320c2173c09091b891ecd43f4805b74a2f2",
+  "edges_fs_sha256": "73fb0ec4eb1650dc4e43cee4cc5e0156b6f5cefeca46463fb78a53f7239144ca",
+  "reference_sha256": "caea00da72c5bc61c1e73df1b3adfa1dd4c9fc3d9305139a1c728efb2f4629cd",
+  "q_ps": [
+    1908.086,
+    1968.997
+  ],
+  "read_ps": 1920,
+  "settle": [
+    497,
+    69
+  ],
+  "next_change": [
+    1212,
+    118
+  ],
+  "q_guard": false,
+  "min_width_ps": 245.92,
+  "min_gap_ps": 120.224,
+  "reset": {
+    "volts": 0.09514,
+    "gate": 660,
+    "pin": "n660",
+    "pulse_index": 190
+  },
+  "warnings": {
+    "reset": 0,
+    "storage": 3,
+    "overlap": 0,
+    "invalid_width": 0
+  },
+  "prediction": "fail",
+  "device": "cuda",
+  "edges": 793152,
+  "arithmetic_bits": 12960,
+  "max_abs_difference_ps": 0.0,
+  "same_rounded_fs": true,
+  "coverage": {
+    "launches": 324,
+    "cells": 968,
+    "incomplete_cells": 0,
+    "covered": 33440,
+    "total": 33440,
+    "sxor3": {
+      "cells": 216,
+      "seven_to_three": 216,
+      "c_flips_b_holds": 3456,
+      "total": 3456
+    }
+  }
+}

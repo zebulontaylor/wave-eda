@@ -1,0 +1,36 @@
+{
+  "launches": 6,
+  "word_sha256": "b5cdbcbc151be20ff275aff1bd41fe2a0d56765a04fbe2638d063a252e77b19a",
+  "edges_fs_sha256": "f46149cfc05db0b35fedcc2752d16d369f93b269779d1050a795ca0a0a6882ad",
+  "reference_sha256": "9f8b7ad69f49d8fda779297dd071082a7d9e34e7e48fa425a778ec35e7ad1347",
+  "q_ps": [
+    1898.494,
+    2010.068
+  ],
+  "read_ps": 1950,
+  "settle": [
+    497,
+    0
+  ],
+  "next_change": [
+    1212,
+    3
+  ],
+  "q_guard": true,
+  "min_width_ps": 278.109,
+  "min_gap_ps": 162.071,
+  "reset": {
+    "volts": 0.10214,
+    "gate": 332,
+    "pin": "t332",
+    "pulse_index": 2
+  },
+  "warnings": {
+    "reset": 0,
+    "storage": 0,
+    "overlap": 0,
+    "invalid_width": 0
+  },
+  "prediction": "pass",
+  "deck_sha256": "e874771377fe1ec05edd22f0e09c3d4c77af0b80d0cfb3bc54b650cca37aa497"
+}

@@ -1,0 +1,65 @@
+{
+  "case": "guide660_extremes",
+  "deck_sha256": "b6bf814bf0fa7e273bc9aa8549c2f1b39df3104133a1a186cb9e583bc1deb227",
+  "words_hex": [
+    "87e7f7a8b5e0e053",
+    "f04dc5a42a1f5553",
+    "2ca4ac0eb1465f39",
+    "8ed2ba3f746e4515",
+    "2411cd71200b7cdf",
+    "30c1c8bdd4c3bde6",
+    "0400000000000000",
+    "0800000000000000",
+    "1000000000000000"
+  ],
+  "reference_sha256": "554edde10908a9aa7cf28d41f2958d815183330ab2883a89eaf4aeb70958c98e",
+  "reference_reset": {
+    "volts": 0.2217,
+    "pin": "n331",
+    "pulse_index": 8
+  },
+  "before": {
+    "samples_sha256": "35b79dce747020d84f1780d9dc2e6cbfcf541133a56fb2d4d76d94c193cfa724",
+    "active_cells": 31,
+    "load_cells": 60,
+    "coupling_caps": 297,
+    "volts": [
+      0.25808,
+      0.20741,
+      0.18231,
+      0.01569,
+      -0.00069,
+      0.03143,
+      0.39576,
+      0.39639
+    ]
+  },
+  "after": {
+    "samples_sha256": "4f8aa3d1e8abe80dfcba7f3f344dd676c45aa2c6869a5604248274e739e598e7",
+    "active_cells": 31,
+    "load_cells": 60,
+    "coupling_caps": 297,
+    "volts": [
+      0.13967,
+      0.10944,
+      0.09211,
+      0.00996,
+      -0.00066,
+      0.01757,
+      0.23571,
+      0.23611
+    ]
+  },
+  "additive_v": 0.06142,
+  "ratio_v": 0.13206,
+  "reset": false,
+  "q_ps": [
+    1909.824,
+    1985.899
+  ],
+  "q_guard": {
+    "1940": true,
+    "1950": true,
+    "1960": true
+  }
+}

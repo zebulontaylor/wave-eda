@@ -1,0 +1,117 @@
+{
+  "pin": "n331",
+  "original_ff": 10.2737,
+  "guide_ff": 20.4998,
+  "calibration": {
+    "samples_sha256": "caea00da72c5bc61c1e73df1b3adfa1dd4c9fc3d9305139a1c728efb2f4629cd",
+    "rows": [
+      {
+        "launch": 3,
+        "operands": [
+          "000",
+          "100"
+        ],
+        "input_lead_ps": [
+          107.721,
+          120.982,
+          124.539
+        ],
+        "predicted_gap_ps": 221.023,
+        "measured_gap_ps": 209.615,
+        "early_rise_ps": 3.751,
+        "late_fall_ps": 7.657,
+        "volts": 0.03209
+      }
+    ]
+  },
+  "extremes": {
+    "samples_sha256": "554edde10908a9aa7cf28d41f2958d815183330ab2883a89eaf4aeb70958c98e",
+    "rows": [
+      {
+        "launch": 1,
+        "operands": [
+          "000",
+          "000"
+        ],
+        "input_lead_ps": [
+          123.186,
+          132.944,
+          131.129
+        ],
+        "predicted_gap_ps": 169.159,
+        "measured_gap_ps": 155.871,
+        "early_rise_ps": 10.518,
+        "late_fall_ps": 2.77,
+        "volts": 0.14619
+      },
+      {
+        "launch": 2,
+        "operands": [
+          "000",
+          "000"
+        ],
+        "input_lead_ps": [
+          125.793,
+          129.415,
+          140.663
+        ],
+        "predicted_gap_ps": 179.326,
+        "measured_gap_ps": 172.536,
+        "early_rise_ps": 6.419,
+        "late_fall_ps": 0.371,
+        "volts": 0.08329
+      },
+      {
+        "launch": 3,
+        "operands": [
+          "000",
+          "000"
+        ],
+        "input_lead_ps": [
+          122.596,
+          130.847,
+          114.831
+        ],
+        "predicted_gap_ps": 184.159,
+        "measured_gap_ps": 173.767,
+        "early_rise_ps": 6.461,
+        "late_fall_ps": 3.931,
+        "volts": 0.07537
+      },
+      {
+        "launch": 7,
+        "operands": [
+          "000",
+          "000"
+        ],
+        "input_lead_ps": [
+          140.229,
+          144.629,
+          138.037
+        ],
+        "predicted_gap_ps": 168.447,
+        "measured_gap_ps": 141.586,
+        "early_rise_ps": 20.373,
+        "late_fall_ps": 6.488,
+        "volts": 0.21692
+      },
+      {
+        "launch": 8,
+        "operands": [
+          "000",
+          "000"
+        ],
+        "input_lead_ps": [
+          140.33,
+          144.726,
+          138.134
+        ],
+        "predicted_gap_ps": 168.44,
+        "measured_gap_ps": 140.661,
+        "early_rise_ps": 20.716,
+        "late_fall_ps": 7.063,
+        "volts": 0.2217
+      }
+    ]
+  }
+}

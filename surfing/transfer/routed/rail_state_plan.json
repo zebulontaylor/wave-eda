@@ -1,0 +1,222 @@
+{
+  "guide640_heldout": {
+    "unseen": 1063,
+    "pooled": {
+      "worst": {
+        "volts": 0.0612,
+        "gate": 832,
+        "pin": "n832",
+        "pulse_index": 2
+      },
+      "warnings": 0
+    },
+    "conditional": {
+      "worst": {
+        "volts": 0.05393,
+        "gate": 832,
+        "pin": "n832",
+        "pulse_index": 2
+      },
+      "warnings": 0
+    },
+    "deck_sha256": "6823e65856a6f7be8258970e7fdf3aef95f810f567455a704f0a0cddab143087"
+  },
+  "guide640_directed": {
+    "unseen": 4920,
+    "pooled": {
+      "worst": {
+        "volts": 0.09203,
+        "gate": 394,
+        "pin": "n394",
+        "pulse_index": 18
+      },
+      "warnings": 0
+    },
+    "conditional": {
+      "worst": {
+        "volts": 0.06684,
+        "gate": 660,
+        "pin": "n660",
+        "pulse_index": 21
+      },
+      "warnings": 0
+    },
+    "deck_sha256": "1eff916c3a497da28b55bb377dded384517e83fbd4de7de1031d083d9f39860c"
+  },
+  "guide640_complement": {
+    "unseen": 1645,
+    "pooled": {
+      "worst": {
+        "volts": 0.05747,
+        "gate": 1123,
+        "pin": "t1123",
+        "pulse_index": 6
+      },
+      "warnings": 0
+    },
+    "conditional": {
+      "worst": {
+        "volts": 0.04698,
+        "gate": 821,
+        "pin": "n821",
+        "pulse_index": 2
+      },
+      "warnings": 0
+    },
+    "deck_sha256": "09a66934435bcb90e6d6a069e74c62a2b0d4ce9929e2ebde8eb633b76b09c44c"
+  },
+  "tile680_heldout": {
+    "unseen": 1063,
+    "pooled": {
+      "worst": {
+        "volts": 0.10214,
+        "gate": 332,
+        "pin": "t332",
+        "pulse_index": 2
+      },
+      "warnings": 0
+    },
+    "conditional": {
+      "worst": {
+        "volts": 0.06259,
+        "gate": 832,
+        "pin": "n832",
+        "pulse_index": 4
+      },
+      "warnings": 0
+    },
+    "deck_sha256": "e874771377fe1ec05edd22f0e09c3d4c77af0b80d0cfb3bc54b650cca37aa497"
+  },
+  "tile680_directed": {
+    "unseen": 4920,
+    "pooled": {
+      "worst": {
+        "volts": 0.10216,
+        "gate": 332,
+        "pin": "t332",
+        "pulse_index": 5
+      },
+      "warnings": 0
+    },
+    "conditional": {
+      "worst": {
+        "volts": 0.07475,
+        "gate": 574,
+        "pin": "n574",
+        "pulse_index": 4
+      },
+      "warnings": 0
+    },
+    "deck_sha256": "dccb52086c2de1a5a0407700fc3a844e2bba9b3913543492f14136f418a662b4"
+  },
+  "tile680_complement": {
+    "unseen": 1645,
+    "pooled": {
+      "worst": {
+        "volts": 0.09733,
+        "gate": 332,
+        "pin": "t332",
+        "pulse_index": 2
+      },
+      "warnings": 0
+    },
+    "conditional": {
+      "worst": {
+        "volts": 0.06453,
+        "gate": 332,
+        "pin": "n332",
+        "pulse_index": 1
+      },
+      "warnings": 0
+    },
+    "deck_sha256": "f1f1874d6cb964cab1d986c6b0cf7472fe28b1a65d4fd366d8626d6483e27b8d"
+  },
+  "tile680_extremes": {
+    "unseen": 1675,
+    "pooled": {
+      "worst": {
+        "volts": 0.11008,
+        "gate": 332,
+        "pin": "t332",
+        "pulse_index": 8
+      },
+      "warnings": 0
+    },
+    "conditional": {
+      "worst": {
+        "volts": 0.08169,
+        "gate": 574,
+        "pin": "n574",
+        "pulse_index": 8
+      },
+      "warnings": 0
+    },
+    "deck_sha256": "9a6b695168edb97c45f8a9b9d03dad14fb2373ccb594a00c9eecae7181d000c2"
+  },
+  "guide640_extremes": {
+    "unseen": 1986,
+    "pooled": {
+      "worst": {
+        "volts": 0.11917,
+        "gate": 660,
+        "pin": "n660",
+        "pulse_index": 8
+      },
+      "warnings": 0
+    },
+    "conditional": {
+      "worst": {
+        "volts": 0.11917,
+        "gate": 660,
+        "pin": "n660",
+        "pulse_index": 8
+      },
+      "warnings": 0
+    },
+    "deck_sha256": "70d642f62a3bad57c224ac5ab6115a9374c419897ccc0491c2578fe8a965eceb"
+  },
+  "tile650_extremes": {
+    "unseen": 765,
+    "pooled": {
+      "worst": {
+        "volts": 0.19567,
+        "gate": 574,
+        "pin": "t574",
+        "pulse_index": 5
+      },
+      "warnings": 1
+    },
+    "conditional": {
+      "worst": {
+        "volts": 0.11905,
+        "gate": 332,
+        "pin": "n332",
+        "pulse_index": 4
+      },
+      "warnings": 0
+    },
+    "deck_sha256": "71bd3a38ec732759a58115b6d9680e984a70b07b4b3ca14b849d2d5a3dd6974a"
+  },
+  "tile650_neighbor": {
+    "unseen": 777,
+    "pooled": {
+      "worst": {
+        "volts": 0.18207,
+        "gate": 332,
+        "pin": "t332",
+        "pulse_index": 5
+      },
+      "warnings": 1
+    },
+    "conditional": {
+      "worst": {
+        "volts": 0.18638,
+        "gate": 574,
+        "pin": "n574",
+        "pulse_index": 5
+      },
+      "warnings": 1
+    },
+    "deck_sha256": "8c4ab1dba85e01f303675eee5592e400f1ff20ee4b147eb0a61705479556f811"
+  }
+}

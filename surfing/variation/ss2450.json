@@ -1,0 +1,6613 @@
+{
+  "seed": 9421,
+  "sigma_pct": 5,
+  "dies": 32,
+  "short": {
+    "count": 512,
+    "seed": "0xd1b54a32d192ed03",
+    "sha256": "9f5581a8a00436a9289fcbc9870775e71d84da82bf007ce59b8e66a266f14cd7"
+  },
+  "long": {
+    "count": 10000,
+    "seed": "0xd1b54a32d192ed03",
+    "sha256": "a5e4c7ea51b59c42c1c51824aeaf078589aa4480883c9902cbc6f95f3101f06d"
+  },
+  "transitions": {
+    "count": 324,
+    "sha256": "016a7f2cbdfbc66cd565e82ca883f320c2173c09091b891ecd43f4805b74a2f2"
+  },
+  "corners": {
+    "ss": {
+      "original": {
+        "sha256": {
+          "graph": "12a2879446b6c22079a0afbb55c06bd7cfe235b7216236ee8c66226348bf9c9f",
+          "cells": "caa9c5e97cd48b7eadcdb0a7b440ecd5c8544bdc6e665a89ac810fa5cadf5d31",
+          "io": "4c7c481d3c1adbbe9d0fbed7397c6d941d96f945bd587cbeaf99a50b38302c44",
+          "spine": "b37b2757fd02bddd076e33780ccdb6601e65c07117de011439169bcfdedc8b11"
+        },
+        "period_ps": 2450,
+        "long": {
+          "nominal": {
+            "passed": true,
+            "good": 10000,
+            "first_error": null,
+            "margins_ps": {
+              "separation": 1641.598571,
+              "overlap": 99.299119,
+              "recovery": 958.218257,
+              "output_gap": 1674.332408,
+              "phase": 1090.911735,
+              "rx_width": 42.302002,
+              "rx_gap": 1492.977977,
+              "setup": 223.540128,
+              "hold": 1666.067047,
+              "input_width": 199.91312
+            },
+            "latency_ps": [
+              2925.549547,
+              3135.942372
+            ],
+            "phase_ps": [
+              -134.094419,
+              126.795114
+            ],
+            "capture_phase_ps": [
+              -223.540128,
+              1666.067047
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              756.596,
+              818.38
+            ],
+            "fast_gap_ps": 1631.62,
+            "tx_width_ps": [
+              806.584,
+              806.584
+            ],
+            "skew_ps": [
+              0.0,
+              0.0
+            ],
+            "errors": {}
+          },
+          "common-5": {
+            "passed": true,
+            "good": 10000,
+            "first_error": null,
+            "margins_ps": {
+              "separation": 1675.99672,
+              "overlap": 89.306216,
+              "recovery": 1028.407901,
+              "output_gap": 1707.389451,
+              "phase": 1093.36089,
+              "rx_width": 40.186902,
+              "rx_gap": 1535.731208,
+              "setup": 456.197897,
+              "hold": 1455.764703,
+              "input_width": 189.930296
+            },
+            "latency_ps": [
+              2774.772928,
+              2980.310328
+            ],
+            "phase_ps": [
+              -131.645438,
+              120.998643
+            ],
+            "capture_phase_ps": [
+              -456.197897,
+              1455.764703
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              718.7662,
+              777.461
+            ],
+            "fast_gap_ps": 1672.539,
+            "tx_width_ps": [
+              766.2548,
+              766.2548
+            ],
+            "skew_ps": [
+              -184.198207,
+              -26.6269
+            ],
+            "errors": {}
+          },
+          "common+5": {
+            "passed": false,
+            "good": 9988,
+            "first_error": {
+              "kind": "setup",
+              "check": "setup",
+              "launch": 3903,
+              "node": 1761,
+              "time_ps": 9566822.681333,
+              "margin_ps": -7.681333,
+              "word": 16641872621490403766,
+              "expected": 105416949267,
+              "observed": 105416949267,
+              "valid_mask": 1099511103487
+            },
+            "margins_ps": {
+              "separation": 1603.0868,
+              "overlap": 109.124238,
+              "recovery": 888.245356,
+              "output_gap": 1641.009668,
+              "phase": 1088.667327,
+              "rx_width": 44.417113,
+              "rx_gap": 1450.448004,
+              "setup": -9.064686,
+              "hold": 1876.577271,
+              "input_width": 209.897011
+            },
+            "latency_ps": [
+              3076.534046,
+              3291.521461
+            ],
+            "phase_ps": [
+              -136.338654,
+              132.5362
+            ],
+            "capture_phase_ps": [
+              9.064686,
+              1876.577271
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              794.4258,
+              859.299
+            ],
+            "fast_gap_ps": 1590.701,
+            "tx_width_ps": [
+              846.9132,
+              846.9132
+            ],
+            "skew_ps": [
+              26.6269,
+              184.198207
+            ],
+            "errors": {
+              "setup": 6,
+              "missing": 6,
+              "extra": 6,
+              "mixed": 6
+            }
+          },
+          "differential-5": {
+            "passed": true,
+            "good": 10000,
+            "first_error": null,
+            "margins_ps": {
+              "separation": 1603.0868,
+              "overlap": 87.189348,
+              "recovery": 1035.0752,
+              "output_gap": 1711.747071,
+              "phase": 923.800536,
+              "rx_width": 39.970304,
+              "rx_gap": 1530.438484,
+              "setup": 231.041199,
+              "hold": 1666.175127,
+              "input_width": 190.314608
+            },
+            "latency_ps": [
+              2931.929552,
+              3152.213226
+            ],
+            "phase_ps": [
+              -301.20706,
+              39.414068
+            ],
+            "capture_phase_ps": [
+              -231.041199,
+              1666.175127
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              794.4258,
+              859.299
+            ],
+            "fast_gap_ps": 1590.701,
+            "tx_width_ps": [
+              846.9132,
+              846.9132
+            ],
+            "skew_ps": [
+              26.6269,
+              184.198207
+            ],
+            "errors": {}
+          },
+          "differential+5": {
+            "passed": false,
+            "good": 8051,
+            "first_error": {
+              "kind": "overlap",
+              "check": "overlap",
+              "launch": 162,
+              "node": 1742,
+              "time_ps": 401013.662716,
+              "margin_ps": -35.370104,
+              "word": 18222307170241490486,
+              "expected": 330890997879,
+              "observed": 330890997879,
+              "valid_mask": 1099511627775
+            },
+            "margins_ps": {
+              "separation": 1455.992659,
+              "overlap": -99.198392,
+              "recovery": 722.636802,
+              "output_gap": 1473.254564,
+              "phase": 810.918994,
+              "rx_width": 18.784987,
+              "rx_gap": 1237.326521,
+              "setup": 65.889701,
+              "hold": 1572.40735,
+              "input_width": 188.607809
+            },
+            "latency_ps": [
+              2825.617925,
+              3269.820874
+            ],
+            "phase_ps": [
+              -53.184096,
+              414.081006
+            ],
+            "capture_phase_ps": null,
+            "outside_table": 0,
+            "fast_width_ps": [
+              718.7662,
+              777.461
+            ],
+            "fast_gap_ps": 1672.539,
+            "tx_width_ps": [
+              766.2548,
+              766.2548
+            ],
+            "skew_ps": [
+              -184.198207,
+              -26.6269
+            ],
+            "errors": {
+              "overlap": 2260
+            }
+          },
+          "x-5": {
+            "passed": true,
+            "good": 10000,
+            "first_error": null,
+            "margins_ps": {
+              "separation": 1612.328908,
+              "overlap": 71.5347,
+              "recovery": 971.622896,
+              "output_gap": 1668.781027,
+              "phase": 1069.075663,
+              "rx_width": 44.567859,
+              "rx_gap": 1501.366524,
+              "setup": 228.761375,
+              "hold": 1656.490801,
+              "input_width": 197.004119
+            },
+            "latency_ps": [
+              2894.074183,
+              3126.322008
+            ],
+            "phase_ps": [
+              -112.51164,
+              155.924337
+            ],
+            "capture_phase_ps": [
+              -228.761375,
+              1656.490801
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              719.711945,
+              842.419912
+            ],
+            "fast_gap_ps": 1607.580087,
+            "tx_width_ps": [
+              837.671092,
+              837.671092
+            ],
+            "skew_ps": [
+              -2.709368,
+              47.691037
+            ],
+            "errors": {}
+          },
+          "x+5": {
+            "passed": true,
+            "good": 10000,
+            "first_error": null,
+            "margins_ps": {
+              "separation": 1633.729961,
+              "overlap": 119.118973,
+              "recovery": 937.86963,
+              "output_gap": 1672.964858,
+              "phase": 1067.191213,
+              "rx_width": 40.036176,
+              "rx_gap": 1479.475825,
+              "setup": 213.820669,
+              "hold": 1672.759324,
+              "input_width": 190.410222
+            },
+            "latency_ps": [
+              2954.140941,
+              3150.060948
+            ],
+            "phase_ps": [
+              -157.81579,
+              102.794045
+            ],
+            "capture_phase_ps": [
+              -213.820669,
+              1672.759324
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              745.564676,
+              797.662108
+            ],
+            "fast_gap_ps": 1652.330893,
+            "tx_width_ps": [
+              775.496908,
+              775.496908
+            ],
+            "skew_ps": [
+              -47.691037,
+              2.709368
+            ],
+            "errors": {}
+          },
+          "y-5": {
+            "passed": true,
+            "good": 10000,
+            "first_error": null,
+            "margins_ps": {
+              "separation": 1548.686873,
+              "overlap": 48.164553,
+              "recovery": 881.258082,
+              "output_gap": 1631.200398,
+              "phase": 1063.514328,
+              "rx_width": 40.239778,
+              "rx_gap": 1448.473071,
+              "setup": 36.936818,
+              "hold": 1514.951005,
+              "input_width": 191.29185
+            },
+            "latency_ps": [
+              2746.412677,
+              3266.087353
+            ],
+            "phase_ps": [
+              -141.411029,
+              161.485672
+            ],
+            "capture_phase_ps": [
+              -36.936818,
+              1514.951005
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              728.22365,
+              849.06925
+            ],
+            "fast_gap_ps": 1600.93075,
+            "tx_width_ps": [
+              776.3371,
+              836.8309
+            ],
+            "skew_ps": [
+              -135.71734,
+              141.120264
+            ],
+            "errors": {}
+          },
+          "y+5": {
+            "passed": true,
+            "good": 10000,
+            "first_error": null,
+            "margins_ps": {
+              "separation": 1548.686873,
+              "overlap": 98.414728,
+              "recovery": 939.06701,
+              "output_gap": 1669.592685,
+              "phase": 1056.902154,
+              "rx_width": 41.191576,
+              "rx_gap": 1484.975644,
+              "setup": 69.462136,
+              "hold": 1507.750438,
+              "input_width": 189.528962
+            },
+            "latency_ps": [
+              2821.503766,
+              3293.978693
+            ],
+            "phase_ps": [
+              -130.483785,
+              168.097846
+            ],
+            "capture_phase_ps": [
+              -69.462136,
+              1507.750438
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              728.22365,
+              849.06925
+            ],
+            "fast_gap_ps": 1600.93075,
+            "tx_width_ps": [
+              776.3371,
+              836.8309
+            ],
+            "skew_ps": [
+              -141.120264,
+              135.71734
+            ],
+            "errors": {}
+          },
+          "split-5": {
+            "passed": false,
+            "good": 9994,
+            "first_error": {
+              "kind": "setup",
+              "check": "setup",
+              "launch": 3903,
+              "node": 1761,
+              "time_ps": 9566818.098573,
+              "margin_ps": -3.098573,
+              "word": 16641872621490403766,
+              "expected": 105416949267,
+              "observed": 105416949267,
+              "valid_mask": 1099511103487
+            },
+            "margins_ps": {
+              "separation": 1519.03535,
+              "overlap": 48.08491,
+              "recovery": 892.719154,
+              "output_gap": 1644.749774,
+              "phase": 1030.673777,
+              "rx_width": 40.186901,
+              "rx_gap": 1454.788307,
+              "setup": -4.325573,
+              "hold": 1462.393165,
+              "input_width": 189.183724
+            },
+            "latency_ps": [
+              2697.34994,
+              3286.782348
+            ],
+            "phase_ps": [
+              -136.788576,
+              194.326223
+            ],
+            "capture_phase_ps": [
+              4.325573,
+              1462.393165
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              718.7662,
+              859.299
+            ],
+            "fast_gap_ps": 1590.701,
+            "tx_width_ps": [
+              766.2548,
+              846.9132
+            ],
+            "skew_ps": [
+              -184.198207,
+              184.198207
+            ],
+            "errors": {
+              "setup": 3,
+              "missing": 3,
+              "extra": 3,
+              "mixed": 3
+            }
+          },
+          "split+5": {
+            "passed": false,
+            "good": 9996,
+            "first_error": {
+              "kind": "setup",
+              "check": "setup",
+              "launch": 6787,
+              "node": 1770,
+              "time_ps": 16632617.566859,
+              "margin_ps": -2.566859,
+              "word": 11124695593550367901,
+              "expected": 345139032386,
+              "observed": 345139032386,
+              "valid_mask": 1098974756863
+            },
+            "margins_ps": {
+              "separation": 1519.03535,
+              "overlap": 49.369013,
+              "recovery": 896.139225,
+              "output_gap": 1645.012116,
+              "phase": 1029.77601,
+              "rx_width": 40.186905,
+              "rx_gap": 1457.814511,
+              "setup": -2.566859,
+              "hold": 1462.497624,
+              "input_width": 188.271757
+            },
+            "latency_ps": [
+              2781.505849,
+              3369.075084
+            ],
+            "phase_ps": [
+              -136.72996,
+              195.22399
+            ],
+            "capture_phase_ps": [
+              2.566859,
+              1462.497624
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              718.7662,
+              859.299
+            ],
+            "fast_gap_ps": 1590.701,
+            "tx_width_ps": [
+              766.2548,
+              846.9132
+            ],
+            "skew_ps": [
+              -184.198207,
+              184.198207
+            ],
+            "errors": {
+              "setup": 2,
+              "missing": 2,
+              "extra": 2,
+              "mixed": 2
+            }
+          }
+        },
+        "transitions": {
+          "nominal": {
+            "passed": true,
+            "good": 324,
+            "first_error": null,
+            "margins_ps": {
+              "separation": 1643.416,
+              "overlap": 120.732401,
+              "recovery": 969.509824,
+              "output_gap": 1686.096694,
+              "phase": 1090.907665,
+              "rx_width": 42.30205,
+              "rx_gap": 1532.083754,
+              "setup": 243.570133,
+              "hold": 1666.067047,
+              "input_width": 199.91312
+            },
+            "latency_ps": [
+              2925.549547,
+              3115.912367
+            ],
+            "phase_ps": [
+              -134.092335,
+              126.266378
+            ],
+            "capture_phase_ps": [
+              -243.570133,
+              1666.067047
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              756.596,
+              818.38
+            ],
+            "fast_gap_ps": 1631.62,
+            "tx_width_ps": [
+              806.584,
+              806.584
+            ],
+            "skew_ps": [
+              0.0,
+              0.0
+            ],
+            "errors": {}
+          },
+          "common-5": {
+            "passed": true,
+            "good": 324,
+            "first_error": null,
+            "margins_ps": {
+              "separation": 1683.7452,
+              "overlap": 110.113078,
+              "recovery": 1039.128529,
+              "output_gap": 1720.032881,
+              "phase": 1093.356567,
+              "rx_width": 40.186999,
+              "rx_gap": 1572.792528,
+              "setup": 475.010175,
+              "hold": 1455.764703,
+              "input_width": 189.930296
+            },
+            "latency_ps": [
+              2774.772928,
+              2961.49805
+            ],
+            "phase_ps": [
+              -131.643433,
+              120.52614
+            ],
+            "capture_phase_ps": [
+              -475.010175,
+              1455.764703
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              718.7662,
+              777.461
+            ],
+            "fast_gap_ps": 1672.539,
+            "tx_width_ps": [
+              766.2548,
+              766.2548
+            ],
+            "skew_ps": [
+              -184.198207,
+              -26.6269
+            ],
+            "errors": {}
+          },
+          "common+5": {
+            "passed": true,
+            "good": 324,
+            "first_error": null,
+            "margins_ps": {
+              "separation": 1603.0868,
+              "overlap": 131.62647,
+              "recovery": 900.133595,
+              "output_gap": 1652.238328,
+              "phase": 1088.663494,
+              "rx_width": 44.417179,
+              "rx_gap": 1491.290341,
+              "setup": 12.214474,
+              "hold": 1876.577271,
+              "input_width": 209.897011
+            },
+            "latency_ps": [
+              3076.534046,
+              3270.242301
+            ],
+            "phase_ps": [
+              -136.336506,
+              131.950582
+            ],
+            "capture_phase_ps": [
+              -12.214474,
+              1876.577271
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              794.4258,
+              859.299
+            ],
+            "fast_gap_ps": 1590.701,
+            "tx_width_ps": [
+              846.9132,
+              846.9132
+            ],
+            "skew_ps": [
+              26.6269,
+              184.198207
+            ],
+            "errors": {}
+          },
+          "differential-5": {
+            "passed": true,
+            "good": 324,
+            "first_error": null,
+            "margins_ps": {
+              "separation": 1603.0868,
+              "overlap": 99.267177,
+              "recovery": 1055.399552,
+              "output_gap": 1730.075677,
+              "phase": 923.793754,
+              "rx_width": 39.976497,
+              "rx_gap": 1537.599651,
+              "setup": 234.963769,
+              "hold": 1666.175127,
+              "input_width": 190.314608
+            },
+            "latency_ps": [
+              2931.929552,
+              3148.290656
+            ],
+            "phase_ps": [
+              -301.206246,
+              39.414068
+            ],
+            "capture_phase_ps": [
+              -234.963769,
+              1666.175127
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              794.4258,
+              859.299
+            ],
+            "fast_gap_ps": 1590.701,
+            "tx_width_ps": [
+              846.9132,
+              846.9132
+            ],
+            "skew_ps": [
+              26.6269,
+              184.198207
+            ],
+            "errors": {}
+          },
+          "differential+5": {
+            "passed": false,
+            "good": 308,
+            "first_error": {
+              "kind": "overlap",
+              "check": "overlap",
+              "launch": 70,
+              "node": 1698,
+              "time_ps": 175437.277309,
+              "margin_ps": -26.132708,
+              "word": 17842689554640635373,
+              "expected": 483656141250,
+              "observed": 483656141250,
+              "valid_mask": 1099511627775
+            },
+            "margins_ps": {
+              "separation": 1486.950845,
+              "overlap": -47.293833,
+              "recovery": 750.676372,
+              "output_gap": 1520.196694,
+              "phase": 835.027191,
+              "rx_width": 21.18012,
+              "rx_gap": 1284.624297,
+              "setup": 90.008407,
+              "hold": 1572.40735,
+              "input_width": 190.649971
+            },
+            "latency_ps": [
+              2825.617925,
+              3245.702168
+            ],
+            "phase_ps": [
+              -53.182979,
+              389.972809
+            ],
+            "capture_phase_ps": null,
+            "outside_table": 0,
+            "fast_width_ps": [
+              718.7662,
+              777.461
+            ],
+            "fast_gap_ps": 1672.539,
+            "tx_width_ps": [
+              766.2548,
+              766.2548
+            ],
+            "skew_ps": [
+              -184.198207,
+              -26.6269
+            ],
+            "errors": {
+              "overlap": 72
+            }
+          },
+          "x-5": {
+            "passed": true,
+            "good": 324,
+            "first_error": null,
+            "margins_ps": {
+              "separation": 1612.328908,
+              "overlap": 87.519449,
+              "recovery": 973.365335,
+              "output_gap": 1675.713407,
+              "phase": 1073.188479,
+              "rx_width": 44.567945,
+              "rx_gap": 1544.150477,
+              "setup": 247.740261,
+              "hold": 1656.490801,
+              "input_width": 197.004151
+            },
+            "latency_ps": [
+              2894.074183,
+              3107.343122
+            ],
+            "phase_ps": [
+              -112.509421,
+              151.811521
+            ],
+            "capture_phase_ps": [
+              -247.740261,
+              1656.490801
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              719.711945,
+              842.419912
+            ],
+            "fast_gap_ps": 1607.580087,
+            "tx_width_ps": [
+              837.671092,
+              837.671092
+            ],
+            "skew_ps": [
+              -2.709368,
+              47.691037
+            ],
+            "errors": {}
+          },
+          "x+5": {
+            "passed": true,
+            "good": 324,
+            "first_error": null,
+            "margins_ps": {
+              "separation": 1642.300236,
+              "overlap": 139.357834,
+              "recovery": 947.708792,
+              "output_gap": 1683.287441,
+              "phase": 1067.186151,
+              "rx_width": 40.118181,
+              "rx_gap": 1512.028661,
+              "setup": 232.771705,
+              "hold": 1672.759324,
+              "input_width": 190.410222
+            },
+            "latency_ps": [
+              2954.140941,
+              3131.109912
+            ],
+            "phase_ps": [
+              -157.813849,
+              102.729544
+            ],
+            "capture_phase_ps": [
+              -232.771705,
+              1672.759324
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              745.564676,
+              797.662108
+            ],
+            "fast_gap_ps": 1652.330893,
+            "tx_width_ps": [
+              775.496908,
+              775.496908
+            ],
+            "skew_ps": [
+              -47.691037,
+              2.709368
+            ],
+            "errors": {}
+          },
+          "y-5": {
+            "passed": true,
+            "good": 324,
+            "first_error": null,
+            "margins_ps": {
+              "separation": 1548.686873,
+              "overlap": 69.147104,
+              "recovery": 891.257552,
+              "output_gap": 1644.512821,
+              "phase": 1064.163553,
+              "rx_width": 40.239817,
+              "rx_gap": 1495.576547,
+              "setup": 57.896727,
+              "hold": 1514.951005,
+              "input_width": 191.314247
+            },
+            "latency_ps": [
+              2746.412677,
+              3245.127444
+            ],
+            "phase_ps": [
+              -141.408874,
+              160.836447
+            ],
+            "capture_phase_ps": [
+              -57.896727,
+              1514.951005
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              728.22365,
+              849.06925
+            ],
+            "fast_gap_ps": 1600.93075,
+            "tx_width_ps": [
+              776.3371,
+              836.8309
+            ],
+            "skew_ps": [
+              -135.71734,
+              141.120264
+            ],
+            "errors": {}
+          },
+          "y+5": {
+            "passed": true,
+            "good": 324,
+            "first_error": null,
+            "margins_ps": {
+              "separation": 1548.686873,
+              "overlap": 115.326898,
+              "recovery": 945.696517,
+              "output_gap": 1669.69457,
+              "phase": 1057.815818,
+              "rx_width": 41.191593,
+              "rx_gap": 1508.443711,
+              "setup": 82.914911,
+              "hold": 1507.750438,
+              "input_width": 189.528962
+            },
+            "latency_ps": [
+              2821.503766,
+              3280.525917
+            ],
+            "phase_ps": [
+              -130.481642,
+              167.184182
+            ],
+            "capture_phase_ps": [
+              -82.914911,
+              1507.750438
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              728.22365,
+              849.06925
+            ],
+            "fast_gap_ps": 1600.93075,
+            "tx_width_ps": [
+              776.3371,
+              836.8309
+            ],
+            "skew_ps": [
+              -141.120264,
+              135.71734
+            ],
+            "errors": {}
+          },
+          "split-5": {
+            "passed": true,
+            "good": 324,
+            "first_error": null,
+            "margins_ps": {
+              "separation": 1519.03535,
+              "overlap": 68.032104,
+              "recovery": 903.465399,
+              "output_gap": 1654.053452,
+              "phase": 1031.16278,
+              "rx_width": 40.186927,
+              "rx_gap": 1493.989141,
+              "setup": 16.402797,
+              "hold": 1462.393165,
+              "input_width": 189.183724
+            },
+            "latency_ps": [
+              2697.34994,
+              3266.053978
+            ],
+            "phase_ps": [
+              -136.786422,
+              193.83722
+            ],
+            "capture_phase_ps": [
+              -16.402797,
+              1462.393165
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              718.7662,
+              859.299
+            ],
+            "fast_gap_ps": 1590.701,
+            "tx_width_ps": [
+              766.2548,
+              846.9132
+            ],
+            "skew_ps": [
+              -184.198207,
+              184.198207
+            ],
+            "errors": {}
+          },
+          "split+5": {
+            "passed": true,
+            "good": 324,
+            "first_error": null,
+            "margins_ps": {
+              "separation": 1519.03535,
+              "overlap": 67.569218,
+              "recovery": 903.334518,
+              "output_gap": 1653.915343,
+              "phase": 1030.291064,
+              "rx_width": 40.186908,
+              "rx_gap": 1493.771189,
+              "setup": 16.186922,
+              "hold": 1462.497624,
+              "input_width": 188.271757
+            },
+            "latency_ps": [
+              2781.505849,
+              3350.321303
+            ],
+            "phase_ps": [
+              -136.727806,
+              194.708936
+            ],
+            "capture_phase_ps": [
+              -16.186922,
+              1462.497624
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              718.7662,
+              859.299
+            ],
+            "fast_gap_ps": 1590.701,
+            "tx_width_ps": [
+              766.2548,
+              846.9132
+            ],
+            "skew_ps": [
+              -184.198207,
+              184.198207
+            ],
+            "errors": {}
+          }
+        },
+        "independent": [
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": 1.375844,
+            "width_ps": -24.265849,
+            "setup_ps": 195.011905,
+            "hold_ps": 1559.410212,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": 35.613406,
+            "width_ps": -21.266505,
+            "setup_ps": 123.430951,
+            "hold_ps": 1591.100979,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": -9.334977,
+            "width_ps": -5.229183,
+            "setup_ps": 197.964229,
+            "hold_ps": 1633.857539,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": 24.948912,
+            "width_ps": -11.116721,
+            "setup_ps": 110.588947,
+            "hold_ps": 1633.213755,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": 13.589569,
+            "width_ps": -30.012529,
+            "setup_ps": 174.685944,
+            "hold_ps": 1545.300046,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": 8.768483,
+            "width_ps": -25.219659,
+            "setup_ps": 216.532657,
+            "hold_ps": 1643.808193,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": 6.031957,
+            "width_ps": -43.183022,
+            "setup_ps": 150.945003,
+            "hold_ps": 1571.19253,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": -1.939878,
+            "width_ps": -8.716728,
+            "setup_ps": 127.039771,
+            "hold_ps": 1633.928226,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": 19.588722,
+            "width_ps": -28.844855,
+            "setup_ps": 203.056709,
+            "hold_ps": 1621.124652,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": -24.128863,
+            "width_ps": -30.857554,
+            "setup_ps": 111.654014,
+            "hold_ps": 1621.792108,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": 33.192134,
+            "width_ps": -12.802691,
+            "setup_ps": 160.955905,
+            "hold_ps": 1604.854333,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": 18.606115,
+            "width_ps": -36.197507,
+            "setup_ps": 200.98264,
+            "hold_ps": 1581.051741,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": -2.333935,
+            "width_ps": -44.686884,
+            "setup_ps": 139.512286,
+            "hold_ps": 1628.426842,
+            "outside_table": 0
+          },
+          {
+            "good": 504,
+            "first": [
+              227,
+              "rx_width"
+            ],
+            "overlap_ps": 5.18617,
+            "width_ps": -0.201378,
+            "setup_ps": 156.467196,
+            "hold_ps": 1589.457629,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": -38.414475,
+            "width_ps": -15.375722,
+            "setup_ps": 68.364035,
+            "hold_ps": 1622.525234,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": 9.755263,
+            "width_ps": -11.88861,
+            "setup_ps": 120.799809,
+            "hold_ps": 1575.553663,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": -84.96241,
+            "width_ps": -18.000204,
+            "setup_ps": 171.643097,
+            "hold_ps": 1568.350291,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": 6.741042,
+            "width_ps": -7.661288,
+            "setup_ps": 148.275481,
+            "hold_ps": 1604.014302,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": 70.927444,
+            "width_ps": -31.888281,
+            "setup_ps": 187.902945,
+            "hold_ps": 1601.649732,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": -25.89227,
+            "width_ps": -14.763624,
+            "setup_ps": 132.19675,
+            "hold_ps": 1617.016727,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": 33.104999,
+            "width_ps": -18.49886,
+            "setup_ps": 131.782368,
+            "hold_ps": 1615.238161,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": 48.975794,
+            "width_ps": -23.079802,
+            "setup_ps": 100.747794,
+            "hold_ps": 1612.785073,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": 40.910134,
+            "width_ps": -34.039399,
+            "setup_ps": 215.325428,
+            "hold_ps": 1568.439075,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": -47.467833,
+            "width_ps": -25.407758,
+            "setup_ps": 159.00119,
+            "hold_ps": 1571.876933,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": 2.461448,
+            "width_ps": -26.825749,
+            "setup_ps": 161.854584,
+            "hold_ps": 1584.993438,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": 38.291447,
+            "width_ps": -11.623403,
+            "setup_ps": 205.077003,
+            "hold_ps": 1585.019661,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": 20.508831,
+            "width_ps": -70.101904,
+            "setup_ps": 206.868475,
+            "hold_ps": 1578.899991,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": 76.16163,
+            "width_ps": -12.211218,
+            "setup_ps": 192.579383,
+            "hold_ps": 1689.744723,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": 33.26237,
+            "width_ps": -28.276178,
+            "setup_ps": 158.552691,
+            "hold_ps": 1607.4841,
+            "outside_table": 0
+          },
+          {
+            "good": 511,
+            "first": [
+              337,
+              "overlap"
+            ],
+            "overlap_ps": -9.396815,
+            "width_ps": 3.315311,
+            "setup_ps": 165.650608,
+            "hold_ps": 1609.296031,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": 2.145977,
+            "width_ps": -50.759183,
+            "setup_ps": 188.879084,
+            "hold_ps": 1626.24819,
+            "outside_table": 0
+          },
+          {
+            "good": 0,
+            "first": [
+              0,
+              "rx_width"
+            ],
+            "overlap_ps": 17.359989,
+            "width_ps": -32.214899,
+            "setup_ps": 163.650785,
+            "hold_ps": 1580.429006,
+            "outside_table": 0
+          }
+        ],
+        "shifted": {
+          "phase_ps": 300,
+          "runs": {
+            "nominal": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1643.416,
+                "overlap": 112.613422,
+                "recovery": 976.620091,
+                "output_gap": 1689.430441,
+                "phase": 1090.911735,
+                "rx_width": 42.302102,
+                "rx_gap": 1520.313647,
+                "setup": 542.327268,
+                "hold": 1366.067047,
+                "input_width": 199.91312
+              },
+              "latency_ps": [
+                2925.549547,
+                3117.155232
+              ],
+              "phase_ps": [
+                -134.094419,
+                126.615867
+              ],
+              "capture_phase_ps": [
+                -242.327268,
+                1666.067047
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                756.596,
+                818.38
+              ],
+              "fast_gap_ps": 1631.62,
+              "tx_width_ps": [
+                806.584,
+                806.584
+              ],
+              "skew_ps": [
+                0.0,
+                0.0
+              ],
+              "errors": {}
+            },
+            "common-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1683.217598,
+                "overlap": 103.164635,
+                "recovery": 1046.959277,
+                "output_gap": 1722.046398,
+                "phase": 1093.36089,
+                "rx_width": 40.186936,
+                "rx_gap": 1562.353267,
+                "setup": 774.179522,
+                "hold": 1155.764703,
+                "input_width": 189.930296
+              },
+              "latency_ps": [
+                2774.772928,
+                2962.328703
+              ],
+              "phase_ps": [
+                -131.645438,
+                120.844354
+              ],
+              "capture_phase_ps": [
+                -474.179522,
+                1455.764703
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                718.7662,
+                777.461
+              ],
+              "fast_gap_ps": 1672.539,
+              "tx_width_ps": [
+                766.2548,
+                766.2548
+              ],
+              "skew_ps": [
+                -184.198207,
+                -26.6269
+              ],
+              "errors": {}
+            },
+            "common+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1603.0868,
+                "overlap": 122.177284,
+                "recovery": 906.596886,
+                "output_gap": 1655.793816,
+                "phase": 1088.667327,
+                "rx_width": 44.417147,
+                "rx_gap": 1478.402644,
+                "setup": 310.363373,
+                "hold": 1576.577271,
+                "input_width": 209.897011
+              },
+              "latency_ps": [
+                3076.534046,
+                3272.093402
+              ],
+              "phase_ps": [
+                -136.338654,
+                132.479965
+              ],
+              "capture_phase_ps": [
+                -10.363373,
+                1876.577271
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                794.4258,
+                859.299
+              ],
+              "fast_gap_ps": 1590.701,
+              "tx_width_ps": [
+                846.9132,
+                846.9132
+              ],
+              "skew_ps": [
+                26.6269,
+                184.198207
+              ],
+              "errors": {}
+            },
+            "differential-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1603.0868,
+                "overlap": 101.893297,
+                "recovery": 1058.912143,
+                "output_gap": 1717.17627,
+                "phase": 923.800536,
+                "rx_width": 39.970599,
+                "rx_gap": 1530.438484,
+                "setup": 532.382252,
+                "hold": 1366.175127,
+                "input_width": 190.314608
+              },
+              "latency_ps": [
+                2931.929552,
+                3150.872173
+              ],
+              "phase_ps": [
+                -301.20706,
+                39.414068
+              ],
+              "capture_phase_ps": [
+                -232.382252,
+                1666.175127
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                794.4258,
+                859.299
+              ],
+              "fast_gap_ps": 1590.701,
+              "tx_width_ps": [
+                846.9132,
+                846.9132
+              ],
+              "skew_ps": [
+                26.6269,
+                184.198207
+              ],
+              "errors": {}
+            },
+            "differential+5": {
+              "passed": false,
+              "good": 432,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 162,
+                "node": 1742,
+                "time_ps": 401013.662716,
+                "margin_ps": -35.370104,
+                "word": 18222307170241490486,
+                "expected": 330890997879,
+                "observed": 330890997879,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 1468.984746,
+                "overlap": -75.395762,
+                "recovery": 753.473053,
+                "output_gap": 1505.217047,
+                "phase": 839.787339,
+                "rx_width": 21.677359,
+                "rx_gap": 1272.532437,
+                "setup": 395.015541,
+                "hold": 1272.40735,
+                "input_width": 189.653038
+              },
+              "latency_ps": [
+                2825.617925,
+                3240.695034
+              ],
+              "phase_ps": [
+                -53.184096,
+                385.212661
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 0,
+              "fast_width_ps": [
+                718.7662,
+                777.461
+              ],
+              "fast_gap_ps": 1672.539,
+              "tx_width_ps": [
+                766.2548,
+                766.2548
+              ],
+              "skew_ps": [
+                -184.198207,
+                -26.6269
+              ],
+              "errors": {
+                "overlap": 92
+              }
+            },
+            "x-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1612.328908,
+                "overlap": 82.9598,
+                "recovery": 975.54166,
+                "output_gap": 1682.737877,
+                "phase": 1072.80822,
+                "rx_width": 44.567864,
+                "rx_gap": 1535.938235,
+                "setup": 549.667067,
+                "hold": 1356.490801,
+                "input_width": 197.004121
+              },
+              "latency_ps": [
+                2894.074183,
+                3105.416316
+              ],
+              "phase_ps": [
+                -112.51164,
+                152.19178
+              ],
+              "capture_phase_ps": [
+                -249.667067,
+                1656.490801
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                719.711945,
+                842.419912
+              ],
+              "fast_gap_ps": 1607.580087,
+              "tx_width_ps": [
+                837.671092,
+                837.671092
+              ],
+              "skew_ps": [
+                -2.709368,
+                47.691037
+              ],
+              "errors": {}
+            },
+            "x+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1641.318803,
+                "overlap": 131.621031,
+                "recovery": 955.221461,
+                "output_gap": 1690.587659,
+                "phase": 1067.191213,
+                "rx_width": 40.077449,
+                "rx_gap": 1499.310615,
+                "setup": 529.81766,
+                "hold": 1372.759324,
+                "input_width": 190.410222
+              },
+              "latency_ps": [
+                2954.140941,
+                3134.063957
+              ],
+              "phase_ps": [
+                -157.81579,
+                102.793461
+              ],
+              "capture_phase_ps": [
+                -229.81766,
+                1672.759324
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                745.564676,
+                797.662108
+              ],
+              "fast_gap_ps": 1652.330893,
+              "tx_width_ps": [
+                775.496908,
+                775.496908
+              ],
+              "skew_ps": [
+                -47.691037,
+                2.709368
+              ],
+              "errors": {}
+            },
+            "y-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1548.686873,
+                "overlap": 69.986692,
+                "recovery": 902.937607,
+                "output_gap": 1648.143673,
+                "phase": 1063.686202,
+                "rx_width": 40.239894,
+                "rx_gap": 1484.242645,
+                "setup": 368.973872,
+                "hold": 1214.951005,
+                "input_width": 191.314291
+              },
+              "latency_ps": [
+                2746.412677,
+                3228.932417
+              ],
+              "phase_ps": [
+                -141.411029,
+                161.313798
+              ],
+              "capture_phase_ps": [
+                -68.973872,
+                1514.951005
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                728.22365,
+                849.06925
+              ],
+              "fast_gap_ps": 1600.93075,
+              "tx_width_ps": [
+                776.3371,
+                836.8309
+              ],
+              "skew_ps": [
+                -135.71734,
+                141.120264
+              ],
+              "errors": {}
+            },
+            "y+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1548.686873,
+                "overlap": 117.671976,
+                "recovery": 955.472103,
+                "output_gap": 1674.296089,
+                "phase": 1057.058266,
+                "rx_width": 41.19159,
+                "rx_gap": 1495.76439,
+                "setup": 379.444302,
+                "hold": 1207.750438,
+                "input_width": 189.528962
+              },
+              "latency_ps": [
+                2821.503766,
+                3283.996527
+              ],
+              "phase_ps": [
+                -130.483785,
+                167.941734
+              ],
+              "capture_phase_ps": [
+                -79.444302,
+                1507.750438
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                728.22365,
+                849.06925
+              ],
+              "fast_gap_ps": 1600.93075,
+              "tx_width_ps": [
+                776.3371,
+                836.8309
+              ],
+              "skew_ps": [
+                -141.120264,
+                135.71734
+              ],
+              "errors": {}
+            },
+            "split-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1519.03535,
+                "overlap": 62.304626,
+                "recovery": 916.186933,
+                "output_gap": 1662.029669,
+                "phase": 1031.085883,
+                "rx_width": 40.186944,
+                "rx_gap": 1483.306612,
+                "setup": 325.134092,
+                "hold": 1162.393165,
+                "input_width": 189.183724
+              },
+              "latency_ps": [
+                2697.34994,
+                3257.322683
+              ],
+              "phase_ps": [
+                -136.788576,
+                193.914117
+              ],
+              "capture_phase_ps": [
+                -25.134092,
+                1462.393165
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                718.7662,
+                859.299
+              ],
+              "fast_gap_ps": 1590.701,
+              "tx_width_ps": [
+                766.2548,
+                846.9132
+              ],
+              "skew_ps": [
+                -184.198207,
+                184.198207
+              ],
+              "errors": {}
+            },
+            "split+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1519.03535,
+                "overlap": 63.295179,
+                "recovery": 908.708063,
+                "output_gap": 1658.232053,
+                "phase": 1029.933448,
+                "rx_width": 40.186975,
+                "rx_gap": 1479.97479,
+                "setup": 312.906747,
+                "hold": 1162.497624,
+                "input_width": 188.271757
+              },
+              "latency_ps": [
+                2781.505849,
+                3353.601478
+              ],
+              "phase_ps": [
+                -136.72996,
+                195.066552
+              ],
+              "capture_phase_ps": [
+                -12.906747,
+                1462.497624
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                718.7662,
+                859.299
+              ],
+              "fast_gap_ps": 1590.701,
+              "tx_width_ps": [
+                766.2548,
+                846.9132
+              ],
+              "skew_ps": [
+                -184.198207,
+                184.198207
+              ],
+              "errors": {}
+            }
+          },
+          "independent": [
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 1.375844,
+              "width_ps": -24.265849,
+              "setup_ps": 495.011905,
+              "hold_ps": 1259.410212,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 35.613406,
+              "width_ps": -21.266505,
+              "setup_ps": 423.430951,
+              "hold_ps": 1291.100979,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": -9.334977,
+              "width_ps": -5.229183,
+              "setup_ps": 497.964229,
+              "hold_ps": 1333.857539,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 24.948912,
+              "width_ps": -11.116721,
+              "setup_ps": 410.588947,
+              "hold_ps": 1333.213755,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 13.589569,
+              "width_ps": -30.012529,
+              "setup_ps": 474.685944,
+              "hold_ps": 1245.300046,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 8.768483,
+              "width_ps": -25.219659,
+              "setup_ps": 516.532657,
+              "hold_ps": 1343.808193,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 6.031957,
+              "width_ps": -43.183022,
+              "setup_ps": 450.945003,
+              "hold_ps": 1271.19253,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": -1.939878,
+              "width_ps": -8.716728,
+              "setup_ps": 427.039771,
+              "hold_ps": 1333.928226,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 19.588722,
+              "width_ps": -28.844855,
+              "setup_ps": 503.056709,
+              "hold_ps": 1321.124652,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": -24.128863,
+              "width_ps": -30.857554,
+              "setup_ps": 411.654014,
+              "hold_ps": 1321.792108,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 33.192134,
+              "width_ps": -12.802691,
+              "setup_ps": 460.955905,
+              "hold_ps": 1304.854333,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 18.606115,
+              "width_ps": -36.197507,
+              "setup_ps": 500.98264,
+              "hold_ps": 1281.051741,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": -2.333935,
+              "width_ps": -44.686884,
+              "setup_ps": 439.512286,
+              "hold_ps": 1328.426842,
+              "outside_table": 0
+            },
+            {
+              "good": 504,
+              "first": [
+                227,
+                "rx_width"
+              ],
+              "overlap_ps": 5.18617,
+              "width_ps": -0.201378,
+              "setup_ps": 456.467196,
+              "hold_ps": 1289.457629,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": -38.414475,
+              "width_ps": -15.375722,
+              "setup_ps": 368.364035,
+              "hold_ps": 1322.525234,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 9.755263,
+              "width_ps": -11.88861,
+              "setup_ps": 420.799809,
+              "hold_ps": 1275.553663,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": -84.96241,
+              "width_ps": -18.000204,
+              "setup_ps": 471.643097,
+              "hold_ps": 1268.350291,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 6.741042,
+              "width_ps": -7.661288,
+              "setup_ps": 448.275481,
+              "hold_ps": 1304.014302,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 70.927444,
+              "width_ps": -31.888281,
+              "setup_ps": 487.902945,
+              "hold_ps": 1301.649732,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": -25.89227,
+              "width_ps": -14.763624,
+              "setup_ps": 432.19675,
+              "hold_ps": 1317.016727,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 33.104999,
+              "width_ps": -18.49886,
+              "setup_ps": 431.782368,
+              "hold_ps": 1315.238161,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 48.975794,
+              "width_ps": -23.079802,
+              "setup_ps": 400.747794,
+              "hold_ps": 1312.785073,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 40.910134,
+              "width_ps": -34.039399,
+              "setup_ps": 515.325428,
+              "hold_ps": 1268.439075,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": -47.467833,
+              "width_ps": -25.407758,
+              "setup_ps": 459.00119,
+              "hold_ps": 1271.876933,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 2.461448,
+              "width_ps": -26.825749,
+              "setup_ps": 461.854584,
+              "hold_ps": 1284.993438,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 38.291447,
+              "width_ps": -11.623403,
+              "setup_ps": 505.077003,
+              "hold_ps": 1285.019661,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 20.508831,
+              "width_ps": -70.101904,
+              "setup_ps": 506.868475,
+              "hold_ps": 1278.899991,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 76.16163,
+              "width_ps": -12.211218,
+              "setup_ps": 492.579383,
+              "hold_ps": 1389.744723,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 33.26237,
+              "width_ps": -28.276178,
+              "setup_ps": 458.552691,
+              "hold_ps": 1307.4841,
+              "outside_table": 0
+            },
+            {
+              "good": 511,
+              "first": [
+                337,
+                "overlap"
+              ],
+              "overlap_ps": -9.396815,
+              "width_ps": 3.315311,
+              "setup_ps": 465.650608,
+              "hold_ps": 1309.296031,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 2.145977,
+              "width_ps": -50.759183,
+              "setup_ps": 488.879084,
+              "hold_ps": 1326.24819,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 17.359989,
+              "width_ps": -32.214899,
+              "setup_ps": 463.650785,
+              "hold_ps": 1280.429006,
+              "outside_table": 0
+            }
+          ]
+        },
+        "holdout": {
+          "runs": {
+            "nominal": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1643.416,
+                "overlap": 103.811153,
+                "recovery": 981.956192,
+                "output_gap": 1691.397351,
+                "phase": 1090.921735,
+                "rx_width": 42.302026,
+                "rx_gap": 1520.675744,
+                "setup": 223.979541,
+                "hold": 1666.067047,
+                "input_width": 199.91312
+              },
+              "latency_ps": [
+                2925.549547,
+                3135.502959
+              ],
+              "phase_ps": [
+                -134.078265,
+                126.525822
+              ],
+              "capture_phase_ps": [
+                -223.979541,
+                1666.067047
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                756.596,
+                818.38
+              ],
+              "fast_gap_ps": 1631.62,
+              "tx_width_ps": [
+                806.584,
+                806.584
+              ],
+              "skew_ps": [
+                0.0,
+                0.0
+              ],
+              "errors": {}
+            },
+            "common-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1679.018225,
+                "overlap": 94.510712,
+                "recovery": 1050.464783,
+                "output_gap": 1724.13627,
+                "phase": 1093.37089,
+                "rx_width": 40.186901,
+                "rx_gap": 1561.181458,
+                "setup": 456.511255,
+                "hold": 1455.764703,
+                "input_width": 189.930296
+              },
+              "latency_ps": [
+                2774.772928,
+                2979.99697
+              ],
+              "phase_ps": [
+                -131.62911,
+                120.7732
+              ],
+              "capture_phase_ps": [
+                -456.511255,
+                1455.764703
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                718.7662,
+                777.461
+              ],
+              "fast_gap_ps": 1672.539,
+              "tx_width_ps": [
+                766.2548,
+                766.2548
+              ],
+              "skew_ps": [
+                -184.198207,
+                -26.6269
+              ],
+              "errors": {}
+            },
+            "common+5": {
+              "passed": false,
+              "good": 510,
+              "first_error": {
+                "kind": "setup",
+                "check": "setup",
+                "launch": 410,
+                "node": 1752,
+                "time_ps": 1008973.48574,
+                "margin_ps": -8.48574,
+                "word": 6563415133505757000,
+                "expected": 166686095807,
+                "observed": 166686095807,
+                "valid_mask": 1099511627263
+              },
+              "margins_ps": {
+                "separation": 1603.0868,
+                "overlap": 113.38622,
+                "recovery": 912.051066,
+                "output_gap": 1658.908872,
+                "phase": 1088.677327,
+                "rx_width": 44.4172,
+                "rx_gap": 1480.249346,
+                "setup": -8.48574,
+                "hold": 1876.577271,
+                "input_width": 209.897011
+              },
+              "latency_ps": [
+                3076.534046,
+                3290.942515
+              ],
+              "phase_ps": [
+                -136.322673,
+                132.483077
+              ],
+              "capture_phase_ps": [
+                8.48574,
+                1876.577271
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                794.4258,
+                859.299
+              ],
+              "fast_gap_ps": 1590.701,
+              "tx_width_ps": [
+                846.9132,
+                846.9132
+              ],
+              "skew_ps": [
+                26.6269,
+                184.198207
+              ],
+              "errors": {
+                "setup": 1,
+                "missing": 1,
+                "extra": 1,
+                "mixed": 1
+              }
+            },
+            "differential-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1603.0868,
+                "overlap": 96.753605,
+                "recovery": 1047.572363,
+                "output_gap": 1721.811816,
+                "phase": 923.810536,
+                "rx_width": 39.970329,
+                "rx_gap": 1536.176065,
+                "setup": 231.246604,
+                "hold": 1666.175127,
+                "input_width": 190.314608
+              },
+              "latency_ps": [
+                2931.929552,
+                3152.007821
+              ],
+              "phase_ps": [
+                -301.189464,
+                39.414068
+              ],
+              "capture_phase_ps": [
+                -231.246604,
+                1666.175127
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                794.4258,
+                859.299
+              ],
+              "fast_gap_ps": 1590.701,
+              "tx_width_ps": [
+                846.9132,
+                846.9132
+              ],
+              "skew_ps": [
+                26.6269,
+                184.198207
+              ],
+              "errors": {}
+            },
+            "differential+5": {
+              "passed": false,
+              "good": 413,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 0,
+                "node": 1740,
+                "time_ps": 4107.38984,
+                "margin_ps": -9.643046,
+                "word": 9172280023384029625,
+                "expected": 381460740309,
+                "observed": 381460740309,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 1466.178841,
+                "overlap": -87.237167,
+                "recovery": 772.603283,
+                "output_gap": 1502.928962,
+                "phase": 813.169512,
+                "rx_width": 19.008574,
+                "rx_gap": 1254.604154,
+                "setup": 68.141201,
+                "hold": 1572.40735,
+                "input_width": 189.447779
+              },
+              "latency_ps": [
+                2825.617925,
+                3267.569374
+              ],
+              "phase_ps": [
+                -53.174196,
+                411.830488
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 0,
+              "fast_width_ps": [
+                718.7662,
+                777.461
+              ],
+              "fast_gap_ps": 1672.539,
+              "tx_width_ps": [
+                766.2548,
+                766.2548
+              ],
+              "skew_ps": [
+                -184.198207,
+                -26.6269
+              ],
+              "errors": {
+                "overlap": 114
+              }
+            },
+            "x-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1612.328908,
+                "overlap": 73.337921,
+                "recovery": 971.359998,
+                "output_gap": 1674.578755,
+                "phase": 1068.705432,
+                "rx_width": 44.56788,
+                "rx_gap": 1525.354864,
+                "setup": 228.390556,
+                "hold": 1656.490801,
+                "input_width": 197.004121
+              },
+              "latency_ps": [
+                2894.074183,
+                3126.692827
+              ],
+              "phase_ps": [
+                -112.495387,
+                156.294568
+              ],
+              "capture_phase_ps": [
+                -228.390556,
+                1656.490801
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                719.711945,
+                842.419912
+              ],
+              "fast_gap_ps": 1607.580087,
+              "tx_width_ps": [
+                837.671092,
+                837.671092
+              ],
+              "skew_ps": [
+                -2.709368,
+                47.691037
+              ],
+              "errors": {}
+            },
+            "x+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1636.793025,
+                "overlap": 125.275987,
+                "recovery": 957.261317,
+                "output_gap": 1688.103114,
+                "phase": 1067.201213,
+                "rx_width": 40.0367,
+                "rx_gap": 1505.517814,
+                "setup": 214.285805,
+                "hold": 1672.759324,
+                "input_width": 190.410222
+              },
+              "latency_ps": [
+                2954.140941,
+                3149.595812
+              ],
+              "phase_ps": [
+                -157.798787,
+                102.790405
+              ],
+              "capture_phase_ps": [
+                -214.285805,
+                1672.759324
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                745.564676,
+                797.662108
+              ],
+              "fast_gap_ps": 1652.330893,
+              "tx_width_ps": [
+                775.496908,
+                775.496908
+              ],
+              "skew_ps": [
+                -47.691037,
+                2.709368
+              ],
+              "errors": {}
+            },
+            "y-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1548.686873,
+                "overlap": 70.954339,
+                "recovery": 910.94746,
+                "output_gap": 1655.188882,
+                "phase": 1063.768031,
+                "rx_width": 40.239851,
+                "rx_gap": 1481.225405,
+                "setup": 36.599978,
+                "hold": 1514.951005,
+                "input_width": 191.314247
+              },
+              "latency_ps": [
+                2746.412677,
+                3266.424194
+              ],
+              "phase_ps": [
+                -141.395005,
+                161.231969
+              ],
+              "capture_phase_ps": [
+                -36.599978,
+                1514.951005
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                728.22365,
+                849.06925
+              ],
+              "fast_gap_ps": 1600.93075,
+              "tx_width_ps": [
+                776.3371,
+                836.8309
+              ],
+              "skew_ps": [
+                -135.71734,
+                141.120264
+              ],
+              "errors": {}
+            },
+            "y+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1548.686873,
+                "overlap": 100.124987,
+                "recovery": 944.772235,
+                "output_gap": 1672.610618,
+                "phase": 1058.081252,
+                "rx_width": 41.191597,
+                "rx_gap": 1507.235658,
+                "setup": 91.262595,
+                "hold": 1507.750438,
+                "input_width": 189.528962
+              },
+              "latency_ps": [
+                2821.503766,
+                3272.178233
+              ],
+              "phase_ps": [
+                -130.467762,
+                166.918748
+              ],
+              "capture_phase_ps": [
+                -91.262595,
+                1507.750438
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                728.22365,
+                849.06925
+              ],
+              "fast_gap_ps": 1600.93075,
+              "tx_width_ps": [
+                776.3371,
+                836.8309
+              ],
+              "skew_ps": [
+                -141.120264,
+                135.71734
+              ],
+              "errors": {}
+            },
+            "split-5": {
+              "passed": false,
+              "good": 510,
+              "first_error": {
+                "kind": "setup",
+                "check": "setup",
+                "launch": 410,
+                "node": 1752,
+                "time_ps": 1008968.896842,
+                "margin_ps": -3.896842,
+                "word": 6563415133505757000,
+                "expected": 166686095807,
+                "observed": 166686095807,
+                "valid_mask": 1099511627263
+              },
+              "margins_ps": {
+                "separation": 1519.03535,
+                "overlap": 62.540167,
+                "recovery": 916.060376,
+                "output_gap": 1661.23714,
+                "phase": 1031.475981,
+                "rx_width": 40.186922,
+                "rx_gap": 1485.785308,
+                "setup": -3.896842,
+                "hold": 1462.393165,
+                "input_width": 189.183724
+              },
+              "latency_ps": [
+                2697.34994,
+                3286.353617
+              ],
+              "phase_ps": [
+                -136.772596,
+                193.524019
+              ],
+              "capture_phase_ps": [
+                3.896842,
+                1462.393165
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                718.7662,
+                859.299
+              ],
+              "fast_gap_ps": 1590.701,
+              "tx_width_ps": [
+                766.2548,
+                846.9132
+              ],
+              "skew_ps": [
+                -184.198207,
+                184.198207
+              ],
+              "errors": {
+                "setup": 1,
+                "missing": 1,
+                "extra": 1,
+                "mixed": 1
+              }
+            },
+            "split+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1519.03535,
+                "overlap": 54.314355,
+                "recovery": 916.00363,
+                "output_gap": 1661.478619,
+                "phase": 1029.996198,
+                "rx_width": 40.186952,
+                "rx_gap": 1484.53437,
+                "setup": 21.74027,
+                "hold": 1462.497624,
+                "input_width": 188.271757
+              },
+              "latency_ps": [
+                2781.505849,
+                3344.767955
+              ],
+              "phase_ps": [
+                -136.713979,
+                195.003802
+              ],
+              "capture_phase_ps": [
+                -21.74027,
+                1462.497624
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                718.7662,
+                859.299
+              ],
+              "fast_gap_ps": 1590.701,
+              "tx_width_ps": [
+                766.2548,
+                846.9132
+              ],
+              "skew_ps": [
+                -184.198207,
+                184.198207
+              ],
+              "errors": {}
+            }
+          },
+          "independent": [
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 15.741978,
+              "width_ps": -5.54675,
+              "setup_ps": 160.883592,
+              "hold_ps": 1633.107547,
+              "outside_table": 0
+            },
+            {
+              "good": 512,
+              "first": null,
+              "overlap_ps": 9.445256,
+              "width_ps": 3.333043,
+              "setup_ps": 156.663316,
+              "hold_ps": 1612.499861,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 50.58537,
+              "width_ps": -39.0497,
+              "setup_ps": 140.542636,
+              "hold_ps": 1606.673115,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": -4.025969,
+              "width_ps": -44.506646,
+              "setup_ps": 150.811259,
+              "hold_ps": 1599.916455,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": -6.261159,
+              "width_ps": -39.324297,
+              "setup_ps": 133.929413,
+              "hold_ps": 1579.633619,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": -1.411875,
+              "width_ps": -20.532924,
+              "setup_ps": 166.150421,
+              "hold_ps": 1589.027317,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 28.928193,
+              "width_ps": -48.676455,
+              "setup_ps": 185.852988,
+              "hold_ps": 1617.621591,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 7.390878,
+              "width_ps": -5.761427,
+              "setup_ps": 130.839459,
+              "hold_ps": 1608.94874,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 41.224191,
+              "width_ps": -46.648218,
+              "setup_ps": 187.837431,
+              "hold_ps": 1571.595894,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 14.792851,
+              "width_ps": -31.880293,
+              "setup_ps": 103.333616,
+              "hold_ps": 1616.77817,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": -23.586119,
+              "width_ps": -4.50182,
+              "setup_ps": 128.691681,
+              "hold_ps": 1564.909646,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 9.204489,
+              "width_ps": -17.335971,
+              "setup_ps": 138.760462,
+              "hold_ps": 1597.306165,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": -26.679419,
+              "width_ps": -40.343328,
+              "setup_ps": 148.961455,
+              "hold_ps": 1578.189739,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 9.878136,
+              "width_ps": -9.191471,
+              "setup_ps": 170.480585,
+              "hold_ps": 1589.870075,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 10.965279,
+              "width_ps": -12.975322,
+              "setup_ps": 85.281384,
+              "hold_ps": 1551.426211,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": -31.316951,
+              "width_ps": -26.185814,
+              "setup_ps": 152.917168,
+              "hold_ps": 1604.189948,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": -8.177346,
+              "width_ps": -21.366391,
+              "setup_ps": 170.022464,
+              "hold_ps": 1630.943985,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 2.69203,
+              "width_ps": -17.21667,
+              "setup_ps": 166.32716,
+              "hold_ps": 1622.649364,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": -14.873577,
+              "width_ps": -49.387316,
+              "setup_ps": 172.884659,
+              "hold_ps": 1623.268694,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 10.824778,
+              "width_ps": -4.796946,
+              "setup_ps": 107.796958,
+              "hold_ps": 1631.532239,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 34.225371,
+              "width_ps": -32.402603,
+              "setup_ps": 180.291532,
+              "hold_ps": 1599.704336,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": -18.46416,
+              "width_ps": -21.299733,
+              "setup_ps": 145.137197,
+              "hold_ps": 1567.856345,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": -59.408925,
+              "width_ps": -58.593492,
+              "setup_ps": 142.68638,
+              "hold_ps": 1595.076454,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 31.486607,
+              "width_ps": -21.259171,
+              "setup_ps": 156.205059,
+              "hold_ps": 1613.341597,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 44.983813,
+              "width_ps": -29.932038,
+              "setup_ps": 154.616292,
+              "hold_ps": 1619.848042,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": -22.106588,
+              "width_ps": -27.474847,
+              "setup_ps": 144.010928,
+              "hold_ps": 1562.776193,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 5.983256,
+              "width_ps": -18.266764,
+              "setup_ps": 160.103017,
+              "hold_ps": 1639.629442,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": -49.51758,
+              "width_ps": -39.086094,
+              "setup_ps": 146.977147,
+              "hold_ps": 1579.26091,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": -40.089446,
+              "width_ps": -36.143466,
+              "setup_ps": 150.720383,
+              "hold_ps": 1577.407195,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 35.121763,
+              "width_ps": -2.370879,
+              "setup_ps": 115.416849,
+              "hold_ps": 1609.795537,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 4.969346,
+              "width_ps": -15.149704,
+              "setup_ps": 154.289105,
+              "hold_ps": 1567.937033,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "rx_width"
+              ],
+              "overlap_ps": 4.200669,
+              "width_ps": -22.185342,
+              "setup_ps": 125.185905,
+              "hold_ps": 1598.618927,
+              "outside_table": 0
+            }
+          ]
+        }
+      },
+      "sense2": {
+        "sha256": {
+          "graph": "12a2879446b6c22079a0afbb55c06bd7cfe235b7216236ee8c66226348bf9c9f",
+          "cells": "caa9c5e97cd48b7eadcdb0a7b440ecd5c8544bdc6e665a89ac810fa5cadf5d31",
+          "io": "8cb23552af91585690ddf5e23f0aea1d0a98feee2ab2e9aa6829dbe66a710687",
+          "spine": "b37b2757fd02bddd076e33780ccdb6601e65c07117de011439169bcfdedc8b11"
+        },
+        "period_ps": 2450,
+        "long": {
+          "nominal": {
+            "passed": true,
+            "good": 10000,
+            "first_error": null,
+            "margins_ps": {
+              "separation": 1641.598571,
+              "overlap": 99.299119,
+              "recovery": 958.218257,
+              "output_gap": 1674.332408,
+              "phase": 1090.911735,
+              "rx_width": 117.302002,
+              "rx_gap": 592.977977,
+              "setup": 23.540128,
+              "hold": 1566.067047,
+              "input_width": 199.91312
+            },
+            "latency_ps": [
+              2925.549547,
+              3135.942372
+            ],
+            "phase_ps": [
+              -134.094419,
+              126.795114
+            ],
+            "capture_phase_ps": [
+              -23.540128,
+              1566.067047
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              756.596,
+              818.38
+            ],
+            "fast_gap_ps": 1631.62,
+            "tx_width_ps": [
+              806.584,
+              806.584
+            ],
+            "skew_ps": [
+              0.0,
+              0.0
+            ],
+            "errors": {}
+          },
+          "common-5": {
+            "passed": true,
+            "good": 10000,
+            "first_error": null,
+            "margins_ps": {
+              "separation": 1675.99672,
+              "overlap": 89.306216,
+              "recovery": 1028.407901,
+              "output_gap": 1707.389451,
+              "phase": 1093.36089,
+              "rx_width": 111.436902,
+              "rx_gap": 680.731208,
+              "setup": 266.197897,
+              "hold": 1360.764703,
+              "input_width": 189.930296
+            },
+            "latency_ps": [
+              2774.772928,
+              2980.310328
+            ],
+            "phase_ps": [
+              -131.645438,
+              120.998643
+            ],
+            "capture_phase_ps": [
+              -266.197897,
+              1360.764703
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              718.7662,
+              777.461
+            ],
+            "fast_gap_ps": 1672.539,
+            "tx_width_ps": [
+              766.2548,
+              766.2548
+            ],
+            "skew_ps": [
+              -184.198207,
+              -26.6269
+            ],
+            "errors": {}
+          },
+          "common+5": {
+            "passed": false,
+            "good": 0,
+            "first_error": {
+              "kind": "setup",
+              "check": "setup",
+              "launch": 0,
+              "node": 1744,
+              "time_ps": 4260.883491,
+              "margin_ps": -5.883491,
+              "word": 0,
+              "expected": 0,
+              "observed": 0,
+              "valid_mask": 0
+            },
+            "margins_ps": {
+              "separation": 1603.0868,
+              "overlap": 109.124238,
+              "recovery": 888.245356,
+              "output_gap": 1641.009668,
+              "phase": 1088.667327,
+              "rx_width": 123.167113,
+              "rx_gap": 505.448004,
+              "setup": -219.064686,
+              "hold": 1771.577271,
+              "input_width": 209.897011
+            },
+            "latency_ps": [
+              3076.534046,
+              3291.521461
+            ],
+            "phase_ps": [
+              -136.338654,
+              132.5362
+            ],
+            "capture_phase_ps": [
+              219.064686,
+              1771.577271
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              794.4258,
+              859.299
+            ],
+            "fast_gap_ps": 1590.701,
+            "tx_width_ps": [
+              846.9132,
+              846.9132
+            ],
+            "skew_ps": [
+              26.6269,
+              184.198207
+            ],
+            "errors": {
+              "setup": 400000,
+              "missing": 40,
+              "extra": 40,
+              "wrong": 177183,
+              "mixed": 400000
+            }
+          },
+          "differential-5": {
+            "passed": true,
+            "good": 10000,
+            "first_error": null,
+            "margins_ps": {
+              "separation": 1603.0868,
+              "overlap": 87.189348,
+              "recovery": 1035.0752,
+              "output_gap": 1711.747071,
+              "phase": 923.800536,
+              "rx_width": 111.220304,
+              "rx_gap": 675.438484,
+              "setup": 41.041199,
+              "hold": 1571.175127,
+              "input_width": 190.314608
+            },
+            "latency_ps": [
+              2931.929552,
+              3152.213226
+            ],
+            "phase_ps": [
+              -301.20706,
+              39.414068
+            ],
+            "capture_phase_ps": [
+              -41.041199,
+              1571.175127
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              794.4258,
+              859.299
+            ],
+            "fast_gap_ps": 1590.701,
+            "tx_width_ps": [
+              846.9132,
+              846.9132
+            ],
+            "skew_ps": [
+              26.6269,
+              184.198207
+            ],
+            "errors": {}
+          },
+          "differential+5": {
+            "passed": false,
+            "good": 1017,
+            "first_error": {
+              "kind": "setup",
+              "check": "setup",
+              "launch": 160,
+              "node": 1741,
+              "time_ps": 396297.736593,
+              "margin_ps": -42.736593,
+              "word": 10683642729870190617,
+              "expected": 134504183128,
+              "observed": 134504183128,
+              "valid_mask": 1099511365631
+            },
+            "margins_ps": {
+              "separation": 1455.992659,
+              "overlap": -99.198392,
+              "recovery": 722.636802,
+              "output_gap": 1473.254564,
+              "phase": 810.918994,
+              "rx_width": 97.534987,
+              "rx_gap": 292.326521,
+              "setup": -144.110299,
+              "hold": 1467.40735,
+              "input_width": 188.607809
+            },
+            "latency_ps": [
+              2825.617925,
+              3269.820874
+            ],
+            "phase_ps": [
+              -53.184096,
+              414.081006
+            ],
+            "capture_phase_ps": null,
+            "outside_table": 0,
+            "fast_width_ps": [
+              718.7662,
+              777.461
+            ],
+            "fast_gap_ps": 1672.539,
+            "tx_width_ps": [
+              766.2548,
+              766.2548
+            ],
+            "skew_ps": [
+              -184.198207,
+              -26.6269
+            ],
+            "errors": {
+              "overlap": 2260,
+              "setup": 12785,
+              "missing": 10720,
+              "extra": 10720,
+              "wrong": 721,
+              "mixed": 12785
+            }
+          },
+          "x-5": {
+            "passed": true,
+            "good": 10000,
+            "first_error": null,
+            "margins_ps": {
+              "separation": 1612.328908,
+              "overlap": 71.5347,
+              "recovery": 971.622896,
+              "output_gap": 1668.781027,
+              "phase": 1069.075663,
+              "rx_width": 115.817859,
+              "rx_gap": 646.366524,
+              "setup": 38.761375,
+              "hold": 1561.490801,
+              "input_width": 197.004119
+            },
+            "latency_ps": [
+              2894.074183,
+              3126.322008
+            ],
+            "phase_ps": [
+              -112.51164,
+              155.924337
+            ],
+            "capture_phase_ps": [
+              -38.761375,
+              1561.490801
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              719.711945,
+              842.419912
+            ],
+            "fast_gap_ps": 1607.580087,
+            "tx_width_ps": [
+              837.671092,
+              837.671092
+            ],
+            "skew_ps": [
+              -2.709368,
+              47.691037
+            ],
+            "errors": {}
+          },
+          "x+5": {
+            "passed": true,
+            "good": 10000,
+            "first_error": null,
+            "margins_ps": {
+              "separation": 1633.729961,
+              "overlap": 119.118973,
+              "recovery": 937.86963,
+              "output_gap": 1672.964858,
+              "phase": 1067.191213,
+              "rx_width": 118.786176,
+              "rx_gap": 534.475825,
+              "setup": 3.820669,
+              "hold": 1567.759324,
+              "input_width": 190.410222
+            },
+            "latency_ps": [
+              2954.140941,
+              3150.060948
+            ],
+            "phase_ps": [
+              -157.81579,
+              102.794045
+            ],
+            "capture_phase_ps": [
+              -3.820669,
+              1567.759324
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              745.564676,
+              797.662108
+            ],
+            "fast_gap_ps": 1652.330893,
+            "tx_width_ps": [
+              775.496908,
+              775.496908
+            ],
+            "skew_ps": [
+              -47.691037,
+              2.709368
+            ],
+            "errors": {}
+          },
+          "y-5": {
+            "passed": false,
+            "good": 0,
+            "first_error": {
+              "kind": "setup",
+              "check": "setup",
+              "launch": 0,
+              "node": 1740,
+              "time_ps": 4262.458899,
+              "margin_ps": -6.333899,
+              "word": 0,
+              "expected": 0,
+              "observed": 0,
+              "valid_mask": 1099511627519
+            },
+            "margins_ps": {
+              "separation": 1548.686873,
+              "overlap": 48.164553,
+              "recovery": 881.258082,
+              "output_gap": 1631.200398,
+              "phase": 1063.514328,
+              "rx_width": 111.583528,
+              "rx_gap": 524.848071,
+              "setup": -168.313182,
+              "hold": 1417.826005,
+              "input_width": 191.29185
+            },
+            "latency_ps": [
+              2746.412677,
+              3266.087353
+            ],
+            "phase_ps": [
+              -141.411029,
+              161.485672
+            ],
+            "capture_phase_ps": [
+              168.313182,
+              1417.826005
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              728.22365,
+              849.06925
+            ],
+            "fast_gap_ps": 1600.93075,
+            "tx_width_ps": [
+              776.3371,
+              836.8309
+            ],
+            "skew_ps": [
+              -135.71734,
+              141.120264
+            ],
+            "errors": {
+              "setup": 22352,
+              "missing": 5415,
+              "extra": 5415,
+              "wrong": 7354,
+              "mixed": 22352
+            }
+          },
+          "y+5": {
+            "passed": false,
+            "good": 67,
+            "first_error": {
+              "kind": "setup",
+              "check": "setup",
+              "launch": 1,
+              "node": 1777,
+              "time_ps": 6710.847289,
+              "margin_ps": -0.222289,
+              "word": 18446744073709551615,
+              "expected": 967312282500,
+              "observed": 829873329028,
+              "valid_mask": 893353197567
+            },
+            "margins_ps": {
+              "separation": 1548.686873,
+              "overlap": 98.414728,
+              "recovery": 939.06701,
+              "output_gap": 1669.592685,
+              "phase": 1056.902154,
+              "rx_width": 112.909142,
+              "rx_gap": 541.100644,
+              "setup": -140.287864,
+              "hold": 1412.375438,
+              "input_width": 189.528962
+            },
+            "latency_ps": [
+              2821.503766,
+              3293.978693
+            ],
+            "phase_ps": [
+              -130.483785,
+              168.097846
+            ],
+            "capture_phase_ps": [
+              140.287864,
+              1412.375438
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              728.22365,
+              849.06925
+            ],
+            "fast_gap_ps": 1600.93075,
+            "tx_width_ps": [
+              776.3371,
+              836.8309
+            ],
+            "skew_ps": [
+              -141.120264,
+              135.71734
+            ],
+            "errors": {
+              "setup": 21077,
+              "missing": 6874,
+              "extra": 6874,
+              "wrong": 6240,
+              "mixed": 21077
+            }
+          },
+          "split-5": {
+            "passed": false,
+            "good": 0,
+            "first_error": {
+              "kind": "setup",
+              "check": "setup",
+              "launch": 0,
+              "node": 1744,
+              "time_ps": 4260.138405,
+              "margin_ps": -5.138405,
+              "word": 0,
+              "expected": 0,
+              "observed": 0,
+              "valid_mask": 1099510579200
+            },
+            "margins_ps": {
+              "separation": 1519.03535,
+              "overlap": 48.08491,
+              "recovery": 892.719154,
+              "output_gap": 1644.749774,
+              "phase": 1030.673777,
+              "rx_width": 111.436901,
+              "rx_gap": 509.788307,
+              "setup": -214.325573,
+              "hold": 1367.393165,
+              "input_width": 189.183724
+            },
+            "latency_ps": [
+              2697.34994,
+              3286.782348
+            ],
+            "phase_ps": [
+              -136.788576,
+              194.326223
+            ],
+            "capture_phase_ps": [
+              214.325573,
+              1367.393165
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              718.7662,
+              859.299
+            ],
+            "fast_gap_ps": 1590.701,
+            "tx_width_ps": [
+              766.2548,
+              846.9132
+            ],
+            "skew_ps": [
+              -184.198207,
+              184.198207
+            ],
+            "errors": {
+              "setup": 200000,
+              "missing": 20,
+              "extra": 20,
+              "wrong": 88633,
+              "mixed": 200000
+            }
+          },
+          "split+5": {
+            "passed": false,
+            "good": 0,
+            "first_error": {
+              "kind": "setup",
+              "check": "setup",
+              "launch": 0,
+              "node": 1762,
+              "time_ps": 4260.205413,
+              "margin_ps": -5.205413,
+              "word": 0,
+              "expected": 0,
+              "observed": 0,
+              "valid_mask": 1048575
+            },
+            "margins_ps": {
+              "separation": 1519.03535,
+              "overlap": 49.369013,
+              "recovery": 896.139225,
+              "output_gap": 1645.012116,
+              "phase": 1029.77601,
+              "rx_width": 111.436905,
+              "rx_gap": 512.814511,
+              "setup": -212.566859,
+              "hold": 1367.497624,
+              "input_width": 188.271757
+            },
+            "latency_ps": [
+              2781.505849,
+              3369.075084
+            ],
+            "phase_ps": [
+              -136.72996,
+              195.22399
+            ],
+            "capture_phase_ps": [
+              212.566859,
+              1367.497624
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              718.7662,
+              859.299
+            ],
+            "fast_gap_ps": 1590.701,
+            "tx_width_ps": [
+              766.2548,
+              846.9132
+            ],
+            "skew_ps": [
+              -184.198207,
+              184.198207
+            ],
+            "errors": {
+              "setup": 200000,
+              "missing": 20,
+              "extra": 20,
+              "wrong": 88550,
+              "mixed": 200000
+            }
+          }
+        },
+        "transitions": {
+          "nominal": {
+            "passed": true,
+            "good": 324,
+            "first_error": null,
+            "margins_ps": {
+              "separation": 1643.416,
+              "overlap": 120.732401,
+              "recovery": 969.509824,
+              "output_gap": 1686.096694,
+              "phase": 1090.907665,
+              "rx_width": 117.30205,
+              "rx_gap": 632.083754,
+              "setup": 43.570133,
+              "hold": 1566.067047,
+              "input_width": 199.91312
+            },
+            "latency_ps": [
+              2925.549547,
+              3115.912367
+            ],
+            "phase_ps": [
+              -134.092335,
+              126.266378
+            ],
+            "capture_phase_ps": [
+              -43.570133,
+              1566.067047
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              756.596,
+              818.38
+            ],
+            "fast_gap_ps": 1631.62,
+            "tx_width_ps": [
+              806.584,
+              806.584
+            ],
+            "skew_ps": [
+              0.0,
+              0.0
+            ],
+            "errors": {}
+          },
+          "common-5": {
+            "passed": true,
+            "good": 324,
+            "first_error": null,
+            "margins_ps": {
+              "separation": 1683.7452,
+              "overlap": 110.113078,
+              "recovery": 1039.128529,
+              "output_gap": 1720.032881,
+              "phase": 1093.356567,
+              "rx_width": 111.436999,
+              "rx_gap": 717.792528,
+              "setup": 285.010175,
+              "hold": 1360.764703,
+              "input_width": 189.930296
+            },
+            "latency_ps": [
+              2774.772928,
+              2961.49805
+            ],
+            "phase_ps": [
+              -131.643433,
+              120.52614
+            ],
+            "capture_phase_ps": [
+              -285.010175,
+              1360.764703
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              718.7662,
+              777.461
+            ],
+            "fast_gap_ps": 1672.539,
+            "tx_width_ps": [
+              766.2548,
+              766.2548
+            ],
+            "skew_ps": [
+              -184.198207,
+              -26.6269
+            ],
+            "errors": {}
+          },
+          "common+5": {
+            "passed": false,
+            "good": 0,
+            "first_error": {
+              "kind": "setup",
+              "check": "setup",
+              "launch": 0,
+              "node": 1744,
+              "time_ps": 4259.068958,
+              "margin_ps": -4.068958,
+              "word": 4611474911657975807,
+              "expected": 767401077450,
+              "observed": 0,
+              "valid_mask": 0
+            },
+            "margins_ps": {
+              "separation": 1603.0868,
+              "overlap": 131.62647,
+              "recovery": 900.133595,
+              "output_gap": 1652.238328,
+              "phase": 1088.663494,
+              "rx_width": 123.167179,
+              "rx_gap": 546.290341,
+              "setup": -197.785526,
+              "hold": 1771.577271,
+              "input_width": 209.897011
+            },
+            "latency_ps": [
+              3076.534046,
+              3270.242301
+            ],
+            "phase_ps": [
+              -136.336506,
+              131.950582
+            ],
+            "capture_phase_ps": [
+              197.785526,
+              1771.577271
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              794.4258,
+              859.299
+            ],
+            "fast_gap_ps": 1590.701,
+            "tx_width_ps": [
+              846.9132,
+              846.9132
+            ],
+            "skew_ps": [
+              26.6269,
+              184.198207
+            ],
+            "errors": {
+              "setup": 12960,
+              "missing": 40,
+              "extra": 40,
+              "wrong": 6196,
+              "mixed": 12960
+            }
+          },
+          "differential-5": {
+            "passed": true,
+            "good": 324,
+            "first_error": null,
+            "margins_ps": {
+              "separation": 1603.0868,
+              "overlap": 99.267177,
+              "recovery": 1055.399552,
+              "output_gap": 1730.075677,
+              "phase": 923.793754,
+              "rx_width": 111.226497,
+              "rx_gap": 682.599651,
+              "setup": 44.963769,
+              "hold": 1571.175127,
+              "input_width": 190.314608
+            },
+            "latency_ps": [
+              2931.929552,
+              3148.290656
+            ],
+            "phase_ps": [
+              -301.206246,
+              39.414068
+            ],
+            "capture_phase_ps": [
+              -44.963769,
+              1571.175127
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              794.4258,
+              859.299
+            ],
+            "fast_gap_ps": 1590.701,
+            "tx_width_ps": [
+              846.9132,
+              846.9132
+            ],
+            "skew_ps": [
+              26.6269,
+              184.198207
+            ],
+            "errors": {}
+          },
+          "differential+5": {
+            "passed": false,
+            "good": 124,
+            "first_error": {
+              "kind": "setup",
+              "check": "setup",
+              "launch": 0,
+              "node": 1740,
+              "time_ps": 4256.60377,
+              "margin_ps": -1.60377,
+              "word": 4611474911657975807,
+              "expected": 767401077450,
+              "observed": 767401077450,
+              "valid_mask": 824365022975
+            },
+            "margins_ps": {
+              "separation": 1486.950845,
+              "overlap": -47.293833,
+              "recovery": 750.676372,
+              "output_gap": 1520.196694,
+              "phase": 835.027191,
+              "rx_width": 99.93012,
+              "rx_gap": 339.624297,
+              "setup": -119.991593,
+              "hold": 1467.40735,
+              "input_width": 190.649971
+            },
+            "latency_ps": [
+              2825.617925,
+              3245.702168
+            ],
+            "phase_ps": [
+              -53.182979,
+              389.972809
+            ],
+            "capture_phase_ps": null,
+            "outside_table": 0,
+            "fast_width_ps": [
+              718.7662,
+              777.461
+            ],
+            "fast_gap_ps": 1672.539,
+            "tx_width_ps": [
+              766.2548,
+              766.2548
+            ],
+            "skew_ps": [
+              -184.198207,
+              -26.6269
+            ],
+            "errors": {
+              "overlap": 72,
+              "setup": 668,
+              "missing": 476,
+              "extra": 476,
+              "wrong": 64,
+              "mixed": 668
+            }
+          },
+          "x-5": {
+            "passed": true,
+            "good": 324,
+            "first_error": null,
+            "margins_ps": {
+              "separation": 1612.328908,
+              "overlap": 87.519449,
+              "recovery": 973.365335,
+              "output_gap": 1675.713407,
+              "phase": 1073.188479,
+              "rx_width": 115.817945,
+              "rx_gap": 689.150477,
+              "setup": 57.740261,
+              "hold": 1561.490801,
+              "input_width": 197.004151
+            },
+            "latency_ps": [
+              2894.074183,
+              3107.343122
+            ],
+            "phase_ps": [
+              -112.509421,
+              151.811521
+            ],
+            "capture_phase_ps": [
+              -57.740261,
+              1561.490801
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              719.711945,
+              842.419912
+            ],
+            "fast_gap_ps": 1607.580087,
+            "tx_width_ps": [
+              837.671092,
+              837.671092
+            ],
+            "skew_ps": [
+              -2.709368,
+              47.691037
+            ],
+            "errors": {}
+          },
+          "x+5": {
+            "passed": true,
+            "good": 324,
+            "first_error": null,
+            "margins_ps": {
+              "separation": 1642.300236,
+              "overlap": 139.357834,
+              "recovery": 947.708792,
+              "output_gap": 1683.287441,
+              "phase": 1067.186151,
+              "rx_width": 118.868181,
+              "rx_gap": 567.028661,
+              "setup": 22.771705,
+              "hold": 1567.759324,
+              "input_width": 190.410222
+            },
+            "latency_ps": [
+              2954.140941,
+              3131.109912
+            ],
+            "phase_ps": [
+              -157.813849,
+              102.729544
+            ],
+            "capture_phase_ps": [
+              -22.771705,
+              1567.759324
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              745.564676,
+              797.662108
+            ],
+            "fast_gap_ps": 1652.330893,
+            "tx_width_ps": [
+              775.496908,
+              775.496908
+            ],
+            "skew_ps": [
+              -47.691037,
+              2.709368
+            ],
+            "errors": {}
+          },
+          "y-5": {
+            "passed": false,
+            "good": 0,
+            "first_error": {
+              "kind": "setup",
+              "check": "setup",
+              "launch": 0,
+              "node": 1751,
+              "time_ps": 4282.406161,
+              "margin_ps": -8.281161,
+              "word": 4611474911657975807,
+              "expected": 767401077450,
+              "observed": 767401077322,
+              "valid_mask": 1099511627391
+            },
+            "margins_ps": {
+              "separation": 1548.686873,
+              "overlap": 69.147104,
+              "recovery": 891.257552,
+              "output_gap": 1644.512821,
+              "phase": 1064.163553,
+              "rx_width": 111.583567,
+              "rx_gap": 558.428712,
+              "setup": -147.353273,
+              "hold": 1417.826005,
+              "input_width": 191.314247
+            },
+            "latency_ps": [
+              2746.412677,
+              3245.127444
+            ],
+            "phase_ps": [
+              -141.408874,
+              160.836447
+            ],
+            "capture_phase_ps": [
+              147.353273,
+              1417.826005
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              728.22365,
+              849.06925
+            ],
+            "fast_gap_ps": 1600.93075,
+            "tx_width_ps": [
+              776.3371,
+              836.8309
+            ],
+            "skew_ps": [
+              -135.71734,
+              141.120264
+            ],
+            "errors": {
+              "setup": 888,
+              "missing": 183,
+              "extra": 183,
+              "wrong": 357,
+              "mixed": 888
+            }
+          },
+          "y+5": {
+            "passed": false,
+            "good": 0,
+            "first_error": {
+              "kind": "setup",
+              "check": "setup",
+              "launch": 0,
+              "node": 1778,
+              "time_ps": 4272.705225,
+              "margin_ps": -14.330225,
+              "word": 4611474911657975807,
+              "expected": 767401077450,
+              "observed": 80206310090,
+              "valid_mask": 137438953471
+            },
+            "margins_ps": {
+              "separation": 1548.686873,
+              "overlap": 115.326898,
+              "recovery": 945.696517,
+              "output_gap": 1669.69457,
+              "phase": 1057.815818,
+              "rx_width": 112.90918,
+              "rx_gap": 564.568711,
+              "setup": -126.835089,
+              "hold": 1412.375438,
+              "input_width": 189.528962
+            },
+            "latency_ps": [
+              2821.503766,
+              3280.525917
+            ],
+            "phase_ps": [
+              -130.481642,
+              167.184182
+            ],
+            "capture_phase_ps": [
+              126.835089,
+              1412.375438
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              728.22365,
+              849.06925
+            ],
+            "fast_gap_ps": 1600.93075,
+            "tx_width_ps": [
+              776.3371,
+              836.8309
+            ],
+            "skew_ps": [
+              -141.120264,
+              135.71734
+            ],
+            "errors": {
+              "setup": 860,
+              "missing": 205,
+              "extra": 205,
+              "wrong": 321,
+              "mixed": 860
+            }
+          },
+          "split-5": {
+            "passed": false,
+            "good": 0,
+            "first_error": {
+              "kind": "setup",
+              "check": "setup",
+              "launch": 0,
+              "node": 1744,
+              "time_ps": 4258.668477,
+              "margin_ps": -3.668477,
+              "word": 4611474911657975807,
+              "expected": 767401077450,
+              "observed": 767400345600,
+              "valid_mask": 1099510579200
+            },
+            "margins_ps": {
+              "separation": 1519.03535,
+              "overlap": 68.032104,
+              "recovery": 903.465399,
+              "output_gap": 1654.053452,
+              "phase": 1031.16278,
+              "rx_width": 111.436927,
+              "rx_gap": 548.989141,
+              "setup": -193.597203,
+              "hold": 1367.393165,
+              "input_width": 189.183724
+            },
+            "latency_ps": [
+              2697.34994,
+              3266.053978
+            ],
+            "phase_ps": [
+              -136.786422,
+              193.83722
+            ],
+            "capture_phase_ps": [
+              193.597203,
+              1367.393165
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              718.7662,
+              859.299
+            ],
+            "fast_gap_ps": 1590.701,
+            "tx_width_ps": [
+              766.2548,
+              846.9132
+            ],
+            "skew_ps": [
+              -184.198207,
+              184.198207
+            ],
+            "errors": {
+              "setup": 6480,
+              "missing": 20,
+              "extra": 20,
+              "wrong": 3098,
+              "mixed": 6480
+            }
+          },
+          "split+5": {
+            "passed": false,
+            "good": 0,
+            "first_error": {
+              "kind": "setup",
+              "check": "setup",
+              "launch": 0,
+              "node": 1762,
+              "time_ps": 4258.720653,
+              "margin_ps": -3.720653,
+              "word": 4611474911657975807,
+              "expected": 767401077450,
+              "observed": 731850,
+              "valid_mask": 1048575
+            },
+            "margins_ps": {
+              "separation": 1519.03535,
+              "overlap": 67.569218,
+              "recovery": 903.334518,
+              "output_gap": 1653.915343,
+              "phase": 1030.291064,
+              "rx_width": 111.436908,
+              "rx_gap": 548.771189,
+              "setup": -193.813078,
+              "hold": 1367.497624,
+              "input_width": 188.271757
+            },
+            "latency_ps": [
+              2781.505849,
+              3350.321303
+            ],
+            "phase_ps": [
+              -136.727806,
+              194.708936
+            ],
+            "capture_phase_ps": [
+              193.813078,
+              1367.497624
+            ],
+            "outside_table": 0,
+            "fast_width_ps": [
+              718.7662,
+              859.299
+            ],
+            "fast_gap_ps": 1590.701,
+            "tx_width_ps": [
+              766.2548,
+              846.9132
+            ],
+            "skew_ps": [
+              -184.198207,
+              184.198207
+            ],
+            "errors": {
+              "setup": 6480,
+              "missing": 20,
+              "extra": 20,
+              "wrong": 3098,
+              "mixed": 6480
+            }
+          }
+        },
+        "independent": [
+          {
+            "good": 504,
+            "first": [
+              163,
+              "setup"
+            ],
+            "overlap_ps": 1.375844,
+            "width_ps": 56.507266,
+            "setup_ps": -17.772964,
+            "hold_ps": 1470.452238,
+            "outside_table": 0
+          },
+          {
+            "good": 433,
+            "first": [
+              181,
+              "setup"
+            ],
+            "overlap_ps": 35.613406,
+            "width_ps": 61.645368,
+            "setup_ps": -85.662834,
+            "hold_ps": 1488.952674,
+            "outside_table": 0
+          },
+          {
+            "good": 508,
+            "first": [
+              167,
+              "overlap"
+            ],
+            "overlap_ps": -9.334977,
+            "width_ps": 77.081094,
+            "setup_ps": -0.233607,
+            "hold_ps": 1539.791227,
+            "outside_table": 0
+          },
+          {
+            "good": 469,
+            "first": [
+              181,
+              "setup"
+            ],
+            "overlap_ps": 24.948912,
+            "width_ps": 67.247741,
+            "setup_ps": -93.30589,
+            "hold_ps": 1533.094814,
+            "outside_table": 0
+          },
+          {
+            "good": 482,
+            "first": [
+              172,
+              "setup"
+            ],
+            "overlap_ps": 13.589569,
+            "width_ps": 53.164257,
+            "setup_ps": -43.629194,
+            "hold_ps": 1451.991729,
+            "outside_table": 0
+          },
+          {
+            "good": 512,
+            "first": null,
+            "overlap_ps": 8.768483,
+            "width_ps": 54.101622,
+            "setup_ps": 8.309308,
+            "hold_ps": 1550.117487,
+            "outside_table": 0
+          },
+          {
+            "good": 429,
+            "first": [
+              163,
+              "setup"
+            ],
+            "overlap_ps": 6.031957,
+            "width_ps": 34.596876,
+            "setup_ps": -60.661923,
+            "hold_ps": 1473.695874,
+            "outside_table": 0
+          },
+          {
+            "good": 364,
+            "first": [
+              161,
+              "setup"
+            ],
+            "overlap_ps": -1.939878,
+            "width_ps": 69.439235,
+            "setup_ps": -91.63306,
+            "hold_ps": 1540.150866,
+            "outside_table": 0
+          },
+          {
+            "good": 498,
+            "first": [
+              189,
+              "setup"
+            ],
+            "overlap_ps": 19.588722,
+            "width_ps": 49.501139,
+            "setup_ps": -18.659985,
+            "hold_ps": 1525.29013,
+            "outside_table": 0
+          },
+          {
+            "good": 449,
+            "first": [
+              163,
+              "setup"
+            ],
+            "overlap_ps": -24.128863,
+            "width_ps": 46.521833,
+            "setup_ps": -114.766117,
+            "hold_ps": 1529.183664,
+            "outside_table": 0
+          },
+          {
+            "good": 477,
+            "first": [
+              172,
+              "setup"
+            ],
+            "overlap_ps": 33.192134,
+            "width_ps": 69.45691,
+            "setup_ps": -48.53819,
+            "hold_ps": 1513.892269,
+            "outside_table": 0
+          },
+          {
+            "good": 495,
+            "first": [
+              163,
+              "setup"
+            ],
+            "overlap_ps": 18.606115,
+            "width_ps": 45.581039,
+            "setup_ps": -11.307341,
+            "hold_ps": 1486.798271,
+            "outside_table": 0
+          },
+          {
+            "good": 406,
+            "first": [
+              163,
+              "overlap"
+            ],
+            "overlap_ps": -2.333935,
+            "width_ps": 40.869745,
+            "setup_ps": -73.954774,
+            "hold_ps": 1534.750282,
+            "outside_table": 0
+          },
+          {
+            "good": 388,
+            "first": [
+              160,
+              "setup"
+            ],
+            "overlap_ps": 5.18617,
+            "width_ps": 78.165424,
+            "setup_ps": -59.179105,
+            "hold_ps": 1494.097287,
+            "outside_table": 0
+          },
+          {
+            "good": 430,
+            "first": [
+              172,
+              "overlap"
+            ],
+            "overlap_ps": -38.414475,
+            "width_ps": 63.487628,
+            "setup_ps": -150.401156,
+            "hold_ps": 1527.173546,
+            "outside_table": 0
+          },
+          {
+            "good": 344,
+            "first": [
+              161,
+              "setup"
+            ],
+            "overlap_ps": 9.755263,
+            "width_ps": 70.613702,
+            "setup_ps": -97.321596,
+            "hold_ps": 1486.641531,
+            "outside_table": 0
+          },
+          {
+            "good": 462,
+            "first": [
+              163,
+              "overlap"
+            ],
+            "overlap_ps": -84.96241,
+            "width_ps": 60.106551,
+            "setup_ps": -34.95129,
+            "hold_ps": 1476.687497,
+            "outside_table": 0
+          },
+          {
+            "good": 445,
+            "first": [
+              160,
+              "setup"
+            ],
+            "overlap_ps": 6.741042,
+            "width_ps": 68.876759,
+            "setup_ps": -67.482486,
+            "hold_ps": 1510.20748,
+            "outside_table": 0
+          },
+          {
+            "good": 504,
+            "first": [
+              266,
+              "setup"
+            ],
+            "overlap_ps": 70.927444,
+            "width_ps": 49.544739,
+            "setup_ps": -17.423464,
+            "hold_ps": 1512.228717,
+            "outside_table": 0
+          },
+          {
+            "good": 430,
+            "first": [
+              160,
+              "setup"
+            ],
+            "overlap_ps": -25.89227,
+            "width_ps": 60.167467,
+            "setup_ps": -91.09477,
+            "hold_ps": 1518.960907,
+            "outside_table": 0
+          },
+          {
+            "good": 200,
+            "first": [
+              87,
+              "setup"
+            ],
+            "overlap_ps": 33.104999,
+            "width_ps": 60.388854,
+            "setup_ps": -86.19578,
+            "hold_ps": 1517.477894,
+            "outside_table": 0
+          },
+          {
+            "good": 229,
+            "first": [
+              99,
+              "setup"
+            ],
+            "overlap_ps": 48.975794,
+            "width_ps": 55.921467,
+            "setup_ps": -126.488834,
+            "hold_ps": 1507.558039,
+            "outside_table": 0
+          },
+          {
+            "good": 512,
+            "first": null,
+            "overlap_ps": 40.910134,
+            "width_ps": 39.196827,
+            "setup_ps": 9.69042,
+            "hold_ps": 1470.790774,
+            "outside_table": 0
+          },
+          {
+            "good": 438,
+            "first": [
+              167,
+              "setup"
+            ],
+            "overlap_ps": -47.467833,
+            "width_ps": 53.750656,
+            "setup_ps": -47.612065,
+            "hold_ps": 1472.241576,
+            "outside_table": 0
+          },
+          {
+            "good": 477,
+            "first": [
+              163,
+              "setup"
+            ],
+            "overlap_ps": 2.461448,
+            "width_ps": 58.486475,
+            "setup_ps": -40.891242,
+            "hold_ps": 1487.140085,
+            "outside_table": 0
+          },
+          {
+            "good": 508,
+            "first": [
+              266,
+              "setup"
+            ],
+            "overlap_ps": 38.291447,
+            "width_ps": 66.488448,
+            "setup_ps": -9.508774,
+            "hold_ps": 1488.848595,
+            "outside_table": 0
+          },
+          {
+            "good": 510,
+            "first": [
+              300,
+              "setup"
+            ],
+            "overlap_ps": 20.508831,
+            "width_ps": 19.530956,
+            "setup_ps": -0.690648,
+            "hold_ps": 1478.008256,
+            "outside_table": 0
+          },
+          {
+            "good": 491,
+            "first": [
+              167,
+              "setup"
+            ],
+            "overlap_ps": 76.16163,
+            "width_ps": 66.681488,
+            "setup_ps": -13.540114,
+            "hold_ps": 1596.586666,
+            "outside_table": 0
+          },
+          {
+            "good": 163,
+            "first": [
+              83,
+              "setup"
+            ],
+            "overlap_ps": 33.26237,
+            "width_ps": 53.330744,
+            "setup_ps": -59.997354,
+            "hold_ps": 1517.019661,
+            "outside_table": 0
+          },
+          {
+            "good": 466,
+            "first": [
+              181,
+              "setup"
+            ],
+            "overlap_ps": -9.396815,
+            "width_ps": 83.059922,
+            "setup_ps": -47.957371,
+            "hold_ps": 1522.35482,
+            "outside_table": 0
+          },
+          {
+            "good": 500,
+            "first": [
+              211,
+              "setup"
+            ],
+            "overlap_ps": 2.145977,
+            "width_ps": 31.868076,
+            "setup_ps": -16.123247,
+            "hold_ps": 1530.624237,
+            "outside_table": 0
+          },
+          {
+            "good": 508,
+            "first": [
+              295,
+              "setup"
+            ],
+            "overlap_ps": 17.359989,
+            "width_ps": 46.300601,
+            "setup_ps": -44.099765,
+            "hold_ps": 1491.029039,
+            "outside_table": 0
+          }
+        ],
+        "shifted": {
+          "phase_ps": 300,
+          "runs": {
+            "nominal": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1643.416,
+                "overlap": 112.613422,
+                "recovery": 976.620091,
+                "output_gap": 1689.430441,
+                "phase": 1090.911735,
+                "rx_width": 117.302102,
+                "rx_gap": 620.313647,
+                "setup": 342.327268,
+                "hold": 1266.067047,
+                "input_width": 199.91312
+              },
+              "latency_ps": [
+                2925.549547,
+                3117.155232
+              ],
+              "phase_ps": [
+                -134.094419,
+                126.615867
+              ],
+              "capture_phase_ps": [
+                -42.327268,
+                1566.067047
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                756.596,
+                818.38
+              ],
+              "fast_gap_ps": 1631.62,
+              "tx_width_ps": [
+                806.584,
+                806.584
+              ],
+              "skew_ps": [
+                0.0,
+                0.0
+              ],
+              "errors": {}
+            },
+            "common-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1683.217598,
+                "overlap": 103.164635,
+                "recovery": 1046.959277,
+                "output_gap": 1722.046398,
+                "phase": 1093.36089,
+                "rx_width": 111.436936,
+                "rx_gap": 707.353267,
+                "setup": 584.179522,
+                "hold": 1060.764703,
+                "input_width": 189.930296
+              },
+              "latency_ps": [
+                2774.772928,
+                2962.328703
+              ],
+              "phase_ps": [
+                -131.645438,
+                120.844354
+              ],
+              "capture_phase_ps": [
+                -284.179522,
+                1360.764703
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                718.7662,
+                777.461
+              ],
+              "fast_gap_ps": 1672.539,
+              "tx_width_ps": [
+                766.2548,
+                766.2548
+              ],
+              "skew_ps": [
+                -184.198207,
+                -26.6269
+              ],
+              "errors": {}
+            },
+            "common+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1603.0868,
+                "overlap": 122.177284,
+                "recovery": 906.596886,
+                "output_gap": 1655.793816,
+                "phase": 1088.667327,
+                "rx_width": 123.167147,
+                "rx_gap": 533.402644,
+                "setup": 100.363373,
+                "hold": 1471.577271,
+                "input_width": 209.897011
+              },
+              "latency_ps": [
+                3076.534046,
+                3272.093402
+              ],
+              "phase_ps": [
+                -136.338654,
+                132.479965
+              ],
+              "capture_phase_ps": [
+                199.636627,
+                1771.577271
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                794.4258,
+                859.299
+              ],
+              "fast_gap_ps": 1590.701,
+              "tx_width_ps": [
+                846.9132,
+                846.9132
+              ],
+              "skew_ps": [
+                26.6269,
+                184.198207
+              ],
+              "errors": {}
+            },
+            "differential-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1603.0868,
+                "overlap": 101.893297,
+                "recovery": 1058.912143,
+                "output_gap": 1717.17627,
+                "phase": 923.800536,
+                "rx_width": 111.220599,
+                "rx_gap": 675.438484,
+                "setup": 342.382252,
+                "hold": 1271.175127,
+                "input_width": 190.314608
+              },
+              "latency_ps": [
+                2931.929552,
+                3150.872173
+              ],
+              "phase_ps": [
+                -301.20706,
+                39.414068
+              ],
+              "capture_phase_ps": [
+                -42.382252,
+                1571.175127
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                794.4258,
+                859.299
+              ],
+              "fast_gap_ps": 1590.701,
+              "tx_width_ps": [
+                846.9132,
+                846.9132
+              ],
+              "skew_ps": [
+                26.6269,
+                184.198207
+              ],
+              "errors": {}
+            },
+            "differential+5": {
+              "passed": false,
+              "good": 432,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 162,
+                "node": 1742,
+                "time_ps": 401013.662716,
+                "margin_ps": -35.370104,
+                "word": 18222307170241490486,
+                "expected": 330890997879,
+                "observed": 330890997879,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 1468.984746,
+                "overlap": -75.395762,
+                "recovery": 753.473053,
+                "output_gap": 1505.217047,
+                "phase": 839.787339,
+                "rx_width": 100.427359,
+                "rx_gap": 327.532437,
+                "setup": 185.015541,
+                "hold": 1167.40735,
+                "input_width": 189.653038
+              },
+              "latency_ps": [
+                2825.617925,
+                3240.695034
+              ],
+              "phase_ps": [
+                -53.184096,
+                385.212661
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 0,
+              "fast_width_ps": [
+                718.7662,
+                777.461
+              ],
+              "fast_gap_ps": 1672.539,
+              "tx_width_ps": [
+                766.2548,
+                766.2548
+              ],
+              "skew_ps": [
+                -184.198207,
+                -26.6269
+              ],
+              "errors": {
+                "overlap": 92
+              }
+            },
+            "x-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1612.328908,
+                "overlap": 82.9598,
+                "recovery": 975.54166,
+                "output_gap": 1682.737877,
+                "phase": 1072.80822,
+                "rx_width": 115.817864,
+                "rx_gap": 680.938235,
+                "setup": 359.667067,
+                "hold": 1261.490801,
+                "input_width": 197.004121
+              },
+              "latency_ps": [
+                2894.074183,
+                3105.416316
+              ],
+              "phase_ps": [
+                -112.51164,
+                152.19178
+              ],
+              "capture_phase_ps": [
+                -59.667067,
+                1561.490801
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                719.711945,
+                842.419912
+              ],
+              "fast_gap_ps": 1607.580087,
+              "tx_width_ps": [
+                837.671092,
+                837.671092
+              ],
+              "skew_ps": [
+                -2.709368,
+                47.691037
+              ],
+              "errors": {}
+            },
+            "x+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1641.318803,
+                "overlap": 131.621031,
+                "recovery": 955.221461,
+                "output_gap": 1690.587659,
+                "phase": 1067.191213,
+                "rx_width": 118.827449,
+                "rx_gap": 554.310615,
+                "setup": 319.81766,
+                "hold": 1267.759324,
+                "input_width": 190.410222
+              },
+              "latency_ps": [
+                2954.140941,
+                3134.063957
+              ],
+              "phase_ps": [
+                -157.81579,
+                102.793461
+              ],
+              "capture_phase_ps": [
+                -19.81766,
+                1567.759324
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                745.564676,
+                797.662108
+              ],
+              "fast_gap_ps": 1652.330893,
+              "tx_width_ps": [
+                775.496908,
+                775.496908
+              ],
+              "skew_ps": [
+                -47.691037,
+                2.709368
+              ],
+              "errors": {}
+            },
+            "y-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1548.686873,
+                "overlap": 69.986692,
+                "recovery": 902.937607,
+                "output_gap": 1648.143673,
+                "phase": 1063.686202,
+                "rx_width": 111.583644,
+                "rx_gap": 560.617645,
+                "setup": 159.223872,
+                "hold": 1117.826005,
+                "input_width": 191.314291
+              },
+              "latency_ps": [
+                2746.412677,
+                3228.932417
+              ],
+              "phase_ps": [
+                -141.411029,
+                161.313798
+              ],
+              "capture_phase_ps": [
+                140.776128,
+                1417.826005
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                728.22365,
+                849.06925
+              ],
+              "fast_gap_ps": 1600.93075,
+              "tx_width_ps": [
+                776.3371,
+                836.8309
+              ],
+              "skew_ps": [
+                -135.71734,
+                141.120264
+              ],
+              "errors": {}
+            },
+            "y+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1548.686873,
+                "overlap": 117.671976,
+                "recovery": 955.472103,
+                "output_gap": 1674.296089,
+                "phase": 1057.058266,
+                "rx_width": 112.909142,
+                "rx_gap": 551.88939,
+                "setup": 169.694302,
+                "hold": 1112.375438,
+                "input_width": 189.528962
+              },
+              "latency_ps": [
+                2821.503766,
+                3283.996527
+              ],
+              "phase_ps": [
+                -130.483785,
+                167.941734
+              ],
+              "capture_phase_ps": [
+                130.305698,
+                1412.375438
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                728.22365,
+                849.06925
+              ],
+              "fast_gap_ps": 1600.93075,
+              "tx_width_ps": [
+                776.3371,
+                836.8309
+              ],
+              "skew_ps": [
+                -141.120264,
+                135.71734
+              ],
+              "errors": {}
+            },
+            "split-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1519.03535,
+                "overlap": 62.304626,
+                "recovery": 916.186933,
+                "output_gap": 1662.029669,
+                "phase": 1031.085883,
+                "rx_width": 111.436944,
+                "rx_gap": 538.306612,
+                "setup": 115.134092,
+                "hold": 1067.393165,
+                "input_width": 189.183724
+              },
+              "latency_ps": [
+                2697.34994,
+                3257.322683
+              ],
+              "phase_ps": [
+                -136.788576,
+                193.914117
+              ],
+              "capture_phase_ps": [
+                184.865908,
+                1367.393165
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                718.7662,
+                859.299
+              ],
+              "fast_gap_ps": 1590.701,
+              "tx_width_ps": [
+                766.2548,
+                846.9132
+              ],
+              "skew_ps": [
+                -184.198207,
+                184.198207
+              ],
+              "errors": {}
+            },
+            "split+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1519.03535,
+                "overlap": 63.295179,
+                "recovery": 908.708063,
+                "output_gap": 1658.232053,
+                "phase": 1029.933448,
+                "rx_width": 111.436975,
+                "rx_gap": 534.97479,
+                "setup": 102.906747,
+                "hold": 1067.497624,
+                "input_width": 188.271757
+              },
+              "latency_ps": [
+                2781.505849,
+                3353.601478
+              ],
+              "phase_ps": [
+                -136.72996,
+                195.066552
+              ],
+              "capture_phase_ps": [
+                197.093253,
+                1367.497624
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                718.7662,
+                859.299
+              ],
+              "fast_gap_ps": 1590.701,
+              "tx_width_ps": [
+                766.2548,
+                846.9132
+              ],
+              "skew_ps": [
+                -184.198207,
+                184.198207
+              ],
+              "errors": {}
+            }
+          },
+          "independent": [
+            {
+              "good": 512,
+              "first": null,
+              "overlap_ps": 1.375844,
+              "width_ps": 56.507266,
+              "setup_ps": 282.227036,
+              "hold_ps": 1170.452238,
+              "outside_table": 0
+            },
+            {
+              "good": 512,
+              "first": null,
+              "overlap_ps": 35.613406,
+              "width_ps": 61.645368,
+              "setup_ps": 214.337166,
+              "hold_ps": 1188.952674,
+              "outside_table": 0
+            },
+            {
+              "good": 510,
+              "first": [
+                167,
+                "overlap"
+              ],
+              "overlap_ps": -9.334977,
+              "width_ps": 77.081094,
+              "setup_ps": 299.766393,
+              "hold_ps": 1239.791227,
+              "outside_table": 0
+            },
+            {
+              "good": 512,
+              "first": null,
+              "overlap_ps": 24.948912,
+              "width_ps": 67.247741,
+              "setup_ps": 206.69411,
+              "hold_ps": 1233.094814,
+              "outside_table": 0
+            },
+            {
+              "good": 512,
+              "first": null,
+              "overlap_ps": 13.589569,
+              "width_ps": 53.164257,
+              "setup_ps": 256.370806,
+              "hold_ps": 1151.991729,
+              "outside_table": 0
+            },
+            {
+              "good": 512,
+              "first": null,
+              "overlap_ps": 8.768483,
+              "width_ps": 54.101622,
+              "setup_ps": 308.309308,
+              "hold_ps": 1250.117487,
+              "outside_table": 0
+            },
+            {
+              "good": 512,
+              "first": null,
+              "overlap_ps": 6.031957,
+              "width_ps": 34.596876,
+              "setup_ps": 239.338077,
+              "hold_ps": 1173.695874,
+              "outside_table": 0
+            },
+            {
+              "good": 510,
+              "first": [
+                167,
+                "overlap"
+              ],
+              "overlap_ps": -1.939878,
+              "width_ps": 69.439235,
+              "setup_ps": 208.36694,
+              "hold_ps": 1240.150866,
+              "outside_table": 0
+            },
+            {
+              "good": 512,
+              "first": null,
+              "overlap_ps": 19.588722,
+              "width_ps": 49.501139,
+              "setup_ps": 281.340015,
+              "hold_ps": 1225.29013,
+              "outside_table": 0
+            },
+            {
+              "good": 506,
+              "first": [
+                172,
+                "overlap"
+              ],
+              "overlap_ps": -24.128863,
+              "width_ps": 46.521833,
+              "setup_ps": 185.233883,
+              "hold_ps": 1229.183664,
+              "outside_table": 0
+            },
+            {
+              "good": 512,
+              "first": null,
+              "overlap_ps": 33.192134,
+              "width_ps": 69.45691,
+              "setup_ps": 251.46181,
+              "hold_ps": 1213.892269,
+              "outside_table": 0
+            },
+            {
+              "good": 512,
+              "first": null,
+              "overlap_ps": 18.606115,
+              "width_ps": 45.581039,
+              "setup_ps": 288.692659,
+              "hold_ps": 1186.798271,
+              "outside_table": 0
+            },
+            {
+              "good": 511,
+              "first": [
+                163,
+                "overlap"
+              ],
+              "overlap_ps": -2.333935,
+              "width_ps": 40.869745,
+              "setup_ps": 226.045226,
+              "hold_ps": 1234.750282,
+              "outside_table": 0
+            },
+            {
+              "good": 512,
+              "first": null,
+              "overlap_ps": 5.18617,
+              "width_ps": 78.165424,
+              "setup_ps": 240.820895,
+              "hold_ps": 1194.097287,
+              "outside_table": 0
+            },
+            {
+              "good": 496,
+              "first": [
+                172,
+                "overlap"
+              ],
+              "overlap_ps": -38.414475,
+              "width_ps": 63.487628,
+              "setup_ps": 149.598844,
+              "hold_ps": 1227.173546,
+              "outside_table": 0
+            },
+            {
+              "good": 512,
+              "first": null,
+              "overlap_ps": 9.755263,
+              "width_ps": 70.613702,
+              "setup_ps": 202.678404,
+              "hold_ps": 1186.641531,
+              "outside_table": 0
+            },
+            {
+              "good": 480,
+              "first": [
+                163,
+                "overlap"
+              ],
+              "overlap_ps": -84.96241,
+              "width_ps": 60.106551,
+              "setup_ps": 265.04871,
+              "hold_ps": 1176.687497,
+              "outside_table": 0
+            },
+            {
+              "good": 512,
+              "first": null,
+              "overlap_ps": 6.741042,
+              "width_ps": 68.876759,
+              "setup_ps": 232.517514,
+              "hold_ps": 1210.20748,
+              "outside_table": 0
+            },
+            {
+              "good": 512,
+              "first": null,
+              "overlap_ps": 70.927444,
+              "width_ps": 49.544739,
+              "setup_ps": 282.576536,
+              "hold_ps": 1212.228717,
+              "outside_table": 0
+            },
+            {
+              "good": 510,
+              "first": [
+                163,
+                "overlap"
+              ],
+              "overlap_ps": -25.89227,
+              "width_ps": 60.167467,
+              "setup_ps": 208.90523,
+              "hold_ps": 1218.960907,
+              "outside_table": 0
+            },
+            {
+              "good": 512,
+              "first": null,
+              "overlap_ps": 33.104999,
+              "width_ps": 60.388854,
+              "setup_ps": 213.80422,
+              "hold_ps": 1217.477894,
+              "outside_table": 0
+            },
+            {
+              "good": 512,
+              "first": null,
+              "overlap_ps": 48.975794,
+              "width_ps": 55.921467,
+              "setup_ps": 173.511166,
+              "hold_ps": 1207.558039,
+              "outside_table": 0
+            },
+            {
+              "good": 512,
+              "first": null,
+              "overlap_ps": 40.910134,
+              "width_ps": 39.196827,
+              "setup_ps": 309.69042,
+              "hold_ps": 1170.790774,
+              "outside_table": 0
+            },
+            {
+              "good": 489,
+              "first": [
+                194,
+                "overlap"
+              ],
+              "overlap_ps": -47.467833,
+              "width_ps": 53.750656,
+              "setup_ps": 252.387935,
+              "hold_ps": 1172.241576,
+              "outside_table": 0
+            },
+            {
+              "good": 512,
+              "first": null,
+              "overlap_ps": 2.461448,
+              "width_ps": 58.486475,
+              "setup_ps": 259.108758,
+              "hold_ps": 1187.140085,
+              "outside_table": 0
+            },
+            {
+              "good": 512,
+              "first": null,
+              "overlap_ps": 38.291447,
+              "width_ps": 66.488448,
+              "setup_ps": 290.491226,
+              "hold_ps": 1188.848595,
+              "outside_table": 0
+            },
+            {
+              "good": 512,
+              "first": null,
+              "overlap_ps": 20.508831,
+              "width_ps": 19.530956,
+              "setup_ps": 299.309352,
+              "hold_ps": 1178.008256,
+              "outside_table": 0
+            },
+            {
+              "good": 512,
+              "first": null,
+              "overlap_ps": 76.16163,
+              "width_ps": 66.681488,
+              "setup_ps": 286.459886,
+              "hold_ps": 1296.586666,
+              "outside_table": 0
+            },
+            {
+              "good": 512,
+              "first": null,
+              "overlap_ps": 33.26237,
+              "width_ps": 53.330744,
+              "setup_ps": 240.002646,
+              "hold_ps": 1217.019661,
+              "outside_table": 0
+            },
+            {
+              "good": 511,
+              "first": [
+                337,
+                "overlap"
+              ],
+              "overlap_ps": -9.396815,
+              "width_ps": 83.059922,
+              "setup_ps": 252.042629,
+              "hold_ps": 1222.35482,
+              "outside_table": 0
+            },
+            {
+              "good": 512,
+              "first": null,
+              "overlap_ps": 2.145977,
+              "width_ps": 31.868076,
+              "setup_ps": 283.876753,
+              "hold_ps": 1230.624237,
+              "outside_table": 0
+            },
+            {
+              "good": 512,
+              "first": null,
+              "overlap_ps": 17.359989,
+              "width_ps": 46.300601,
+              "setup_ps": 255.900235,
+              "hold_ps": 1191.029039,
+              "outside_table": 0
+            }
+          ]
+        },
+        "holdout": {
+          "runs": {
+            "nominal": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1643.416,
+                "overlap": 103.811153,
+                "recovery": 981.956192,
+                "output_gap": 1691.397351,
+                "phase": 1090.921735,
+                "rx_width": 117.302026,
+                "rx_gap": 620.675744,
+                "setup": 23.979541,
+                "hold": 1566.067047,
+                "input_width": 199.91312
+              },
+              "latency_ps": [
+                2925.549547,
+                3135.502959
+              ],
+              "phase_ps": [
+                -134.078265,
+                126.525822
+              ],
+              "capture_phase_ps": [
+                -23.979541,
+                1566.067047
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                756.596,
+                818.38
+              ],
+              "fast_gap_ps": 1631.62,
+              "tx_width_ps": [
+                806.584,
+                806.584
+              ],
+              "skew_ps": [
+                0.0,
+                0.0
+              ],
+              "errors": {}
+            },
+            "common-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1679.018225,
+                "overlap": 94.510712,
+                "recovery": 1050.464783,
+                "output_gap": 1724.13627,
+                "phase": 1093.37089,
+                "rx_width": 111.436901,
+                "rx_gap": 706.181458,
+                "setup": 266.511255,
+                "hold": 1360.764703,
+                "input_width": 189.930296
+              },
+              "latency_ps": [
+                2774.772928,
+                2979.99697
+              ],
+              "phase_ps": [
+                -131.62911,
+                120.7732
+              ],
+              "capture_phase_ps": [
+                -266.511255,
+                1360.764703
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                718.7662,
+                777.461
+              ],
+              "fast_gap_ps": 1672.539,
+              "tx_width_ps": [
+                766.2548,
+                766.2548
+              ],
+              "skew_ps": [
+                -184.198207,
+                -26.6269
+              ],
+              "errors": {}
+            },
+            "common+5": {
+              "passed": false,
+              "good": 0,
+              "first_error": {
+                "kind": "setup",
+                "check": "setup",
+                "launch": 0,
+                "node": 1744,
+                "time_ps": 4259.888265,
+                "margin_ps": -4.888265,
+                "word": 9172280023384029625,
+                "expected": 381460740309,
+                "observed": 0,
+                "valid_mask": 0
+              },
+              "margins_ps": {
+                "separation": 1603.0868,
+                "overlap": 113.38622,
+                "recovery": 912.051066,
+                "output_gap": 1658.908872,
+                "phase": 1088.677327,
+                "rx_width": 123.1672,
+                "rx_gap": 535.249346,
+                "setup": -218.48574,
+                "hold": 1771.577271,
+                "input_width": 209.897011
+              },
+              "latency_ps": [
+                3076.534046,
+                3290.942515
+              ],
+              "phase_ps": [
+                -136.322673,
+                132.483077
+              ],
+              "capture_phase_ps": [
+                218.48574,
+                1771.577271
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                794.4258,
+                859.299
+              ],
+              "fast_gap_ps": 1590.701,
+              "tx_width_ps": [
+                846.9132,
+                846.9132
+              ],
+              "skew_ps": [
+                26.6269,
+                184.198207
+              ],
+              "errors": {
+                "setup": 20480,
+                "missing": 40,
+                "extra": 40,
+                "wrong": 9250,
+                "mixed": 20480
+              }
+            },
+            "differential-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1603.0868,
+                "overlap": 96.753605,
+                "recovery": 1047.572363,
+                "output_gap": 1721.811816,
+                "phase": 923.810536,
+                "rx_width": 111.220329,
+                "rx_gap": 681.176065,
+                "setup": 41.246604,
+                "hold": 1571.175127,
+                "input_width": 190.314608
+              },
+              "latency_ps": [
+                2931.929552,
+                3152.007821
+              ],
+              "phase_ps": [
+                -301.189464,
+                39.414068
+              ],
+              "capture_phase_ps": [
+                -41.246604,
+                1571.175127
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                794.4258,
+                859.299
+              ],
+              "fast_gap_ps": 1590.701,
+              "tx_width_ps": [
+                846.9132,
+                846.9132
+              ],
+              "skew_ps": [
+                26.6269,
+                184.198207
+              ],
+              "errors": {}
+            },
+            "differential+5": {
+              "passed": false,
+              "good": 46,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 0,
+                "node": 1740,
+                "time_ps": 4107.38984,
+                "margin_ps": -9.643046,
+                "word": 9172280023384029625,
+                "expected": 381460740309,
+                "observed": 381460740309,
+                "valid_mask": 1099511496447
+              },
+              "margins_ps": {
+                "separation": 1466.178841,
+                "overlap": -87.237167,
+                "recovery": 772.603283,
+                "output_gap": 1502.928962,
+                "phase": 813.169512,
+                "rx_width": 97.758574,
+                "rx_gap": 309.604154,
+                "setup": -141.858799,
+                "hold": 1467.40735,
+                "input_width": 189.447779
+              },
+              "latency_ps": [
+                2825.617925,
+                3267.569374
+              ],
+              "phase_ps": [
+                -53.174196,
+                411.830488
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 0,
+              "fast_width_ps": [
+                718.7662,
+                777.461
+              ],
+              "fast_gap_ps": 1672.539,
+              "tx_width_ps": [
+                766.2548,
+                766.2548
+              ],
+              "skew_ps": [
+                -184.198207,
+                -26.6269
+              ],
+              "errors": {
+                "overlap": 114,
+                "setup": 661,
+                "missing": 561,
+                "extra": 561,
+                "wrong": 38,
+                "mixed": 661
+              }
+            },
+            "x-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1612.328908,
+                "overlap": 73.337921,
+                "recovery": 971.359998,
+                "output_gap": 1674.578755,
+                "phase": 1068.705432,
+                "rx_width": 115.81788,
+                "rx_gap": 670.354864,
+                "setup": 38.390556,
+                "hold": 1561.490801,
+                "input_width": 197.004121
+              },
+              "latency_ps": [
+                2894.074183,
+                3126.692827
+              ],
+              "phase_ps": [
+                -112.495387,
+                156.294568
+              ],
+              "capture_phase_ps": [
+                -38.390556,
+                1561.490801
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                719.711945,
+                842.419912
+              ],
+              "fast_gap_ps": 1607.580087,
+              "tx_width_ps": [
+                837.671092,
+                837.671092
+              ],
+              "skew_ps": [
+                -2.709368,
+                47.691037
+              ],
+              "errors": {}
+            },
+            "x+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 1636.793025,
+                "overlap": 125.275987,
+                "recovery": 957.261317,
+                "output_gap": 1688.103114,
+                "phase": 1067.201213,
+                "rx_width": 118.7867,
+                "rx_gap": 560.517814,
+                "setup": 4.285805,
+                "hold": 1567.759324,
+                "input_width": 190.410222
+              },
+              "latency_ps": [
+                2954.140941,
+                3149.595812
+              ],
+              "phase_ps": [
+                -157.798787,
+                102.790405
+              ],
+              "capture_phase_ps": [
+                -4.285805,
+                1567.759324
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                745.564676,
+                797.662108
+              ],
+              "fast_gap_ps": 1652.330893,
+              "tx_width_ps": [
+                775.496908,
+                775.496908
+              ],
+              "skew_ps": [
+                -47.691037,
+                2.709368
+              ],
+              "errors": {}
+            },
+            "y-5": {
+              "passed": false,
+              "good": 0,
+              "first_error": {
+                "kind": "setup",
+                "check": "setup",
+                "launch": 0,
+                "node": 1751,
+                "time_ps": 4290.944383,
+                "margin_ps": -16.819383,
+                "word": 9172280023384029625,
+                "expected": 381460740309,
+                "observed": 381460740181,
+                "valid_mask": 1099511627391
+              },
+              "margins_ps": {
+                "separation": 1548.686873,
+                "overlap": 70.954339,
+                "recovery": 910.94746,
+                "output_gap": 1655.188882,
+                "phase": 1063.768031,
+                "rx_width": 111.583601,
+                "rx_gap": 557.600405,
+                "setup": -168.650022,
+                "hold": 1417.826005,
+                "input_width": 191.314247
+              },
+              "latency_ps": [
+                2746.412677,
+                3266.424194
+              ],
+              "phase_ps": [
+                -141.395005,
+                161.231969
+              ],
+              "capture_phase_ps": [
+                168.650022,
+                1417.826005
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                728.22365,
+                849.06925
+              ],
+              "fast_gap_ps": 1600.93075,
+              "tx_width_ps": [
+                776.3371,
+                836.8309
+              ],
+              "skew_ps": [
+                -135.71734,
+                141.120264
+              ],
+              "errors": {
+                "setup": 1139,
+                "missing": 291,
+                "extra": 291,
+                "wrong": 399,
+                "mixed": 1139
+              }
+            },
+            "y+5": {
+              "passed": false,
+              "good": 0,
+              "first_error": {
+                "kind": "setup",
+                "check": "setup",
+                "launch": 0,
+                "node": 1778,
+                "time_ps": 4268.269085,
+                "margin_ps": -9.894085,
+                "word": 9172280023384029625,
+                "expected": 381460740309,
+                "observed": 381460740309,
+                "valid_mask": 412316860415
+              },
+              "margins_ps": {
+                "separation": 1548.686873,
+                "overlap": 100.124987,
+                "recovery": 944.772235,
+                "output_gap": 1672.610618,
+                "phase": 1058.081252,
+                "rx_width": 112.909436,
+                "rx_gap": 563.360658,
+                "setup": -118.487405,
+                "hold": 1412.375438,
+                "input_width": 189.528962
+              },
+              "latency_ps": [
+                2821.503766,
+                3272.178233
+              ],
+              "phase_ps": [
+                -130.467762,
+                166.918748
+              ],
+              "capture_phase_ps": [
+                118.487405,
+                1412.375438
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                728.22365,
+                849.06925
+              ],
+              "fast_gap_ps": 1600.93075,
+              "tx_width_ps": [
+                776.3371,
+                836.8309
+              ],
+              "skew_ps": [
+                -141.120264,
+                135.71734
+              ],
+              "errors": {
+                "setup": 1081,
+                "missing": 356,
+                "extra": 356,
+                "wrong": 300,
+                "mixed": 1081
+              }
+            },
+            "split-5": {
+              "passed": false,
+              "good": 0,
+              "first_error": {
+                "kind": "setup",
+                "check": "setup",
+                "launch": 0,
+                "node": 1744,
+                "time_ps": 4259.331418,
+                "margin_ps": -4.331418,
+                "word": 9172280023384029625,
+                "expected": 381460740309,
+                "observed": 381460414464,
+                "valid_mask": 1099510579200
+              },
+              "margins_ps": {
+                "separation": 1519.03535,
+                "overlap": 62.540167,
+                "recovery": 916.060376,
+                "output_gap": 1661.23714,
+                "phase": 1031.475981,
+                "rx_width": 111.436922,
+                "rx_gap": 540.785308,
+                "setup": -213.896842,
+                "hold": 1367.393165,
+                "input_width": 189.183724
+              },
+              "latency_ps": [
+                2697.34994,
+                3286.353617
+              ],
+              "phase_ps": [
+                -136.772596,
+                193.524019
+              ],
+              "capture_phase_ps": [
+                213.896842,
+                1367.393165
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                718.7662,
+                859.299
+              ],
+              "fast_gap_ps": 1590.701,
+              "tx_width_ps": [
+                766.2548,
+                846.9132
+              ],
+              "skew_ps": [
+                -184.198207,
+                184.198207
+              ],
+              "errors": {
+                "setup": 10240,
+                "missing": 20,
+                "extra": 20,
+                "wrong": 4638,
+                "mixed": 10240
+              }
+            },
+            "split+5": {
+              "passed": false,
+              "good": 0,
+              "first_error": {
+                "kind": "setup",
+                "check": "setup",
+                "launch": 0,
+                "node": 1762,
+                "time_ps": 4259.583965,
+                "margin_ps": -4.583965,
+                "word": 9172280023384029625,
+                "expected": 381460740309,
+                "observed": 325845,
+                "valid_mask": 1048575
+              },
+              "margins_ps": {
+                "separation": 1519.03535,
+                "overlap": 54.314355,
+                "recovery": 916.00363,
+                "output_gap": 1661.478619,
+                "phase": 1029.996198,
+                "rx_width": 111.436952,
+                "rx_gap": 539.53437,
+                "setup": -188.25973,
+                "hold": 1367.497624,
+                "input_width": 188.271757
+              },
+              "latency_ps": [
+                2781.505849,
+                3344.767955
+              ],
+              "phase_ps": [
+                -136.713979,
+                195.003802
+              ],
+              "capture_phase_ps": [
+                188.25973,
+                1367.497624
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                718.7662,
+                859.299
+              ],
+              "fast_gap_ps": 1590.701,
+              "tx_width_ps": [
+                766.2548,
+                846.9132
+              ],
+              "skew_ps": [
+                -184.198207,
+                184.198207
+              ],
+              "errors": {
+                "setup": 10240,
+                "missing": 20,
+                "extra": 20,
+                "wrong": 4612,
+                "mixed": 10240
+              }
+            }
+          },
+          "independent": [
+            {
+              "good": 476,
+              "first": [
+                20,
+                "setup"
+              ],
+              "overlap_ps": 15.741978,
+              "width_ps": 69.666521,
+              "setup_ps": -41.854005,
+              "hold_ps": 1539.557683,
+              "outside_table": 0
+            },
+            {
+              "good": 351,
+              "first": [
+                0,
+                "setup"
+              ],
+              "overlap_ps": 9.445256,
+              "width_ps": 79.476241,
+              "setup_ps": -59.968401,
+              "hold_ps": 1509.74795,
+              "outside_table": 0
+            },
+            {
+              "good": 484,
+              "first": [
+                41,
+                "setup"
+              ],
+              "overlap_ps": 50.58537,
+              "width_ps": 43.534128,
+              "setup_ps": -55.310392,
+              "hold_ps": 1508.678175,
+              "outside_table": 0
+            },
+            {
+              "good": 447,
+              "first": [
+                2,
+                "setup"
+              ],
+              "overlap_ps": -4.025969,
+              "width_ps": 35.337842,
+              "setup_ps": -63.607056,
+              "hold_ps": 1505.711284,
+              "outside_table": 0
+            },
+            {
+              "good": 457,
+              "first": [
+                31,
+                "setup"
+              ],
+              "overlap_ps": -6.261159,
+              "width_ps": 45.841049,
+              "setup_ps": -93.178178,
+              "hold_ps": 1475.236971,
+              "outside_table": 0
+            },
+            {
+              "good": 5,
+              "first": [
+                0,
+                "setup"
+              ],
+              "overlap_ps": -1.411875,
+              "width_ps": 59.636467,
+              "setup_ps": -48.799843,
+              "hold_ps": 1503.027218,
+              "outside_table": 0
+            },
+            {
+              "good": 510,
+              "first": [
+                385,
+                "setup"
+              ],
+              "overlap_ps": 28.928193,
+              "width_ps": 31.099268,
+              "setup_ps": -24.641383,
+              "hold_ps": 1527.355531,
+              "outside_table": 0
+            },
+            {
+              "good": 422,
+              "first": [
+                11,
+                "setup"
+              ],
+              "overlap_ps": 7.390878,
+              "width_ps": 72.866095,
+              "setup_ps": -76.773544,
+              "hold_ps": 1515.349105,
+              "outside_table": 0
+            },
+            {
+              "good": 510,
+              "first": [
+                410,
+                "setup"
+              ],
+              "overlap_ps": 41.224191,
+              "width_ps": 35.478661,
+              "setup_ps": -24.897048,
+              "hold_ps": 1479.136384,
+              "outside_table": 0
+            },
+            {
+              "good": 276,
+              "first": [
+                1,
+                "setup"
+              ],
+              "overlap_ps": 14.792851,
+              "width_ps": 50.792915,
+              "setup_ps": -128.136603,
+              "hold_ps": 1517.778277,
+              "outside_table": 0
+            },
+            {
+              "good": 334,
+              "first": [
+                5,
+                "setup"
+              ],
+              "overlap_ps": -23.586119,
+              "width_ps": 72.088455,
+              "setup_ps": -81.204121,
+              "hold_ps": 1464.415957,
+              "outside_table": 0
+            },
+            {
+              "good": 482,
+              "first": [
+                31,
+                "setup"
+              ],
+              "overlap_ps": 9.204489,
+              "width_ps": 60.19581,
+              "setup_ps": -72.637292,
+              "hold_ps": 1511.870956,
+              "outside_table": 0
+            },
+            {
+              "good": 446,
+              "first": [
+                2,
+                "setup"
+              ],
+              "overlap_ps": -26.679419,
+              "width_ps": 35.361569,
+              "setup_ps": -70.512772,
+              "hold_ps": 1477.249876,
+              "outside_table": 0
+            },
+            {
+              "good": 490,
+              "first": [
+                11,
+                "setup"
+              ],
+              "overlap_ps": 9.878136,
+              "width_ps": 69.384231,
+              "setup_ps": -32.798998,
+              "hold_ps": 1491.905887,
+              "outside_table": 0
+            },
+            {
+              "good": 0,
+              "first": [
+                0,
+                "setup"
+              ],
+              "overlap_ps": 10.965279,
+              "width_ps": 68.070797,
+              "setup_ps": -138.101415,
+              "hold_ps": 1453.42708,
+              "outside_table": 0
+            },
+            {
+              "good": 294,
+              "first": [
+                2,
+                "setup"
+              ],
+              "overlap_ps": -31.316951,
+              "width_ps": 55.350511,
+              "setup_ps": -67.22354,
+              "hold_ps": 1512.719004,
+              "outside_table": 0
+            },
+            {
+              "good": 478,
+              "first": [
+                4,
+                "setup"
+              ],
+              "overlap_ps": -8.177346,
+              "width_ps": 62.041432,
+              "setup_ps": -27.344292,
+              "hold_ps": 1536.012496,
+              "outside_table": 0
+            },
+            {
+              "good": 471,
+              "first": [
+                41,
+                "setup"
+              ],
+              "overlap_ps": 2.69203,
+              "width_ps": 62.652419,
+              "setup_ps": -44.398072,
+              "hold_ps": 1533.093901,
+              "outside_table": 0
+            },
+            {
+              "good": 478,
+              "first": [
+                11,
+                "setup"
+              ],
+              "overlap_ps": -14.873577,
+              "width_ps": 35.051039,
+              "setup_ps": -26.35956,
+              "hold_ps": 1525.30858,
+              "outside_table": 0
+            },
+            {
+              "good": 33,
+              "first": [
+                0,
+                "setup"
+              ],
+              "overlap_ps": 10.824778,
+              "width_ps": 74.784623,
+              "setup_ps": -114.348824,
+              "hold_ps": 1540.971475,
+              "outside_table": 0
+            },
+            {
+              "good": 500,
+              "first": [
+                64,
+                "setup"
+              ],
+              "overlap_ps": 34.225371,
+              "width_ps": 50.957006,
+              "setup_ps": -28.160195,
+              "hold_ps": 1513.392332,
+              "outside_table": 0
+            },
+            {
+              "good": 432,
+              "first": [
+                49,
+                "overlap"
+              ],
+              "overlap_ps": -18.46416,
+              "width_ps": 56.484079,
+              "setup_ps": -63.629717,
+              "hold_ps": 1468.702734,
+              "outside_table": 0
+            },
+            {
+              "good": 434,
+              "first": [
+                8,
+                "setup"
+              ],
+              "overlap_ps": -59.408925,
+              "width_ps": 24.688969,
+              "setup_ps": -61.179824,
+              "hold_ps": 1499.507413,
+              "outside_table": 0
+            },
+            {
+              "good": 427,
+              "first": [
+                27,
+                "setup"
+              ],
+              "overlap_ps": 31.486607,
+              "width_ps": 52.971811,
+              "setup_ps": -57.044587,
+              "hold_ps": 1514.073723,
+              "outside_table": 0
+            },
+            {
+              "good": 363,
+              "first": [
+                11,
+                "setup"
+              ],
+              "overlap_ps": 44.983813,
+              "width_ps": 48.643492,
+              "setup_ps": -61.654136,
+              "hold_ps": 1532.900019,
+              "outside_table": 0
+            },
+            {
+              "good": 349,
+              "first": [
+                2,
+                "setup"
+              ],
+              "overlap_ps": -22.106588,
+              "width_ps": 53.747124,
+              "setup_ps": -66.93782,
+              "hold_ps": 1467.428206,
+              "outside_table": 0
+            },
+            {
+              "good": 443,
+              "first": [
+                2,
+                "setup"
+              ],
+              "overlap_ps": 5.983256,
+              "width_ps": 59.568853,
+              "setup_ps": -48.421233,
+              "hold_ps": 1544.861808,
+              "outside_table": 0
+            },
+            {
+              "good": 476,
+              "first": [
+                20,
+                "overlap"
+              ],
+              "overlap_ps": -49.51758,
+              "width_ps": 38.125878,
+              "setup_ps": -50.978786,
+              "hold_ps": 1486.604175,
+              "outside_table": 0
+            },
+            {
+              "good": 421,
+              "first": [
+                4,
+                "setup"
+              ],
+              "overlap_ps": -40.089446,
+              "width_ps": 44.05158,
+              "setup_ps": -62.662092,
+              "hold_ps": 1477.775573,
+              "outside_table": 0
+            },
+            {
+              "good": 131,
+              "first": [
+                4,
+                "setup"
+              ],
+              "overlap_ps": 35.121763,
+              "width_ps": 75.709881,
+              "setup_ps": -108.865218,
+              "hold_ps": 1515.011584,
+              "outside_table": 0
+            },
+            {
+              "good": 490,
+              "first": [
+                11,
+                "setup"
+              ],
+              "overlap_ps": 4.969346,
+              "width_ps": 65.796514,
+              "setup_ps": -58.956209,
+              "hold_ps": 1480.359135,
+              "outside_table": 0
+            },
+            {
+              "good": 477,
+              "first": [
+                54,
+                "setup"
+              ],
+              "overlap_ps": 4.200669,
+              "width_ps": 58.13001,
+              "setup_ps": -88.116068,
+              "hold_ps": 1505.08167,
+              "outside_table": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "holdout": {
+    "count": 512,
+    "seed": "0x7f4a7c159e3779b9",
+    "sha256": "4525fb17260841ee48e4ea5d1dc9309e9f47fd1323f220409e8e4489d159c936",
+    "first_draw": 32
+  }
+}

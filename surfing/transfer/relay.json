@@ -1,0 +1,50 @@
+{
+  "tail480": {
+    "gate": 1202,
+    "active_gates": 28,
+    "load_gates": 108,
+    "samples_sha256": "8a2db8768e46a60f01695dde2118b4afcc2c8cf5ca6ebcf1d0d9eb78ee2baaa7",
+    "troughs_v": [
+      0.04589,
+      -0.00232,
+      -0.00173,
+      0.03282,
+      0.04064,
+      0.07043,
+      0.06955
+    ],
+    "reset": true
+  },
+  "tail460": {
+    "gate": 1202,
+    "active_gates": 28,
+    "load_gates": 108,
+    "samples_sha256": "95e55bad23bf98bfaf4eafba998a3c546077f721a21494973d992d9d8c127b3c",
+    "troughs_v": [
+      0.33912,
+      0.05484,
+      0.10088,
+      0.25165,
+      0.2829,
+      0.36671,
+      0.36838
+    ],
+    "reset": false
+  },
+  "tail440": {
+    "gate": 1202,
+    "active_gates": 28,
+    "load_gates": 108,
+    "samples_sha256": "b321aada588ecaa188230244a5ce77253b1590d4a8cae40347a82b2a7bdeb2c9",
+    "troughs_v": [
+      0.74263,
+      0.25514,
+      0.34536,
+      0.5652,
+      0.60729,
+      0.71634,
+      0.72208
+    ],
+    "reset": false
+  }
+}

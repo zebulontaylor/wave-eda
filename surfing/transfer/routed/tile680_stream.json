@@ -1,0 +1,40 @@
+{
+  "launches": 10240,
+  "word_sha256": "cec78bbdb18a6a15904712f9031f7ca6c5e5f86321575e93dec4ca4ec11c0cdf",
+  "edges_fs_sha256": "db2a3384e771a9e6bf1dcef6866eea86223633aa2d229c324a7602a6a9faf970",
+  "reference_sha256": "9f8b7ad69f49d8fda779297dd071082a7d9e34e7e48fa425a778ec35e7ad1347",
+  "q_ps": [
+    1921.235,
+    2006.695
+  ],
+  "read_ps": 1950,
+  "settle": [
+    739,
+    2226
+  ],
+  "next_change": [
+    1212,
+    3553
+  ],
+  "q_guard": true,
+  "min_width_ps": 246.46,
+  "min_gap_ps": 141.908,
+  "reset": {
+    "volts": 0.11008,
+    "gate": 332,
+    "pin": "t332",
+    "pulse_index": 5866
+  },
+  "warnings": {
+    "reset": 0,
+    "storage": 0,
+    "overlap": 0,
+    "invalid_width": 0
+  },
+  "prediction": "pass",
+  "device": "cuda",
+  "edges": 25067520,
+  "arithmetic_bits": 409600,
+  "max_abs_difference_ps": 0.0,
+  "same_rounded_fs": true
+}

@@ -1,0 +1,263 @@
+{
+  "library_sha256": "70490a71236e6daabb2a69c228241cf26a16f4059b0e5f9ef2193c485078bf2d",
+  "measured": {
+    "samples_sha256": "422911fdf3d1d78ea9838182bcf70d46fa73a92b2a9fd2da070b131ce55003a1",
+    "deck_sha256": "35ff1c5a060174421fe27282aee71ccdc1ca7e68552b92ce44a529d76196eb0d",
+    "graph_sha256": "34bb5911c5eac0ccf6da19749ff7c8199d1f3a007cef01c3940bda1e00e47bf6",
+    "read_ps": 1792.0,
+    "common_q_bands_ps": [
+      [
+        1632.5,
+        1947.5
+      ]
+    ]
+  },
+  "pooled": {
+    "forecast": {
+      "prediction": "pass",
+      "period_ps": 720,
+      "corner": "tt",
+      "profile": "folded",
+      "graph_sha256": "34bb5911c5eac0ccf6da19749ff7c8199d1f3a007cef01c3940bda1e00e47bf6",
+      "stimulus_sha256": "d2d6ed6de0a73bcb319ef62f363a1713e19770e4866bb43fc63f712d95534bcb",
+      "training_sha256": null,
+      "same_calibration_words": false,
+      "layout": {
+        "method": "nominal"
+      },
+      "launches": 6,
+      "pairs": 306,
+      "read_ps": 1792.0,
+      "q_ps": [
+        1616.627,
+        1952.487
+      ],
+      "settle": [
+        304,
+        4
+      ],
+      "next_change": [
+        294,
+        5
+      ],
+      "warnings": {
+        "storage": 0,
+        "reset": 0,
+        "width": 0,
+        "input_overlap": 0,
+        "input_gap": 0
+      },
+      "input_overlap": {
+        "gate": 304,
+        "launch": 4,
+        "ps": 251.986
+      },
+      "input_gap": {
+        "gate": 224,
+        "launch": 2,
+        "ps": 201.719
+      },
+      "min_gap_ps": 203.723,
+      "min_width_ps": 250.472,
+      "worst_reset": {
+        "gate": 192,
+        "launch": 5,
+        "fraction_of_supply": 0.003964
+      },
+      "isolated_fallback": [
+        "sxor3"
+      ],
+      "edges_fs_sha256": "677f3a64e57b4e3ec4be657c9ece6821f208394ce234eaa34aa9fb6d0012aa45",
+      "topology": {
+        "logical_bits": 32,
+        "launch_pairs": 64,
+        "transmitters": 32,
+        "dual_transmitters": 32,
+        "capture_levels": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          10,
+          11,
+          11
+        ],
+        "capture_lead": 2,
+        "launch_model": "single_tx_per_pair"
+      }
+    },
+    "errors_ps": {
+      "launch": {
+        "rise": [
+          384,
+          13.784,
+          17.767
+        ],
+        "fall": [
+          384,
+          21.898,
+          30.711
+        ],
+        "width": [
+          384,
+          8.113,
+          12.949
+        ],
+        "low_gap": [
+          320,
+          8.908,
+          15.977
+        ]
+      },
+      "receiver": {
+        "rise": [
+          60,
+          18.417,
+          56.585
+        ],
+        "fall": [
+          60,
+          32.29,
+          61.165
+        ],
+        "width": [
+          60,
+          17.605,
+          44.498
+        ],
+        "low_gap": [
+          50,
+          19.675,
+          60.027
+        ]
+      }
+    }
+  },
+  "local": {
+    "forecast": {
+      "prediction": "pass",
+      "period_ps": 720,
+      "corner": "tt",
+      "profile": "folded",
+      "graph_sha256": "34bb5911c5eac0ccf6da19749ff7c8199d1f3a007cef01c3940bda1e00e47bf6",
+      "stimulus_sha256": "d2d6ed6de0a73bcb319ef62f363a1713e19770e4866bb43fc63f712d95534bcb",
+      "training_sha256": "bc0904cfeb94983065c76c0a6f669a4b727cccb65ef07431563b6abd985d8aa3",
+      "same_calibration_words": false,
+      "layout": {
+        "method": "nominal"
+      },
+      "launches": 6,
+      "pairs": 306,
+      "read_ps": 1792.0,
+      "q_ps": [
+        1627.045,
+        1950.662
+      ],
+      "settle": [
+        304,
+        4
+      ],
+      "next_change": [
+        294,
+        5
+      ],
+      "warnings": {
+        "storage": 0,
+        "reset": 0,
+        "width": 0,
+        "input_overlap": 0,
+        "input_gap": 0
+      },
+      "input_overlap": {
+        "gate": 304,
+        "launch": 4,
+        "ps": 271.029
+      },
+      "input_gap": {
+        "gate": 214,
+        "launch": 1,
+        "ps": 184.17
+      },
+      "min_gap_ps": 189.777,
+      "min_width_ps": 254.478,
+      "worst_reset": {
+        "gate": 219,
+        "launch": 1,
+        "fraction_of_supply": 0.007502
+      },
+      "isolated_fallback": [
+        "sxor3"
+      ],
+      "edges_fs_sha256": "4bfa1c4ec39481c797f5a4f397c197d24d72d15c2649be4932d1afa279399e01",
+      "topology": {
+        "logical_bits": 32,
+        "launch_pairs": 64,
+        "transmitters": 32,
+        "dual_transmitters": 32,
+        "capture_levels": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          10,
+          11,
+          11
+        ],
+        "capture_lead": 2,
+        "launch_model": "local_transition_medians"
+      }
+    },
+    "errors_ps": {
+      "launch": {
+        "rise": [
+          384,
+          0.992,
+          4.262
+        ],
+        "fall": [
+          384,
+          1.294,
+          6.035
+        ],
+        "width": [
+          384,
+          0.96,
+          7.734
+        ],
+        "low_gap": [
+          320,
+          1.307,
+          6.669
+        ]
+      },
+      "receiver": {
+        "rise": [
+          60,
+          6.168,
+          27.383
+        ],
+        "fall": [
+          60,
+          2.342,
+          13.69
+        ],
+        "width": [
+          60,
+          5.719,
+          28.401
+        ],
+        "low_gap": [
+          50,
+          6.089,
+          26.133
+        ]
+      }
+    }
+  }
+}

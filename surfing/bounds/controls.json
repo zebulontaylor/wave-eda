@@ -1,0 +1,83 @@
+{
+  "tt": {
+    "pairs": 136,
+    "passed": true,
+    "controls_sha256": "f87cf52539965c777bfe028e213a86a4c6b83847ab711972f07da9d8cafdec4e",
+    "minima": {
+      "rise_ps": {
+        "margin": 0.129087,
+        "gate": 1698,
+        "launch": 7
+      },
+      "lower_gain_pp": {
+        "margin": 0.570751,
+        "gate": 1602,
+        "launch": 2
+      },
+      "upper_gain_pp": {
+        "margin": 6.542624,
+        "gate": 1698,
+        "launch": 2
+      },
+      "recovery_ps": {
+        "margin": 28.631833,
+        "gate": 1740,
+        "launch": 3
+      }
+    }
+  },
+  "ff": {
+    "pairs": 136,
+    "passed": true,
+    "controls_sha256": "dc30a8ad3975a266cc2484543d34c926e441d44f696d2cd4580d96503a579b44",
+    "minima": {
+      "rise_ps": {
+        "margin": 0.287,
+        "gate": 1699,
+        "launch": 7
+      },
+      "lower_gain_pp": {
+        "margin": 0.342105,
+        "gate": 1602,
+        "launch": 5
+      },
+      "upper_gain_pp": {
+        "margin": 4.372656,
+        "gate": 1698,
+        "launch": 7
+      },
+      "recovery_ps": {
+        "margin": 19.306316,
+        "gate": 1648,
+        "launch": 0
+      }
+    }
+  },
+  "ss": {
+    "pairs": 136,
+    "passed": true,
+    "controls_sha256": "aad79a86f47cfab261068e3dc7b0c0b4c854dff4fa047565e00c9242fc372152",
+    "minima": {
+      "rise_ps": {
+        "margin": 0.678741,
+        "gate": 1649,
+        "launch": 1
+      },
+      "lower_gain_pp": {
+        "margin": 0.831046,
+        "gate": 1602,
+        "launch": 3
+      },
+      "upper_gain_pp": {
+        "margin": 5.069013,
+        "gate": 1698,
+        "launch": 5
+      },
+      "recovery_ps": {
+        "margin": 88.46281,
+        "gate": 1751,
+        "launch": 0
+      }
+    }
+  }
+}

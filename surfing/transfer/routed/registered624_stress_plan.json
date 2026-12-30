@@ -1,0 +1,80 @@
+{
+  "reference_sha256": "7d58b90bc41c48ecf35652c6aff0e1bbd495b51e801439d5903204d028b76beb",
+  "launches": 12,
+  "word_sha256": "3d7ce627ceaa199e1eb00251765da49198e115acaa16885707839bff8fbd7163",
+  "edges_fs_sha256": "86fe91d9618a5a6aafba6959ab91b0d6e771cc9874087a8ab6fef9100b2b706c",
+  "capture": {
+    "setup": {
+      "margin_ps": 60.318,
+      "bit": 18,
+      "gate": 739,
+      "launch": 2,
+      "clock_index": 5,
+      "value": 1,
+      "warnings": 0,
+      "d_window_ps": [
+        1988.427,
+        2053.927
+      ]
+    },
+    "hold": {
+      "margin_ps": 1.681,
+      "bit": 30,
+      "gate": 1212,
+      "launch": 5,
+      "clock_index": 7,
+      "value": 0,
+      "warnings": 0,
+      "d_window_ps": [
+        1516.965,
+        1566.965
+      ]
+    },
+    "unseen_transitions": 0
+  },
+  "majority": {
+    "gate": 621,
+    "pulse_index": 9,
+    "score": 0.247258,
+    "gap_ps": 124.228
+  },
+  "min_gap_ps": 108.477,
+  "reset": {
+    "unseen": 3057,
+    "pooled": {
+      "worst": {
+        "volts": 0.16063,
+        "gate": 815,
+        "pin": "n815",
+        "pulse_index": 4
+      },
+      "warnings": 0
+    },
+    "conditional": {
+      "worst": {
+        "volts": 0.12799,
+        "gate": 815,
+        "pin": "n815",
+        "pulse_index": 4
+      },
+      "warnings": 0
+    }
+  },
+  "deck_sha256": "f7e77a1566b30683713ba980926a008e47f0daef1c0e6082cb50f45a68022970",
+  "words_hex": [
+    "87e7f7a8b5e0e053",
+    "f04dc5a42a1f5553",
+    "2ca4ac0eb1465f39",
+    "8ed2ba3f746e4515",
+    "2411cd71200b7cdf",
+    "30c1c8bdd4c3bde6",
+    "0400000000000000",
+    "0800000000000000",
+    "1000000000000000",
+    "1000000000000000",
+    "1000000000000000",
+    "1000000000000000"
+  ],
+  "drain": 3,
+  "contexts": {}
+}

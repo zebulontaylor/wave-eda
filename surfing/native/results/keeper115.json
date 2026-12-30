@@ -1,0 +1,2437 @@
+{
+  "cases": [
+    {
+      "name": "dot4",
+      "corner": "tt",
+      "period_ps": 800,
+      "assist": true,
+      "depth": 11,
+      "frozen": false,
+      "launches": 10240,
+      "good": 10240,
+      "passed": true,
+      "bit_checks": 102400,
+      "fired": 2631680,
+      "outside_table": 0,
+      "first_error": null,
+      "first_failure": null,
+      "errors": {
+        "separation": 0,
+        "overlap": 0,
+        "recovery": 0,
+        "output_gap": 0,
+        "phase": 0,
+        "rx_width": 0,
+        "rx_gap": 0,
+        "setup": 0,
+        "hold": 0,
+        "input_width": 0,
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "mixed": 0
+      },
+      "margins_ps": {
+        "separation": 550.3049399768934,
+        "overlap": 7.770270257497032,
+        "recovery": 350.8295633723028,
+        "output_gap": 564.282755570719,
+        "phase": 316.4249079898,
+        "rx_width": 27.38580138013006,
+        "rx_gap": 464.282755570719,
+        "setup": 278.92746853549033,
+        "hold": 325.1701502473461,
+        "input_width": 57.34875890777025
+      },
+      "limiting": {
+        "separation": {
+          "node": 311,
+          "launch": 3763
+        },
+        "overlap": {
+          "node": 250,
+          "launch": 67
+        },
+        "recovery": {
+          "node": 311,
+          "launch": 1121
+        },
+        "output_gap": {
+          "node": 311,
+          "launch": 2013
+        },
+        "phase": {
+          "node": 302,
+          "launch": 5817
+        },
+        "rx_width": {
+          "node": 313,
+          "launch": 1
+        },
+        "rx_gap": {
+          "node": 311,
+          "launch": 2013
+        },
+        "setup": {
+          "node": 312,
+          "launch": 5876
+        },
+        "hold": {
+          "node": 311,
+          "launch": 2
+        },
+        "input_width": {
+          "node": 302,
+          "launch": 5817
+        }
+      },
+      "latency_ps": [
+        733.8633540936842,
+        809.7680314648896
+      ],
+      "phase_ps": [
+        -83.57509201020002,
+        14.728475654032081
+      ],
+      "words_sha256": "6d1efbac43521400026533b7b6baeff6092e5b4094f35806f43753a704855436",
+      "expected_sha256": "6aeece7320ed391ebf6485f2684c6ad9bcb3631ebb28d335d85f52ac80e62e22",
+      "observed_sha256": "6aeece7320ed391ebf6485f2684c6ad9bcb3631ebb28d335d85f52ac80e62e22",
+      "graph_sha256": "5bfa07fa76a70deb182ccc8167667b97889b88b85de07467d49c8f5ff4051039",
+      "cells_sha256": "c8cdae1f868cbca0c44ac29716e251c2ffcaa903c9c43cc1669ad165217b2db5",
+      "timing_file_sha256": "7a7ea47b95786ca2a5c741b4525726be09b32601f499b585f8c33f6a7efbe597",
+      "io_file_sha256": "ab5b0c7322e9f3360722a489aede71ab1d6d17832da562812b1ac076738e0df4",
+      "tx_file_sha256": "62145a2a1c942d7910b33a6059093a9cecab02f291958c51c350b76123163ed3",
+      "tx_period_ps": 800,
+      "tx_pairs": 2,
+      "tx_delay_ps": 83.7855,
+      "tx_width_ps": 186.6235,
+      "profile": "tapered",
+      "keeper_sha256": "682386b81f390a2db6a29105ee31b4bad7f6847a0a8dd7e4828c7629e3120e1f",
+      "fitted_sha256": "0b221cc49c44819a2751d5e1c8f684e28b35243a3eb3db08ed0b8e9d726c6f93",
+      "first_tap": 1,
+      "seed": 15111065706836454659,
+      "start": 0,
+      "timing_sha256": "414d145209deaf25f32b175e499a9bc92bf9832f35506f262a9ef7a40fd2d230",
+      "capture_cycles": 2,
+      "capture_shift_ps": 0,
+      "receiver": {
+        "min_width_ps": 120,
+        "min_gap_ps": 100,
+        "max_settle_ps": 220,
+        "min_contamination_ps": 100,
+        "capture_ps": 1900
+      },
+      "witnesses": []
+    },
+    {
+      "name": "tile",
+      "corner": "tt",
+      "period_ps": 800,
+      "assist": true,
+      "depth": 11,
+      "frozen": false,
+      "launches": 10240,
+      "good": 10240,
+      "passed": true,
+      "bit_checks": 409600,
+      "fired": 10526720,
+      "outside_table": 0,
+      "first_error": null,
+      "first_failure": null,
+      "errors": {
+        "separation": 0,
+        "overlap": 0,
+        "recovery": 0,
+        "output_gap": 0,
+        "phase": 0,
+        "rx_width": 0,
+        "rx_gap": 0,
+        "setup": 0,
+        "hold": 0,
+        "input_width": 0,
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "mixed": 0
+      },
+      "margins_ps": {
+        "separation": 543.8340366240591,
+        "overlap": 2.759147903692792,
+        "recovery": 343.26394051266834,
+        "output_gap": 559.488647729042,
+        "phase": 321.70855612232845,
+        "rx_width": 27.402622090822064,
+        "rx_gap": 459.488647729042,
+        "setup": 272.2111579362536,
+        "hold": 328.38382952726124,
+        "input_width": 57.38909428333773
+      },
+      "limiting": {
+        "separation": {
+          "node": 1248,
+          "launch": 6543
+        },
+        "overlap": {
+          "node": 991,
+          "launch": 115
+        },
+        "recovery": {
+          "node": 1250,
+          "launch": 3415
+        },
+        "output_gap": {
+          "node": 1248,
+          "launch": 1089
+        },
+        "phase": {
+          "node": 1202,
+          "launch": 80
+        },
+        "rx_width": {
+          "node": 1252,
+          "launch": 1
+        },
+        "rx_gap": {
+          "node": 1248,
+          "launch": 1089
+        },
+        "setup": {
+          "node": 1251,
+          "launch": 1264
+        },
+        "hold": {
+          "node": 1244,
+          "launch": 2
+        },
+        "input_width": {
+          "node": 1202,
+          "launch": 80
+        }
+      },
+      "latency_ps": [
+        717.0422764373714,
+        796.4498420637101
+      ],
+      "phase_ps": [
+        -78.29144387767155,
+        24.79805855185259
+      ],
+      "words_sha256": "e42ade11effaabcd5ecaca776e62e325c15065f9379ac97c9385a9a491aac28f",
+      "expected_sha256": "7c861ab778af6301e5dc099c4c61c3bfb32b4f544dff197b5f9b413b8a84072e",
+      "observed_sha256": "7c861ab778af6301e5dc099c4c61c3bfb32b4f544dff197b5f9b413b8a84072e",
+      "graph_sha256": "4d1587cdd64b7d5e18a041574117b544219888816e631592aa4f1360c8fdd6d6",
+      "cells_sha256": "c8cdae1f868cbca0c44ac29716e251c2ffcaa903c9c43cc1669ad165217b2db5",
+      "timing_file_sha256": "7a7ea47b95786ca2a5c741b4525726be09b32601f499b585f8c33f6a7efbe597",
+      "io_file_sha256": "ab5b0c7322e9f3360722a489aede71ab1d6d17832da562812b1ac076738e0df4",
+      "tx_file_sha256": "62145a2a1c942d7910b33a6059093a9cecab02f291958c51c350b76123163ed3",
+      "tx_period_ps": 800,
+      "tx_pairs": 4,
+      "tx_delay_ps": 103.82,
+      "tx_width_ps": 196.293,
+      "profile": "tapered",
+      "keeper_sha256": "682386b81f390a2db6a29105ee31b4bad7f6847a0a8dd7e4828c7629e3120e1f",
+      "fitted_sha256": "0b221cc49c44819a2751d5e1c8f684e28b35243a3eb3db08ed0b8e9d726c6f93",
+      "first_tap": 1,
+      "seed": 15111065706836454659,
+      "start": 0,
+      "timing_sha256": "b7a736b080ee722ec4062c081aab15bda7ac387d898c730ad8093cac25a20924",
+      "capture_cycles": 2,
+      "capture_shift_ps": 0,
+      "receiver": {
+        "min_width_ps": 120,
+        "min_gap_ps": 100,
+        "max_settle_ps": 220,
+        "min_contamination_ps": 100,
+        "capture_ps": 1900
+      },
+      "witnesses": []
+    },
+    {
+      "name": "dot4",
+      "corner": "ff",
+      "period_ps": 550,
+      "assist": true,
+      "depth": 11,
+      "frozen": false,
+      "launches": 10240,
+      "good": 10240,
+      "passed": true,
+      "bit_checks": 102400,
+      "fired": 2631680,
+      "outside_table": 0,
+      "first_error": null,
+      "first_failure": null,
+      "errors": {
+        "separation": 0,
+        "overlap": 0,
+        "recovery": 0,
+        "output_gap": 0,
+        "phase": 0,
+        "rx_width": 0,
+        "rx_gap": 0,
+        "setup": 0,
+        "hold": 0,
+        "input_width": 0,
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "mixed": 0
+      },
+      "margins_ps": {
+        "separation": 387.3073924252021,
+        "overlap": 8.190997658733977,
+        "recovery": 258.66716657718644,
+        "output_gap": 398.1407910550479,
+        "phase": 213.28884173277766,
+        "rx_width": 19.66936888169765,
+        "rx_gap": 328.1407910550479,
+        "setup": 267.258384111803,
+        "hold": 152.22494141943753,
+        "input_width": 39.43215345757217
+      },
+      "limiting": {
+        "separation": {
+          "node": 253,
+          "launch": 59
+        },
+        "overlap": {
+          "node": 254,
+          "launch": 55
+        },
+        "recovery": {
+          "node": 311,
+          "launch": 5351
+        },
+        "output_gap": {
+          "node": 311,
+          "launch": 2013
+        },
+        "phase": {
+          "node": 302,
+          "launch": 5817
+        },
+        "rx_width": {
+          "node": 313,
+          "launch": 1
+        },
+        "rx_gap": {
+          "node": 311,
+          "launch": 2013
+        },
+        "setup": {
+          "node": 312,
+          "launch": 5876
+        },
+        "hold": {
+          "node": 311,
+          "launch": 4621
+        },
+        "input_width": {
+          "node": 302,
+          "launch": 5817
+        }
+      },
+      "latency_ps": [
+        456.2794414195232,
+        506.79611588828266
+      ],
+      "phase_ps": [
+        -61.711158267222345,
+        5.456788100302219
+      ],
+      "words_sha256": "6d1efbac43521400026533b7b6baeff6092e5b4094f35806f43753a704855436",
+      "expected_sha256": "6aeece7320ed391ebf6485f2684c6ad9bcb3631ebb28d335d85f52ac80e62e22",
+      "observed_sha256": "6aeece7320ed391ebf6485f2684c6ad9bcb3631ebb28d335d85f52ac80e62e22",
+      "graph_sha256": "5bfa07fa76a70deb182ccc8167667b97889b88b85de07467d49c8f5ff4051039",
+      "cells_sha256": "a627ad34c0ab522aa29cad280371b4a41102ed68fe108c1f901f94535df59846",
+      "timing_file_sha256": "7a7ea47b95786ca2a5c741b4525726be09b32601f499b585f8c33f6a7efbe597",
+      "io_file_sha256": "ab5b0c7322e9f3360722a489aede71ab1d6d17832da562812b1ac076738e0df4",
+      "tx_file_sha256": "62145a2a1c942d7910b33a6059093a9cecab02f291958c51c350b76123163ed3",
+      "tx_period_ps": 550,
+      "tx_pairs": 2,
+      "tx_delay_ps": 49.9885,
+      "tx_width_ps": 122.2505,
+      "profile": "tapered",
+      "keeper_sha256": "a7f35135b94f6c50f4e769c3fd73f7b0cb2a6b713eba20cb86cdf4a1cde3c2e2",
+      "fitted_sha256": "75daa93190d0435e1685a150db94d223b09c841283dd8607cb4c87e5fe78f032",
+      "first_tap": 1,
+      "seed": 15111065706836454659,
+      "start": 0,
+      "timing_sha256": "911fcf1c42c5711ce24fffd39d8553493ce37add6942d59d48cc5204725069d3",
+      "capture_cycles": 2,
+      "capture_shift_ps": 0,
+      "receiver": {
+        "min_width_ps": 80,
+        "min_gap_ps": 70,
+        "max_settle_ps": 140,
+        "min_contamination_ps": 60,
+        "capture_ps": 1400
+      },
+      "witnesses": []
+    },
+    {
+      "name": "tile",
+      "corner": "ff",
+      "period_ps": 550,
+      "assist": true,
+      "depth": 11,
+      "frozen": false,
+      "launches": 10240,
+      "good": 10240,
+      "passed": true,
+      "bit_checks": 409600,
+      "fired": 10526720,
+      "outside_table": 0,
+      "first_error": null,
+      "first_failure": null,
+      "errors": {
+        "separation": 0,
+        "overlap": 0,
+        "recovery": 0,
+        "output_gap": 0,
+        "phase": 0,
+        "rx_width": 0,
+        "rx_gap": 0,
+        "setup": 0,
+        "hold": 0,
+        "input_width": 0,
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "mixed": 0
+      },
+      "margins_ps": {
+        "separation": 388.5644830670208,
+        "overlap": 11.959481089841574,
+        "recovery": 258.6257924628444,
+        "output_gap": 398.7026188580785,
+        "phase": 218.25710046457243,
+        "rx_width": 19.732290023747154,
+        "rx_gap": 328.7026188580785,
+        "setup": 265.9432654082775,
+        "hold": 154.52898260764778,
+        "input_width": 39.63432468179468
+      },
+      "limiting": {
+        "separation": {
+          "node": 1250,
+          "launch": 3415
+        },
+        "overlap": {
+          "node": 1251,
+          "launch": 1973
+        },
+        "recovery": {
+          "node": 1250,
+          "launch": 3415
+        },
+        "output_gap": {
+          "node": 1250,
+          "launch": 2692
+        },
+        "phase": {
+          "node": 1206,
+          "launch": 118
+        },
+        "rx_width": {
+          "node": 1252,
+          "launch": 1
+        },
+        "rx_gap": {
+          "node": 1250,
+          "launch": 2692
+        },
+        "setup": {
+          "node": 1251,
+          "launch": 3414
+        },
+        "hold": {
+          "node": 1248,
+          "launch": 1616
+        },
+        "input_width": {
+          "node": 1206,
+          "launch": 118
+        }
+      },
+      "latency_ps": [
+        445.6549826076953,
+        495.18273459165357
+      ],
+      "phase_ps": [
+        -56.74289953542757,
+        9.71305559691973
+      ],
+      "words_sha256": "e42ade11effaabcd5ecaca776e62e325c15065f9379ac97c9385a9a491aac28f",
+      "expected_sha256": "7c861ab778af6301e5dc099c4c61c3bfb32b4f544dff197b5f9b413b8a84072e",
+      "observed_sha256": "7c861ab778af6301e5dc099c4c61c3bfb32b4f544dff197b5f9b413b8a84072e",
+      "graph_sha256": "4d1587cdd64b7d5e18a041574117b544219888816e631592aa4f1360c8fdd6d6",
+      "cells_sha256": "a627ad34c0ab522aa29cad280371b4a41102ed68fe108c1f901f94535df59846",
+      "timing_file_sha256": "7a7ea47b95786ca2a5c741b4525726be09b32601f499b585f8c33f6a7efbe597",
+      "io_file_sha256": "ab5b0c7322e9f3360722a489aede71ab1d6d17832da562812b1ac076738e0df4",
+      "tx_file_sha256": "62145a2a1c942d7910b33a6059093a9cecab02f291958c51c350b76123163ed3",
+      "tx_period_ps": 550,
+      "tx_pairs": 4,
+      "tx_delay_ps": 62.917,
+      "tx_width_ps": 129.667,
+      "profile": "tapered",
+      "keeper_sha256": "a7f35135b94f6c50f4e769c3fd73f7b0cb2a6b713eba20cb86cdf4a1cde3c2e2",
+      "fitted_sha256": "75daa93190d0435e1685a150db94d223b09c841283dd8607cb4c87e5fe78f032",
+      "first_tap": 1,
+      "seed": 15111065706836454659,
+      "start": 0,
+      "timing_sha256": "20731348a5958aff9204ba487a8f7043d9e14e3cf15c5a4e3311b0d37396b7b0",
+      "capture_cycles": 2,
+      "capture_shift_ps": 0,
+      "receiver": {
+        "min_width_ps": 80,
+        "min_gap_ps": 70,
+        "max_settle_ps": 140,
+        "min_contamination_ps": 60,
+        "capture_ps": 1400
+      },
+      "witnesses": []
+    },
+    {
+      "name": "dot4",
+      "corner": "ss",
+      "period_ps": 2300,
+      "assist": true,
+      "depth": 11,
+      "frozen": false,
+      "launches": 10240,
+      "good": 7458,
+      "passed": false,
+      "bit_checks": 102400,
+      "fired": 2631680,
+      "outside_table": 0,
+      "first_error": {
+        "kind": "overlap",
+        "check": "overlap",
+        "launch": 48,
+        "node": 301,
+        "time_ps": 113738.28387800186,
+        "margin_ps": -29.19938913252554,
+        "word": 4294967294,
+        "expected": 885,
+        "observed": 885,
+        "valid_mask": 1023
+      },
+      "first_failure": {
+        "kind": "overlap",
+        "check": "overlap",
+        "launch": 48,
+        "node": 301,
+        "time_ps": 113738.28387800186,
+        "margin_ps": -29.19938913252554,
+        "word": 4294967294,
+        "expected": 885,
+        "observed": 885,
+        "valid_mask": 1023
+      },
+      "errors": {
+        "separation": 0,
+        "overlap": 3873,
+        "recovery": 0,
+        "output_gap": 0,
+        "phase": 0,
+        "rx_width": 0,
+        "rx_gap": 0,
+        "setup": 0,
+        "hold": 0,
+        "input_width": 0,
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "mixed": 0
+      },
+      "margins_ps": {
+        "separation": 1376.2801953926682,
+        "overlap": -116.90609407052398,
+        "recovery": 689.8118394203484,
+        "output_gap": 1414.6905513945967,
+        "phase": 881.3611260652542,
+        "rx_width": 33.73087924096188,
+        "rx_gap": 1114.6905513945967,
+        "setup": 377.81226957961917,
+        "hold": 1168.7069936990738,
+        "input_width": 195.5525064034357
+      },
+      "limiting": {
+        "separation": {
+          "node": 311,
+          "launch": 10135
+        },
+        "overlap": {
+          "node": 312,
+          "launch": 6384
+        },
+        "recovery": {
+          "node": 300,
+          "launch": 10012
+        },
+        "output_gap": {
+          "node": 311,
+          "launch": 2922
+        },
+        "phase": {
+          "node": 312,
+          "launch": 6384
+        },
+        "rx_width": {
+          "node": 320,
+          "launch": 6012
+        },
+        "rx_gap": {
+          "node": 311,
+          "launch": 2922
+        },
+        "setup": {
+          "node": 312,
+          "launch": 6384
+        },
+        "hold": {
+          "node": 313,
+          "launch": 7511
+        },
+        "input_width": {
+          "node": 319,
+          "launch": 7912
+        }
+      },
+      "latency_ps": [
+        2331.4709936976433,
+        2734.951730420813
+      ],
+      "phase_ps": [
+        -122.75601156646735,
+        268.6388739347458
+      ],
+      "words_sha256": "6d1efbac43521400026533b7b6baeff6092e5b4094f35806f43753a704855436",
+      "expected_sha256": "6aeece7320ed391ebf6485f2684c6ad9bcb3631ebb28d335d85f52ac80e62e22",
+      "observed_sha256": "6aeece7320ed391ebf6485f2684c6ad9bcb3631ebb28d335d85f52ac80e62e22",
+      "graph_sha256": "5bfa07fa76a70deb182ccc8167667b97889b88b85de07467d49c8f5ff4051039",
+      "cells_sha256": "5c82c79ba98fa8132d4f5f204a0c886f452dec0c3bf157b4410ff6440b456409",
+      "timing_file_sha256": "7a7ea47b95786ca2a5c741b4525726be09b32601f499b585f8c33f6a7efbe597",
+      "io_file_sha256": "ab5b0c7322e9f3360722a489aede71ab1d6d17832da562812b1ac076738e0df4",
+      "tx_file_sha256": "62145a2a1c942d7910b33a6059093a9cecab02f291958c51c350b76123163ed3",
+      "tx_period_ps": 2300,
+      "tx_pairs": 2,
+      "tx_delay_ps": 254.697,
+      "tx_width_ps": 737.691,
+      "profile": "tapered",
+      "keeper_sha256": "6b1260151122e7eb27cc16d0234bebafd04e077ca067f47caf6a6b9898ed397f",
+      "fitted_sha256": "caa9c5e97cd48b7eadcdb0a7b440ecd5c8544bdc6e665a89ac810fa5cadf5d31",
+      "first_tap": 1,
+      "seed": 15111065706836454659,
+      "start": 0,
+      "timing_sha256": "1250be255ca2708da022ba4aae9479fcc9ab83aeb42dfbbe9aed4fe7e1390550",
+      "capture_cycles": 2,
+      "capture_shift_ps": 0,
+      "receiver": {
+        "min_width_ps": 425,
+        "min_gap_ps": 300,
+        "max_settle_ps": 700,
+        "min_contamination_ps": 350,
+        "capture_ps": 4900
+      },
+      "witnesses": [
+        {
+          "which": "first",
+          "check": "overlap",
+          "launch": 48,
+          "node": 301,
+          "margin_ps": -29.19938913252554,
+          "first_launch": 46,
+          "words": [
+            1073741824,
+            2147483648,
+            4294967294,
+            4294967293
+          ],
+          "op": "sxor3",
+          "level": 10,
+          "pins": [
+            290,
+            291,
+            288
+          ],
+          "pattern": "110",
+          "input_pulses": [
+            {
+              "bit": 1,
+              "rise_ps": 113460.20717909855,
+              "width_ps": 513.8773097707884
+            },
+            {
+              "bit": 1,
+              "rise_ps": 113461.1928422572,
+              "width_ps": 513.8670862275964
+            },
+            {
+              "bit": 0,
+              "rise_ps": 113738.28387800186,
+              "width_ps": 564.7372360613341
+            }
+          ],
+          "output_pulse": {
+            "bit": 0,
+            "rise_ps": 113968.1421715481,
+            "width_ps": 506.14639606423714
+          },
+          "trigger_ps": 113738.28387800186,
+          "active_pins": [
+            290,
+            291,
+            288
+          ],
+          "overlap_ps": 235.80061086747446,
+          "required_overlap_ps": 265
+        },
+        {
+          "which": "minimum",
+          "check": "overlap",
+          "launch": 6384,
+          "node": 312,
+          "margin_ps": -116.90609407052398,
+          "first_launch": 6382,
+          "words": [
+            100911448,
+            2655164618,
+            1983344507,
+            1210433381
+          ],
+          "op": "sxor3",
+          "level": 11,
+          "pins": [
+            302,
+            303,
+            300
+          ],
+          "pattern": "000",
+          "input_pulses": [
+            {
+              "bit": 0,
+              "rise_ps": 14686426.773346284,
+              "width_ps": 513.6604335789505
+            },
+            {
+              "bit": 0,
+              "rise_ps": 14686448.987274488,
+              "width_ps": 513.8927637038317
+            },
+            {
+              "bit": 0,
+              "rise_ps": 14686792.339873934,
+              "width_ps": 558.6501287446823
+            }
+          ],
+          "output_pulse": {
+            "bit": 0,
+            "rise_ps": 14687022.18773042,
+            "width_ps": 499.5972899179396
+          },
+          "trigger_ps": 14686792.339873934,
+          "active_pins": [
+            302,
+            303,
+            300
+          ],
+          "overlap_ps": 148.09390592947602,
+          "required_overlap_ps": 265
+        }
+      ]
+    },
+    {
+      "name": "tile",
+      "corner": "ss",
+      "period_ps": 2300,
+      "assist": true,
+      "depth": 11,
+      "frozen": false,
+      "launches": 10240,
+      "good": 1489,
+      "passed": false,
+      "bit_checks": 409600,
+      "fired": 10526720,
+      "outside_table": 0,
+      "first_error": {
+        "kind": "overlap",
+        "check": "overlap",
+        "launch": 1,
+        "node": 1201,
+        "time_ps": 5622.333692767234,
+        "margin_ps": -2.5836866101517444,
+        "word": 18446744073709551615,
+        "expected": 967312282500,
+        "observed": 967312282500,
+        "valid_mask": 1099511627775
+      },
+      "first_failure": {
+        "kind": "overlap",
+        "check": "overlap",
+        "launch": 1,
+        "node": 1201,
+        "time_ps": 5622.333692767234,
+        "margin_ps": -2.5836866101517444,
+        "word": 18446744073709551615,
+        "expected": 967312282500,
+        "observed": 967312282500,
+        "valid_mask": 1099511627775
+      },
+      "errors": {
+        "separation": 0,
+        "overlap": 20745,
+        "recovery": 0,
+        "output_gap": 0,
+        "phase": 0,
+        "rx_width": 0,
+        "rx_gap": 0,
+        "setup": 0,
+        "hold": 0,
+        "input_width": 0,
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "mixed": 0
+      },
+      "margins_ps": {
+        "separation": 1336.8501467360184,
+        "overlap": -157.71917673572898,
+        "recovery": 667.3521081246436,
+        "output_gap": 1375.5792199713178,
+        "phase": 834.2802634229884,
+        "rx_width": 28.470933421476786,
+        "rx_gap": 1075.5792199713178,
+        "setup": 330.7155050858855,
+        "hold": 1174.0140341650695,
+        "input_width": 190.29408335610344
+      },
+      "limiting": {
+        "separation": {
+          "node": 1250,
+          "launch": 3415
+        },
+        "overlap": {
+          "node": 1249,
+          "launch": 2866
+        },
+        "recovery": {
+          "node": 1200,
+          "launch": 7366
+        },
+        "output_gap": {
+          "node": 1248,
+          "launch": 1089
+        },
+        "phase": {
+          "node": 1250,
+          "launch": 3414
+        },
+        "rx_width": {
+          "node": 1283,
+          "launch": 4342
+        },
+        "rx_gap": {
+          "node": 1248,
+          "launch": 1089
+        },
+        "setup": {
+          "node": 1251,
+          "launch": 3414
+        },
+        "hold": {
+          "node": 1276,
+          "launch": 3666
+        },
+        "input_width": {
+          "node": 1274,
+          "launch": 8980
+        }
+      },
+      "latency_ps": [
+        2283.4990341644734,
+        2728.7694949144498
+      ],
+      "phase_ps": [
+        -118.48094867944019,
+        315.71973657701164
+      ],
+      "words_sha256": "e42ade11effaabcd5ecaca776e62e325c15065f9379ac97c9385a9a491aac28f",
+      "expected_sha256": "7c861ab778af6301e5dc099c4c61c3bfb32b4f544dff197b5f9b413b8a84072e",
+      "observed_sha256": "7c861ab778af6301e5dc099c4c61c3bfb32b4f544dff197b5f9b413b8a84072e",
+      "graph_sha256": "4d1587cdd64b7d5e18a041574117b544219888816e631592aa4f1360c8fdd6d6",
+      "cells_sha256": "5c82c79ba98fa8132d4f5f204a0c886f452dec0c3bf157b4410ff6440b456409",
+      "timing_file_sha256": "7a7ea47b95786ca2a5c741b4525726be09b32601f499b585f8c33f6a7efbe597",
+      "io_file_sha256": "ab5b0c7322e9f3360722a489aede71ab1d6d17832da562812b1ac076738e0df4",
+      "tx_file_sha256": "62145a2a1c942d7910b33a6059093a9cecab02f291958c51c350b76123163ed3",
+      "tx_period_ps": 2300,
+      "tx_pairs": 4,
+      "tx_delay_ps": 307.976,
+      "tx_width_ps": 806.5654999999999,
+      "profile": "tapered",
+      "keeper_sha256": "6b1260151122e7eb27cc16d0234bebafd04e077ca067f47caf6a6b9898ed397f",
+      "fitted_sha256": "caa9c5e97cd48b7eadcdb0a7b440ecd5c8544bdc6e665a89ac810fa5cadf5d31",
+      "first_tap": 1,
+      "seed": 15111065706836454659,
+      "start": 0,
+      "timing_sha256": "5923ba3958043734f1547660cadabf33fca9280dd0f7d9c6b12158b43006780e",
+      "capture_cycles": 2,
+      "capture_shift_ps": 0,
+      "receiver": {
+        "min_width_ps": 425,
+        "min_gap_ps": 300,
+        "max_settle_ps": 700,
+        "min_contamination_ps": 350,
+        "capture_ps": 4900
+      },
+      "witnesses": [
+        {
+          "which": "first",
+          "check": "overlap",
+          "launch": 1,
+          "node": 1201,
+          "margin_ps": -2.5836866101517444,
+          "first_launch": 0,
+          "words": [
+            0,
+            18446744073709551615,
+            0
+          ],
+          "op": "sxor3",
+          "level": 10,
+          "pins": [
+            1154,
+            1155,
+            1152
+          ],
+          "pattern": "111",
+          "input_pulses": [
+            {
+              "bit": 1,
+              "rise_ps": 5370.984659418307,
+              "width_ps": 513.7653467387753
+            },
+            {
+              "bit": 1,
+              "rise_ps": 5382.326207773414,
+              "width_ps": 513.6578019659532
+            },
+            {
+              "bit": 1,
+              "rise_ps": 5622.333692767234,
+              "width_ps": 558.5728405767026
+            }
+          ],
+          "output_pulse": {
+            "bit": 1,
+            "rise_ps": 5852.196880536999,
+            "width_ps": 509.217451416193
+          },
+          "trigger_ps": 5622.333692767234,
+          "active_pins": [
+            1154,
+            1155,
+            1152
+          ],
+          "overlap_ps": 262.41631338984826,
+          "required_overlap_ps": 265
+        },
+        {
+          "which": "minimum",
+          "check": "overlap",
+          "launch": 2866,
+          "node": 1249,
+          "margin_ps": -157.71917673572898,
+          "first_launch": 2864,
+          "words": [
+            12673684615348895077,
+            17903851621381811295,
+            7636189883960843463,
+            13760662463949625534
+          ],
+          "op": "sxor3",
+          "level": 11,
+          "pins": [
+            1210,
+            1211,
+            1208
+          ],
+          "pattern": "000",
+          "input_pulses": [
+            {
+              "bit": 0,
+              "rise_ps": 6595032.757329978,
+              "width_ps": 513.7306264876029
+            },
+            {
+              "bit": 0,
+              "rise_ps": 6595060.576753578,
+              "width_ps": 513.9470304015261
+            },
+            {
+              "bit": 0,
+              "rise_ps": 6595439.207133201,
+              "width_ps": 550.2482418068915
+            }
+          ],
+          "output_pulse": {
+            "bit": 0,
+            "rise_ps": 6595669.070403841,
+            "width_ps": 491.4384769429669
+          },
+          "trigger_ps": 6595439.207133201,
+          "active_pins": [
+            1210,
+            1211,
+            1208
+          ],
+          "overlap_ps": 107.28082326427102,
+          "required_overlap_ps": 265
+        }
+      ]
+    }
+  ],
+  "transitions": [
+    {
+      "name": "dot4",
+      "corner": "tt",
+      "period_ps": 800,
+      "assist": true,
+      "depth": 11,
+      "frozen": false,
+      "launches": 324,
+      "good": 324,
+      "passed": true,
+      "bit_checks": 3240,
+      "fired": 83268,
+      "outside_table": 0,
+      "first_error": null,
+      "first_failure": null,
+      "errors": {
+        "separation": 0,
+        "overlap": 0,
+        "recovery": 0,
+        "output_gap": 0,
+        "phase": 0,
+        "rx_width": 0,
+        "rx_gap": 0,
+        "setup": 0,
+        "hold": 0,
+        "input_width": 0,
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "mixed": 0
+      },
+      "margins_ps": {
+        "separation": 548.9262269880273,
+        "overlap": 7.769847743656555,
+        "recovery": 357.07823590922635,
+        "output_gap": 570.9528161816706,
+        "phase": 316.4249079898955,
+        "rx_width": 27.38581208772598,
+        "rx_gap": 474.7429601799231,
+        "setup": 278.68927569969674,
+        "hold": 325.170860601349,
+        "input_width": 57.34875890777343
+      },
+      "limiting": {
+        "separation": {
+          "node": 311,
+          "launch": 219
+        },
+        "overlap": {
+          "node": 250,
+          "launch": 0
+        },
+        "recovery": {
+          "node": 311,
+          "launch": 219
+        },
+        "output_gap": {
+          "node": 229,
+          "launch": 102
+        },
+        "phase": {
+          "node": 302,
+          "launch": 4
+        },
+        "rx_width": {
+          "node": 313,
+          "launch": 0
+        },
+        "rx_gap": {
+          "node": 311,
+          "launch": 219
+        },
+        "setup": {
+          "node": 312,
+          "launch": 164
+        },
+        "hold": {
+          "node": 311,
+          "launch": 60
+        },
+        "input_width": {
+          "node": 302,
+          "launch": 4
+        }
+      },
+      "latency_ps": [
+        733.8663606013506,
+        810.0062243003049
+      ],
+      "phase_ps": [
+        -83.57509201010453,
+        14.72902189665956
+      ],
+      "words_sha256": "8f0a39451622271bc4a8534d5dca934449920e76da546667a2241eeec1d40dcb",
+      "expected_sha256": "0fff4363ce6474d405f86b08b5494c8f6bab567e94b8c3a687802f9452bb779a",
+      "observed_sha256": "0fff4363ce6474d405f86b08b5494c8f6bab567e94b8c3a687802f9452bb779a",
+      "graph_sha256": "5bfa07fa76a70deb182ccc8167667b97889b88b85de07467d49c8f5ff4051039",
+      "cells_sha256": "c8cdae1f868cbca0c44ac29716e251c2ffcaa903c9c43cc1669ad165217b2db5",
+      "timing_file_sha256": "7a7ea47b95786ca2a5c741b4525726be09b32601f499b585f8c33f6a7efbe597",
+      "io_file_sha256": "ab5b0c7322e9f3360722a489aede71ab1d6d17832da562812b1ac076738e0df4",
+      "tx_file_sha256": "62145a2a1c942d7910b33a6059093a9cecab02f291958c51c350b76123163ed3",
+      "tx_period_ps": 800,
+      "tx_pairs": 2,
+      "tx_delay_ps": 83.7855,
+      "tx_width_ps": 186.6235,
+      "profile": "tapered",
+      "keeper_sha256": "682386b81f390a2db6a29105ee31b4bad7f6847a0a8dd7e4828c7629e3120e1f",
+      "fitted_sha256": "0b221cc49c44819a2751d5e1c8f684e28b35243a3eb3db08ed0b8e9d726c6f93",
+      "configuration": "keeper",
+      "coverage": {
+        "launches": 324,
+        "cells": 257,
+        "incomplete_cells": 0,
+        "covered": 8420,
+        "total": 8420,
+        "sxor3": {
+          "cells": 54,
+          "seven_to_three": 54,
+          "c_flips_b_holds": 864,
+          "total": 864
+        }
+      }
+    },
+    {
+      "name": "tile",
+      "corner": "tt",
+      "period_ps": 800,
+      "assist": true,
+      "depth": 11,
+      "frozen": false,
+      "launches": 324,
+      "good": 324,
+      "passed": true,
+      "bit_checks": 12960,
+      "fired": 333072,
+      "outside_table": 0,
+      "first_error": null,
+      "first_failure": null,
+      "errors": {
+        "separation": 0,
+        "overlap": 0,
+        "recovery": 0,
+        "output_gap": 0,
+        "phase": 0,
+        "rx_width": 0,
+        "rx_gap": 0,
+        "setup": 0,
+        "hold": 0,
+        "input_width": 0,
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "mixed": 0
+      },
+      "margins_ps": {
+        "separation": 545.5949505022872,
+        "overlap": 2.758366380294092,
+        "recovery": 352.26680945314,
+        "output_gap": 565.4811016005697,
+        "phase": 321.7085561223321,
+        "rx_width": 27.402632362449822,
+        "rx_gap": 470.78023853356717,
+        "setup": 272.2033534908551,
+        "hold": 328.3846423069044,
+        "input_width": 57.38909428333773
+      },
+      "limiting": {
+        "separation": {
+          "node": 1244,
+          "launch": 132
+        },
+        "overlap": {
+          "node": 991,
+          "launch": 0
+        },
+        "recovery": {
+          "node": 1244,
+          "launch": 219
+        },
+        "output_gap": {
+          "node": 1200,
+          "launch": 219
+        },
+        "phase": {
+          "node": 1202,
+          "launch": 4
+        },
+        "rx_width": {
+          "node": 1252,
+          "launch": 0
+        },
+        "rx_gap": {
+          "node": 1244,
+          "launch": 219
+        },
+        "setup": {
+          "node": 1245,
+          "launch": 164
+        },
+        "hold": {
+          "node": 1244,
+          "launch": 60
+        },
+        "input_width": {
+          "node": 1202,
+          "launch": 120
+        }
+      },
+      "latency_ps": [
+        717.0456423069045,
+        796.4576465091377
+      ],
+      "phase_ps": [
+        -78.29144387766792,
+        24.799235600959037
+      ],
+      "words_sha256": "424b52b309f300eb742c69bca7fff8fbb2fa84e19063949e5eab641f6adc97ee",
+      "expected_sha256": "726563b30c7bf8ab407b6d307e718640524c12850128ebd18ef46aee41d97e8f",
+      "observed_sha256": "726563b30c7bf8ab407b6d307e718640524c12850128ebd18ef46aee41d97e8f",
+      "graph_sha256": "4d1587cdd64b7d5e18a041574117b544219888816e631592aa4f1360c8fdd6d6",
+      "cells_sha256": "c8cdae1f868cbca0c44ac29716e251c2ffcaa903c9c43cc1669ad165217b2db5",
+      "timing_file_sha256": "7a7ea47b95786ca2a5c741b4525726be09b32601f499b585f8c33f6a7efbe597",
+      "io_file_sha256": "ab5b0c7322e9f3360722a489aede71ab1d6d17832da562812b1ac076738e0df4",
+      "tx_file_sha256": "62145a2a1c942d7910b33a6059093a9cecab02f291958c51c350b76123163ed3",
+      "tx_period_ps": 800,
+      "tx_pairs": 4,
+      "tx_delay_ps": 103.82,
+      "tx_width_ps": 196.293,
+      "profile": "tapered",
+      "keeper_sha256": "682386b81f390a2db6a29105ee31b4bad7f6847a0a8dd7e4828c7629e3120e1f",
+      "fitted_sha256": "0b221cc49c44819a2751d5e1c8f684e28b35243a3eb3db08ed0b8e9d726c6f93",
+      "configuration": "keeper",
+      "coverage": {
+        "launches": 324,
+        "cells": 1028,
+        "incomplete_cells": 0,
+        "covered": 33680,
+        "total": 33680,
+        "sxor3": {
+          "cells": 216,
+          "seven_to_three": 216,
+          "c_flips_b_holds": 3456,
+          "total": 3456
+        }
+      }
+    },
+    {
+      "name": "dot4",
+      "corner": "ff",
+      "period_ps": 550,
+      "assist": true,
+      "depth": 11,
+      "frozen": false,
+      "launches": 324,
+      "good": 324,
+      "passed": true,
+      "bit_checks": 3240,
+      "fired": 83268,
+      "outside_table": 0,
+      "first_error": null,
+      "first_failure": null,
+      "errors": {
+        "separation": 0,
+        "overlap": 0,
+        "recovery": 0,
+        "output_gap": 0,
+        "phase": 0,
+        "rx_width": 0,
+        "rx_gap": 0,
+        "setup": 0,
+        "hold": 0,
+        "input_width": 0,
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "mixed": 0
+      },
+      "margins_ps": {
+        "separation": 385.77243464095227,
+        "overlap": 8.190997658733977,
+        "recovery": 265.30350308808556,
+        "output_gap": 401.5831384643461,
+        "phase": 213.28884173289407,
+        "rx_width": 19.66939556141253,
+        "rx_gap": 336.18905225118215,
+        "setup": 267.2819152659504,
+        "hold": 152.30954331501562,
+        "input_width": 39.43215345757446
+      },
+      "limiting": {
+        "separation": {
+          "node": 311,
+          "launch": 219
+        },
+        "overlap": {
+          "node": 254,
+          "launch": 119
+        },
+        "recovery": {
+          "node": 311,
+          "launch": 219
+        },
+        "output_gap": {
+          "node": 229,
+          "launch": 83
+        },
+        "phase": {
+          "node": 302,
+          "launch": 247
+        },
+        "rx_width": {
+          "node": 313,
+          "launch": 0
+        },
+        "rx_gap": {
+          "node": 311,
+          "launch": 219
+        },
+        "setup": {
+          "node": 312,
+          "launch": 69
+        },
+        "hold": {
+          "node": 311,
+          "launch": 60
+        },
+        "input_width": {
+          "node": 302,
+          "launch": 247
+        }
+      },
+      "latency_ps": [
+        456.364043315014,
+        506.772584734048
+      ],
+      "phase_ps": [
+        -61.71115826710593,
+        5.456788100054837
+      ],
+      "words_sha256": "8f0a39451622271bc4a8534d5dca934449920e76da546667a2241eeec1d40dcb",
+      "expected_sha256": "0fff4363ce6474d405f86b08b5494c8f6bab567e94b8c3a687802f9452bb779a",
+      "observed_sha256": "0fff4363ce6474d405f86b08b5494c8f6bab567e94b8c3a687802f9452bb779a",
+      "graph_sha256": "5bfa07fa76a70deb182ccc8167667b97889b88b85de07467d49c8f5ff4051039",
+      "cells_sha256": "a627ad34c0ab522aa29cad280371b4a41102ed68fe108c1f901f94535df59846",
+      "timing_file_sha256": "7a7ea47b95786ca2a5c741b4525726be09b32601f499b585f8c33f6a7efbe597",
+      "io_file_sha256": "ab5b0c7322e9f3360722a489aede71ab1d6d17832da562812b1ac076738e0df4",
+      "tx_file_sha256": "62145a2a1c942d7910b33a6059093a9cecab02f291958c51c350b76123163ed3",
+      "tx_period_ps": 550,
+      "tx_pairs": 2,
+      "tx_delay_ps": 49.9885,
+      "tx_width_ps": 122.2505,
+      "profile": "tapered",
+      "keeper_sha256": "a7f35135b94f6c50f4e769c3fd73f7b0cb2a6b713eba20cb86cdf4a1cde3c2e2",
+      "fitted_sha256": "75daa93190d0435e1685a150db94d223b09c841283dd8607cb4c87e5fe78f032",
+      "configuration": "keeper",
+      "coverage": {
+        "launches": 324,
+        "cells": 257,
+        "incomplete_cells": 0,
+        "covered": 8420,
+        "total": 8420,
+        "sxor3": {
+          "cells": 54,
+          "seven_to_three": 54,
+          "c_flips_b_holds": 864,
+          "total": 864
+        }
+      }
+    },
+    {
+      "name": "tile",
+      "corner": "ff",
+      "period_ps": 550,
+      "assist": true,
+      "depth": 11,
+      "frozen": false,
+      "launches": 324,
+      "good": 324,
+      "passed": true,
+      "bit_checks": 12960,
+      "fired": 333072,
+      "outside_table": 0,
+      "first_error": null,
+      "first_failure": null,
+      "errors": {
+        "separation": 0,
+        "overlap": 0,
+        "recovery": 0,
+        "output_gap": 0,
+        "phase": 0,
+        "rx_width": 0,
+        "rx_gap": 0,
+        "setup": 0,
+        "hold": 0,
+        "input_width": 0,
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "mixed": 0
+      },
+      "margins_ps": {
+        "separation": 387.71224931124016,
+        "overlap": 12.08761591961229,
+        "recovery": 264.60804336098954,
+        "output_gap": 399.75243337424035,
+        "phase": 218.25710046457243,
+        "rx_width": 19.732316703462033,
+        "rx_gap": 335.83136653885595,
+        "setup": 265.97137615927204,
+        "hold": 154.59190358452906,
+        "input_width": 39.63432468179411
+      },
+      "limiting": {
+        "separation": {
+          "node": 994,
+          "launch": 219
+        },
+        "overlap": {
+          "node": 1245,
+          "launch": 72
+        },
+        "recovery": {
+          "node": 1244,
+          "launch": 219
+        },
+        "output_gap": {
+          "node": 916,
+          "launch": 83
+        },
+        "phase": {
+          "node": 1202,
+          "launch": 120
+        },
+        "rx_width": {
+          "node": 1252,
+          "launch": 0
+        },
+        "rx_gap": {
+          "node": 1244,
+          "launch": 219
+        },
+        "setup": {
+          "node": 1245,
+          "launch": 69
+        },
+        "hold": {
+          "node": 1244,
+          "launch": 60
+        },
+        "input_width": {
+          "node": 1202,
+          "launch": 247
+        }
+      },
+      "latency_ps": [
+        445.7179035845329,
+        495.1546238407318
+      ],
+      "phase_ps": [
+        -56.74289953542757,
+        9.713055596861523
+      ],
+      "words_sha256": "424b52b309f300eb742c69bca7fff8fbb2fa84e19063949e5eab641f6adc97ee",
+      "expected_sha256": "726563b30c7bf8ab407b6d307e718640524c12850128ebd18ef46aee41d97e8f",
+      "observed_sha256": "726563b30c7bf8ab407b6d307e718640524c12850128ebd18ef46aee41d97e8f",
+      "graph_sha256": "4d1587cdd64b7d5e18a041574117b544219888816e631592aa4f1360c8fdd6d6",
+      "cells_sha256": "a627ad34c0ab522aa29cad280371b4a41102ed68fe108c1f901f94535df59846",
+      "timing_file_sha256": "7a7ea47b95786ca2a5c741b4525726be09b32601f499b585f8c33f6a7efbe597",
+      "io_file_sha256": "ab5b0c7322e9f3360722a489aede71ab1d6d17832da562812b1ac076738e0df4",
+      "tx_file_sha256": "62145a2a1c942d7910b33a6059093a9cecab02f291958c51c350b76123163ed3",
+      "tx_period_ps": 550,
+      "tx_pairs": 4,
+      "tx_delay_ps": 62.917,
+      "tx_width_ps": 129.667,
+      "profile": "tapered",
+      "keeper_sha256": "a7f35135b94f6c50f4e769c3fd73f7b0cb2a6b713eba20cb86cdf4a1cde3c2e2",
+      "fitted_sha256": "75daa93190d0435e1685a150db94d223b09c841283dd8607cb4c87e5fe78f032",
+      "configuration": "keeper",
+      "coverage": {
+        "launches": 324,
+        "cells": 1028,
+        "incomplete_cells": 0,
+        "covered": 33680,
+        "total": 33680,
+        "sxor3": {
+          "cells": 216,
+          "seven_to_three": 216,
+          "c_flips_b_holds": 3456,
+          "total": 3456
+        }
+      }
+    },
+    {
+      "name": "dot4",
+      "corner": "ss",
+      "period_ps": 2300,
+      "assist": true,
+      "depth": 11,
+      "frozen": false,
+      "launches": 324,
+      "good": 230,
+      "passed": false,
+      "bit_checks": 3240,
+      "fired": 83268,
+      "outside_table": 0,
+      "first_error": {
+        "kind": "overlap",
+        "check": "overlap",
+        "launch": 3,
+        "node": 289,
+        "time_ps": 10019.48677360784,
+        "margin_ps": -1.9529184041457484,
+        "word": 976491565,
+        "expected": 101,
+        "observed": 101,
+        "valid_mask": 1023
+      },
+      "first_failure": {
+        "kind": "overlap",
+        "check": "overlap",
+        "launch": 3,
+        "node": 289,
+        "time_ps": 10019.48677360784,
+        "margin_ps": -1.9529184041457484,
+        "word": 976491565,
+        "expected": 101,
+        "observed": 101,
+        "valid_mask": 1023
+      },
+      "errors": {
+        "separation": 0,
+        "overlap": 137,
+        "recovery": 0,
+        "output_gap": 0,
+        "phase": 0,
+        "rx_width": 0,
+        "rx_gap": 0,
+        "setup": 0,
+        "hold": 0,
+        "input_width": 0,
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "mixed": 0
+      },
+      "margins_ps": {
+        "separation": 1373.5798561582924,
+        "overlap": -108.61875553816208,
+        "recovery": 708.8254136634641,
+        "output_gap": 1430.2478394128848,
+        "phase": 881.6153181311092,
+        "rx_width": 33.73123505392567,
+        "rx_gap": 1139.511215936218,
+        "setup": 378.06638360361103,
+        "hold": 1168.706993702217,
+        "input_width": 195.55258389985005
+      },
+      "limiting": {
+        "separation": {
+          "node": 311,
+          "launch": 132
+        },
+        "overlap": {
+          "node": 312,
+          "launch": 72
+        },
+        "recovery": {
+          "node": 300,
+          "launch": 219
+        },
+        "output_gap": {
+          "node": 300,
+          "launch": 219
+        },
+        "phase": {
+          "node": 311,
+          "launch": 131
+        },
+        "rx_width": {
+          "node": 320,
+          "launch": 154
+        },
+        "rx_gap": {
+          "node": 311,
+          "launch": 83
+        },
+        "setup": {
+          "node": 312,
+          "launch": 131
+        },
+        "hold": {
+          "node": 313,
+          "launch": 227
+        },
+        "input_width": {
+          "node": 319,
+          "launch": 271
+        }
+      },
+      "latency_ps": [
+        2331.4709937022417,
+        2734.6976163964137
+      ],
+      "phase_ps": [
+        -122.75601156649645,
+        268.38468186889077
+      ],
+      "words_sha256": "8f0a39451622271bc4a8534d5dca934449920e76da546667a2241eeec1d40dcb",
+      "expected_sha256": "0fff4363ce6474d405f86b08b5494c8f6bab567e94b8c3a687802f9452bb779a",
+      "observed_sha256": "0fff4363ce6474d405f86b08b5494c8f6bab567e94b8c3a687802f9452bb779a",
+      "graph_sha256": "5bfa07fa76a70deb182ccc8167667b97889b88b85de07467d49c8f5ff4051039",
+      "cells_sha256": "5c82c79ba98fa8132d4f5f204a0c886f452dec0c3bf157b4410ff6440b456409",
+      "timing_file_sha256": "7a7ea47b95786ca2a5c741b4525726be09b32601f499b585f8c33f6a7efbe597",
+      "io_file_sha256": "ab5b0c7322e9f3360722a489aede71ab1d6d17832da562812b1ac076738e0df4",
+      "tx_file_sha256": "62145a2a1c942d7910b33a6059093a9cecab02f291958c51c350b76123163ed3",
+      "tx_period_ps": 2300,
+      "tx_pairs": 2,
+      "tx_delay_ps": 254.697,
+      "tx_width_ps": 737.691,
+      "profile": "tapered",
+      "keeper_sha256": "6b1260151122e7eb27cc16d0234bebafd04e077ca067f47caf6a6b9898ed397f",
+      "fitted_sha256": "caa9c5e97cd48b7eadcdb0a7b440ecd5c8544bdc6e665a89ac810fa5cadf5d31",
+      "configuration": "keeper",
+      "coverage": {
+        "launches": 324,
+        "cells": 257,
+        "incomplete_cells": 0,
+        "covered": 8420,
+        "total": 8420,
+        "sxor3": {
+          "cells": 54,
+          "seven_to_three": 54,
+          "c_flips_b_holds": 864,
+          "total": 864
+        }
+      }
+    },
+    {
+      "name": "tile",
+      "corner": "ss",
+      "period_ps": 2300,
+      "assist": true,
+      "depth": 11,
+      "frozen": false,
+      "launches": 324,
+      "good": 178,
+      "passed": false,
+      "bit_checks": 12960,
+      "fired": 333072,
+      "outside_table": 0,
+      "first_error": {
+        "kind": "overlap",
+        "check": "overlap",
+        "launch": 3,
+        "node": 1153,
+        "time_ps": 10066.537135911225,
+        "margin_ps": -8.50821636463479,
+        "word": 4194041148339983405,
+        "expected": 108553933925,
+        "observed": 108553933925,
+        "valid_mask": 1099511627775
+      },
+      "first_failure": {
+        "kind": "overlap",
+        "check": "overlap",
+        "launch": 3,
+        "node": 1153,
+        "time_ps": 10066.537135911225,
+        "margin_ps": -8.50821636463479,
+        "word": 4194041148339983405,
+        "expected": 108553933925,
+        "observed": 108553933925,
+        "valid_mask": 1099511627775
+      },
+      "errors": {
+        "separation": 0,
+        "overlap": 868,
+        "recovery": 0,
+        "output_gap": 0,
+        "phase": 0,
+        "rx_width": 0,
+        "rx_gap": 0,
+        "setup": 0,
+        "hold": 0,
+        "input_width": 0,
+        "missing": 0,
+        "extra": 0,
+        "wrong": 0,
+        "mixed": 0
+      },
+      "margins_ps": {
+        "separation": 1340.7273435068782,
+        "overlap": -150.0429050452949,
+        "recovery": 683.0923191705369,
+        "output_gap": 1403.7385775529547,
+        "phase": 834.5341469885316,
+        "rx_width": 28.47134321521372,
+        "rx_gap": 1107.5860677822202,
+        "setup": 330.9699683152721,
+        "hold": 1174.0140341658262,
+        "input_width": 190.29418555771593
+      },
+      "limiting": {
+        "separation": {
+          "node": 1244,
+          "launch": 132
+        },
+        "overlap": {
+          "node": 1245,
+          "launch": 72
+        },
+        "recovery": {
+          "node": 1200,
+          "launch": 219
+        },
+        "output_gap": {
+          "node": 1200,
+          "launch": 219
+        },
+        "phase": {
+          "node": 1244,
+          "launch": 131
+        },
+        "rx_width": {
+          "node": 1259,
+          "launch": 154
+        },
+        "rx_gap": {
+          "node": 1244,
+          "launch": 83
+        },
+        "setup": {
+          "node": 1245,
+          "launch": 131
+        },
+        "hold": {
+          "node": 1252,
+          "launch": 119
+        },
+        "input_width": {
+          "node": 1258,
+          "launch": 271
+        }
+      },
+      "latency_ps": [
+        2283.498838298776,
+        2728.515031684714
+      ],
+      "phase_ps": [
+        -118.48094867944019,
+        315.4658530114684
+      ],
+      "words_sha256": "424b52b309f300eb742c69bca7fff8fbb2fa84e19063949e5eab641f6adc97ee",
+      "expected_sha256": "726563b30c7bf8ab407b6d307e718640524c12850128ebd18ef46aee41d97e8f",
+      "observed_sha256": "726563b30c7bf8ab407b6d307e718640524c12850128ebd18ef46aee41d97e8f",
+      "graph_sha256": "4d1587cdd64b7d5e18a041574117b544219888816e631592aa4f1360c8fdd6d6",
+      "cells_sha256": "5c82c79ba98fa8132d4f5f204a0c886f452dec0c3bf157b4410ff6440b456409",
+      "timing_file_sha256": "7a7ea47b95786ca2a5c741b4525726be09b32601f499b585f8c33f6a7efbe597",
+      "io_file_sha256": "ab5b0c7322e9f3360722a489aede71ab1d6d17832da562812b1ac076738e0df4",
+      "tx_file_sha256": "62145a2a1c942d7910b33a6059093a9cecab02f291958c51c350b76123163ed3",
+      "tx_period_ps": 2300,
+      "tx_pairs": 4,
+      "tx_delay_ps": 307.976,
+      "tx_width_ps": 806.5654999999999,
+      "profile": "tapered",
+      "keeper_sha256": "6b1260151122e7eb27cc16d0234bebafd04e077ca067f47caf6a6b9898ed397f",
+      "fitted_sha256": "caa9c5e97cd48b7eadcdb0a7b440ecd5c8544bdc6e665a89ac810fa5cadf5d31",
+      "configuration": "keeper",
+      "coverage": {
+        "launches": 324,
+        "cells": 1028,
+        "incomplete_cells": 0,
+        "covered": 33680,
+        "total": 33680,
+        "sxor3": {
+          "cells": 216,
+          "seven_to_three": 216,
+          "c_flips_b_holds": 3456,
+          "total": 3456
+        }
+      }
+    }
+  ],
+  "limits": [
+    {
+      "corner": "tt",
+      "name": "dot4",
+      "launches": 10240,
+      "gate": {
+        "id": 250,
+        "op": "sxor3",
+        "level": 6,
+        "args": [
+          235,
+          234,
+          231
+        ]
+      },
+      "fanout": 2,
+      "rows": [
+        {
+          "launch": 66,
+          "word": 4294705151,
+          "pattern": "101",
+          "fast_rise_ps": 53773.387,
+          "fast_width_ps": 219.287,
+          "fast_slew_ps": 63.173,
+          "rise_minus_fast_ps": [
+            -47.66878781167907,
+            9.5739333787933,
+            -4.648535558677395
+          ],
+          "width_ps": [
+            158.27807243192314,
+            178.7410722232426,
+            182.76707444057558
+          ],
+          "overlap_ps": 101.03535124145128,
+          "required_overlap_ps": 90
+        },
+        {
+          "launch": 67,
+          "word": 4294443007,
+          "pattern": "101",
+          "fast_rise_ps": 54573.387,
+          "fast_width_ps": 219.287,
+          "fast_slew_ps": 63.173,
+          "rise_minus_fast_ps": [
+            -50.790187754144426,
+            9.5739333787933,
+            -6.285116509701766
+          ],
+          "width_ps": [
+            158.1343913904343,
+            178.7410722232426,
+            182.75136463742209
+          ],
+          "overlap_ps": 97.77027025749703,
+          "required_overlap_ps": 90
+        }
+      ]
+    },
+    {
+      "corner": "tt",
+      "name": "dot4",
+      "launches": 324,
+      "gate": {
+        "id": 250,
+        "op": "sxor3",
+        "level": 6,
+        "args": [
+          235,
+          234,
+          231
+        ]
+      },
+      "fanout": 2,
+      "rows": [
+        {
+          "launch": 0,
+          "word": 1073733631,
+          "pattern": "101",
+          "fast_rise_ps": 973.384,
+          "fast_width_ps": 219.287,
+          "fast_slew_ps": 63.174,
+          "rise_minus_fast_ps": [
+            -50.790080635111394,
+            9.574513973420153,
+            -3.911626953892892
+          ],
+          "width_ps": [
+            158.13444235218813,
+            178.74107348323832,
+            182.82312542379015
+          ],
+          "overlap_ps": 97.76984774365656,
+          "required_overlap_ps": 90
+        }
+      ]
+    },
+    {
+      "corner": "tt",
+      "name": "tile",
+      "launches": 10240,
+      "gate": {
+        "id": 991,
+        "op": "sxor3",
+        "level": 6,
+        "args": [
+          922,
+          921,
+          918
+        ]
+      },
+      "fanout": 2,
+      "rows": [
+        {
+          "launch": 114,
+          "word": 18446744056529682431,
+          "pattern": "101",
+          "fast_rise_ps": 92173.387,
+          "fast_width_ps": 219.287,
+          "fast_slew_ps": 63.173,
+          "rise_minus_fast_ps": [
+            -43.1092442562076,
+            20.276767282557557,
+            3.45252092431474
+          ],
+          "width_ps": [
+            158.48795260711313,
+            178.74960415460967,
+            182.9972690644925
+          ],
+          "overlap_ps": 95.10194106835115,
+          "required_overlap_ps": 90
+        },
+        {
+          "launch": 115,
+          "word": 18446744039349813247,
+          "pattern": "101",
+          "fast_rise_ps": 92973.387,
+          "fast_width_ps": 219.287,
+          "fast_slew_ps": 63.173,
+          "rise_minus_fast_ps": [
+            -45.34894198049733,
+            20.276767282557557,
+            1.7121526531118434
+          ],
+          "width_ps": [
+            158.38485716674145,
+            178.74960415460967,
+            182.98056299019902
+          ],
+          "overlap_ps": 92.75914790369279,
+          "required_overlap_ps": 90
+        }
+      ]
+    },
+    {
+      "corner": "tt",
+      "name": "tile",
+      "launches": 324,
+      "gate": {
+        "id": 991,
+        "op": "sxor3",
+        "level": 6,
+        "args": [
+          922,
+          921,
+          918
+        ]
+      },
+      "fanout": 2,
+      "rows": [
+        {
+          "launch": 0,
+          "word": 4611474911657975807,
+          "pattern": "101",
+          "fast_rise_ps": 973.384,
+          "fast_width_ps": 219.287,
+          "fast_slew_ps": 63.174,
+          "rise_minus_fast_ps": [
+            -45.34853710086395,
+            20.27801835354353,
+            6.325217277208935
+          ],
+          "width_ps": [
+            158.38492183470166,
+            178.7496059490861,
+            183.12144432154827
+          ],
+          "overlap_ps": 92.75836638029409,
+          "required_overlap_ps": 90
+        }
+      ]
+    },
+    {
+      "corner": "ff",
+      "name": "dot4",
+      "launches": 10240,
+      "gate": {
+        "id": 254,
+        "op": "sxor3",
+        "level": 6,
+        "args": [
+          241,
+          240,
+          236
+        ]
+      },
+      "fanout": 1,
+      "rows": [
+        {
+          "launch": 54,
+          "word": 4294967231,
+          "pattern": "111",
+          "fast_rise_ps": 30430.251,
+          "fast_width_ps": 136.563,
+          "fast_slew_ps": 43.935,
+          "rise_minus_fast_ps": [
+            -47.68912009078849,
+            -1.2930300131010881,
+            -20.488789851799083
+          ],
+          "width_ps": [
+            102.58720415886427,
+            114.85890717638954,
+            135.49227310655505
+          ],
+          "overlap_ps": 56.19111408117533,
+          "required_overlap_ps": 48
+        },
+        {
+          "launch": 55,
+          "word": 4294967167,
+          "pattern": "101",
+          "fast_rise_ps": 30980.251,
+          "fast_width_ps": 136.563,
+          "fast_slew_ps": 43.935,
+          "rise_minus_fast_ps": [
+            -47.68912009078849,
+            -1.2929135906597367,
+            -20.4887890048376
+          ],
+          "width_ps": [
+            102.58720415886427,
+            114.85891972459639,
+            135.49227648883803
+          ],
+          "overlap_ps": 56.19099765873398,
+          "required_overlap_ps": 48
+        }
+      ]
+    },
+    {
+      "corner": "ff",
+      "name": "dot4",
+      "launches": 324,
+      "gate": {
+        "id": 254,
+        "op": "sxor3",
+        "level": 6,
+        "args": [
+          241,
+          240,
+          236
+        ]
+      },
+      "fanout": 1,
+      "rows": [
+        {
+          "launch": 118,
+          "word": 4294115037,
+          "pattern": "111",
+          "fast_rise_ps": 65630.251,
+          "fast_width_ps": 136.563,
+          "fast_slew_ps": 43.935,
+          "rise_minus_fast_ps": [
+            -23.49263862769294,
+            -0.6579444942763075,
+            -6.1697014759265585
+          ],
+          "width_ps": [
+            108.28899471620763,
+            114.92735776357314,
+            120.35290768183691
+          ],
+          "overlap_ps": 85.45430058278725,
+          "required_overlap_ps": 48
+        },
+        {
+          "launch": 119,
+          "word": 4294934527,
+          "pattern": "101",
+          "fast_rise_ps": 66180.251,
+          "fast_width_ps": 136.563,
+          "fast_slew_ps": 43.935,
+          "rise_minus_fast_ps": [
+            -47.689120090784854,
+            -1.2929135906597367,
+            -20.514494168382953
+          ],
+          "width_ps": [
+            102.58720415886523,
+            114.85891972459575,
+            135.38962438994304
+          ],
+          "overlap_ps": 56.19099765873398,
+          "required_overlap_ps": 48
+        }
+      ]
+    },
+    {
+      "corner": "ff",
+      "name": "tile",
+      "launches": 10240,
+      "gate": {
+        "id": 1251,
+        "op": "sxor3",
+        "level": 11,
+        "args": [
+          1214,
+          1215,
+          1212
+        ]
+      },
+      "fanout": 1,
+      "rows": [
+        {
+          "launch": 1972,
+          "word": 7651608714746238861,
+          "pattern": "001",
+          "fast_rise_ps": 1085559.471,
+          "fast_width_ps": 135.4,
+          "fast_slew_ps": 43.913,
+          "rise_minus_fast_ps": [
+            -42.72717238496989,
+            -34.811300037195906,
+            -22.26718215807341
+          ],
+          "width_ps": [
+            103.07420067393393,
+            104.11251972968972,
+            114.74832132388556
+          ],
+          "overlap_ps": 82.61421044706367,
+          "required_overlap_ps": 48
+        },
+        {
+          "launch": 1973,
+          "word": 10472830412156478434,
+          "pattern": "000",
+          "fast_rise_ps": 1086109.471,
+          "fast_width_ps": 135.4,
+          "fast_slew_ps": 43.913,
+          "rise_minus_fast_ps": [
+            -53.61682280758396,
+            -37.33276366838254,
+            -11.33269976475276
+          ],
+          "width_ps": [
+            102.24360413278819,
+            103.7201631692594,
+            116.38717190737117
+          ],
+          "overlap_ps": 59.959481089841574,
+          "required_overlap_ps": 48
+        }
+      ]
+    },
+    {
+      "corner": "ff",
+      "name": "tile",
+      "launches": 324,
+      "gate": {
+        "id": 1245,
+        "op": "sxor3",
+        "level": 11,
+        "args": [
+          1202,
+          1203,
+          1200
+        ]
+      },
+      "fanout": 1,
+      "rows": [
+        {
+          "launch": 71,
+          "word": 18302626686593400571,
+          "pattern": "111",
+          "fast_rise_ps": 40009.471,
+          "fast_width_ps": 135.4,
+          "fast_slew_ps": 43.913,
+          "rise_minus_fast_ps": [
+            -50.51844901798904,
+            -38.3018793165902,
+            -18.632471843244275
+          ],
+          "width_ps": [
+            102.40333473799954,
+            103.56936230990759,
+            115.23082878212857
+          ],
+          "overlap_ps": 70.51735756325797,
+          "required_overlap_ps": 48
+        },
+        {
+          "launch": 72,
+          "word": 11520102156241731327,
+          "pattern": "110",
+          "fast_rise_ps": 40559.471,
+          "fast_width_ps": 135.4,
+          "fast_slew_ps": 43.913,
+          "rise_minus_fast_ps": [
+            -53.93032504909206,
+            -37.75639633573155,
+            -11.790498831258446
+          ],
+          "width_ps": [
+            102.22744213744491,
+            103.6542431003739,
+            118.49268082816407
+          ],
+          "overlap_ps": 60.08761591961229,
+          "required_overlap_ps": 48
+        }
+      ]
+    },
+    {
+      "corner": "ss",
+      "name": "dot4",
+      "launches": 10240,
+      "gate": {
+        "id": 312,
+        "op": "sxor3",
+        "level": 11,
+        "args": [
+          302,
+          303,
+          300
+        ]
+      },
+      "fanout": 1,
+      "rows": [
+        {
+          "launch": 6383,
+          "word": 2655164618,
+          "pattern": "001",
+          "fast_rise_ps": 14684223.701,
+          "fast_width_ps": 756.699,
+          "fast_slew_ps": 193.725,
+          "rise_minus_fast_ps": [
+            -86.69536710716784,
+            -59.29421788081527,
+            130.5394776854664
+          ],
+          "width_ps": [
+            513.7804596344891,
+            513.9649641670811,
+            583.7484255695227
+          ],
+          "overlap_ps": 296.54561484232545,
+          "required_overlap_ps": 265
+        },
+        {
+          "launch": 6384,
+          "word": 1983344507,
+          "pattern": "000",
+          "fast_rise_ps": 14686523.701,
+          "fast_width_ps": 756.699,
+          "fast_slew_ps": 193.725,
+          "rise_minus_fast_ps": [
+            -96.92765371501446,
+            -74.71372551098466,
+            268.6388739347458
+          ],
+          "width_ps": [
+            513.6604335789505,
+            513.8927637038317,
+            558.6501287446823
+          ],
+          "overlap_ps": 148.09390592947602,
+          "required_overlap_ps": 265
+        }
+      ]
+    },
+    {
+      "corner": "ss",
+      "name": "dot4",
+      "launches": 324,
+      "gate": {
+        "id": 312,
+        "op": "sxor3",
+        "level": 11,
+        "args": [
+          302,
+          303,
+          300
+        ]
+      },
+      "fanout": 1,
+      "rows": [
+        {
+          "launch": 71,
+          "word": 4261412603,
+          "pattern": "111",
+          "fast_rise_ps": 166623.701,
+          "fast_width_ps": 756.699,
+          "fast_slew_ps": 193.725,
+          "rise_minus_fast_ps": [
+            -96.46717491900199,
+            -72.61647693716804,
+            107.24187852046452
+          ],
+          "width_ps": [
+            513.6658350552561,
+            513.9025838824195,
+            578.9625874623068
+          ],
+          "overlap_ps": 309.95678161579417,
+          "required_overlap_ps": 265
+        },
+        {
+          "launch": 72,
+          "word": 2682257151,
+          "pattern": "110",
+          "fast_rise_ps": 168923.701,
+          "fast_width_ps": 756.699,
+          "fast_slew_ps": 193.725,
+          "rise_minus_fast_ps": [
+            -102.07880606080289,
+            -59.758296232437715,
+            255.13995936792344
+          ],
+          "width_ps": [
+            513.6000098905721,
+            513.962791161778,
+            561.0700772490702
+          ],
+          "overlap_ps": 156.38124446183792,
+          "required_overlap_ps": 265
+        }
+      ]
+    },
+    {
+      "corner": "ss",
+      "name": "tile",
+      "launches": 10240,
+      "gate": {
+        "id": 1249,
+        "op": "sxor3",
+        "level": 11,
+        "args": [
+          1210,
+          1211,
+          1208
+        ]
+      },
+      "fanout": 1,
+      "rows": [
+        {
+          "launch": 2865,
+          "word": 17903851621381811295,
+          "pattern": "000",
+          "fast_rise_ps": 6592823.701,
+          "fast_width_ps": 756.699,
+          "fast_slew_ps": 193.725,
+          "rise_minus_fast_ps": [
+            -89.70978163927794,
+            -66.34129395801574,
+            23.796017786487937
+          ],
+          "width_ps": [
+            513.7451001591596,
+            513.9319668646119,
+            586.0108506321172
+          ],
+          "overlap_ps": 400.2393007334322,
+          "required_overlap_ps": 265
+        },
+        {
+          "launch": 2866,
+          "word": 7636189883960843463,
+          "pattern": "000",
+          "fast_rise_ps": 6595123.701,
+          "fast_width_ps": 756.699,
+          "fast_slew_ps": 193.725,
+          "rise_minus_fast_ps": [
+            -90.94367002230138,
+            -63.124246422201395,
+            315.50613320060074
+          ],
+          "width_ps": [
+            513.7306264876029,
+            513.9470304015261,
+            550.2482418068915
+          ],
+          "overlap_ps": 107.28082326427102,
+          "required_overlap_ps": 265
+        }
+      ]
+    },
+    {
+      "corner": "ss",
+      "name": "tile",
+      "launches": 324,
+      "gate": {
+        "id": 1245,
+        "op": "sxor3",
+        "level": 11,
+        "args": [
+          1202,
+          1203,
+          1200
+        ]
+      },
+      "fanout": 1,
+      "rows": [
+        {
+          "launch": 71,
+          "word": 18302626686593400571,
+          "pattern": "111",
+          "fast_rise_ps": 166623.701,
+          "fast_width_ps": 756.699,
+          "fast_slew_ps": 193.725,
+          "rise_minus_fast_ps": [
+            -92.73130693210987,
+            -65.12825322744902,
+            154.7150838924572
+          ],
+          "width_ps": [
+            513.7096572736559,
+            513.9376468191712,
+            570.2732285657222
+          ],
+          "overlap_ps": 266.2632664490957,
+          "required_overlap_ps": 265
+        },
+        {
+          "launch": 72,
+          "word": 11520102156241731327,
+          "pattern": "110",
+          "fast_rise_ps": 168923.701,
+          "fast_width_ps": 756.699,
+          "fast_slew_ps": 193.725,
+          "rise_minus_fast_ps": [
+            -97.36660345419659,
+            -42.209391511336435,
+            301.3315862324089
+          ],
+          "width_ps": [
+            513.6552846413116,
+            513.8650349471039,
+            552.7893108364966
+          ],
+          "overlap_ps": 114.9570949547051,
+          "required_overlap_ps": 265
+        }
+      ]
+    }
+  ]
+}

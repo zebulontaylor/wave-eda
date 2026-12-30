@@ -1,0 +1,92 @@
+{
+  "launches": 9,
+  "word_sha256": "651929f3982980659eaaf07ad8f4efc76cd63296431cb78d50d53f0145d0efac",
+  "edges_fs_sha256": "2bb934ce90aa9f1ff3d2390ecebe17681f36293646923b554f2473ffe352b63c",
+  "reference_sha256": "caea00da72c5bc61c1e73df1b3adfa1dd4c9fc3d9305139a1c728efb2f4629cd",
+  "q_ps": [
+    1915.07,
+    1967.336
+  ],
+  "read_ps": 1920,
+  "settle": [
+    739,
+    2
+  ],
+  "next_change": [
+    1212,
+    5
+  ],
+  "q_guard": false,
+  "min_width_ps": 258.347,
+  "min_gap_ps": 108.175,
+  "reset": {
+    "volts": 0.11917,
+    "gate": 660,
+    "pin": "n660",
+    "pulse_index": 8
+  },
+  "warnings": {
+    "reset": 0,
+    "storage": 1,
+    "overlap": 0,
+    "invalid_width": 0
+  },
+  "prediction": "fail",
+  "alternate": {
+    "read_ps": 1940,
+    "q_guard": true
+  },
+  "words_hex": [
+    "87e7f7a8b5e0e053",
+    "f04dc5a42a1f5553",
+    "2ca4ac0eb1465f39",
+    "8ed2ba3f746e4515",
+    "2411cd71200b7cdf",
+    "30c1c8bdd4c3bde6",
+    "0400000000000000",
+    "0800000000000000",
+    "1000000000000000"
+  ],
+  "contexts": {
+    "setup": {
+      "gate": 739,
+      "long_index": 1942,
+      "burst_index": 2,
+      "long_edges_ps": [
+        1604.506,
+        1877.603
+      ],
+      "burst_edges_ps": [
+        1604.506,
+        1877.603
+      ]
+    },
+    "hold": {
+      "gate": 1212,
+      "long_index": 3553,
+      "burst_index": 5,
+      "long_edges_ps": [
+        1155.221,
+        1648.708
+      ],
+      "burst_edges_ps": [
+        1155.221,
+        1648.708
+      ]
+    },
+    "reset": {
+      "gate": 660,
+      "long_index": 76,
+      "burst_index": 8,
+      "long_edges_ps": [
+        718.608,
+        1250.411
+      ],
+      "burst_edges_ps": [
+        718.608,
+        1250.411
+      ]
+    }
+  },
+  "deck_sha256": "70d642f62a3bad57c224ac5ab6115a9374c419897ccc0491c2578fe8a965eceb"
+}

@@ -1,0 +1,3729 @@
+{
+  "sha256": {
+    "wave-physical/surfing/pulses/results.json": "8d2cfde9d49c0e3e1c2366d44e8d2fa4a2258b54b59e5df34b038cf5075fdfff",
+    "wave-physical/surfing/io/results.json": "ab5b0c7322e9f3360722a489aede71ab1d6d17832da562812b1ac076738e0df4",
+    "wave-array/surfing/graph.py": "8139457f897db4901fd9ddabd983770829632fa4e3a1bf5e5d73baae21dd0bba",
+    "wave-array/surfing/patterns.py": "4962f4e6572b9306efb83f590015006fdcaca782925cfae5d2c7778171446e4b",
+    "wave-physical/surfing/pulses/sizing.json": "54475966ea1896a7c4fe9afdfa99cd97646a012d59edb673447f7e19617afd1d",
+    "wave-physical/surfing/cells/tt.json": "b455ea98bd4ddf08f3d204968636fc13b2446ccbd0ff96b48ec6146762cda0c3",
+    "wave-physical/surfing/fitted/tt.json": "3d18ebc2305fb9e8c60ea37eed50b10391d5491ce50b37de7de83385d1a7139b",
+    "wave-physical/surfing/cells/ff.json": "c35e843d05044bf3aa07b2be19f1d2dca6fd8ee1ca8f99270192b3cf40adf501",
+    "wave-physical/surfing/fitted/ff.json": "b710a06b3e035d3e46e2f1d6db9993de5a0417ee9a25aea3f7ca77c13f7ff15f",
+    "wave-physical/surfing/cells/ss.json": "fab5b9bc02a3655666a82a28182c4ca00d77292d11954179f2e4113b5620ffe7",
+    "wave-physical/surfing/fitted/ss.json": "4499d3615c06cd92087c385069132141a2549fdb223d369ea800d5a006ffc164"
+  },
+  "cases": {
+    "dot4": {
+      "words": [
+        0,
+        4294967295,
+        201976051,
+        3083770367,
+        4221873135,
+        4294598510,
+        4261401789,
+        3740263239,
+        4126649626,
+        3086793719,
+        3959404334,
+        2142837986,
+        1056636895,
+        1474293407,
+        1830671901,
+        2446712805,
+        2399088563,
+        3170745339,
+        3197193308,
+        1639602300
+      ],
+      "tt": {
+        "cells": {
+          "assisted": {
+            "name": "dot4",
+            "corner": "tt",
+            "period_ps": 1000,
+            "launches": 20,
+            "passed": true,
+            "good": 20,
+            "assist": true,
+            "first_failure": null,
+            "errors": {},
+            "margins_ps": {
+              "phase": 367.0787143271061,
+              "overlap": 42.70807668064299,
+              "input_width": 62.87909532848877,
+              "separation": 742.0960583090491,
+              "recovery": 557.8297458830384,
+              "output_gap": 767.4048330772803,
+              "rx_width": 32.8807329884595,
+              "setup": 272.24769302073946,
+              "rx_gap": 709.6034931364447,
+              "hold": 529.1041730805941
+            },
+            "limiting": {
+              "phase": {
+                "launch": 0,
+                "node": 483
+              },
+              "overlap": {
+                "launch": 13,
+                "node": 453
+              },
+              "input_width": {
+                "launch": 16,
+                "node": 477
+              },
+              "separation": {
+                "launch": 19,
+                "node": 465
+              },
+              "recovery": {
+                "launch": 14,
+                "node": 465
+              },
+              "output_gap": {
+                "launch": 14,
+                "node": 453
+              },
+              "rx_width": {
+                "launch": 13,
+                "node": 478
+              },
+              "setup": {
+                "launch": 13,
+                "node": 483
+              },
+              "rx_gap": {
+                "launch": 14,
+                "node": 474
+              },
+              "hold": {
+                "launch": 1,
+                "node": 475
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -132.92128567289387,
+              -13.922999999998865
+            ],
+            "sampled_bits": 200,
+            "wrong_indices": 0,
+            "cell_patterns": 1596
+          },
+          "off": {
+            "name": "dot4",
+            "corner": "tt",
+            "period_ps": 1000,
+            "launches": 20,
+            "passed": false,
+            "good": 12,
+            "assist": false,
+            "first_failure": {
+              "check": "overlap",
+              "launch": 3,
+              "node": 465,
+              "margin_ps": -22.268999999999323
+            },
+            "errors": {
+              "overlap": 15
+            },
+            "margins_ps": {
+              "overlap": -41.80300000000352,
+              "input_width": 52.889999999999986,
+              "separation": 648.6029999999937,
+              "recovery": 503.3479999999963,
+              "output_gap": 732.3919999999962,
+              "rx_width": 22.889999999999986,
+              "setup": 63.05999999999949,
+              "rx_gap": 652.4639999999963,
+              "hold": 606.8069999999916
+            },
+            "limiting": {
+              "overlap": {
+                "launch": 9,
+                "node": 474
+              },
+              "input_width": {
+                "launch": 0,
+                "node": 227
+              },
+              "separation": {
+                "launch": 14,
+                "node": 465
+              },
+              "recovery": {
+                "launch": 14,
+                "node": 465
+              },
+              "output_gap": {
+                "launch": 14,
+                "node": 453
+              },
+              "rx_width": {
+                "launch": 0,
+                "node": 475
+              },
+              "setup": {
+                "launch": 13,
+                "node": 483
+              },
+              "rx_gap": {
+                "launch": 14,
+                "node": 483
+              },
+              "hold": {
+                "launch": 13,
+                "node": 475
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -68.18000000000029,
+              158.3000000000011
+            ],
+            "sampled_bits": 200,
+            "wrong_indices": 0,
+            "cell_patterns": 1596
+          }
+        },
+        "cells_tapered": {
+          "assisted": {
+            "name": "dot4",
+            "corner": "tt",
+            "period_ps": 1000,
+            "launches": 20,
+            "passed": true,
+            "good": 20,
+            "assist": true,
+            "first_failure": null,
+            "errors": {},
+            "margins_ps": {
+              "phase": 415.3521570183291,
+              "overlap": 59.75102365478415,
+              "input_width": 63.07670032095203,
+              "separation": 771.3916154690942,
+              "recovery": 575.7356733002271,
+              "output_gap": 783.7427683541118,
+              "rx_width": 32.96756915411268,
+              "setup": 335.66018137877836,
+              "rx_gap": 726.0957538023395,
+              "hold": 502.8482125227424
+            },
+            "limiting": {
+              "phase": {
+                "launch": 0,
+                "node": 483
+              },
+              "overlap": {
+                "launch": 13,
+                "node": 453
+              },
+              "input_width": {
+                "launch": 0,
+                "node": 455
+              },
+              "separation": {
+                "launch": 14,
+                "node": 465
+              },
+              "recovery": {
+                "launch": 14,
+                "node": 465
+              },
+              "output_gap": {
+                "launch": 14,
+                "node": 453
+              },
+              "rx_width": {
+                "launch": 0,
+                "node": 483
+              },
+              "setup": {
+                "launch": 13,
+                "node": 483
+              },
+              "rx_gap": {
+                "launch": 14,
+                "node": 474
+              },
+              "hold": {
+                "launch": 1,
+                "node": 475
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -84.64784298167092,
+              -13.929000000000087
+            ],
+            "sampled_bits": 200,
+            "wrong_indices": 0,
+            "cell_patterns": 1596
+          },
+          "off": {
+            "name": "dot4",
+            "corner": "tt",
+            "period_ps": 1000,
+            "launches": 20,
+            "passed": false,
+            "good": 12,
+            "assist": false,
+            "first_failure": {
+              "check": "overlap",
+              "launch": 3,
+              "node": 465,
+              "margin_ps": -22.268999999999323
+            },
+            "errors": {
+              "overlap": 15
+            },
+            "margins_ps": {
+              "overlap": -41.80300000000352,
+              "input_width": 52.889999999999986,
+              "separation": 648.6029999999937,
+              "recovery": 503.3479999999963,
+              "output_gap": 732.3919999999962,
+              "rx_width": 22.889999999999986,
+              "setup": 63.05999999999949,
+              "rx_gap": 652.4639999999963,
+              "hold": 606.8069999999916
+            },
+            "limiting": {
+              "overlap": {
+                "launch": 9,
+                "node": 474
+              },
+              "input_width": {
+                "launch": 0,
+                "node": 227
+              },
+              "separation": {
+                "launch": 14,
+                "node": 465
+              },
+              "recovery": {
+                "launch": 14,
+                "node": 465
+              },
+              "output_gap": {
+                "launch": 14,
+                "node": 453
+              },
+              "rx_width": {
+                "launch": 0,
+                "node": 475
+              },
+              "setup": {
+                "launch": 13,
+                "node": 483
+              },
+              "rx_gap": {
+                "launch": 14,
+                "node": 483
+              },
+              "hold": {
+                "launch": 13,
+                "node": 475
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -13.92999999999995,
+              230.8520000000026
+            ],
+            "sampled_bits": 200,
+            "wrong_indices": 0,
+            "cell_patterns": 1596
+          }
+        },
+        "fitted": {
+          "assisted": {
+            "name": "dot4",
+            "corner": "tt",
+            "period_ps": 1000,
+            "launches": 20,
+            "passed": true,
+            "good": 20,
+            "assist": true,
+            "first_failure": null,
+            "errors": {},
+            "margins_ps": {
+              "phase": 281.61378623056453,
+              "overlap": 2.6077075830671674,
+              "input_width": 43.54599999999999,
+              "separation": 703.794255861183,
+              "recovery": 522.4155695152622,
+              "output_gap": 737.5125348439815,
+              "rx_width": 13.545999999999992,
+              "setup": 301.65810589585453,
+              "rx_gap": 676.8530849683102,
+              "hold": 445.6396493502061
+            },
+            "limiting": {
+              "phase": {
+                "launch": 0,
+                "node": 483
+              },
+              "overlap": {
+                "launch": 13,
+                "node": 453
+              },
+              "input_width": {
+                "launch": 0,
+                "node": 455
+              },
+              "separation": {
+                "launch": 14,
+                "node": 465
+              },
+              "recovery": {
+                "launch": 14,
+                "node": 465
+              },
+              "output_gap": {
+                "launch": 14,
+                "node": 453
+              },
+              "rx_width": {
+                "launch": 0,
+                "node": 475
+              },
+              "setup": {
+                "launch": 9,
+                "node": 483
+              },
+              "rx_gap": {
+                "launch": 14,
+                "node": 483
+              },
+              "hold": {
+                "launch": 1,
+                "node": 483
+              }
+            },
+            "outside_table": 114,
+            "phase_ps": [
+              -218.38621376943547,
+              -13.922999999998865
+            ],
+            "sampled_bits": 200,
+            "wrong_indices": 0,
+            "cell_patterns": 1596
+          },
+          "off": {
+            "name": "dot4",
+            "corner": "tt",
+            "period_ps": 1000,
+            "launches": 20,
+            "passed": false,
+            "good": 5,
+            "assist": false,
+            "first_failure": {
+              "check": "overlap",
+              "launch": 1,
+              "node": 332,
+              "margin_ps": -1.8283681453367535
+            },
+            "errors": {
+              "overlap": 31
+            },
+            "margins_ps": {
+              "overlap": -50.02503849191089,
+              "input_width": 41.50572,
+              "separation": 677.132624225218,
+              "recovery": 505.25511419985196,
+              "output_gap": 745.2001941998515,
+              "rx_width": 11.505719999999997,
+              "setup": 131.95167270674938,
+              "rx_gap": 665.2822741998516,
+              "hold": 535.7679671896549
+            },
+            "limiting": {
+              "overlap": {
+                "launch": 7,
+                "node": 463
+              },
+              "input_width": {
+                "launch": 1,
+                "node": 473
+              },
+              "separation": {
+                "launch": 19,
+                "node": 465
+              },
+              "recovery": {
+                "launch": 14,
+                "node": 465
+              },
+              "output_gap": {
+                "launch": 14,
+                "node": 453
+              },
+              "rx_width": {
+                "launch": 3,
+                "node": 474
+              },
+              "setup": {
+                "launch": 7,
+                "node": 482
+              },
+              "rx_gap": {
+                "launch": 14,
+                "node": 483
+              },
+              "hold": {
+                "launch": 17,
+                "node": 475
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -126.46479442589725,
+              111.35088729324889
+            ],
+            "sampled_bits": 200,
+            "wrong_indices": 0,
+            "cell_patterns": 1596
+          }
+        },
+        "fitted_tapered": {
+          "assisted": {
+            "name": "dot4",
+            "corner": "tt",
+            "period_ps": 1000,
+            "launches": 20,
+            "passed": true,
+            "good": 20,
+            "assist": true,
+            "first_failure": null,
+            "errors": {},
+            "margins_ps": {
+              "phase": 339.4736374954946,
+              "overlap": 24.148756104064887,
+              "input_width": 56.81556525254982,
+              "separation": 733.0469954136715,
+              "recovery": 546.1601726064418,
+              "output_gap": 759.8342949335092,
+              "rx_width": 25.608819492549003,
+              "setup": 354.4532956056919,
+              "rx_gap": 706.5495919147343,
+              "hold": 427.94501163568975
+            },
+            "limiting": {
+              "phase": {
+                "launch": 0,
+                "node": 483
+              },
+              "overlap": {
+                "launch": 13,
+                "node": 453
+              },
+              "input_width": {
+                "launch": 1,
+                "node": 475
+              },
+              "separation": {
+                "launch": 19,
+                "node": 465
+              },
+              "recovery": {
+                "launch": 14,
+                "node": 465
+              },
+              "output_gap": {
+                "launch": 14,
+                "node": 453
+              },
+              "rx_width": {
+                "launch": 0,
+                "node": 483
+              },
+              "setup": {
+                "launch": 9,
+                "node": 483
+              },
+              "rx_gap": {
+                "launch": 14,
+                "node": 483
+              },
+              "hold": {
+                "launch": 1,
+                "node": 483
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -160.5263625045054,
+              -13.929000000000087
+            ],
+            "sampled_bits": 200,
+            "wrong_indices": 0,
+            "cell_patterns": 1596
+          },
+          "off": {
+            "name": "dot4",
+            "corner": "tt",
+            "period_ps": 1000,
+            "launches": 20,
+            "passed": false,
+            "good": 5,
+            "assist": false,
+            "first_failure": {
+              "check": "overlap",
+              "launch": 1,
+              "node": 332,
+              "margin_ps": -1.8283681453367535
+            },
+            "errors": {
+              "overlap": 31
+            },
+            "margins_ps": {
+              "overlap": -50.02503849191089,
+              "input_width": 41.50572,
+              "separation": 677.132624225218,
+              "recovery": 505.25511419985196,
+              "output_gap": 745.2001941998515,
+              "rx_width": 11.505719999999997,
+              "setup": 131.95167270674938,
+              "rx_gap": 665.2822741998516,
+              "hold": 535.7679671896549
+            },
+            "limiting": {
+              "overlap": {
+                "launch": 7,
+                "node": 463
+              },
+              "input_width": {
+                "launch": 1,
+                "node": 473
+              },
+              "separation": {
+                "launch": 19,
+                "node": 465
+              },
+              "recovery": {
+                "launch": 14,
+                "node": 465
+              },
+              "output_gap": {
+                "launch": 14,
+                "node": 453
+              },
+              "rx_width": {
+                "launch": 3,
+                "node": 474
+              },
+              "setup": {
+                "launch": 7,
+                "node": 482
+              },
+              "rx_gap": {
+                "launch": 14,
+                "node": 483
+              },
+              "hold": {
+                "launch": 17,
+                "node": 475
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -57.78275626499931,
+              172.25388729324914
+            ],
+            "sampled_bits": 200,
+            "wrong_indices": 0,
+            "cell_patterns": 1596
+          }
+        }
+      },
+      "ff": {
+        "cells": {
+          "assisted": {
+            "name": "dot4",
+            "corner": "ff",
+            "period_ps": 700,
+            "launches": 20,
+            "passed": true,
+            "good": 20,
+            "assist": true,
+            "first_failure": null,
+            "errors": {},
+            "margins_ps": {
+              "phase": 252.25618840325365,
+              "overlap": 20.83444470892755,
+              "input_width": 41.142181010577744,
+              "separation": 526.1064449391251,
+              "recovery": 412.4021547411212,
+              "output_gap": 548.7188406258392,
+              "rx_width": 21.04097196418438,
+              "setup": 288.44946785757384,
+              "rx_gap": 500.43471168985525,
+              "hold": 270.00990882545466
+            },
+            "limiting": {
+              "phase": {
+                "launch": 0,
+                "node": 483
+              },
+              "overlap": {
+                "launch": 9,
+                "node": 465
+              },
+              "input_width": {
+                "launch": 17,
+                "node": 475
+              },
+              "separation": {
+                "launch": 19,
+                "node": 465
+              },
+              "recovery": {
+                "launch": 14,
+                "node": 465
+              },
+              "output_gap": {
+                "launch": 14,
+                "node": 453
+              },
+              "rx_width": {
+                "launch": 0,
+                "node": 483
+              },
+              "setup": {
+                "launch": 13,
+                "node": 483
+              },
+              "rx_gap": {
+                "launch": 14,
+                "node": 483
+              },
+              "hold": {
+                "launch": 1,
+                "node": 475
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -97.74381159674635,
+              -11.540999999999258
+            ],
+            "sampled_bits": 200,
+            "wrong_indices": 0,
+            "cell_patterns": 1596
+          },
+          "off": {
+            "name": "dot4",
+            "corner": "ff",
+            "period_ps": 700,
+            "launches": 20,
+            "passed": false,
+            "good": 12,
+            "assist": false,
+            "first_failure": {
+              "check": "overlap",
+              "launch": 3,
+              "node": 465,
+              "margin_ps": -16.126000000000204
+            },
+            "errors": {
+              "overlap": 15
+            },
+            "margins_ps": {
+              "overlap": -28.140999999997803,
+              "input_width": 34.807,
+              "separation": 474.9369999999926,
+              "recovery": 380.4679999999953,
+              "output_gap": 529.9029999999948,
+              "rx_width": 14.807000000000002,
+              "setup": 171.2589999999982,
+              "rx_gap": 468.6639999999934,
+              "hold": 312.94499999999425
+            },
+            "limiting": {
+              "overlap": {
+                "launch": 9,
+                "node": 465
+              },
+              "input_width": {
+                "launch": 0,
+                "node": 227
+              },
+              "separation": {
+                "launch": 14,
+                "node": 465
+              },
+              "recovery": {
+                "launch": 14,
+                "node": 465
+              },
+              "output_gap": {
+                "launch": 14,
+                "node": 453
+              },
+              "rx_width": {
+                "launch": 0,
+                "node": 475
+              },
+              "setup": {
+                "launch": 9,
+                "node": 483
+              },
+              "rx_gap": {
+                "launch": 14,
+                "node": 483
+              },
+              "hold": {
+                "launch": 13,
+                "node": 475
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -60.89200000000005,
+              82.4860000000017
+            ],
+            "sampled_bits": 200,
+            "wrong_indices": 0,
+            "cell_patterns": 1596
+          }
+        },
+        "cells_tapered": {
+          "assisted": {
+            "name": "dot4",
+            "corner": "ff",
+            "period_ps": 700,
+            "launches": 20,
+            "passed": true,
+            "good": 20,
+            "assist": true,
+            "first_failure": null,
+            "errors": {},
+            "margins_ps": {
+              "phase": 299.5126858687347,
+              "overlap": 38.851621460815295,
+              "input_width": 41.972151221774624,
+              "separation": 555.9662506466884,
+              "recovery": 429.2179079588259,
+              "output_gap": 562.6793908002655,
+              "rx_width": 21.882839892896172,
+              "setup": 347.30423513505593,
+              "rx_gap": 514.6863371774998,
+              "hold": 249.77316629837014
+            },
+            "limiting": {
+              "phase": {
+                "launch": 0,
+                "node": 483
+              },
+              "overlap": {
+                "launch": 13,
+                "node": 453
+              },
+              "input_width": {
+                "launch": 0,
+                "node": 455
+              },
+              "separation": {
+                "launch": 14,
+                "node": 465
+              },
+              "recovery": {
+                "launch": 14,
+                "node": 465
+              },
+              "output_gap": {
+                "launch": 14,
+                "node": 453
+              },
+              "rx_width": {
+                "launch": 0,
+                "node": 483
+              },
+              "setup": {
+                "launch": 13,
+                "node": 483
+              },
+              "rx_gap": {
+                "launch": 19,
+                "node": 483
+              },
+              "hold": {
+                "launch": 1,
+                "node": 475
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -50.48731413126529,
+              -11.545999999999822
+            ],
+            "sampled_bits": 200,
+            "wrong_indices": 0,
+            "cell_patterns": 1596
+          },
+          "off": {
+            "name": "dot4",
+            "corner": "ff",
+            "period_ps": 700,
+            "launches": 20,
+            "passed": false,
+            "good": 12,
+            "assist": false,
+            "first_failure": {
+              "check": "overlap",
+              "launch": 3,
+              "node": 465,
+              "margin_ps": -16.126000000000204
+            },
+            "errors": {
+              "overlap": 15
+            },
+            "margins_ps": {
+              "overlap": -28.140999999997803,
+              "input_width": 34.807,
+              "separation": 474.9369999999926,
+              "recovery": 380.4679999999953,
+              "output_gap": 529.9029999999948,
+              "rx_width": 14.807000000000002,
+              "setup": 171.2589999999982,
+              "rx_gap": 468.6639999999934,
+              "hold": 312.94499999999425
+            },
+            "limiting": {
+              "overlap": {
+                "launch": 9,
+                "node": 465
+              },
+              "input_width": {
+                "launch": 0,
+                "node": 227
+              },
+              "separation": {
+                "launch": 14,
+                "node": 465
+              },
+              "recovery": {
+                "launch": 14,
+                "node": 465
+              },
+              "output_gap": {
+                "launch": 14,
+                "node": 453
+              },
+              "rx_width": {
+                "launch": 0,
+                "node": 475
+              },
+              "setup": {
+                "launch": 9,
+                "node": 483
+              },
+              "rx_gap": {
+                "launch": 14,
+                "node": 483
+              },
+              "hold": {
+                "launch": 13,
+                "node": 475
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -11.546000000000276,
+              149.03300000000127
+            ],
+            "sampled_bits": 200,
+            "wrong_indices": 0,
+            "cell_patterns": 1596
+          }
+        },
+        "fitted": {
+          "assisted": {
+            "name": "dot4",
+            "corner": "ff",
+            "period_ps": 700,
+            "launches": 20,
+            "passed": false,
+            "good": 14,
+            "assist": true,
+            "first_failure": {
+              "check": "rx_width",
+              "launch": 1,
+              "node": 474,
+              "margin_ps": -0.12158608467167653
+            },
+            "errors": {
+              "overlap": 8,
+              "rx_width": 2
+            },
+            "margins_ps": {
+              "phase": 178.6544557101788,
+              "overlap": -15.95569840362532,
+              "input_width": 16.578009830657606,
+              "separation": 505.1186332886882,
+              "recovery": 387.12763742122297,
+              "output_gap": 532.490241063555,
+              "rx_width": -2.965307142191463,
+              "setup": 322.9628908420018,
+              "rx_gap": 472.80851814890775,
+              "hold": 195.42485359642046
+            },
+            "limiting": {
+              "phase": {
+                "launch": 0,
+                "node": 483
+              },
+              "overlap": {
+                "launch": 9,
+                "node": 474
+              },
+              "input_width": {
+                "launch": 19,
+                "node": 474
+              },
+              "separation": {
+                "launch": 14,
+                "node": 465
+              },
+              "recovery": {
+                "launch": 14,
+                "node": 465
+              },
+              "output_gap": {
+                "launch": 14,
+                "node": 453
+              },
+              "rx_width": {
+                "launch": 2,
+                "node": 474
+              },
+              "setup": {
+                "launch": 9,
+                "node": 483
+              },
+              "rx_gap": {
+                "launch": 14,
+                "node": 483
+              },
+              "hold": {
+                "launch": 1,
+                "node": 483
+              }
+            },
+            "outside_table": 330,
+            "phase_ps": [
+              -171.3455442898212,
+              -11.540999999999258
+            ],
+            "sampled_bits": 200,
+            "wrong_indices": 0,
+            "cell_patterns": 1596
+          },
+          "off": {
+            "name": "dot4",
+            "corner": "ff",
+            "period_ps": 700,
+            "launches": 20,
+            "passed": false,
+            "good": 2,
+            "assist": false,
+            "first_failure": {
+              "check": "rx_width",
+              "launch": 1,
+              "node": 474,
+              "margin_ps": -6.090962000000005
+            },
+            "errors": {
+              "overlap": 29,
+              "rx_width": 13
+            },
+            "margins_ps": {
+              "overlap": -25.516086437811282,
+              "input_width": 13.819038000000006,
+              "separation": 504.55406761262566,
+              "recovery": 388.93471615177805,
+              "output_gap": 549.6203821517774,
+              "rx_width": -6.180961999999994,
+              "setup": 256.5363519249195,
+              "rx_gap": 487.48658015177716,
+              "hold": 237.97748513847182
+            },
+            "limiting": {
+              "overlap": {
+                "launch": 7,
+                "node": 463
+              },
+              "input_width": {
+                "launch": 4,
+                "node": 383
+              },
+              "separation": {
+                "launch": 19,
+                "node": 465
+              },
+              "recovery": {
+                "launch": 14,
+                "node": 465
+              },
+              "output_gap": {
+                "launch": 14,
+                "node": 453
+              },
+              "rx_width": {
+                "launch": 3,
+                "node": 474
+              },
+              "setup": {
+                "launch": 7,
+                "node": 482
+              },
+              "rx_gap": {
+                "launch": 14,
+                "node": 483
+              },
+              "hold": {
+                "launch": 17,
+                "node": 475
+              }
+            },
+            "outside_table": 8,
+            "phase_ps": [
+              -129.07562314186362,
+              27.726993118663813
+            ],
+            "sampled_bits": 200,
+            "wrong_indices": 0,
+            "cell_patterns": 1596
+          }
+        },
+        "fitted_tapered": {
+          "assisted": {
+            "name": "dot4",
+            "corner": "ff",
+            "period_ps": 700,
+            "launches": 20,
+            "passed": true,
+            "good": 20,
+            "assist": true,
+            "first_failure": null,
+            "errors": {},
+            "margins_ps": {
+              "phase": 234.47297506944415,
+              "overlap": 8.68098211438155,
+              "input_width": 27.635824069702068,
+              "separation": 525.1231239893514,
+              "recovery": 402.96960531487093,
+              "output_gap": 545.4483580596789,
+              "rx_width": 8.173864929506294,
+              "setup": 361.2662097542634,
+              "rx_gap": 492.52077433427803,
+              "hold": 184.6017301449615
+            },
+            "limiting": {
+              "phase": {
+                "launch": 0,
+                "node": 483
+              },
+              "overlap": {
+                "launch": 13,
+                "node": 453
+              },
+              "input_width": {
+                "launch": 14,
+                "node": 474
+              },
+              "separation": {
+                "launch": 19,
+                "node": 465
+              },
+              "recovery": {
+                "launch": 14,
+                "node": 465
+              },
+              "output_gap": {
+                "launch": 14,
+                "node": 453
+              },
+              "rx_width": {
+                "launch": 3,
+                "node": 474
+              },
+              "setup": {
+                "launch": 13,
+                "node": 483
+              },
+              "rx_gap": {
+                "launch": 14,
+                "node": 483
+              },
+              "hold": {
+                "launch": 1,
+                "node": 483
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -115.52702493055585,
+              -11.545999999999822
+            ],
+            "sampled_bits": 200,
+            "wrong_indices": 0,
+            "cell_patterns": 1596
+          },
+          "off": {
+            "name": "dot4",
+            "corner": "ff",
+            "period_ps": 700,
+            "launches": 20,
+            "passed": false,
+            "good": 2,
+            "assist": false,
+            "first_failure": {
+              "check": "rx_width",
+              "launch": 1,
+              "node": 474,
+              "margin_ps": -6.090962000000005
+            },
+            "errors": {
+              "overlap": 29,
+              "rx_width": 13
+            },
+            "margins_ps": {
+              "overlap": -25.516086437811282,
+              "input_width": 13.819038000000006,
+              "separation": 504.55406761262566,
+              "recovery": 388.93471615177805,
+              "output_gap": 549.6203821517774,
+              "rx_width": -6.180961999999994,
+              "setup": 256.5363519249195,
+              "rx_gap": 487.48658015177716,
+              "hold": 237.97748513847182
+            },
+            "limiting": {
+              "overlap": {
+                "launch": 7,
+                "node": 463
+              },
+              "input_width": {
+                "launch": 4,
+                "node": 383
+              },
+              "separation": {
+                "launch": 19,
+                "node": 465
+              },
+              "recovery": {
+                "launch": 14,
+                "node": 465
+              },
+              "output_gap": {
+                "launch": 14,
+                "node": 453
+              },
+              "rx_width": {
+                "launch": 3,
+                "node": 474
+              },
+              "setup": {
+                "launch": 7,
+                "node": 482
+              },
+              "rx_gap": {
+                "launch": 14,
+                "node": 483
+              },
+              "hold": {
+                "launch": 17,
+                "node": 475
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -62.50862314186361,
+              75.30448107508073
+            ],
+            "sampled_bits": 200,
+            "wrong_indices": 0,
+            "cell_patterns": 1596
+          }
+        }
+      },
+      "ss": {
+        "cells": {
+          "assisted": {
+            "name": "dot4",
+            "corner": "ss",
+            "period_ps": 3000,
+            "launches": 20,
+            "passed": true,
+            "good": 20,
+            "assist": true,
+            "first_failure": null,
+            "errors": {},
+            "margins_ps": {
+              "phase": 1292.2219299783173,
+              "overlap": 207.53285992308156,
+              "input_width": 212.89539319425575,
+              "separation": 2273.2221940346353,
+              "recovery": 1613.511392121116,
+              "output_gap": 2332.3572828156175,
+              "rx_width": 52.85025593331892,
+              "setup": 868.5696953857114,
+              "rx_gap": 2168.382779956686,
+              "hold": 1651.9076948115298
+            },
+            "limiting": {
+              "phase": {
+                "launch": 6,
+                "node": 475
+              },
+              "overlap": {
+                "launch": 9,
+                "node": 465
+              },
+              "input_width": {
+                "launch": 6,
+                "node": 475
+              },
+              "separation": {
+                "launch": 14,
+                "node": 465
+              },
+              "recovery": {
+                "launch": 14,
+                "node": 453
+              },
+              "output_gap": {
+                "launch": 14,
+                "node": 453
+              },
+              "rx_width": {
+                "launch": 6,
+                "node": 475
+              },
+              "setup": {
+                "launch": 13,
+                "node": 483
+              },
+              "rx_gap": {
+                "launch": 14,
+                "node": 474
+              },
+              "hold": {
+                "launch": 1,
+                "node": 475
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -207.77807002168265,
+              -19.798239229285173
+            ],
+            "sampled_bits": 200,
+            "wrong_indices": 0,
+            "cell_patterns": 1596
+          },
+          "off": {
+            "name": "dot4",
+            "corner": "ss",
+            "period_ps": 3000,
+            "launches": 20,
+            "passed": false,
+            "good": 11,
+            "assist": false,
+            "first_failure": {
+              "check": "overlap",
+              "launch": 3,
+              "node": 465,
+              "margin_ps": -102.40499999999702
+            },
+            "errors": {
+              "overlap": 14,
+              "setup": 4,
+              "launch_index": 4
+            },
+            "margins_ps": {
+              "overlap": -163.96799999998984,
+              "input_width": 178.74,
+              "separation": 1913.859999999986,
+              "recovery": 1453.0559999999823,
+              "output_gap": 2180.161999999982,
+              "rx_width": 18.74000000000001,
+              "setup": -22.59300000001531,
+              "rx_gap": 1952.7349999999788,
+              "hold": 2035.7879999999968
+            },
+            "limiting": {
+              "overlap": {
+                "launch": 9,
+                "node": 474
+              },
+              "input_width": {
+                "launch": 0,
+                "node": 227
+              },
+              "separation": {
+                "launch": 14,
+                "node": 465
+              },
+              "recovery": {
+                "launch": 14,
+                "node": 453
+              },
+              "output_gap": {
+                "launch": 14,
+                "node": 453
+              },
+              "rx_width": {
+                "launch": 0,
+                "node": 475
+              },
+              "setup": {
+                "launch": 13,
+                "node": 483
+              },
+              "rx_gap": {
+                "launch": 14,
+                "node": 474
+              },
+              "hold": {
+                "launch": 1,
+                "node": 475
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -30.13800000000265,
+              802.4270000000179
+            ],
+            "sampled_bits": 200,
+            "wrong_indices": 4,
+            "cell_patterns": 1596
+          }
+        },
+        "cells_tapered": {
+          "assisted": {
+            "name": "dot4",
+            "corner": "ss",
+            "period_ps": 3000,
+            "launches": 20,
+            "passed": true,
+            "good": 20,
+            "assist": true,
+            "first_failure": null,
+            "errors": {},
+            "margins_ps": {
+              "phase": 1337.3682530811602,
+              "overlap": 226.51294599314133,
+              "input_width": 213.50670710761938,
+              "separation": 2295.8724388066184,
+              "recovery": 1616.7917132512957,
+              "output_gap": 2336.0234063923126,
+              "rx_width": 53.405022039870516,
+              "setup": 916.9750713720714,
+              "rx_gap": 2171.524112564708,
+              "hold": 1635.4751712187144
+            },
+            "limiting": {
+              "phase": {
+                "launch": 6,
+                "node": 475
+              },
+              "overlap": {
+                "launch": 9,
+                "node": 465
+              },
+              "input_width": {
+                "launch": 6,
+                "node": 475
+              },
+              "separation": {
+                "launch": 14,
+                "node": 465
+              },
+              "recovery": {
+                "launch": 14,
+                "node": 453
+              },
+              "output_gap": {
+                "launch": 14,
+                "node": 453
+              },
+              "rx_width": {
+                "launch": 6,
+                "node": 475
+              },
+              "setup": {
+                "launch": 13,
+                "node": 483
+              },
+              "rx_gap": {
+                "launch": 14,
+                "node": 474
+              },
+              "hold": {
+                "launch": 1,
+                "node": 475
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -162.63174691883978,
+              -3.529949987612781
+            ],
+            "sampled_bits": 200,
+            "wrong_indices": 0,
+            "cell_patterns": 1596
+          },
+          "off": {
+            "name": "dot4",
+            "corner": "ss",
+            "period_ps": 3000,
+            "launches": 20,
+            "passed": false,
+            "good": 11,
+            "assist": false,
+            "first_failure": {
+              "check": "overlap",
+              "launch": 3,
+              "node": 465,
+              "margin_ps": -102.4049999999952
+            },
+            "errors": {
+              "overlap": 14,
+              "setup": 4,
+              "launch_index": 4
+            },
+            "margins_ps": {
+              "overlap": -163.96799999998984,
+              "input_width": 178.74,
+              "separation": 1913.859999999986,
+              "recovery": 1453.0559999999823,
+              "output_gap": 2180.161999999982,
+              "rx_width": 18.74000000000001,
+              "setup": -22.599000000009255,
+              "rx_gap": 1952.7349999999788,
+              "hold": 2035.7939999999962
+            },
+            "limiting": {
+              "overlap": {
+                "launch": 9,
+                "node": 474
+              },
+              "input_width": {
+                "launch": 0,
+                "node": 227
+              },
+              "separation": {
+                "launch": 14,
+                "node": 465
+              },
+              "recovery": {
+                "launch": 14,
+                "node": 453
+              },
+              "output_gap": {
+                "launch": 14,
+                "node": 453
+              },
+              "rx_width": {
+                "launch": 0,
+                "node": 475
+              },
+              "setup": {
+                "launch": 13,
+                "node": 483
+              },
+              "rx_gap": {
+                "launch": 14,
+                "node": 474
+              },
+              "hold": {
+                "launch": 1,
+                "node": 475
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -30.125999999999976,
+              861.7820000000065
+            ],
+            "sampled_bits": 200,
+            "wrong_indices": 4,
+            "cell_patterns": 1596
+          }
+        },
+        "fitted": {
+          "assisted": {
+            "name": "dot4",
+            "corner": "ss",
+            "period_ps": 3000,
+            "launches": 20,
+            "passed": true,
+            "good": 20,
+            "assist": true,
+            "first_failure": null,
+            "errors": {},
+            "margins_ps": {
+              "phase": 1121.077759481996,
+              "overlap": 91.93645954333442,
+              "input_width": 201.59133693477526,
+              "separation": 2165.1396716684103,
+              "recovery": 1543.5046367807154,
+              "output_gap": 2260.633437126722,
+              "rx_width": 42.08119234107505,
+              "setup": 912.0688526868616,
+              "rx_gap": 2098.46545937629,
+              "hold": 1470.5523919524376
+            },
+            "limiting": {
+              "phase": {
+                "launch": 1,
+                "node": 475
+              },
+              "overlap": {
+                "launch": 4,
+                "node": 465
+              },
+              "input_width": {
+                "launch": 11,
+                "node": 163
+              },
+              "separation": {
+                "launch": 19,
+                "node": 465
+              },
+              "recovery": {
+                "launch": 14,
+                "node": 453
+              },
+              "output_gap": {
+                "launch": 14,
+                "node": 453
+              },
+              "rx_width": {
+                "launch": 6,
+                "node": 479
+              },
+              "setup": {
+                "launch": 9,
+                "node": 483
+              },
+              "rx_gap": {
+                "launch": 14,
+                "node": 474
+              },
+              "hold": {
+                "launch": 1,
+                "node": 475
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -378.9387405180041,
+              -30.13700000000017
+            ],
+            "sampled_bits": 200,
+            "wrong_indices": 0,
+            "cell_patterns": 1596
+          },
+          "off": {
+            "name": "dot4",
+            "corner": "ss",
+            "period_ps": 3000,
+            "launches": 20,
+            "passed": false,
+            "good": 6,
+            "assist": false,
+            "first_failure": {
+              "check": "overlap",
+              "launch": 1,
+              "node": 463,
+              "margin_ps": -18.38489232890788
+            },
+            "errors": {
+              "overlap": 28
+            },
+            "margins_ps": {
+              "overlap": -153.02959506309708,
+              "input_width": 158.32799999999997,
+              "separation": 1957.8454733143517,
+              "recovery": 1427.8872071356163,
+              "output_gap": 2179.832505135615,
+              "rx_width": 3.2379999999999995,
+              "setup": 73.23172505748516,
+              "rx_gap": 1951.904913135615,
+              "hold": 1891.8376630574494
+            },
+            "limiting": {
+              "overlap": {
+                "launch": 7,
+                "node": 463
+              },
+              "input_width": {
+                "launch": 1,
+                "node": 162
+              },
+              "separation": {
+                "launch": 14,
+                "node": 465
+              },
+              "recovery": {
+                "launch": 14,
+                "node": 453
+              },
+              "output_gap": {
+                "launch": 14,
+                "node": 453
+              },
+              "rx_width": {
+                "launch": 0,
+                "node": 475
+              },
+              "setup": {
+                "launch": 13,
+                "node": 483
+              },
+              "rx_gap": {
+                "launch": 14,
+                "node": 483
+              },
+              "hold": {
+                "launch": 17,
+                "node": 475
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -30.13800000000265,
+              713.3722749425215
+            ],
+            "sampled_bits": 200,
+            "wrong_indices": 0,
+            "cell_patterns": 1596
+          }
+        },
+        "fitted_tapered": {
+          "assisted": {
+            "name": "dot4",
+            "corner": "ss",
+            "period_ps": 3000,
+            "launches": 20,
+            "passed": true,
+            "good": 20,
+            "assist": true,
+            "first_failure": null,
+            "errors": {},
+            "margins_ps": {
+              "phase": 1166.4438380300548,
+              "overlap": 111.33300327692632,
+              "input_width": 201.64847232914929,
+              "separation": 2190.2175791967165,
+              "recovery": 1552.3994267334274,
+              "output_gap": 2273.33157604414,
+              "rx_width": 42.08095089366327,
+              "setup": 959.0277524962366,
+              "rx_gap": 2113.0588201100036,
+              "hold": 1455.755726948858
+            },
+            "limiting": {
+              "phase": {
+                "launch": 1,
+                "node": 475
+              },
+              "overlap": {
+                "launch": 9,
+                "node": 465
+              },
+              "input_width": {
+                "launch": 1,
+                "node": 230
+              },
+              "separation": {
+                "launch": 19,
+                "node": 465
+              },
+              "recovery": {
+                "launch": 14,
+                "node": 453
+              },
+              "output_gap": {
+                "launch": 14,
+                "node": 453
+              },
+              "rx_width": {
+                "launch": 17,
+                "node": 478
+              },
+              "setup": {
+                "launch": 9,
+                "node": 483
+              },
+              "rx_gap": {
+                "launch": 14,
+                "node": 474
+              },
+              "hold": {
+                "launch": 1,
+                "node": 475
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -333.5631619699452,
+              -29.704239195672926
+            ],
+            "sampled_bits": 200,
+            "wrong_indices": 0,
+            "cell_patterns": 1596
+          },
+          "off": {
+            "name": "dot4",
+            "corner": "ss",
+            "period_ps": 3000,
+            "launches": 20,
+            "passed": false,
+            "good": 6,
+            "assist": false,
+            "first_failure": {
+              "check": "overlap",
+              "launch": 1,
+              "node": 463,
+              "margin_ps": -18.38489232890697
+            },
+            "errors": {
+              "overlap": 28
+            },
+            "margins_ps": {
+              "overlap": -153.02959506309708,
+              "input_width": 158.32799999999997,
+              "separation": 1957.8454733143517,
+              "recovery": 1427.8872071356163,
+              "output_gap": 2179.832505135615,
+              "rx_width": 3.2379999999999995,
+              "setup": 73.22572505749122,
+              "rx_gap": 1951.904913135615,
+              "hold": 1891.8436630574433
+            },
+            "limiting": {
+              "overlap": {
+                "launch": 7,
+                "node": 463
+              },
+              "input_width": {
+                "launch": 1,
+                "node": 162
+              },
+              "separation": {
+                "launch": 14,
+                "node": 465
+              },
+              "recovery": {
+                "launch": 14,
+                "node": 453
+              },
+              "output_gap": {
+                "launch": 14,
+                "node": 453
+              },
+              "rx_width": {
+                "launch": 0,
+                "node": 475
+              },
+              "setup": {
+                "launch": 13,
+                "node": 483
+              },
+              "rx_gap": {
+                "launch": 14,
+                "node": 483
+              },
+              "hold": {
+                "launch": 17,
+                "node": 475
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -30.125999999999976,
+              772.7272749425101
+            ],
+            "sampled_bits": 200,
+            "wrong_indices": 0,
+            "cell_patterns": 1596
+          }
+        }
+      }
+    },
+    "tile": {
+      "words": [
+        0,
+        18446744073709551615,
+        1081158621975537907,
+        17360742999995816447,
+        18428976790164450287,
+        17832398461330581471,
+        18282920671139814842,
+        17545865807261204399,
+        13717942701229331945,
+        10211555834400386639,
+        17293782986671387559,
+        18428448042842586555,
+        2302182712966888317,
+        17489688739081737757,
+        14771662694439968623,
+        18293595295935094654,
+        3458684902091999460,
+        16933534525764333531,
+        17820560354021171187,
+        18446594402638887799,
+        6172857815266049765,
+        4318667735481395555,
+        12013249750607322974,
+        18352168327443119291,
+        15986350892479141871,
+        16712281156903174847,
+        15475393687580396755,
+        8563484581360959421,
+        15490581114492661128
+      ],
+      "tt": {
+        "cells": {
+          "assisted": {
+            "name": "tile",
+            "corner": "tt",
+            "period_ps": 1000,
+            "launches": 29,
+            "passed": true,
+            "good": 29,
+            "assist": true,
+            "first_failure": null,
+            "errors": {},
+            "margins_ps": {
+              "phase": 365.994520226438,
+              "overlap": 40.180908307707796,
+              "input_width": 62.879104279802874,
+              "separation": 739.0363592899703,
+              "recovery": 532.7396676198659,
+              "output_gap": 749.6388900608836,
+              "rx_width": 32.88056447327429,
+              "setup": 187.05941909496687,
+              "rx_gap": 671.6919089340699,
+              "hold": 613.0512747692901
+            },
+            "limiting": {
+              "phase": {
+                "launch": 0,
+                "node": 1972
+              },
+              "overlap": {
+                "launch": 5,
+                "node": 1870
+              },
+              "input_width": {
+                "launch": 6,
+                "node": 1885
+              },
+              "separation": {
+                "launch": 18,
+                "node": 1918
+              },
+              "recovery": {
+                "launch": 26,
+                "node": 1999
+              },
+              "output_gap": {
+                "launch": 26,
+                "node": 1930
+              },
+              "rx_width": {
+                "launch": 14,
+                "node": 1985
+              },
+              "setup": {
+                "launch": 10,
+                "node": 1981
+              },
+              "rx_gap": {
+                "launch": 26,
+                "node": 1999
+              },
+              "hold": {
+                "launch": 1,
+                "node": 1964
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -134.005479773562,
+              -13.922999999998865
+            ],
+            "sampled_bits": 1160,
+            "wrong_indices": 0,
+            "cell_patterns": 6640
+          },
+          "off": {
+            "name": "tile",
+            "corner": "tt",
+            "period_ps": 1000,
+            "launches": 29,
+            "passed": false,
+            "good": 9,
+            "assist": false,
+            "first_failure": {
+              "check": "overlap",
+              "launch": 3,
+              "node": 1918,
+              "margin_ps": -36.99499999999898
+            },
+            "errors": {
+              "overlap": 63,
+              "setup": 22,
+              "launch_index": 22
+            },
+            "margins_ps": {
+              "overlap": -51.45300000000134,
+              "input_width": 52.889999999999986,
+              "separation": 630.1480000000229,
+              "recovery": 444.367000000002,
+              "output_gap": 679.3030000000035,
+              "rx_width": 22.889999999999986,
+              "setup": -33.40999999999258,
+              "rx_gap": 589.4770000000026,
+              "hold": 699.5839999999916
+            },
+            "limiting": {
+              "overlap": {
+                "launch": 9,
+                "node": 1918
+              },
+              "input_width": {
+                "launch": 0,
+                "node": 963
+              },
+              "separation": {
+                "launch": 17,
+                "node": 1918
+              },
+              "recovery": {
+                "launch": 26,
+                "node": 1999
+              },
+              "output_gap": {
+                "launch": 26,
+                "node": 1930
+              },
+              "rx_width": {
+                "launch": 0,
+                "node": 1964
+              },
+              "setup": {
+                "launch": 24,
+                "node": 1990
+              },
+              "rx_gap": {
+                "launch": 26,
+                "node": 1999
+              },
+              "hold": {
+                "launch": 11,
+                "node": 1964
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -60.53500000000031,
+              169.64599999999336
+            ],
+            "sampled_bits": 1160,
+            "wrong_indices": 22,
+            "cell_patterns": 6640
+          }
+        },
+        "cells_tapered": {
+          "assisted": {
+            "name": "tile",
+            "corner": "tt",
+            "period_ps": 1000,
+            "launches": 29,
+            "passed": true,
+            "good": 29,
+            "assist": true,
+            "first_failure": null,
+            "errors": {},
+            "margins_ps": {
+              "phase": 415.25068446326645,
+              "overlap": 58.8897215667148,
+              "input_width": 63.069412883128564,
+              "separation": 770.1780115351758,
+              "recovery": 563.6845489007137,
+              "output_gap": 778.1689899727462,
+              "rx_width": 32.96509998860614,
+              "setup": 256.29502288609365,
+              "rx_gap": 702.9538547048796,
+              "hold": 582.0289615335664
+            },
+            "limiting": {
+              "phase": {
+                "launch": 0,
+                "node": 1972
+              },
+              "overlap": {
+                "launch": 10,
+                "node": 1876
+              },
+              "input_width": {
+                "launch": 0,
+                "node": 1872
+              },
+              "separation": {
+                "launch": 17,
+                "node": 1918
+              },
+              "recovery": {
+                "launch": 26,
+                "node": 1999
+              },
+              "output_gap": {
+                "launch": 26,
+                "node": 1930
+              },
+              "rx_width": {
+                "launch": 0,
+                "node": 1972
+              },
+              "setup": {
+                "launch": 10,
+                "node": 1981
+              },
+              "rx_gap": {
+                "launch": 26,
+                "node": 1999
+              },
+              "hold": {
+                "launch": 1,
+                "node": 1964
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -84.74931553673355,
+              -13.929000000000087
+            ],
+            "sampled_bits": 1160,
+            "wrong_indices": 0,
+            "cell_patterns": 6640
+          },
+          "off": {
+            "name": "tile",
+            "corner": "tt",
+            "period_ps": 1000,
+            "launches": 29,
+            "passed": false,
+            "good": 9,
+            "assist": false,
+            "first_failure": {
+              "check": "overlap",
+              "launch": 3,
+              "node": 1918,
+              "margin_ps": -36.99499999999898
+            },
+            "errors": {
+              "overlap": 63,
+              "setup": 22,
+              "launch_index": 22
+            },
+            "margins_ps": {
+              "overlap": -51.45300000000134,
+              "input_width": 52.889999999999986,
+              "separation": 630.1480000000229,
+              "recovery": 444.367000000002,
+              "output_gap": 679.3030000000035,
+              "rx_width": 22.889999999999986,
+              "setup": -33.40999999999258,
+              "rx_gap": 589.4770000000026,
+              "hold": 699.5839999999916
+            },
+            "limiting": {
+              "overlap": {
+                "launch": 9,
+                "node": 1918
+              },
+              "input_width": {
+                "launch": 0,
+                "node": 963
+              },
+              "separation": {
+                "launch": 17,
+                "node": 1918
+              },
+              "recovery": {
+                "launch": 26,
+                "node": 1999
+              },
+              "output_gap": {
+                "launch": 26,
+                "node": 1930
+              },
+              "rx_width": {
+                "launch": 0,
+                "node": 1964
+              },
+              "setup": {
+                "launch": 24,
+                "node": 1990
+              },
+              "rx_gap": {
+                "launch": 26,
+                "node": 1999
+              },
+              "hold": {
+                "launch": 11,
+                "node": 1964
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -13.92999999999995,
+              248.01899999999296
+            ],
+            "sampled_bits": 1160,
+            "wrong_indices": 22,
+            "cell_patterns": 6640
+          }
+        },
+        "fitted": {
+          "assisted": {
+            "name": "tile",
+            "corner": "tt",
+            "period_ps": 1000,
+            "launches": 29,
+            "passed": false,
+            "good": 21,
+            "assist": true,
+            "first_failure": {
+              "check": "overlap",
+              "launch": 9,
+              "node": 1918,
+              "margin_ps": -0.5521949127269181
+            },
+            "errors": {
+              "overlap": 10
+            },
+            "margins_ps": {
+              "phase": 277.87182833649194,
+              "overlap": -17.46499419571046,
+              "input_width": 43.54599999999999,
+              "separation": 691.0641322088559,
+              "recovery": 495.5172032806695,
+              "output_gap": 720.3870245933285,
+              "rx_width": 13.545999999999992,
+              "setup": 214.22270575473158,
+              "rx_gap": 640.206265470777,
+              "hold": 523.8327947609059
+            },
+            "limiting": {
+              "phase": {
+                "launch": 0,
+                "node": 1972
+              },
+              "overlap": {
+                "launch": 20,
+                "node": 1960
+              },
+              "input_width": {
+                "launch": 0,
+                "node": 1822
+              },
+              "separation": {
+                "launch": 17,
+                "node": 1918
+              },
+              "recovery": {
+                "launch": 26,
+                "node": 1999
+              },
+              "output_gap": {
+                "launch": 28,
+                "node": 1926
+              },
+              "rx_width": {
+                "launch": 0,
+                "node": 1964
+              },
+              "setup": {
+                "launch": 24,
+                "node": 1990
+              },
+              "rx_gap": {
+                "launch": 26,
+                "node": 1999
+              },
+              "hold": {
+                "launch": 1,
+                "node": 1972
+              }
+            },
+            "outside_table": 830,
+            "phase_ps": [
+              -222.12817166350806,
+              -13.922999999998865
+            ],
+            "sampled_bits": 1160,
+            "wrong_indices": 0,
+            "cell_patterns": 6640
+          },
+          "off": {
+            "name": "tile",
+            "corner": "tt",
+            "period_ps": 1000,
+            "launches": 29,
+            "passed": false,
+            "good": 3,
+            "assist": false,
+            "first_failure": {
+              "check": "overlap",
+              "launch": 1,
+              "node": 1335,
+              "margin_ps": -1.8283681453367535
+            },
+            "errors": {
+              "overlap": 121
+            },
+            "margins_ps": {
+              "overlap": -80.07467246218948,
+              "input_width": 41.50572,
+              "separation": 647.5421528343068,
+              "recovery": 424.3205495879156,
+              "output_gap": 672.8409495879168,
+              "rx_width": 11.505719999999997,
+              "setup": 14.692306057710084,
+              "rx_gap": 578.7745495879171,
+              "hold": 617.8397159126034
+            },
+            "limiting": {
+              "overlap": {
+                "launch": 17,
+                "node": 1960
+              },
+              "input_width": {
+                "launch": 1,
+                "node": 1938
+              },
+              "separation": {
+                "launch": 18,
+                "node": 1918
+              },
+              "recovery": {
+                "launch": 26,
+                "node": 1999
+              },
+              "output_gap": {
+                "launch": 26,
+                "node": 1930
+              },
+              "rx_width": {
+                "launch": 4,
+                "node": 1960
+              },
+              "setup": {
+                "launch": 9,
+                "node": 1972
+              },
+              "rx_gap": {
+                "launch": 26,
+                "node": 1999
+              },
+              "hold": {
+                "launch": 16,
+                "node": 1991
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -129.32779442589708,
+              125.50169394228942
+            ],
+            "sampled_bits": 1160,
+            "wrong_indices": 0,
+            "cell_patterns": 6640
+          }
+        },
+        "fitted_tapered": {
+          "assisted": {
+            "name": "tile",
+            "corner": "tt",
+            "period_ps": 1000,
+            "launches": 29,
+            "passed": true,
+            "good": 29,
+            "assist": true,
+            "first_failure": null,
+            "errors": {},
+            "margins_ps": {
+              "phase": 337.21235108520773,
+              "overlap": 20.062399503876804,
+              "input_width": 56.66828651223457,
+              "separation": 728.8261092863067,
+              "recovery": 516.4588765582957,
+              "output_gap": 739.9524426965763,
+              "rx_width": 25.484984304573572,
+              "setup": 273.8962303991211,
+              "rx_gap": 660.647800377581,
+              "hold": 504.5764713889366
+            },
+            "limiting": {
+              "phase": {
+                "launch": 0,
+                "node": 1972
+              },
+              "overlap": {
+                "launch": 17,
+                "node": 1870
+              },
+              "input_width": {
+                "launch": 1,
+                "node": 1964
+              },
+              "separation": {
+                "launch": 17,
+                "node": 1918
+              },
+              "recovery": {
+                "launch": 26,
+                "node": 1999
+              },
+              "output_gap": {
+                "launch": 28,
+                "node": 1926
+              },
+              "rx_width": {
+                "launch": 0,
+                "node": 1972
+              },
+              "setup": {
+                "launch": 3,
+                "node": 1972
+              },
+              "rx_gap": {
+                "launch": 26,
+                "node": 1999
+              },
+              "hold": {
+                "launch": 16,
+                "node": 1999
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -162.78764891479227,
+              -13.929000000000087
+            ],
+            "sampled_bits": 1160,
+            "wrong_indices": 0,
+            "cell_patterns": 6640
+          },
+          "off": {
+            "name": "tile",
+            "corner": "tt",
+            "period_ps": 1000,
+            "launches": 29,
+            "passed": false,
+            "good": 3,
+            "assist": false,
+            "first_failure": {
+              "check": "overlap",
+              "launch": 1,
+              "node": 1335,
+              "margin_ps": -1.8283681453367535
+            },
+            "errors": {
+              "overlap": 121
+            },
+            "margins_ps": {
+              "overlap": -80.07467246218948,
+              "input_width": 41.50572,
+              "separation": 647.5421528343068,
+              "recovery": 424.3205495879156,
+              "output_gap": 672.8409495879168,
+              "rx_width": 11.505719999999997,
+              "setup": 14.692306057710084,
+              "rx_gap": 578.7745495879171,
+              "hold": 617.8397159126034
+            },
+            "limiting": {
+              "overlap": {
+                "launch": 17,
+                "node": 1960
+              },
+              "input_width": {
+                "launch": 1,
+                "node": 1938
+              },
+              "separation": {
+                "launch": 18,
+                "node": 1918
+              },
+              "recovery": {
+                "launch": 26,
+                "node": 1999
+              },
+              "output_gap": {
+                "launch": 26,
+                "node": 1930
+              },
+              "rx_width": {
+                "launch": 4,
+                "node": 1960
+              },
+              "setup": {
+                "launch": 9,
+                "node": 1972
+              },
+              "rx_gap": {
+                "launch": 26,
+                "node": 1999
+              },
+              "hold": {
+                "launch": 16,
+                "node": 1991
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -57.76074314072321,
+              203.874693942289
+            ],
+            "sampled_bits": 1160,
+            "wrong_indices": 0,
+            "cell_patterns": 6640
+          }
+        }
+      },
+      "ff": {
+        "cells": {
+          "assisted": {
+            "name": "tile",
+            "corner": "ff",
+            "period_ps": 700,
+            "launches": 29,
+            "passed": true,
+            "good": 29,
+            "assist": true,
+            "first_failure": null,
+            "errors": {},
+            "margins_ps": {
+              "phase": 251.54060099509206,
+              "overlap": 18.375608604819718,
+              "input_width": 41.13165889034464,
+              "separation": 524.1635092334891,
+              "recovery": 393.3752997296542,
+              "output_gap": 529.7029760522746,
+              "rx_width": 21.030663033085546,
+              "setup": 233.48155360666897,
+              "rx_gap": 470.7908184896696,
+              "hold": 324.2252785028393
+            },
+            "limiting": {
+              "phase": {
+                "launch": 0,
+                "node": 1972
+              },
+              "overlap": {
+                "launch": 5,
+                "node": 1870
+              },
+              "input_width": {
+                "launch": 10,
+                "node": 1982
+              },
+              "separation": {
+                "launch": 18,
+                "node": 1918
+              },
+              "recovery": {
+                "launch": 26,
+                "node": 1999
+              },
+              "output_gap": {
+                "launch": 26,
+                "node": 1930
+              },
+              "rx_width": {
+                "launch": 0,
+                "node": 1972
+              },
+              "setup": {
+                "launch": 10,
+                "node": 1981
+              },
+              "rx_gap": {
+                "launch": 26,
+                "node": 1999
+              },
+              "hold": {
+                "launch": 1,
+                "node": 1964
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -98.45939900490794,
+              -11.540999999999258
+            ],
+            "sampled_bits": 1160,
+            "wrong_indices": 0,
+            "cell_patterns": 6640
+          },
+          "off": {
+            "name": "tile",
+            "corner": "ff",
+            "period_ps": 700,
+            "launches": 29,
+            "passed": false,
+            "good": 7,
+            "assist": false,
+            "first_failure": {
+              "check": "overlap",
+              "launch": 3,
+              "node": 1818,
+              "margin_ps": -1.1929999999993015
+            },
+            "errors": {
+              "overlap": 68
+            },
+            "margins_ps": {
+              "overlap": -34.14899999999852,
+              "input_width": 34.807,
+              "separation": 463.45199999999386,
+              "recovery": 344.3570000000036,
+              "output_gap": 492.81800000000294,
+              "rx_width": 14.807000000000002,
+              "setup": 110.07299999999668,
+              "rx_gap": 427.5500000000029,
+              "hold": 372.05899999999383
+            },
+            "limiting": {
+              "overlap": {
+                "launch": 9,
+                "node": 1918
+              },
+              "input_width": {
+                "launch": 0,
+                "node": 963
+              },
+              "separation": {
+                "launch": 17,
+                "node": 1918
+              },
+              "recovery": {
+                "launch": 26,
+                "node": 1999
+              },
+              "output_gap": {
+                "launch": 26,
+                "node": 1930
+              },
+              "rx_width": {
+                "launch": 0,
+                "node": 1964
+              },
+              "setup": {
+                "launch": 24,
+                "node": 1990
+              },
+              "rx_gap": {
+                "launch": 26,
+                "node": 1999
+              },
+              "hold": {
+                "launch": 11,
+                "node": 1964
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -56.731000000005224,
+              89.8640000000014
+            ],
+            "sampled_bits": 1160,
+            "wrong_indices": 0,
+            "cell_patterns": 6640
+          }
+        },
+        "cells_tapered": {
+          "assisted": {
+            "name": "tile",
+            "corner": "ff",
+            "period_ps": 700,
+            "launches": 29,
+            "passed": true,
+            "good": 29,
+            "assist": true,
+            "first_failure": null,
+            "errors": {},
+            "margins_ps": {
+              "phase": 299.4854913459442,
+              "overlap": 38.51383940452797,
+              "input_width": 41.96947253725098,
+              "separation": 555.3241833894808,
+              "recovery": 424.86605761509054,
+              "output_gap": 557.8103962856621,
+              "rx_width": 21.881575347586406,
+              "setup": 297.6011331807349,
+              "rx_gap": 501.864970455219,
+              "hold": 299.4128187820936
+            },
+            "limiting": {
+              "phase": {
+                "launch": 0,
+                "node": 1972
+              },
+              "overlap": {
+                "launch": 10,
+                "node": 1876
+              },
+              "input_width": {
+                "launch": 16,
+                "node": 1890
+              },
+              "separation": {
+                "launch": 17,
+                "node": 1918
+              },
+              "recovery": {
+                "launch": 26,
+                "node": 1999
+              },
+              "output_gap": {
+                "launch": 26,
+                "node": 1930
+              },
+              "rx_width": {
+                "launch": 0,
+                "node": 1972
+              },
+              "setup": {
+                "launch": 10,
+                "node": 1981
+              },
+              "rx_gap": {
+                "launch": 26,
+                "node": 1999
+              },
+              "hold": {
+                "launch": 1,
+                "node": 1964
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -50.51450865405582,
+              -11.545999999999822
+            ],
+            "sampled_bits": 1160,
+            "wrong_indices": 0,
+            "cell_patterns": 6640
+          },
+          "off": {
+            "name": "tile",
+            "corner": "ff",
+            "period_ps": 700,
+            "launches": 29,
+            "passed": false,
+            "good": 7,
+            "assist": false,
+            "first_failure": {
+              "check": "overlap",
+              "launch": 3,
+              "node": 1818,
+              "margin_ps": -1.1929999999993015
+            },
+            "errors": {
+              "overlap": 68
+            },
+            "margins_ps": {
+              "overlap": -34.14899999999852,
+              "input_width": 34.807,
+              "separation": 463.45199999999386,
+              "recovery": 344.3570000000036,
+              "output_gap": 492.81800000000294,
+              "rx_width": 14.807000000000002,
+              "setup": 110.07299999999668,
+              "rx_gap": 427.5500000000029,
+              "hold": 372.05899999999383
+            },
+            "limiting": {
+              "overlap": {
+                "launch": 9,
+                "node": 1918
+              },
+              "input_width": {
+                "launch": 0,
+                "node": 963
+              },
+              "separation": {
+                "launch": 17,
+                "node": 1918
+              },
+              "recovery": {
+                "launch": 26,
+                "node": 1999
+              },
+              "output_gap": {
+                "launch": 26,
+                "node": 1930
+              },
+              "rx_width": {
+                "launch": 0,
+                "node": 1964
+              },
+              "setup": {
+                "launch": 24,
+                "node": 1990
+              },
+              "rx_gap": {
+                "launch": 26,
+                "node": 1999
+              },
+              "hold": {
+                "launch": 11,
+                "node": 1964
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -11.546000000002095,
+              160.55200000000332
+            ],
+            "sampled_bits": 1160,
+            "wrong_indices": 0,
+            "cell_patterns": 6640
+          }
+        },
+        "fitted": {
+          "assisted": {
+            "name": "tile",
+            "corner": "ff",
+            "period_ps": 700,
+            "launches": 29,
+            "passed": false,
+            "good": 9,
+            "assist": true,
+            "first_failure": {
+              "check": "rx_width",
+              "launch": 2,
+              "node": 1960,
+              "margin_ps": -3.5056898315881284
+            },
+            "errors": {
+              "overlap": 44,
+              "rx_width": 5
+            },
+            "margins_ps": {
+              "phase": 173.46146594813717,
+              "overlap": -25.1927198710182,
+              "input_width": 13.819038000000006,
+              "separation": 491.56334701956257,
+              "recovery": 371.66990941732365,
+              "output_gap": 521.9399583049344,
+              "rx_width": -3.5056898315881284,
+              "setup": 268.5042513160479,
+              "rx_gap": 452.27484323581666,
+              "hold": 245.67138804438127
+            },
+            "limiting": {
+              "phase": {
+                "launch": 0,
+                "node": 1972
+              },
+              "overlap": {
+                "launch": 16,
+                "node": 1960
+              },
+              "input_width": {
+                "launch": 11,
+                "node": 1960
+              },
+              "separation": {
+                "launch": 17,
+                "node": 1918
+              },
+              "recovery": {
+                "launch": 26,
+                "node": 1999
+              },
+              "output_gap": {
+                "launch": 26,
+                "node": 1930
+              },
+              "rx_width": {
+                "launch": 2,
+                "node": 1960
+              },
+              "setup": {
+                "launch": 10,
+                "node": 1981
+              },
+              "rx_gap": {
+                "launch": 26,
+                "node": 1999
+              },
+              "hold": {
+                "launch": 1,
+                "node": 1972
+              }
+            },
+            "outside_table": 2328,
+            "phase_ps": [
+              -176.53853405186283,
+              -11.540999999999258
+            ],
+            "sampled_bits": 1160,
+            "wrong_indices": 0,
+            "cell_patterns": 6640
+          },
+          "off": {
+            "name": "tile",
+            "corner": "ff",
+            "period_ps": 700,
+            "launches": 29,
+            "passed": false,
+            "good": 1,
+            "assist": false,
+            "first_failure": {
+              "check": "rx_width",
+              "launch": 1,
+              "node": 1960,
+              "margin_ps": -6.090962000000005
+            },
+            "errors": {
+              "overlap": 117,
+              "rx_width": 86
+            },
+            "margins_ps": {
+              "overlap": -58.095826994771414,
+              "input_width": 13.819038000000006,
+              "separation": 484.29652776308285,
+              "recovery": 340.39892886972666,
+              "output_gap": 503.3619288697264,
+              "rx_width": -6.180961999999994,
+              "setup": 183.2318883354792,
+              "rx_gap": 433.3619288697264,
+              "hold": 288.06212351929753
+            },
+            "limiting": {
+              "overlap": {
+                "launch": 17,
+                "node": 1960
+              },
+              "input_width": {
+                "launch": 4,
+                "node": 1938
+              },
+              "separation": {
+                "launch": 18,
+                "node": 1918
+              },
+              "recovery": {
+                "launch": 26,
+                "node": 1999
+              },
+              "output_gap": {
+                "launch": 26,
+                "node": 1999
+              },
+              "rx_width": {
+                "launch": 4,
+                "node": 1960
+              },
+              "setup": {
+                "launch": 9,
+                "node": 1972
+              },
+              "rx_gap": {
+                "launch": 26,
+                "node": 1999
+              },
+              "hold": {
+                "launch": 10,
+                "node": 1991
+              }
+            },
+            "outside_table": 116,
+            "phase_ps": [
+              -133.8566231418638,
+              24.92868500000077
+            ],
+            "sampled_bits": 1160,
+            "wrong_indices": 0,
+            "cell_patterns": 6640
+          }
+        },
+        "fitted_tapered": {
+          "assisted": {
+            "name": "tile",
+            "corner": "ff",
+            "period_ps": 700,
+            "launches": 29,
+            "passed": true,
+            "good": 29,
+            "assist": true,
+            "first_failure": null,
+            "errors": {},
+            "margins_ps": {
+              "phase": 232.81590603793757,
+              "overlap": 2.725899324135753,
+              "input_width": 27.60138131649407,
+              "separation": 517.4499709111169,
+              "recovery": 383.15355735061894,
+              "output_gap": 530.9887991453434,
+              "rx_width": 7.6474710944688695,
+              "setup": 311.60653164516225,
+              "rx_gap": 461.856804685056,
+              "hold": 232.01463937230073
+            },
+            "limiting": {
+              "phase": {
+                "launch": 0,
+                "node": 1972
+              },
+              "overlap": {
+                "launch": 20,
+                "node": 1960
+              },
+              "input_width": {
+                "launch": 23,
+                "node": 1960
+              },
+              "separation": {
+                "launch": 17,
+                "node": 1918
+              },
+              "recovery": {
+                "launch": 26,
+                "node": 1999
+              },
+              "output_gap": {
+                "launch": 26,
+                "node": 1930
+              },
+              "rx_width": {
+                "launch": 26,
+                "node": 1963
+              },
+              "setup": {
+                "launch": 10,
+                "node": 1981
+              },
+              "rx_gap": {
+                "launch": 26,
+                "node": 1999
+              },
+              "hold": {
+                "launch": 1,
+                "node": 1972
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -117.18409396206243,
+              -11.545999999999822
+            ],
+            "sampled_bits": 1160,
+            "wrong_indices": 0,
+            "cell_patterns": 6640
+          },
+          "off": {
+            "name": "tile",
+            "corner": "ff",
+            "period_ps": 700,
+            "launches": 29,
+            "passed": false,
+            "good": 1,
+            "assist": false,
+            "first_failure": {
+              "check": "rx_width",
+              "launch": 1,
+              "node": 1960,
+              "margin_ps": -6.090962000000005
+            },
+            "errors": {
+              "overlap": 117,
+              "rx_width": 86
+            },
+            "margins_ps": {
+              "overlap": -58.095826994771414,
+              "input_width": 13.819038000000006,
+              "separation": 484.29652776308285,
+              "recovery": 340.39892886972666,
+              "output_gap": 503.3619288697264,
+              "rx_width": -6.180961999999994,
+              "setup": 183.2318883354792,
+              "rx_gap": 433.3619288697264,
+              "hold": 288.06212351929753
+            },
+            "limiting": {
+              "overlap": {
+                "launch": 17,
+                "node": 1960
+              },
+              "input_width": {
+                "launch": 4,
+                "node": 1938
+              },
+              "separation": {
+                "launch": 18,
+                "node": 1918
+              },
+              "recovery": {
+                "launch": 26,
+                "node": 1999
+              },
+              "output_gap": {
+                "launch": 26,
+                "node": 1999
+              },
+              "rx_width": {
+                "launch": 4,
+                "node": 1960
+              },
+              "setup": {
+                "launch": 9,
+                "node": 1972
+              },
+              "rx_gap": {
+                "launch": 26,
+                "node": 1999
+              },
+              "hold": {
+                "launch": 10,
+                "node": 1991
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -62.175851883597716,
+              91.81511166452037
+            ],
+            "sampled_bits": 1160,
+            "wrong_indices": 0,
+            "cell_patterns": 6640
+          }
+        }
+      },
+      "ss": {
+        "cells": {
+          "assisted": {
+            "name": "tile",
+            "corner": "ss",
+            "period_ps": 3000,
+            "launches": 29,
+            "passed": true,
+            "good": 29,
+            "assist": true,
+            "first_failure": null,
+            "errors": {},
+            "margins_ps": {
+              "phase": 1291.7692071537313,
+              "overlap": 204.01070748112397,
+              "input_width": 212.89311676908846,
+              "separation": 2270.919824824472,
+              "recovery": 1618.062954560446,
+              "output_gap": 2335.863805171539,
+              "rx_width": 52.84812337053995,
+              "setup": 618.2342904711768,
+              "rx_gap": 2138.731577869534,
+              "hold": 1901.5240452690668
+            },
+            "limiting": {
+              "phase": {
+                "launch": 5,
+                "node": 1973
+              },
+              "overlap": {
+                "launch": 10,
+                "node": 1922
+              },
+              "input_width": {
+                "launch": 5,
+                "node": 1973
+              },
+              "separation": {
+                "launch": 17,
+                "node": 1918
+              },
+              "recovery": {
+                "launch": 25,
+                "node": 1882
+              },
+              "output_gap": {
+                "launch": 25,
+                "node": 1882
+              },
+              "rx_width": {
+                "launch": 5,
+                "node": 1973
+              },
+              "setup": {
+                "launch": 10,
+                "node": 1981
+              },
+              "rx_gap": {
+                "launch": 26,
+                "node": 1999
+              },
+              "hold": {
+                "launch": 1,
+                "node": 1964
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -208.23079284626874,
+              -20.06208764998155
+            ],
+            "sampled_bits": 1160,
+            "wrong_indices": 0,
+            "cell_patterns": 6640
+          },
+          "off": {
+            "name": "tile",
+            "corner": "ss",
+            "period_ps": 3000,
+            "launches": 29,
+            "passed": false,
+            "good": 1,
+            "assist": false,
+            "first_failure": {
+              "check": "setup",
+              "launch": 1,
+              "node": 1970,
+              "margin_ps": -58.675999999999476
+            },
+            "errors": {
+              "overlap": 95,
+              "setup": 550,
+              "launch_index": 550
+            },
+            "margins_ps": {
+              "overlap": -188.64000000000306,
+              "input_width": 178.74,
+              "separation": 1872.2469999999885,
+              "recovery": 1413.1849999999831,
+              "output_gap": 2070.670999999973,
+              "rx_width": 18.74000000000001,
+              "setup": -333.2650000000285,
+              "rx_gap": 1817.2849999999744,
+              "hold": 2337.364999999996
+            },
+            "limiting": {
+              "overlap": {
+                "launch": 9,
+                "node": 1918
+              },
+              "input_width": {
+                "launch": 0,
+                "node": 963
+              },
+              "separation": {
+                "launch": 17,
+                "node": 1918
+              },
+              "recovery": {
+                "launch": 26,
+                "node": 1930
+              },
+              "output_gap": {
+                "launch": 26,
+                "node": 1930
+              },
+              "rx_width": {
+                "launch": 0,
+                "node": 1964
+              },
+              "setup": {
+                "launch": 24,
+                "node": 1990
+              },
+              "rx_gap": {
+                "launch": 26,
+                "node": 1999
+              },
+              "hold": {
+                "launch": 1,
+                "node": 1964
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -30.13800000000265,
+              863.0620000000345
+            ],
+            "sampled_bits": 1160,
+            "wrong_indices": 550,
+            "cell_patterns": 6640
+          }
+        },
+        "cells_tapered": {
+          "assisted": {
+            "name": "tile",
+            "corner": "ss",
+            "period_ps": 3000,
+            "launches": 29,
+            "passed": true,
+            "good": 29,
+            "assist": true,
+            "first_failure": null,
+            "errors": {},
+            "margins_ps": {
+              "phase": 1337.3576358347746,
+              "overlap": 222.47403709775972,
+              "input_width": 213.5065534086766,
+              "separation": 2294.36384192048,
+              "recovery": 1620.1122385972267,
+              "output_gap": 2338.1849307554803,
+              "rx_width": 53.40483931147219,
+              "setup": 671.8636914224771,
+              "rx_gap": 2162.329528627364,
+              "hold": 1880.0716674521182
+            },
+            "limiting": {
+              "phase": {
+                "launch": 5,
+                "node": 1973
+              },
+              "overlap": {
+                "launch": 10,
+                "node": 1922
+              },
+              "input_width": {
+                "launch": 5,
+                "node": 1973
+              },
+              "separation": {
+                "launch": 17,
+                "node": 1918
+              },
+              "recovery": {
+                "launch": 25,
+                "node": 1882
+              },
+              "output_gap": {
+                "launch": 25,
+                "node": 1882
+              },
+              "rx_width": {
+                "launch": 5,
+                "node": 1973
+              },
+              "setup": {
+                "launch": 10,
+                "node": 1981
+              },
+              "rx_gap": {
+                "launch": 26,
+                "node": 1999
+              },
+              "hold": {
+                "launch": 1,
+                "node": 1964
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -162.64236416522544,
+              -2.5214824689464876
+            ],
+            "sampled_bits": 1160,
+            "wrong_indices": 0,
+            "cell_patterns": 6640
+          },
+          "off": {
+            "name": "tile",
+            "corner": "ss",
+            "period_ps": 3000,
+            "launches": 29,
+            "passed": false,
+            "good": 1,
+            "assist": false,
+            "first_failure": {
+              "check": "setup",
+              "launch": 1,
+              "node": 1970,
+              "margin_ps": -58.6820000000007
+            },
+            "errors": {
+              "overlap": 95,
+              "setup": 550,
+              "launch_index": 550
+            },
+            "margins_ps": {
+              "overlap": -188.64000000000306,
+              "input_width": 178.74,
+              "separation": 1872.2469999999885,
+              "recovery": 1413.1849999999831,
+              "output_gap": 2070.670999999973,
+              "rx_width": 18.74000000000001,
+              "setup": -333.27100000002247,
+              "rx_gap": 1817.2849999999744,
+              "hold": 2337.3709999999974
+            },
+            "limiting": {
+              "overlap": {
+                "launch": 9,
+                "node": 1918
+              },
+              "input_width": {
+                "launch": 0,
+                "node": 963
+              },
+              "separation": {
+                "launch": 17,
+                "node": 1918
+              },
+              "recovery": {
+                "launch": 26,
+                "node": 1930
+              },
+              "output_gap": {
+                "launch": 26,
+                "node": 1930
+              },
+              "rx_width": {
+                "launch": 0,
+                "node": 1964
+              },
+              "setup": {
+                "launch": 24,
+                "node": 1990
+              },
+              "rx_gap": {
+                "launch": 26,
+                "node": 1999
+              },
+              "hold": {
+                "launch": 1,
+                "node": 1964
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -30.125999999999976,
+              927.8460000000196
+            ],
+            "sampled_bits": 1160,
+            "wrong_indices": 550,
+            "cell_patterns": 6640
+          }
+        },
+        "fitted": {
+          "assisted": {
+            "name": "tile",
+            "corner": "ss",
+            "period_ps": 3000,
+            "launches": 29,
+            "passed": true,
+            "good": 29,
+            "assist": true,
+            "first_failure": null,
+            "errors": {},
+            "margins_ps": {
+              "phase": 1117.1493031763675,
+              "overlap": 80.977477348295,
+              "input_width": 201.7524269218523,
+              "separation": 2163.8017120505683,
+              "recovery": 1542.8304544211423,
+              "output_gap": 2227.457584597025,
+              "rx_width": 42.074633102269274,
+              "setup": 657.7851552985267,
+              "rx_gap": 2014.593359997918,
+              "hold": 1716.699977122792
+            },
+            "limiting": {
+              "phase": {
+                "launch": 28,
+                "node": 1982
+              },
+              "overlap": {
+                "launch": 3,
+                "node": 1918
+              },
+              "input_width": {
+                "launch": 1,
+                "node": 706
+              },
+              "separation": {
+                "launch": 26,
+                "node": 1930
+              },
+              "recovery": {
+                "launch": 25,
+                "node": 1882
+              },
+              "output_gap": {
+                "launch": 28,
+                "node": 1926
+              },
+              "rx_width": {
+                "launch": 19,
+                "node": 1986
+              },
+              "setup": {
+                "launch": 3,
+                "node": 1972
+              },
+              "rx_gap": {
+                "launch": 26,
+                "node": 1999
+              },
+              "hold": {
+                "launch": 1,
+                "node": 1964
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -382.85069682363246,
+              -30.13700000000017
+            ],
+            "sampled_bits": 1160,
+            "wrong_indices": 0,
+            "cell_patterns": 6640
+          },
+          "off": {
+            "name": "tile",
+            "corner": "ss",
+            "period_ps": 3000,
+            "launches": 29,
+            "passed": false,
+            "good": 1,
+            "assist": false,
+            "first_failure": {
+              "check": "overlap",
+              "launch": 1,
+              "node": 1916,
+              "margin_ps": -18.38489232890788
+            },
+            "errors": {
+              "overlap": 135,
+              "setup": 155,
+              "launch_index": 155
+            },
+            "margins_ps": {
+              "overlap": -249.15523759521238,
+              "input_width": 158.32799999999997,
+              "separation": 1892.1361640182295,
+              "recovery": 1366.7955763026112,
+              "output_gap": 2030.6240380727832,
+              "rx_width": 3.2379999999999995,
+              "setup": -303.92325168967363,
+              "rx_gap": 1768.2167720727884,
+              "hold": 2161.3112176052164
+            },
+            "limiting": {
+              "overlap": {
+                "launch": 9,
+                "node": 1960
+              },
+              "input_width": {
+                "launch": 1,
+                "node": 706
+              },
+              "separation": {
+                "launch": 17,
+                "node": 1918
+              },
+              "recovery": {
+                "launch": 13,
+                "node": 1891
+              },
+              "output_gap": {
+                "launch": 26,
+                "node": 1930
+              },
+              "rx_width": {
+                "launch": 0,
+                "node": 1964
+              },
+              "setup": {
+                "launch": 9,
+                "node": 1972
+              },
+              "rx_gap": {
+                "launch": 26,
+                "node": 1999
+              },
+              "hold": {
+                "launch": 10,
+                "node": 1991
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -30.13800000000265,
+              840.4902516896727
+            ],
+            "sampled_bits": 1160,
+            "wrong_indices": 155,
+            "cell_patterns": 6640
+          }
+        },
+        "fitted_tapered": {
+          "assisted": {
+            "name": "tile",
+            "corner": "ss",
+            "period_ps": 3000,
+            "launches": 29,
+            "passed": true,
+            "good": 29,
+            "assist": true,
+            "first_failure": null,
+            "errors": {},
+            "margins_ps": {
+              "phase": 1164.578065409376,
+              "overlap": 100.65822165328427,
+              "input_width": 201.72267302947245,
+              "separation": 2188.9437913717848,
+              "recovery": 1553.1844836877135,
+              "output_gap": 2251.850896301621,
+              "rx_width": 42.07418933660557,
+              "setup": 709.7740884805244,
+              "rx_gap": 2044.3829829583847,
+              "hold": 1698.652264688577
+            },
+            "limiting": {
+              "phase": {
+                "launch": 10,
+                "node": 1982
+              },
+              "overlap": {
+                "launch": 24,
+                "node": 1926
+              },
+              "input_width": {
+                "launch": 1,
+                "node": 966
+              },
+              "separation": {
+                "launch": 21,
+                "node": 1918
+              },
+              "recovery": {
+                "launch": 25,
+                "node": 1882
+              },
+              "output_gap": {
+                "launch": 28,
+                "node": 1926
+              },
+              "rx_width": {
+                "launch": 7,
+                "node": 1968
+              },
+              "setup": {
+                "launch": 24,
+                "node": 1990
+              },
+              "rx_gap": {
+                "launch": 26,
+                "node": 1999
+              },
+              "hold": {
+                "launch": 1,
+                "node": 1964
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -335.421934590624,
+              -29.768275351601915
+            ],
+            "sampled_bits": 1160,
+            "wrong_indices": 0,
+            "cell_patterns": 6640
+          },
+          "off": {
+            "name": "tile",
+            "corner": "ss",
+            "period_ps": 3000,
+            "launches": 29,
+            "passed": false,
+            "good": 1,
+            "assist": false,
+            "first_failure": {
+              "check": "overlap",
+              "launch": 1,
+              "node": 1916,
+              "margin_ps": -18.38489232890788
+            },
+            "errors": {
+              "overlap": 135,
+              "setup": 155,
+              "launch_index": 155
+            },
+            "margins_ps": {
+              "overlap": -249.15523759521238,
+              "input_width": 158.32799999999997,
+              "separation": 1892.1361640182295,
+              "recovery": 1366.7955763026112,
+              "output_gap": 2030.6240380727832,
+              "rx_width": 3.2379999999999995,
+              "setup": -303.9292516896676,
+              "rx_gap": 1768.2167720727884,
+              "hold": 2161.3172176052103
+            },
+            "limiting": {
+              "overlap": {
+                "launch": 9,
+                "node": 1960
+              },
+              "input_width": {
+                "launch": 1,
+                "node": 706
+              },
+              "separation": {
+                "launch": 17,
+                "node": 1918
+              },
+              "recovery": {
+                "launch": 13,
+                "node": 1891
+              },
+              "output_gap": {
+                "launch": 26,
+                "node": 1930
+              },
+              "rx_width": {
+                "launch": 0,
+                "node": 1964
+              },
+              "setup": {
+                "launch": 9,
+                "node": 1972
+              },
+              "rx_gap": {
+                "launch": 26,
+                "node": 1999
+              },
+              "hold": {
+                "launch": 10,
+                "node": 1991
+              }
+            },
+            "outside_table": 0,
+            "phase_ps": [
+              -30.125999999999976,
+              905.2742516896687
+            ],
+            "sampled_bits": 1160,
+            "wrong_indices": 155,
+            "cell_patterns": 6640
+          }
+        }
+      }
+    }
+  }
+}

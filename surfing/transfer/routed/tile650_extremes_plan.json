@@ -1,0 +1,55 @@
+{
+  "launches": 6,
+  "word_sha256": "cde557482106f57978f0543833942304e0bf626bebb4aa95e0dbce8559817333",
+  "edges_fs_sha256": "b4edf515eac84638b283f4feb064fd29a8048ed19e7456f217ddcc0cbe0d37c1",
+  "reference_sha256": "a3d055c960dbf527b8efc06ce003591105d41ef5aa058b28d4c89f30ad8df31a",
+  "q_ps": [
+    1896.376,
+    1982.838
+  ],
+  "read_ps": 1950,
+  "settle": [
+    981,
+    4
+  ],
+  "next_change": [
+    486,
+    3
+  ],
+  "q_guard": true,
+  "min_width_ps": 275.821,
+  "min_gap_ps": 137.578,
+  "reset": {
+    "volts": 0.19567,
+    "gate": 574,
+    "pin": "t574",
+    "pulse_index": 5
+  },
+  "warnings": {
+    "reset": 1,
+    "storage": 0,
+    "overlap": 0,
+    "invalid_width": 0
+  },
+  "prediction": "fail",
+  "words_hex": [
+    "0000000000000000",
+    "ffffffffffffffff",
+    "58f0fae66cadb1a2",
+    "99191544b9aec241",
+    "782de73fdc2f2f85",
+    "d44513db2c98309a"
+  ],
+  "contexts": {
+    "reset": {
+      "gate": 574,
+      "long_index": 8173,
+      "burst_index": 5,
+      "burst_edges_ps": [
+        621.875,
+        1039.009
+      ]
+    }
+  },
+  "deck_sha256": "71bd3a38ec732759a58115b6d9680e984a70b07b4b3ca14b849d2d5a3dd6974a"
+}

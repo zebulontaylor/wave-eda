@@ -1,0 +1,158 @@
+{
+  "verdict": "fail",
+  "errors": {
+    "data_overlap": 1,
+    "sink_overlap": 2,
+    "fixed_read": 1
+  },
+  "contexts": {
+    "setup": {
+      "edges_ps": [
+        1579.153,
+        1880.312
+      ],
+      "trough_v": 0.00225,
+      "q_ps": [
+        [
+          1798.302,
+          1909.824
+        ]
+      ]
+    },
+    "hold": {
+      "edges_ps": [
+        1154.011,
+        1645.465
+      ],
+      "trough_v": 0.00141,
+      "q_ps": [
+        [
+          1325.899,
+          1395.529
+        ]
+      ]
+    },
+    "reset": {
+      "edges_ps": [
+        709.226,
+        1246.525
+      ],
+      "trough_v": 0.04364,
+      "q_ps": []
+    }
+  },
+  "samples_sha256": "554edde10908a9aa7cf28d41f2958d815183330ab2883a89eaf4aeb70958c98e",
+  "deck_sha256": "70d642f62a3bad57c224ac5ab6115a9374c419897ccc0491c2578fe8a965eceb",
+  "q_ps": [
+    1909.824,
+    1965.899
+  ],
+  "sampled_q_ps": [
+    [
+      1912.5,
+      1962.5
+    ]
+  ],
+  "capture": {
+    "reference": "guide640_coupled",
+    "center_ps": 1920,
+    "trials": [
+      {
+        "delay_ps": 1900,
+        "bad_bits": 1,
+        "failure": "q18 wrong at read 2, 3380 ps"
+      },
+      {
+        "delay_ps": 1920,
+        "bad_bits": 0
+      },
+      {
+        "delay_ps": 1940,
+        "bad_bits": 0
+      }
+    ],
+    "bits_per_trial": 360,
+    "inside": false
+  },
+  "worst_reset": {
+    "volts": 0.2217,
+    "pin": "n331",
+    "pulse_index": 8
+  },
+  "min_peak": {
+    "volts": 1.73539,
+    "pin": "t1094",
+    "pulse_index": 3
+  },
+  "outputs": [
+    [
+      360,
+      4.304,
+      33.308
+    ],
+    [
+      360,
+      2.082,
+      9.8
+    ],
+    [
+      360,
+      4.409,
+      37.44
+    ],
+    [
+      320,
+      4.796,
+      34.251
+    ]
+  ],
+  "gates": [
+    [
+      8712,
+      3.993,
+      33.308
+    ],
+    [
+      8712,
+      2.279,
+      16.046
+    ],
+    [
+      8712,
+      4.27,
+      37.44
+    ],
+    [
+      7744,
+      4.567,
+      34.251
+    ]
+  ],
+  "alternate": {
+    "verdict": "fail",
+    "capture": {
+      "reference": "guide640_coupled",
+      "center_ps": 1940,
+      "trials": [
+        {
+          "delay_ps": 1920,
+          "bad_bits": 0
+        },
+        {
+          "delay_ps": 1940,
+          "bad_bits": 0
+        },
+        {
+          "delay_ps": 1960,
+          "bad_bits": 0
+        }
+      ],
+      "bits_per_trial": 360,
+      "inside": true
+    },
+    "errors": {
+      "data_overlap": 1,
+      "sink_overlap": 2
+    }
+  }
+}

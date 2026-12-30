@@ -1,0 +1,262 @@
+{
+  "guide640_complement": {
+    "conditional": {
+      "at_worst_v": 0.0211,
+      "false_reject": 0,
+      "false_safe": 0,
+      "mae_mv": 4.036,
+      "max_mv": 49.444,
+      "worst_rank": 149
+    },
+    "failed": 0,
+    "intervals": 7344,
+    "pooled": {
+      "at_worst_v": 0.02089,
+      "false_reject": 0,
+      "false_safe": 0,
+      "mae_mv": 5.228,
+      "max_mv": 50.617,
+      "worst_rank": 303
+    },
+    "samples_sha256": "c98b2abba8fb12960e91af0b49e48ebc5fc255835967732eec5e946275d693f7",
+    "worst": {
+      "pin": "t1094",
+      "pulse_index": 4,
+      "volts": 0.03578
+    }
+  },
+  "guide640_directed": {
+    "conditional": {
+      "at_worst_v": 0.06398,
+      "false_reject": 0,
+      "false_safe": 0,
+      "mae_mv": 3.614,
+      "max_mv": 65.982,
+      "worst_rank": 2
+    },
+    "failed": 0,
+    "intervals": 34272,
+    "pooled": {
+      "at_worst_v": 0.08593,
+      "false_reject": 0,
+      "false_safe": 0,
+      "mae_mv": 5.047,
+      "max_mv": 82.538,
+      "worst_rank": 2
+    },
+    "samples_sha256": "aee8efd8237b5984c5d3430dbc934a78b1fbb7bf0f03dac5b3c7d3db9420013f",
+    "worst": {
+      "pin": "t379",
+      "pulse_index": 1,
+      "volts": 0.05477
+    }
+  },
+  "guide640_extremes": {
+    "conditional": {
+      "at_worst_v": 0.07094,
+      "false_reject": 0,
+      "false_safe": 2,
+      "mae_mv": 5.51,
+      "max_mv": 150.767,
+      "worst_rank": 11
+    },
+    "failed": 2,
+    "intervals": 9792,
+    "pooled": {
+      "at_worst_v": 0.06178,
+      "false_reject": 0,
+      "false_safe": 2,
+      "mae_mv": 7.253,
+      "max_mv": 159.928,
+      "worst_rank": 33
+    },
+    "samples_sha256": "554edde10908a9aa7cf28d41f2958d815183330ab2883a89eaf4aeb70958c98e",
+    "worst": {
+      "pin": "n331",
+      "pulse_index": 8,
+      "volts": 0.2217
+    }
+  },
+  "guide640_heldout": {
+    "conditional": {
+      "at_worst_v": 0.05393,
+      "false_reject": 0,
+      "false_safe": 0,
+      "mae_mv": 3.792,
+      "max_mv": 51.938,
+      "worst_rank": 1
+    },
+    "failed": 0,
+    "intervals": 6120,
+    "pooled": {
+      "at_worst_v": 0.0612,
+      "false_reject": 0,
+      "false_safe": 0,
+      "mae_mv": 5.011,
+      "max_mv": 51.948,
+      "worst_rank": 1
+    },
+    "samples_sha256": "4870561373b94b5ad358a380bdd14f504d3bc25a711b182f27125f08958f96ba",
+    "worst": {
+      "pin": "n832",
+      "pulse_index": 2,
+      "volts": 0.03365
+    }
+  },
+  "tile650_extremes": {
+    "conditional": {
+      "at_worst_v": 0.11905,
+      "false_reject": 0,
+      "false_safe": 0,
+      "mae_mv": 3.946,
+      "max_mv": 58.555,
+      "worst_rank": 1
+    },
+    "failed": 0,
+    "intervals": 6120,
+    "pooled": {
+      "at_worst_v": 0.10038,
+      "false_reject": 1,
+      "false_safe": 0,
+      "mae_mv": 5.793,
+      "max_mv": 159.736,
+      "worst_rank": 5
+    },
+    "samples_sha256": "680569c1c4bd8101c75f67538f4ab903b78c9c9c31fd57444cec87fbb1750b6e",
+    "worst": {
+      "pin": "n332",
+      "pulse_index": 4,
+      "volts": 0.17761
+    }
+  },
+  "tile650_neighbor": {
+    "conditional": {
+      "at_worst_v": 0.18638,
+      "false_reject": 0,
+      "false_safe": 0,
+      "mae_mv": 3.866,
+      "max_mv": 156.428,
+      "worst_rank": 1
+    },
+    "failed": 1,
+    "intervals": 6120,
+    "pooled": {
+      "at_worst_v": 0.16665,
+      "false_reject": 1,
+      "false_safe": 1,
+      "mae_mv": 5.626,
+      "max_mv": 176.157,
+      "worst_rank": 4
+    },
+    "samples_sha256": "6a446a14759fcbb052394e693b741b1adebfdeac35c7d6a00a5d6e49e458a3c1",
+    "worst": {
+      "pin": "n574",
+      "pulse_index": 5,
+      "volts": 0.34281
+    }
+  },
+  "tile680_complement": {
+    "conditional": {
+      "at_worst_v": 0.06453,
+      "false_reject": 0,
+      "false_safe": 0,
+      "mae_mv": 3.569,
+      "max_mv": 42.901,
+      "worst_rank": 1
+    },
+    "failed": 0,
+    "intervals": 7344,
+    "pooled": {
+      "at_worst_v": 0.05673,
+      "false_reject": 0,
+      "false_safe": 0,
+      "mae_mv": 4.555,
+      "max_mv": 78.249,
+      "worst_rank": 3
+    },
+    "samples_sha256": "fecde19617711525d426276951eb1f89d8486900933a8550fce381f403a7fd92",
+    "worst": {
+      "pin": "n332",
+      "pulse_index": 1,
+      "volts": 0.06415
+    }
+  },
+  "tile680_directed": {
+    "conditional": {
+      "at_worst_v": 0.03766,
+      "false_reject": 0,
+      "false_safe": 0,
+      "mae_mv": 3.304,
+      "max_mv": 70.486,
+      "worst_rank": 27
+    },
+    "failed": 0,
+    "intervals": 34272,
+    "pooled": {
+      "at_worst_v": 0.05512,
+      "false_reject": 0,
+      "false_safe": 0,
+      "mae_mv": 4.5,
+      "max_mv": 92.711,
+      "worst_rank": 32
+    },
+    "samples_sha256": "f1789252b11990d08717843d472c806adaebf939b9033ac79504e50780d1ab9a",
+    "worst": {
+      "pin": "t863",
+      "pulse_index": 1,
+      "volts": 0.03766
+    }
+  },
+  "tile680_extremes": {
+    "conditional": {
+      "at_worst_v": 0.08169,
+      "false_reject": 0,
+      "false_safe": 0,
+      "mae_mv": 3.838,
+      "max_mv": 95.311,
+      "worst_rank": 1
+    },
+    "failed": 0,
+    "intervals": 9792,
+    "pooled": {
+      "at_worst_v": 0.07523,
+      "false_reject": 0,
+      "false_safe": 0,
+      "mae_mv": 4.956,
+      "max_mv": 101.769,
+      "worst_rank": 4
+    },
+    "samples_sha256": "bfccdb519c02e84e7b1b10e6f04959160fa7c207bff981729f70505c900ea37d",
+    "worst": {
+      "pin": "n574",
+      "pulse_index": 8,
+      "volts": 0.177
+    }
+  },
+  "tile680_heldout": {
+    "conditional": {
+      "at_worst_v": 0.06095,
+      "false_reject": 0,
+      "false_safe": 0,
+      "mae_mv": 3.388,
+      "max_mv": 43.553,
+      "worst_rank": 2
+    },
+    "failed": 0,
+    "intervals": 6120,
+    "pooled": {
+      "at_worst_v": 0.05343,
+      "false_reject": 0,
+      "false_safe": 0,
+      "mae_mv": 4.41,
+      "max_mv": 90.117,
+      "worst_rank": 6
+    },
+    "samples_sha256": "357eced5b51d03f60739ec4f077ca9f1066be9900ed49b49720d880caf734f45",
+    "worst": {
+      "pin": "n332",
+      "pulse_index": 4,
+      "volts": 0.0376
+    }
+  }
+}

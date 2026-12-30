@@ -1,0 +1,38 @@
+{
+  "control": {
+    "active_cells": 31,
+    "load_cells": 57,
+    "samples_sha256": "ef07e0dd8f59cb761dc77ed4c4864d2128d423bfa80a9faa6ffcfabac0df3bc3",
+    "worst": {
+      "volts": 0.14122,
+      "gate": 574,
+      "pin": "n574",
+      "pulse_index": 5
+    },
+    "troughs_v": [
+      0.02548,
+      1e-05,
+      0.063,
+      0.08381,
+      0.14122
+    ]
+  },
+  "stress": {
+    "active_cells": 31,
+    "load_cells": 57,
+    "samples_sha256": "d6829224e365f8be3f5339661eb9c097d16569b3c3a5789d8728e19dbeea95fe",
+    "worst": {
+      "volts": 0.03678,
+      "gate": 574,
+      "pin": "t574",
+      "pulse_index": 5
+    },
+    "troughs_v": [
+      0.02548,
+      -0.00104,
+      -0.00144,
+      0.00241,
+      0.03678
+    ]
+  }
+}

@@ -1,0 +1,562 @@
+{
+  "guide640_heldout": {
+    "reference_sha256": "caea00da72c5bc61c1e73df1b3adfa1dd4c9fc3d9305139a1c728efb2f4629cd",
+    "eligible": 491,
+    "first_two": {
+      "short_gap": [
+        [
+          832,
+          4
+        ],
+        [
+          1071,
+          4
+        ]
+      ],
+      "wire": [
+        [
+          331,
+          5
+        ],
+        [
+          447,
+          4
+        ]
+      ],
+      "loaded_gap": [
+        [
+          863,
+          4
+        ],
+        [
+          813,
+          4
+        ]
+      ],
+      "input_reserve": [
+        [
+          863,
+          4
+        ],
+        [
+          868,
+          4
+        ]
+      ],
+      "branches": [
+        [
+          863,
+          4
+        ],
+        [
+          813,
+          4
+        ]
+      ]
+    }
+  },
+  "guide640_directed": {
+    "reference_sha256": "caea00da72c5bc61c1e73df1b3adfa1dd4c9fc3d9305139a1c728efb2f4629cd",
+    "eligible": 2707,
+    "first_two": {
+      "short_gap": [
+        [
+          660,
+          21
+        ],
+        [
+          587,
+          21
+        ]
+      ],
+      "wire": [
+        [
+          331,
+          3
+        ],
+        [
+          331,
+          10
+        ]
+      ],
+      "loaded_gap": [
+        [
+          331,
+          28
+        ],
+        [
+          379,
+          26
+        ]
+      ],
+      "input_reserve": [
+        [
+          863,
+          9
+        ],
+        [
+          863,
+          27
+        ]
+      ],
+      "branches": [
+        [
+          331,
+          28
+        ],
+        [
+          379,
+          26
+        ]
+      ]
+    }
+  },
+  "guide640_complement": {
+    "reference_sha256": "caea00da72c5bc61c1e73df1b3adfa1dd4c9fc3d9305139a1c728efb2f4629cd",
+    "eligible": 760,
+    "first_two": {
+      "short_gap": [
+        [
+          628,
+          1
+        ],
+        [
+          345,
+          1
+        ]
+      ],
+      "wire": [
+        [
+          689,
+          3
+        ],
+        [
+          689,
+          4
+        ]
+      ],
+      "loaded_gap": [
+        [
+          628,
+          1
+        ],
+        [
+          621,
+          1
+        ]
+      ],
+      "input_reserve": [
+        [
+          621,
+          1
+        ],
+        [
+          379,
+          1
+        ]
+      ],
+      "branches": [
+        [
+          628,
+          1
+        ],
+        [
+          621,
+          1
+        ]
+      ]
+    }
+  },
+  "tile680_heldout": {
+    "reference_sha256": "9f8b7ad69f49d8fda779297dd071082a7d9e34e7e48fa425a778ec35e7ad1347",
+    "eligible": 491,
+    "first_two": {
+      "short_gap": [
+        [
+          832,
+          4
+        ],
+        [
+          874,
+          4
+        ]
+      ],
+      "wire": [
+        [
+          447,
+          4
+        ],
+        [
+          1173,
+          1
+        ]
+      ],
+      "loaded_gap": [
+        [
+          832,
+          4
+        ],
+        [
+          863,
+          4
+        ]
+      ],
+      "input_reserve": [
+        [
+          863,
+          4
+        ],
+        [
+          868,
+          4
+        ]
+      ],
+      "branches": [
+        [
+          832,
+          4
+        ],
+        [
+          863,
+          4
+        ]
+      ]
+    }
+  },
+  "tile680_directed": {
+    "reference_sha256": "9f8b7ad69f49d8fda779297dd071082a7d9e34e7e48fa425a778ec35e7ad1347",
+    "eligible": 2707,
+    "first_two": {
+      "short_gap": [
+        [
+          879,
+          26
+        ],
+        [
+          832,
+          9
+        ]
+      ],
+      "wire": [
+        [
+          1173,
+          20
+        ],
+        [
+          1173,
+          23
+        ]
+      ],
+      "loaded_gap": [
+        [
+          832,
+          9
+        ],
+        [
+          832,
+          28
+        ]
+      ],
+      "input_reserve": [
+        [
+          863,
+          9
+        ],
+        [
+          863,
+          27
+        ]
+      ],
+      "branches": [
+        [
+          832,
+          9
+        ],
+        [
+          832,
+          28
+        ]
+      ]
+    }
+  },
+  "tile680_complement": {
+    "reference_sha256": "9f8b7ad69f49d8fda779297dd071082a7d9e34e7e48fa425a778ec35e7ad1347",
+    "eligible": 760,
+    "first_two": {
+      "short_gap": [
+        [
+          834,
+          1
+        ],
+        [
+          838,
+          4
+        ]
+      ],
+      "wire": [
+        [
+          1173,
+          1
+        ],
+        [
+          1173,
+          6
+        ]
+      ],
+      "loaded_gap": [
+        [
+          379,
+          1
+        ],
+        [
+          628,
+          1
+        ]
+      ],
+      "input_reserve": [
+        [
+          863,
+          4
+        ],
+        [
+          379,
+          4
+        ]
+      ],
+      "branches": [
+        [
+          379,
+          1
+        ],
+        [
+          628,
+          1
+        ]
+      ]
+    }
+  },
+  "tile680_extremes": {
+    "reference_sha256": "9f8b7ad69f49d8fda779297dd071082a7d9e34e7e48fa425a778ec35e7ad1347",
+    "eligible": 1219,
+    "first_two": {
+      "short_gap": [
+        [
+          902,
+          4
+        ],
+        [
+          660,
+          1
+        ]
+      ],
+      "wire": [
+        [
+          447,
+          1
+        ],
+        [
+          447,
+          2
+        ]
+      ],
+      "loaded_gap": [
+        [
+          1105,
+          5
+        ],
+        [
+          832,
+          2
+        ]
+      ],
+      "input_reserve": [
+        [
+          863,
+          6
+        ],
+        [
+          379,
+          6
+        ]
+      ],
+      "branches": [
+        [
+          1105,
+          5
+        ],
+        [
+          832,
+          2
+        ]
+      ]
+    }
+  },
+  "guide640_extremes": {
+    "reference_sha256": "caea00da72c5bc61c1e73df1b3adfa1dd4c9fc3d9305139a1c728efb2f4629cd",
+    "eligible": 1365,
+    "first_two": {
+      "short_gap": [
+        [
+          660,
+          8
+        ],
+        [
+          660,
+          7
+        ]
+      ],
+      "wire": [
+        [
+          331,
+          1
+        ],
+        [
+          331,
+          2
+        ]
+      ],
+      "loaded_gap": [
+        [
+          331,
+          8
+        ],
+        [
+          331,
+          7
+        ]
+      ],
+      "input_reserve": [
+        [
+          863,
+          8
+        ],
+        [
+          863,
+          7
+        ]
+      ],
+      "branches": [
+        [
+          331,
+          8
+        ],
+        [
+          331,
+          7
+        ]
+      ]
+    }
+  },
+  "tile650_extremes": {
+    "reference_sha256": "a3d055c960dbf527b8efc06ce003591105d41ef5aa058b28d4c89f30ad8df31a",
+    "eligible": 479,
+    "first_two": {
+      "short_gap": [
+        [
+          660,
+          5
+        ],
+        [
+          418,
+          3
+        ]
+      ],
+      "wire": [
+        [
+          447,
+          4
+        ],
+        [
+          447,
+          5
+        ]
+      ],
+      "loaded_gap": [
+        [
+          590,
+          3
+        ],
+        [
+          590,
+          5
+        ]
+      ],
+      "input_reserve": [
+        [
+          863,
+          3
+        ],
+        [
+          621,
+          5
+        ]
+      ],
+      "branches": [
+        [
+          590,
+          3
+        ],
+        [
+          590,
+          5
+        ]
+      ]
+    }
+  },
+  "tile650_neighbor": {
+    "reference_sha256": "a3d055c960dbf527b8efc06ce003591105d41ef5aa058b28d4c89f30ad8df31a",
+    "eligible": 512,
+    "first_two": {
+      "short_gap": [
+        [
+          418,
+          4
+        ],
+        [
+          838,
+          4
+        ]
+      ],
+      "wire": [
+        [
+          447,
+          4
+        ],
+        [
+          447,
+          5
+        ]
+      ],
+      "loaded_gap": [
+        [
+          832,
+          5
+        ],
+        [
+          815,
+          3
+        ]
+      ],
+      "input_reserve": [
+        [
+          863,
+          3
+        ],
+        [
+          1105,
+          5
+        ]
+      ],
+      "branches": [
+        [
+          832,
+          5
+        ],
+        [
+          815,
+          3
+        ]
+      ]
+    }
+  }
+}

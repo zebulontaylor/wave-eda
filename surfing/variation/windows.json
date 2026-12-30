@@ -1,0 +1,1024 @@
+{
+  "tt": {
+    "original": {
+      "0": {
+        "joint": null,
+        "phase_ps": {
+          "-100": {
+            "nominal": true,
+            "signed_passes": 4,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "0": {
+            "nominal": true,
+            "signed_passes": 9,
+            "failed": [
+              "differential-5"
+            ]
+          },
+          "100": {
+            "nominal": true,
+            "signed_passes": 9,
+            "failed": [
+              "differential-5"
+            ]
+          }
+        }
+      },
+      "20": {
+        "joint": null,
+        "phase_ps": {
+          "-100": {
+            "nominal": true,
+            "signed_passes": 3,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "x+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "0": {
+            "nominal": true,
+            "signed_passes": 9,
+            "failed": [
+              "differential-5"
+            ]
+          },
+          "100": {
+            "nominal": true,
+            "signed_passes": 9,
+            "failed": [
+              "differential-5"
+            ]
+          }
+        }
+      },
+      "40": {
+        "joint": null,
+        "phase_ps": {
+          "-100": {
+            "nominal": false,
+            "signed_passes": 3,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "x+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "0": {
+            "nominal": true,
+            "signed_passes": 9,
+            "failed": [
+              "differential-5"
+            ]
+          },
+          "100": {
+            "nominal": true,
+            "signed_passes": 9,
+            "failed": [
+              "differential-5"
+            ]
+          }
+        }
+      }
+    },
+    "reused_tx": {
+      "0": {
+        "joint": {
+          "phase_ps": [
+            -12.157988,
+            400.0
+          ],
+          "codes_ps": [
+            0,
+            100,
+            200,
+            300,
+            400
+          ]
+        },
+        "phase_ps": {
+          "-100": {
+            "nominal": false,
+            "signed_passes": 3,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "x+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "0": {
+            "nominal": true,
+            "signed_passes": 10,
+            "failed": []
+          },
+          "100": {
+            "nominal": true,
+            "signed_passes": 10,
+            "failed": []
+          }
+        }
+      },
+      "20": {
+        "joint": {
+          "phase_ps": [
+            7.842012,
+            400.0
+          ],
+          "codes_ps": [
+            100,
+            200,
+            300,
+            400
+          ]
+        },
+        "phase_ps": {
+          "-100": {
+            "nominal": false,
+            "signed_passes": 1,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "differential+5",
+              "x-5",
+              "x+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "0": {
+            "nominal": true,
+            "signed_passes": 7,
+            "failed": [
+              "common+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "100": {
+            "nominal": true,
+            "signed_passes": 10,
+            "failed": []
+          }
+        }
+      },
+      "40": {
+        "joint": {
+          "phase_ps": [
+            27.842012,
+            400.0
+          ],
+          "codes_ps": [
+            100,
+            200,
+            300,
+            400
+          ]
+        },
+        "phase_ps": {
+          "-100": {
+            "nominal": false,
+            "signed_passes": 1,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "differential+5",
+              "x-5",
+              "x+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "0": {
+            "nominal": true,
+            "signed_passes": 5,
+            "failed": [
+              "common+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "100": {
+            "nominal": true,
+            "signed_passes": 10,
+            "failed": []
+          }
+        }
+      }
+    },
+    "measured_tx": {
+      "0": {
+        "joint": {
+          "phase_ps": [
+            -12.158147,
+            400.0
+          ],
+          "codes_ps": [
+            0,
+            100,
+            200,
+            300,
+            400
+          ]
+        },
+        "phase_ps": {
+          "-100": {
+            "nominal": false,
+            "signed_passes": 3,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "x+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "0": {
+            "nominal": true,
+            "signed_passes": 10,
+            "failed": []
+          },
+          "100": {
+            "nominal": true,
+            "signed_passes": 10,
+            "failed": []
+          }
+        }
+      },
+      "20": {
+        "joint": {
+          "phase_ps": [
+            7.841853,
+            400.0
+          ],
+          "codes_ps": [
+            100,
+            200,
+            300,
+            400
+          ]
+        },
+        "phase_ps": {
+          "-100": {
+            "nominal": false,
+            "signed_passes": 1,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "differential+5",
+              "x-5",
+              "x+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "0": {
+            "nominal": true,
+            "signed_passes": 7,
+            "failed": [
+              "common+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "100": {
+            "nominal": true,
+            "signed_passes": 10,
+            "failed": []
+          }
+        }
+      },
+      "40": {
+        "joint": {
+          "phase_ps": [
+            27.841853,
+            400.0
+          ],
+          "codes_ps": [
+            100,
+            200,
+            300,
+            400
+          ]
+        },
+        "phase_ps": {
+          "-100": {
+            "nominal": false,
+            "signed_passes": 1,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "differential+5",
+              "x-5",
+              "x+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "0": {
+            "nominal": true,
+            "signed_passes": 5,
+            "failed": [
+              "common+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "100": {
+            "nominal": true,
+            "signed_passes": 10,
+            "failed": []
+          }
+        }
+      }
+    }
+  },
+  "ff": {
+    "original": {
+      "0": {
+        "joint": null,
+        "phase_ps": {
+          "-100": {
+            "nominal": true,
+            "signed_passes": 8,
+            "failed": [
+              "differential-5",
+              "x+5"
+            ]
+          },
+          "0": {
+            "nominal": true,
+            "signed_passes": 8,
+            "failed": [
+              "differential-5",
+              "x+5"
+            ]
+          },
+          "100": {
+            "nominal": true,
+            "signed_passes": 8,
+            "failed": [
+              "differential-5",
+              "x+5"
+            ]
+          }
+        }
+      },
+      "20": {
+        "joint": null,
+        "phase_ps": {
+          "-100": {
+            "nominal": true,
+            "signed_passes": 8,
+            "failed": [
+              "differential-5",
+              "x+5"
+            ]
+          },
+          "0": {
+            "nominal": true,
+            "signed_passes": 8,
+            "failed": [
+              "differential-5",
+              "x+5"
+            ]
+          },
+          "100": {
+            "nominal": true,
+            "signed_passes": 8,
+            "failed": [
+              "differential-5",
+              "x+5"
+            ]
+          }
+        }
+      },
+      "40": {
+        "joint": null,
+        "phase_ps": {
+          "-100": {
+            "nominal": true,
+            "signed_passes": 8,
+            "failed": [
+              "differential-5",
+              "x+5"
+            ]
+          },
+          "0": {
+            "nominal": true,
+            "signed_passes": 8,
+            "failed": [
+              "differential-5",
+              "x+5"
+            ]
+          },
+          "100": {
+            "nominal": true,
+            "signed_passes": 8,
+            "failed": [
+              "differential-5",
+              "x+5"
+            ]
+          }
+        }
+      }
+    },
+    "reused_tx": {
+      "0": {
+        "joint": null,
+        "phase_ps": {
+          "-100": {
+            "nominal": true,
+            "signed_passes": 6,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "0": {
+            "nominal": true,
+            "signed_passes": 9,
+            "failed": [
+              "differential-5"
+            ]
+          },
+          "100": {
+            "nominal": true,
+            "signed_passes": 9,
+            "failed": [
+              "differential-5"
+            ]
+          }
+        }
+      },
+      "20": {
+        "joint": null,
+        "phase_ps": {
+          "-100": {
+            "nominal": true,
+            "signed_passes": 4,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "0": {
+            "nominal": true,
+            "signed_passes": 9,
+            "failed": [
+              "differential-5"
+            ]
+          },
+          "100": {
+            "nominal": true,
+            "signed_passes": 9,
+            "failed": [
+              "differential-5"
+            ]
+          }
+        }
+      },
+      "40": {
+        "joint": null,
+        "phase_ps": {
+          "-100": {
+            "nominal": true,
+            "signed_passes": 3,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "x+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "0": {
+            "nominal": true,
+            "signed_passes": 9,
+            "failed": [
+              "differential-5"
+            ]
+          },
+          "100": {
+            "nominal": true,
+            "signed_passes": 9,
+            "failed": [
+              "differential-5"
+            ]
+          }
+        }
+      }
+    },
+    "measured_tx": {
+      "0": {
+        "joint": null,
+        "phase_ps": {
+          "-100": {
+            "nominal": true,
+            "signed_passes": 6,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "0": {
+            "nominal": true,
+            "signed_passes": 9,
+            "failed": [
+              "differential-5"
+            ]
+          },
+          "100": {
+            "nominal": true,
+            "signed_passes": 9,
+            "failed": [
+              "differential-5"
+            ]
+          }
+        }
+      },
+      "20": {
+        "joint": null,
+        "phase_ps": {
+          "-100": {
+            "nominal": true,
+            "signed_passes": 4,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "0": {
+            "nominal": true,
+            "signed_passes": 9,
+            "failed": [
+              "differential-5"
+            ]
+          },
+          "100": {
+            "nominal": true,
+            "signed_passes": 9,
+            "failed": [
+              "differential-5"
+            ]
+          }
+        }
+      },
+      "40": {
+        "joint": null,
+        "phase_ps": {
+          "-100": {
+            "nominal": true,
+            "signed_passes": 3,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "x+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "0": {
+            "nominal": true,
+            "signed_passes": 9,
+            "failed": [
+              "differential-5"
+            ]
+          },
+          "100": {
+            "nominal": true,
+            "signed_passes": 9,
+            "failed": [
+              "differential-5"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "ss": {
+    "original": {
+      "0": {
+        "joint": null,
+        "phase_ps": {
+          "-100": {
+            "nominal": true,
+            "signed_passes": 9,
+            "failed": [
+              "differential-5"
+            ]
+          },
+          "0": {
+            "nominal": true,
+            "signed_passes": 9,
+            "failed": [
+              "differential-5"
+            ]
+          },
+          "100": {
+            "nominal": true,
+            "signed_passes": 9,
+            "failed": [
+              "differential-5"
+            ]
+          }
+        }
+      },
+      "20": {
+        "joint": null,
+        "phase_ps": {
+          "-100": {
+            "nominal": true,
+            "signed_passes": 9,
+            "failed": [
+              "differential-5"
+            ]
+          },
+          "0": {
+            "nominal": true,
+            "signed_passes": 9,
+            "failed": [
+              "differential-5"
+            ]
+          },
+          "100": {
+            "nominal": true,
+            "signed_passes": 9,
+            "failed": [
+              "differential-5"
+            ]
+          }
+        }
+      },
+      "40": {
+        "joint": null,
+        "phase_ps": {
+          "-100": {
+            "nominal": true,
+            "signed_passes": 9,
+            "failed": [
+              "differential-5"
+            ]
+          },
+          "0": {
+            "nominal": true,
+            "signed_passes": 9,
+            "failed": [
+              "differential-5"
+            ]
+          },
+          "100": {
+            "nominal": true,
+            "signed_passes": 9,
+            "failed": [
+              "differential-5"
+            ]
+          }
+        }
+      }
+    },
+    "reused_tx": {
+      "0": {
+        "joint": null,
+        "phase_ps": {
+          "-100": {
+            "nominal": false,
+            "signed_passes": 1,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "differential+5",
+              "x-5",
+              "x+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "0": {
+            "nominal": false,
+            "signed_passes": 1,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "differential+5",
+              "x-5",
+              "x+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "100": {
+            "nominal": true,
+            "signed_passes": 4,
+            "failed": [
+              "common+5",
+              "differential+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          }
+        }
+      },
+      "20": {
+        "joint": null,
+        "phase_ps": {
+          "-100": {
+            "nominal": false,
+            "signed_passes": 1,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "differential+5",
+              "x-5",
+              "x+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "0": {
+            "nominal": false,
+            "signed_passes": 1,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "differential+5",
+              "x-5",
+              "x+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "100": {
+            "nominal": true,
+            "signed_passes": 3,
+            "failed": [
+              "common+5",
+              "differential+5",
+              "x+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          }
+        }
+      },
+      "40": {
+        "joint": null,
+        "phase_ps": {
+          "-100": {
+            "nominal": false,
+            "signed_passes": 1,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "differential+5",
+              "x-5",
+              "x+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "0": {
+            "nominal": false,
+            "signed_passes": 1,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "differential+5",
+              "x-5",
+              "x+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "100": {
+            "nominal": false,
+            "signed_passes": 1,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "differential+5",
+              "x-5",
+              "x+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          }
+        }
+      }
+    },
+    "measured_tx": {
+      "0": {
+        "joint": null,
+        "phase_ps": {
+          "-100": {
+            "nominal": false,
+            "signed_passes": 1,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "differential+5",
+              "x-5",
+              "x+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "0": {
+            "nominal": false,
+            "signed_passes": 1,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "differential+5",
+              "x-5",
+              "x+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "100": {
+            "nominal": true,
+            "signed_passes": 4,
+            "failed": [
+              "common+5",
+              "differential+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          }
+        }
+      },
+      "20": {
+        "joint": null,
+        "phase_ps": {
+          "-100": {
+            "nominal": false,
+            "signed_passes": 1,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "differential+5",
+              "x-5",
+              "x+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "0": {
+            "nominal": false,
+            "signed_passes": 1,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "differential+5",
+              "x-5",
+              "x+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "100": {
+            "nominal": true,
+            "signed_passes": 3,
+            "failed": [
+              "common+5",
+              "differential+5",
+              "x+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          }
+        }
+      },
+      "40": {
+        "joint": null,
+        "phase_ps": {
+          "-100": {
+            "nominal": false,
+            "signed_passes": 1,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "differential+5",
+              "x-5",
+              "x+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "0": {
+            "nominal": false,
+            "signed_passes": 1,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "differential+5",
+              "x-5",
+              "x+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          },
+          "100": {
+            "nominal": false,
+            "signed_passes": 1,
+            "failed": [
+              "common+5",
+              "differential-5",
+              "differential+5",
+              "x-5",
+              "x+5",
+              "y-5",
+              "y+5",
+              "split-5",
+              "split+5"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "launches": 6,
+  "word_sha256": "54a0c9205bf01d417643623e1f1dfd2c743294ddf1a9f0abd4c559f20988422b",
+  "edges_fs_sha256": "5d8364eb181f8617e2c8893be6992a35a64bc7815bb76e93fef894c7dabac6a1",
+  "reference_sha256": "a3d055c960dbf527b8efc06ce003591105d41ef5aa058b28d4c89f30ad8df31a",
+  "q_ps": [
+    1848.979,
+    1979.216
+  ],
+  "read_ps": 1950,
+  "settle": [
+    739,
+    5
+  ],
+  "next_change": [
+    1212,
+    4
+  ],
+  "q_guard": true,
+  "min_width_ps": 258.682,
+  "min_gap_ps": 135.901,
+  "reset": {
+    "volts": 0.18207,
+    "gate": 332,
+    "pin": "t332",
+    "pulse_index": 5
+  },
+  "warnings": {
+    "reset": 1,
+    "storage": 0,
+    "overlap": 0,
+    "invalid_width": 0
+  },
+  "prediction": "fail",
+  "words_hex": [
+    "0000000000000000",
+    "ffffffffffffffff",
+    "30c1c8bdd4c3bde6",
+    "2adfa82d728dd056",
+    "ba85d05c0dfa1e76",
+    "9a0e5c11e73cb7ca"
+  ],
+  "contexts": {
+    "reset": {
+      "gate": 574,
+      "reference_index": 8,
+      "burst_index": 5,
+      "burst_edges_ps": [
+        642.004,
+        1065.862
+      ]
+    }
+  },
+  "deck_sha256": "8c4ab1dba85e01f303675eee5592e400f1ff20ee4b147eb0a61705479556f811",
+  "transfer": {
+    "reference_sha256": "bfccdb519c02e84e7b1b10e6f04959160fa7c207bff981729f70505c900ea37d",
+    "reference_v": 0.177,
+    "old_gap_ps": 251.763,
+    "new_gap_ps": 226.584,
+    "direct_v": 0.16665,
+    "transferred_v": 0.20826,
+    "reset": false
+  }
+}

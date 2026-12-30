@@ -1,0 +1,29 @@
+{
+  "probe": {
+    "samples_sha256": "815aa6a5fe1a81333ac6995efd4d1edcaba90e55adceeadccddfbb32d4071855",
+    "deck_sha256": "2279f7585c80c1ab3cb391f430820b2fea67a8fd9f2ddb7b7a300e91c67a427e",
+    "analysis_seconds": 51.3166
+  },
+  "route": "cut2_tx2",
+  "spef_sha256": "f8b084802c360d28f383be3ac5b9e87cbc8db930e12dc2d6e4cb2c88e5696e0d",
+  "prior": {
+    "scale": 1.0,
+    "q_ps": [
+      1725.449,
+      1935.653
+    ],
+    "edges_fs_sha256": "4201e7afaa59fa01f00bde0d869f3d19260b832b4f389f7032aeb88865f2d103",
+    "min_width_ps": 278.296,
+    "min_gap_ps": 134.358
+  },
+  "routed": {
+    "scale": 1.0,
+    "q_ps": [
+      1823.715,
+      1944.684
+    ],
+    "edges_fs_sha256": "89a8b8351e3ddb5a34c5263ab57c84a1ad2de51e983278861269f47e44d9671e",
+    "min_width_ps": 267.312,
+    "min_gap_ps": 134.007
+  }
+}

@@ -1,0 +1,6344 @@
+{
+  "seed": 9421,
+  "sigma_pct": 5,
+  "dies": 32,
+  "short": {
+    "count": 512,
+    "seed": "0xd1b54a32d192ed03",
+    "sha256": "9f5581a8a00436a9289fcbc9870775e71d84da82bf007ce59b8e66a266f14cd7"
+  },
+  "corners": {
+    "tt": {
+      "sha256": {
+        "graph": "d302b92379d1992ff05e3b419752334d6466ea3eb3ac7b350c3f5a36724034cd",
+        "cells": "0b221cc49c44819a2751d5e1c8f684e28b35243a3eb3db08ed0b8e9d726c6f93",
+        "io": "4b2892b9bacbe2e41efb3f2f933c2b1216a56e06a3ef9ddeefab865715c97724",
+        "short": "aefbcf4ad2a242971c15966a7bdd81a6beed02e4de2e5eb3c20f7d8a595adcba",
+        "faster": "f29323ce4ec91e91508229168afef72dc86ab8ee544f345d76e3db5695f8c140"
+      },
+      "variants": {
+        "grouped": {
+          "period_ps": 1000,
+          "runs": {
+            "nominal": {
+              "passed": false,
+              "good": 451,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 162,
+                "node": 1961,
+                "time_ps": 163782.943355,
+                "margin_ps": -9.375166,
+                "word": 18222307170241490486,
+                "expected": 330890997879,
+                "observed": 330890997879,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 678.277949,
+                "overlap": -30.920038,
+                "recovery": 478.673064,
+                "output_gap": 700.886341,
+                "phase": 277.296847,
+                "rx_width": 13.546,
+                "rx_gap": 624.293576,
+                "setup": 219.916913,
+                "hold": 517.102847,
+                "input_width": 43.546
+              },
+              "latency_ps": [
+                1140.082847,
+                1283.063087
+              ],
+              "phase_ps": [
+                -222.703153,
+                -13.923
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 22169,
+              "fast_width_ps": [
+                249.022,
+                251.945
+              ],
+              "fast_gap_ps": 748.055,
+              "tx_width_ps": [
+                175.0,
+                175.0
+              ],
+              "skew_ps": [
+                0.0,
+                0.0
+              ],
+              "errors": {
+                "overlap": 71
+              }
+            },
+            "common-2": {
+              "passed": false,
+              "good": 463,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 162,
+                "node": 1961,
+                "time_ps": 163752.109308,
+                "margin_ps": -8.793002,
+                "word": 18222307170241490486,
+                "expected": 330890997879,
+                "observed": 330890997879,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 681.894394,
+                "overlap": -30.017661,
+                "recovery": 489.14775,
+                "output_gap": 707.150283,
+                "phase": 280.698481,
+                "rx_width": 13.27508,
+                "rx_gap": 631.880736,
+                "setup": 256.745789,
+                "hold": 485.708661,
+                "input_width": 42.67508
+              },
+              "latency_ps": [
+                1116.229031,
+                1256.174581
+              ],
+              "phase_ps": [
+                -219.301519,
+                -13.64457
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 19075,
+              "fast_width_ps": [
+                244.04156,
+                246.9061
+              ],
+              "fast_gap_ps": 753.0939,
+              "tx_width_ps": [
+                171.5,
+                171.5
+              ],
+              "skew_ps": [
+                -31.30166,
+                -4.15037
+              ],
+              "errors": {
+                "overlap": 56
+              }
+            },
+            "common+2": {
+              "passed": false,
+              "good": 437,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 145,
+                "node": 1960,
+                "time_ps": 146791.95948,
+                "margin_ps": -3.341175,
+                "word": 12297829381041378645,
+                "expected": 214958285000,
+                "observed": 214958285000,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 671.277119,
+                "overlap": -28.442988,
+                "recovery": 467.965344,
+                "output_gap": 694.59607,
+                "phase": 273.637477,
+                "rx_width": 13.81692,
+                "rx_gap": 616.470269,
+                "setup": 183.086074,
+                "hold": 548.239297,
+                "input_width": 44.299906
+              },
+              "latency_ps": [
+                1163.678927,
+                1309.953556
+              ],
+              "phase_ps": [
+                -226.362523,
+                -14.20143
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 24858,
+              "fast_width_ps": [
+                254.00244,
+                256.9839
+              ],
+              "fast_gap_ps": 743.0161,
+              "tx_width_ps": [
+                178.5,
+                178.5
+              ],
+              "skew_ps": [
+                4.15037,
+                31.30166
+              ],
+              "errors": {
+                "overlap": 107
+              }
+            },
+            "differential-2": {
+              "passed": false,
+              "good": 335,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 145,
+                "node": 1960,
+                "time_ps": 146762.721819,
+                "margin_ps": -7.218383,
+                "word": 12297829381041378645,
+                "expected": 214958285000,
+                "observed": 214958285000,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 672.784794,
+                "overlap": -40.585937,
+                "recovery": 479.128027,
+                "output_gap": 700.875661,
+                "phase": 242.009261,
+                "rx_width": 11.569606,
+                "rx_gap": 620.527276,
+                "setup": 219.108748,
+                "hold": 509.622761,
+                "input_width": 40.675606
+              },
+              "latency_ps": [
+                1131.842391,
+                1285.510882
+              ],
+              "phase_ps": [
+                -257.990739,
+                -16.98143
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 59013,
+              "fast_width_ps": [
+                254.00244,
+                256.9839
+              ],
+              "fast_gap_ps": 743.0161,
+              "tx_width_ps": [
+                178.5,
+                178.5
+              ],
+              "skew_ps": [
+                4.15037,
+                31.30166
+              ],
+              "errors": {
+                "overlap": 295
+              }
+            },
+            "differential+2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 685.490892,
+                "overlap": 1.833482,
+                "recovery": 481.430074,
+                "output_gap": 710.932332,
+                "phase": 305.276693,
+                "rx_width": 13.81692,
+                "rx_gap": 631.382653,
+                "setup": 228.633179,
+                "hold": 517.275192,
+                "input_width": 56.27156
+              },
+              "latency_ps": [
+                1141.015562,
+                1272.707191
+              ],
+              "phase_ps": [
+                -194.723307,
+                -10.86457
+              ],
+              "capture_phase_ps": [
+                -228.633179,
+                517.275192
+              ],
+              "outside_table": 879,
+              "fast_width_ps": [
+                244.04156,
+                246.9061
+              ],
+              "fast_gap_ps": 753.0939,
+              "tx_width_ps": [
+                171.5,
+                171.5
+              ],
+              "skew_ps": [
+                -31.30166,
+                -4.15037
+              ],
+              "errors": {}
+            },
+            "x-2": {
+              "passed": false,
+              "good": 467,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 162,
+                "node": 1961,
+                "time_ps": 163785.328442,
+                "margin_ps": -7.565063,
+                "word": 18222307170241490486,
+                "expected": 330890997879,
+                "observed": 330890997879,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 679.853532,
+                "overlap": -29.206071,
+                "recovery": 484.852,
+                "output_gap": 705.772471,
+                "phase": 282.288376,
+                "rx_width": 13.720233,
+                "rx_gap": 628.599959,
+                "setup": 223.432953,
+                "hold": 518.026401,
+                "input_width": 43.117002
+              },
+              "latency_ps": [
+                1137.773829,
+                1278.714475
+              ],
+              "phase_ps": [
+                -217.711624,
+                -13.71048
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 17591,
+              "fast_width_ps": [
+                244.196356,
+                254.013523
+              ],
+              "fast_gap_ps": 745.986477,
+              "tx_width_ps": [
+                177.787037,
+                177.787037
+              ],
+              "skew_ps": [
+                -0.822841,
+                7.778609
+              ],
+              "errors": {
+                "overlap": 51
+              }
+            },
+            "x+2": {
+              "passed": false,
+              "good": 435,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 145,
+                "node": 1960,
+                "time_ps": 146758.332272,
+                "margin_ps": -3.785316,
+                "word": 12297829381041378645,
+                "expected": 214958285000,
+                "observed": 214958285000,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 673.295258,
+                "overlap": -29.357239,
+                "recovery": 469.169815,
+                "output_gap": 696.120213,
+                "phase": 270.865375,
+                "rx_width": 13.371767,
+                "rx_gap": 616.648892,
+                "setup": 216.390542,
+                "hold": 514.73935,
+                "input_width": 43.684691
+              },
+              "latency_ps": [
+                1140.951922,
+                1287.42203
+              ],
+              "phase_ps": [
+                -229.134625,
+                -14.13552
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 27384,
+              "fast_width_ps": [
+                245.867721,
+                256.032108
+              ],
+              "fast_gap_ps": 743.967892,
+              "tx_width_ps": [
+                172.212963,
+                172.212963
+              ],
+              "skew_ps": [
+                -7.778609,
+                0.822841
+              ],
+              "errors": {
+                "overlap": 111
+              }
+            },
+            "y-2": {
+              "passed": false,
+              "good": 423,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 145,
+                "node": 1960,
+                "time_ps": 146785.449401,
+                "margin_ps": -5.912658,
+                "word": 12297829381041378645,
+                "expected": 214958285000,
+                "observed": 214958285000,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 676.217033,
+                "overlap": -31.88565,
+                "recovery": 485.001883,
+                "output_gap": 698.820952,
+                "phase": 272.889117,
+                "rx_width": 13.281853,
+                "rx_gap": 627.91201,
+                "setup": 192.065091,
+                "hold": 492.499827,
+                "input_width": 42.66781
+              },
+              "latency_ps": [
+                1112.500018,
+                1303.6751
+              ],
+              "phase_ps": [
+                -227.110883,
+                -7.851936
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 22811,
+              "fast_width_ps": [
+                245.28667,
+                255.724175
+              ],
+              "fast_gap_ps": 744.275825,
+              "tx_width_ps": [
+                172.375,
+                177.625
+              ],
+              "skew_ps": [
+                -23.105887,
+                23.928906
+              ],
+              "errors": {
+                "overlap": 119
+              }
+            },
+            "y+2": {
+              "passed": false,
+              "good": 470,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 162,
+                "node": 1961,
+                "time_ps": 163773.659072,
+                "margin_ps": -5.73755,
+                "word": 18222307170241490486,
+                "expected": 330890997879,
+                "observed": 330890997879,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 678.248924,
+                "overlap": -26.649554,
+                "recovery": 472.623578,
+                "output_gap": 703.144024,
+                "phase": 277.150816,
+                "rx_width": 13.295399,
+                "rx_gap": 620.966365,
+                "setup": 194.436845,
+                "hold": 494.804371,
+                "input_width": 43.00531
+              },
+              "latency_ps": [
+                1123.76418,
+                1309.182964
+              ],
+              "phase_ps": [
+                -222.849184,
+                -7.846249
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 21670,
+              "fast_width_ps": [
+                245.28667,
+                255.724175
+              ],
+              "fast_gap_ps": 744.275825,
+              "tx_width_ps": [
+                172.375,
+                177.625
+              ],
+              "skew_ps": [
+                -23.928906,
+                23.105887
+              ],
+              "errors": {
+                "overlap": 46
+              }
+            },
+            "split-2": {
+              "passed": false,
+              "good": 448,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 145,
+                "node": 1960,
+                "time_ps": 146791.91191,
+                "margin_ps": -3.395168,
+                "word": 12297829381041378645,
+                "expected": 214958285000,
+                "observed": 214958285000,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 675.209733,
+                "overlap": -28.597458,
+                "recovery": 479.303287,
+                "output_gap": 702.068672,
+                "phase": 273.348449,
+                "rx_width": 13.27508,
+                "rx_gap": 627.340355,
+                "setup": 183.122553,
+                "hold": 487.221033,
+                "input_width": 42.67508
+              },
+              "latency_ps": [
+                1106.660663,
+                1309.917077
+              ],
+              "phase_ps": [
+                -226.651551,
+                -2.56383
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 21731,
+              "fast_width_ps": [
+                244.04156,
+                256.9839
+              ],
+              "fast_gap_ps": 743.0161,
+              "tx_width_ps": [
+                171.5,
+                178.5
+              ],
+              "skew_ps": [
+                -31.30166,
+                31.30166
+              ],
+              "errors": {
+                "overlap": 79
+              }
+            },
+            "split+2": {
+              "passed": false,
+              "good": 445,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 145,
+                "node": 1962,
+                "time_ps": 146791.920391,
+                "margin_ps": -3.386694,
+                "word": 12297829381041378645,
+                "expected": 214958285000,
+                "observed": 214958285000,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 671.024582,
+                "overlap": -29.198113,
+                "recovery": 467.897421,
+                "output_gap": 694.535569,
+                "phase": 273.947015,
+                "rx_width": 13.27508,
+                "rx_gap": 616.396526,
+                "setup": 184.983762,
+                "hold": 487.066281,
+                "input_width": 42.67508
+              },
+              "latency_ps": [
+                1117.586651,
+                1319.136608
+              ],
+              "phase_ps": [
+                -226.052985,
+                -2.56383
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 21678,
+              "fast_width_ps": [
+                244.04156,
+                256.9839
+              ],
+              "fast_gap_ps": 743.0161,
+              "tx_width_ps": [
+                171.5,
+                178.5
+              ],
+              "skew_ps": [
+                -31.30166,
+                31.30166
+              ],
+              "errors": {
+                "overlap": 82
+              }
+            },
+            "common-5": {
+              "passed": false,
+              "good": 472,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 162,
+                "node": 1961,
+                "time_ps": 163705.875045,
+                "margin_ps": -7.936728,
+                "word": 18222307170241490486,
+                "expected": 330890997879,
+                "observed": 330890997879,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 692.336243,
+                "overlap": -19.151618,
+                "recovery": 502.21131,
+                "output_gap": 716.535862,
+                "phase": 283.17955,
+                "rx_width": 12.8687,
+                "rx_gap": 640.611935,
+                "setup": 311.973555,
+                "hold": 435.995999,
+                "input_width": 41.3687
+              },
+              "latency_ps": [
+                1077.826924,
+                1215.85737
+              ],
+              "phase_ps": [
+                -216.82045,
+                -13.226924
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 15327,
+              "fast_width_ps": [
+                236.5709,
+                239.34775
+              ],
+              "fast_gap_ps": 760.65225,
+              "tx_width_ps": [
+                166.25,
+                166.25
+              ],
+              "skew_ps": [
+                -78.254151,
+                -10.375925
+              ],
+              "errors": {
+                "overlap": 43
+              }
+            },
+            "common+5": {
+              "passed": false,
+              "good": 432,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 145,
+                "node": 1960,
+                "time_ps": 146837.729209,
+                "margin_ps": -4.012276,
+                "word": 12297829381041378645,
+                "expected": 214958285000,
+                "observed": 214958285000,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 660.732764,
+                "overlap": -29.870566,
+                "recovery": 451.875842,
+                "output_gap": 685.111579,
+                "phase": 268.126339,
+                "rx_width": 14.138616,
+                "rx_gap": 604.705544,
+                "setup": 127.830308,
+                "hold": 594.92189,
+                "input_width": 45.7233
+              },
+              "latency_ps": [
+                1199.050965,
+                1350.298767
+              ],
+              "phase_ps": [
+                -231.873661,
+                -14.619076
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 28218,
+              "fast_width_ps": [
+                261.4731,
+                264.54225
+              ],
+              "fast_gap_ps": 735.45775,
+              "tx_width_ps": [
+                183.75,
+                183.75
+              ],
+              "skew_ps": [
+                10.375925,
+                78.254151
+              ],
+              "errors": {
+                "overlap": 114
+              }
+            },
+            "differential-5": {
+              "passed": false,
+              "good": 248,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 91,
+                "node": 1960,
+                "time_ps": 92757.348363,
+                "margin_ps": -5.252207,
+                "word": 18446744073709549567,
+                "expected": 967312159500,
+                "observed": 967312159500,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 668.938667,
+                "overlap": -44.838487,
+                "recovery": 487.244327,
+                "output_gap": 703.61673,
+                "phase": 178.536141,
+                "rx_width": 10.930434,
+                "rx_gap": 625.58068,
+                "setup": 230.634126,
+                "hold": 487.860891,
+                "input_width": 39.430434
+              },
+              "latency_ps": [
+                1108.939966,
+                1276.444949
+              ],
+              "phase_ps": [
+                -321.463859,
+                -21.569076
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 129004,
+              "fast_width_ps": [
+                261.4731,
+                264.54225
+              ],
+              "fast_gap_ps": 735.45775,
+              "tx_width_ps": [
+                183.75,
+                183.75
+              ],
+              "skew_ps": [
+                10.375925,
+                78.254151
+              ],
+              "errors": {
+                "overlap": 547
+              }
+            },
+            "differential+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 720.85412,
+                "overlap": 27.751734,
+                "recovery": 503.285485,
+                "output_gap": 732.003493,
+                "phase": 359.10577,
+                "rx_width": 28.018134,
+                "rx_gap": 655.810073,
+                "setup": 255.072773,
+                "hold": 525.966839,
+                "input_width": 60.140853
+              },
+              "latency_ps": [
+                1150.847764,
+                1243.808152
+              ],
+              "phase_ps": [
+                -140.89423,
+                -6.276924
+              ],
+              "capture_phase_ps": [
+                -255.072773,
+                525.966839
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                236.5709,
+                239.34775
+              ],
+              "fast_gap_ps": 760.65225,
+              "tx_width_ps": [
+                166.25,
+                166.25
+              ],
+              "skew_ps": [
+                -78.254151,
+                -10.375925
+              ],
+              "errors": {}
+            },
+            "x-5": {
+              "passed": false,
+              "good": 486,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 162,
+                "node": 1961,
+                "time_ps": 163788.561222,
+                "margin_ps": -5.06274,
+                "word": 18222307170241490486,
+                "expected": 330890997879,
+                "observed": 330890997879,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 687.613936,
+                "overlap": -16.578363,
+                "recovery": 499.359276,
+                "output_gap": 713.661605,
+                "phase": 289.974878,
+                "rx_width": 13.981583,
+                "rx_gap": 640.283433,
+                "setup": 228.955868,
+                "hold": 519.610941,
+                "input_width": 42.473506
+              },
+              "latency_ps": [
+                1134.509512,
+                1271.942703
+              ],
+              "phase_ps": [
+                -210.025122,
+                -13.391699
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 11325,
+              "fast_width_ps": [
+                236.890391,
+                257.120808
+              ],
+              "fast_gap_ps": 742.879192,
+              "tx_width_ps": [
+                181.967593,
+                181.967593
+              ],
+              "skew_ps": [
+                -2.057103,
+                19.446522
+              ],
+              "errors": {
+                "overlap": 27
+              }
+            },
+            "x+5": {
+              "passed": false,
+              "good": 409,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 145,
+                "node": 1960,
+                "time_ps": 146753.438692,
+                "margin_ps": -2.153711,
+                "word": 12297829381041378645,
+                "expected": 214958285000,
+                "observed": 214958285000,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 665.892737,
+                "overlap": -32.085841,
+                "recovery": 457.992171,
+                "output_gap": 688.873823,
+                "phase": 264.316102,
+                "rx_width": 12.588354,
+                "rx_gap": 608.241932,
+                "setup": 211.278197,
+                "hold": 514.292039,
+                "input_width": 43.194444
+              },
+              "latency_ps": [
+                1145.353468,
+                1293.783232
+              ],
+              "phase_ps": [
+                -235.683898,
+                -14.454301
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 34168,
+              "fast_width_ps": [
+                241.136303,
+                262.162769
+              ],
+              "fast_gap_ps": 737.837231,
+              "tx_width_ps": [
+                168.032407,
+                168.032407
+              ],
+              "skew_ps": [
+                -19.446522,
+                2.057103
+              ],
+              "errors": {
+                "overlap": 145
+              }
+            },
+            "y-5": {
+              "passed": false,
+              "good": 391,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 145,
+                "node": 1960,
+                "time_ps": 146821.419361,
+                "margin_ps": -7.47976,
+                "word": 12297829381041378645,
+                "expected": 214958285000,
+                "observed": 214958285000,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 666.555389,
+                "overlap": -38.320744,
+                "recovery": 472.846715,
+                "output_gap": 690.489595,
+                "phase": 268.632491,
+                "rx_width": 12.885632,
+                "rx_gap": 624.878111,
+                "setup": 147.618545,
+                "hold": 455.128369,
+                "input_width": 41.350525
+              },
+              "latency_ps": [
+                1070.658847,
+                1334.538425
+              ],
+              "phase_ps": [
+                -231.367509,
+                1.254659
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 23097,
+              "fast_width_ps": [
+                239.683675,
+                261.392938
+              ],
+              "fast_gap_ps": 738.607062,
+              "tx_width_ps": [
+                168.4375,
+                181.5625
+              ],
+              "skew_ps": [
+                -57.764717,
+                59.822264
+              ],
+              "errors": {
+                "overlap": 163
+              }
+            },
+            "y+5": {
+              "passed": false,
+              "good": 489,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 162,
+                "node": 1961,
+                "time_ps": 163759.750832,
+                "margin_ps": -0.229359,
+                "word": 18222307170241490486,
+                "expected": 330890997879,
+                "observed": 330890997879,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 678.156658,
+                "overlap": -21.936017,
+                "recovery": 463.100778,
+                "output_gap": 703.338208,
+                "phase": 276.006285,
+                "rx_width": 12.919497,
+                "rx_gap": 615.519414,
+                "setup": 153.560916,
+                "hold": 461.533272,
+                "input_width": 42.256681
+              },
+              "latency_ps": [
+                1099.462794,
+                1351.018606
+              ],
+              "phase_ps": [
+                -223.993715,
+                1.268878
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 19254,
+              "fast_width_ps": [
+                239.683675,
+                261.392938
+              ],
+              "fast_gap_ps": 738.607062,
+              "tx_width_ps": [
+                168.4375,
+                181.5625
+              ],
+              "skew_ps": [
+                -59.822264,
+                57.764717
+              ],
+              "errors": {
+                "overlap": 24
+              }
+            },
+            "split-5": {
+              "passed": false,
+              "good": 446,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 145,
+                "node": 1960,
+                "time_ps": 146837.573044,
+                "margin_ps": -4.209104,
+                "word": 12297829381041378645,
+                "expected": 214958285000,
+                "observed": 214958285000,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 664.324841,
+                "overlap": -30.289409,
+                "recovery": 463.083654,
+                "output_gap": 692.821314,
+                "phase": 267.335879,
+                "rx_width": 12.8687,
+                "rx_gap": 615.41826,
+                "setup": 127.943109,
+                "hold": 441.002364,
+                "input_width": 41.3687
+              },
+              "latency_ps": [
+                1055.131439,
+                1350.185966
+              ],
+              "phase_ps": [
+                -232.664121,
+                14.474926
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 20484,
+              "fast_width_ps": [
+                236.5709,
+                264.54225
+              ],
+              "fast_gap_ps": 735.45775,
+              "tx_width_ps": [
+                166.25,
+                183.75
+              ],
+              "skew_ps": [
+                -78.254151,
+                78.254151
+              ],
+              "errors": {
+                "overlap": 83
+              }
+            },
+            "split+5": {
+              "passed": false,
+              "good": 455,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 145,
+                "node": 1962,
+                "time_ps": 146837.600817,
+                "margin_ps": -4.177246,
+                "word": 12297829381041378645,
+                "expected": 214958285000,
+                "observed": 214958285000,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 660.080755,
+                "overlap": -28.762069,
+                "recovery": 451.581051,
+                "output_gap": 684.863089,
+                "phase": 268.091918,
+                "rx_width": 12.8687,
+                "rx_gap": 604.395127,
+                "setup": 129.899906,
+                "hold": 440.698223,
+                "input_width": 41.3687
+              },
+              "latency_ps": [
+                1082.529148,
+                1375.931019
+              ],
+              "phase_ps": [
+                -231.908082,
+                14.474926
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 20474,
+              "fast_width_ps": [
+                236.5709,
+                264.54225
+              ],
+              "fast_gap_ps": 735.45775,
+              "tx_width_ps": [
+                166.25,
+                183.75
+              ],
+              "skew_ps": [
+                -78.254151,
+                78.254151
+              ],
+              "errors": {
+                "overlap": 69
+              }
+            }
+          },
+          "independent": [
+            0,
+            99,
+            0,
+            0,
+            111,
+            0,
+            0,
+            0,
+            0,
+            86,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            82,
+            0,
+            0,
+            0,
+            87,
+            0,
+            0,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            83
+          ]
+        },
+        "grouped_faster": {
+          "period_ps": 1000,
+          "runs": {
+            "nominal": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 711.256517,
+                "overlap": 13.644834,
+                "recovery": 508.948433,
+                "output_gap": 730.447419,
+                "phase": 336.802512,
+                "rx_width": 25.46254,
+                "rx_gap": 653.355586,
+                "setup": 274.347475,
+                "hold": 494.898729,
+                "input_width": 56.668287
+              },
+              "latency_ps": [
+                1117.878729,
+                1228.632525
+              ],
+              "phase_ps": [
+                -163.197488,
+                -13.929
+              ],
+              "capture_phase_ps": [
+                -274.347475,
+                494.898729
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                232.989,
+                242.018
+              ],
+              "fast_gap_ps": 757.982,
+              "tx_width_ps": [
+                175.0,
+                175.0
+              ],
+              "skew_ps": [
+                0.0,
+                0.0
+              ],
+              "errors": {}
+            },
+            "common-2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 717.097322,
+                "overlap": 13.169186,
+                "recovery": 518.851379,
+                "output_gap": 735.926406,
+                "phase": 339.173754,
+                "rx_width": 25.080549,
+                "rx_gap": 660.380615,
+                "setup": 309.765339,
+                "hold": 464.115826,
+                "input_width": 55.632233
+              },
+              "latency_ps": [
+                1094.636186,
+                1203.155021
+              ],
+              "phase_ps": [
+                -160.826246,
+                -13.650475
+              ],
+              "capture_phase_ps": [
+                -309.765339,
+                464.115826
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                228.32922,
+                237.17764
+              ],
+              "fast_gap_ps": 762.82236,
+              "tx_width_ps": [
+                171.5,
+                171.5
+              ],
+              "skew_ps": [
+                -29.734405,
+                -4.15036
+              ],
+              "errors": {}
+            },
+            "common+2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 705.384581,
+                "overlap": 14.130646,
+                "recovery": 499.041141,
+                "output_gap": 724.963643,
+                "phase": 334.395598,
+                "rx_width": 25.837345,
+                "rx_gap": 646.325794,
+                "setup": 238.932826,
+                "hold": 525.645526,
+                "input_width": 57.698271
+              },
+              "latency_ps": [
+                1141.085166,
+                1254.106814
+              ],
+              "phase_ps": [
+                -165.604402,
+                -14.207525
+              ],
+              "capture_phase_ps": [
+                -238.932826,
+                525.645526
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                237.64878,
+                246.85836
+              ],
+              "fast_gap_ps": 753.14164,
+              "tx_width_ps": [
+                178.5,
+                178.5
+              ],
+              "skew_ps": [
+                4.15036,
+                29.734405
+              ],
+              "errors": {}
+            },
+            "differential-2": {
+              "passed": false,
+              "good": 508,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 208,
+                "node": 1962,
+                "time_ps": 209747.213697,
+                "margin_ps": -4.758128,
+                "word": 1952442067763088745,
+                "expected": 176347645176,
+                "observed": 176347645176,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 692.171478,
+                "overlap": -5.283886,
+                "recovery": 495.248926,
+                "output_gap": 716.146459,
+                "phase": 299.778319,
+                "rx_width": 13.27508,
+                "rx_gap": 639.033782,
+                "setup": 260.93281,
+                "hold": 487.451563,
+                "input_width": 51.58426
+              },
+              "latency_ps": [
+                1109.671203,
+                1243.68683
+              ],
+              "phase_ps": [
+                -200.221681,
+                -16.987525
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 4149,
+              "fast_width_ps": [
+                237.64878,
+                246.85836
+              ],
+              "fast_gap_ps": 753.14164,
+              "tx_width_ps": [
+                178.5,
+                178.5
+              ],
+              "skew_ps": [
+                4.15036,
+                29.734405
+              ],
+              "errors": {
+                "overlap": 4
+              }
+            },
+            "differential+2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 733.037699,
+                "overlap": 29.909514,
+                "recovery": 522.368335,
+                "output_gap": 743.34644,
+                "phase": 369.142387,
+                "rx_width": 27.778245,
+                "rx_gap": 670.741181,
+                "setup": 291.869141,
+                "hold": 501.040706,
+                "input_width": 58.422541
+              },
+              "latency_ps": [
+                1124.781066,
+                1209.471219
+              ],
+              "phase_ps": [
+                -130.857613,
+                -10.870475
+              ],
+              "capture_phase_ps": [
+                -291.869141,
+                501.040706
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                228.32922,
+                237.17764
+              ],
+              "fast_gap_ps": 762.82236,
+              "tx_width_ps": [
+                171.5,
+                171.5
+              ],
+              "skew_ps": [
+                -29.734405,
+                -4.15036
+              ],
+              "errors": {}
+            },
+            "x-2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 717.543251,
+                "overlap": 15.416281,
+                "recovery": 519.169071,
+                "output_gap": 736.294073,
+                "phase": 342.6441,
+                "rx_width": 25.752737,
+                "rx_gap": 661.707192,
+                "setup": 279.352556,
+                "hold": 496.973349,
+                "input_width": 56.318709
+              },
+              "latency_ps": [
+                1116.720786,
+                1222.794882
+              ],
+              "phase_ps": [
+                -157.3559,
+                -13.716559
+              ],
+              "capture_phase_ps": [
+                -279.352556,
+                496.973349
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                228.432771,
+                245.083561
+              ],
+              "fast_gap_ps": 754.916439,
+              "tx_width_ps": [
+                177.787037,
+                177.787037
+              ],
+              "skew_ps": [
+                -0.596444,
+                7.616651
+              ],
+              "errors": {}
+            },
+            "x+2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 704.858027,
+                "overlap": 11.862531,
+                "recovery": 498.618295,
+                "output_gap": 724.502059,
+                "phase": 330.865438,
+                "rx_width": 25.156364,
+                "rx_gap": 644.889039,
+                "setup": 269.36792,
+                "hold": 492.727659,
+                "input_width": 56.55921
+              },
+              "latency_ps": [
+                1118.940221,
+                1234.444642
+              ],
+              "phase_ps": [
+                -169.134562,
+                -14.141441
+              ],
+              "capture_phase_ps": [
+                -269.36792,
+                492.727659
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                230.771282,
+                239.200419
+              ],
+              "fast_gap_ps": 760.798581,
+              "tx_width_ps": [
+                172.212963,
+                172.212963
+              ],
+              "skew_ps": [
+                -7.616651,
+                0.596444
+              ],
+              "errors": {}
+            },
+            "y-2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 707.437757,
+                "overlap": 12.070073,
+                "recovery": 508.590501,
+                "output_gap": 729.368355,
+                "phase": 333.337224,
+                "rx_width": 25.009022,
+                "rx_gap": 653.951873,
+                "setup": 248.183067,
+                "hold": 470.429976,
+                "input_width": 55.702898
+              },
+              "latency_ps": [
+                1090.430176,
+                1247.557134
+              ],
+              "phase_ps": [
+                -166.662776,
+                -7.857878
+              ],
+              "capture_phase_ps": [
+                -248.183067,
+                470.429976
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                229.494165,
+                245.64827
+              ],
+              "fast_gap_ps": 754.35173,
+              "tx_width_ps": [
+                172.375,
+                177.625
+              ],
+              "skew_ps": [
+                -21.930444,
+                22.753465
+              ],
+              "errors": {}
+            },
+            "y+2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 710.954711,
+                "overlap": 15.570762,
+                "recovery": 501.861631,
+                "output_gap": 728.955686,
+                "phase": 336.897155,
+                "rx_width": 25.409583,
+                "rx_gap": 649.018129,
+                "setup": 249.913495,
+                "hold": 474.39769,
+                "input_width": 56.119734
+              },
+              "latency_ps": [
+                1103.357489,
+                1253.706305
+              ],
+              "phase_ps": [
+                -163.102845,
+                -7.852187
+              ],
+              "capture_phase_ps": [
+                -249.913495,
+                474.39769
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                229.494165,
+                245.64827
+              ],
+              "fast_gap_ps": 754.35173,
+              "tx_width_ps": [
+                172.375,
+                177.625
+              ],
+              "skew_ps": [
+                -22.753465,
+                21.930444
+              ],
+              "errors": {}
+            },
+            "split-2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 706.921269,
+                "overlap": 14.052212,
+                "recovery": 504.172082,
+                "output_gap": 729.008172,
+                "phase": 334.139426,
+                "rx_width": 25.1633,
+                "rx_gap": 651.540748,
+                "setup": 238.938976,
+                "hold": 465.662726,
+                "input_width": 55.708837
+              },
+              "latency_ps": [
+                1085.102366,
+                1254.100664
+              ],
+              "phase_ps": [
+                -165.860574,
+                -2.569755
+              ],
+              "capture_phase_ps": [
+                -238.938976,
+                465.662726
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                228.32922,
+                246.85836
+              ],
+              "fast_gap_ps": 753.14164,
+              "tx_width_ps": [
+                171.5,
+                178.5
+              ],
+              "skew_ps": [
+                -29.734405,
+                29.734405
+              ],
+              "errors": {}
+            },
+            "split+2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 705.116705,
+                "overlap": 13.667085,
+                "recovery": 498.930774,
+                "output_gap": 724.857356,
+                "phase": 334.588503,
+                "rx_width": 25.150821,
+                "rx_gap": 646.213278,
+                "setup": 240.966955,
+                "hold": 465.429459,
+                "input_width": 55.711092
+              },
+              "latency_ps": [
+                1095.949819,
+                1263.153405
+              ],
+              "phase_ps": [
+                -165.411497,
+                -2.569755
+              ],
+              "capture_phase_ps": [
+                -240.966955,
+                465.429459
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                228.32922,
+                246.85836
+              ],
+              "fast_gap_ps": 753.14164,
+              "tx_width_ps": [
+                171.5,
+                178.5
+              ],
+              "skew_ps": [
+                -29.734405,
+                29.734405
+              ],
+              "errors": {}
+            },
+            "common-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 725.811003,
+                "overlap": 12.490034,
+                "recovery": 533.722681,
+                "output_gap": 744.159874,
+                "phase": 342.739753,
+                "rx_width": 24.498298,
+                "rx_gap": 670.934843,
+                "setup": 362.893547,
+                "hold": 417.95005,
+                "input_width": 54.072134
+              },
+              "latency_ps": [
+                1059.78095,
+                1164.937353
+              ],
+              "phase_ps": [
+                -157.260247,
+                -13.232688
+              ],
+              "capture_phase_ps": [
+                -362.893547,
+                417.95005
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                221.33955,
+                229.9171
+              ],
+              "fast_gap_ps": 770.0829,
+              "tx_width_ps": [
+                166.25,
+                166.25
+              ],
+              "skew_ps": [
+                -74.336012,
+                -10.3759
+              ],
+              "errors": {}
+            },
+            "common+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 696.549532,
+                "overlap": 14.887397,
+                "recovery": 484.141993,
+                "output_gap": 716.699188,
+                "phase": 330.790299,
+                "rx_width": 26.389957,
+                "rx_gap": 635.741891,
+                "setup": 185.816807,
+                "hold": 571.770213,
+                "input_width": 59.227134
+              },
+              "latency_ps": [
+                1175.899313,
+                1292.312293
+              ],
+              "phase_ps": [
+                -169.209701,
+                -14.625312
+              ],
+              "capture_phase_ps": [
+                -185.816807,
+                571.770213
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                244.63845,
+                254.1189
+              ],
+              "fast_gap_ps": 745.8811,
+              "tx_width_ps": [
+                183.75,
+                183.75
+              ],
+              "skew_ps": [
+                10.3759,
+                74.336012
+              ],
+              "errors": {}
+            },
+            "differential-5": {
+              "passed": false,
+              "good": 346,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 145,
+                "node": 1960,
+                "time_ps": 146736.120545,
+                "margin_ps": -8.189432,
+                "word": 12297829381041378645,
+                "expected": 214958285000,
+                "observed": 214958285000,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 680.263757,
+                "overlap": -37.482458,
+                "recovery": 493.933628,
+                "output_gap": 709.140794,
+                "phase": 251.994248,
+                "rx_width": 11.98026,
+                "rx_gap": 631.179522,
+                "setup": 256.568007,
+                "hold": 479.02786,
+                "input_width": 39.948828
+              },
+              "latency_ps": [
+                1100.10696,
+                1250.511093
+              ],
+              "phase_ps": [
+                -248.005752,
+                -21.575312
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 47706,
+              "fast_width_ps": [
+                244.63845,
+                254.1189
+              ],
+              "fast_gap_ps": 745.8811,
+              "tx_width_ps": [
+                183.75,
+                183.75
+              ],
+              "skew_ps": [
+                10.3759,
+                74.336012
+              ],
+              "errors": {
+                "overlap": 255
+              }
+            },
+            "differential+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 755.097108,
+                "overlap": 48.722259,
+                "recovery": 536.305921,
+                "output_gap": 759.493166,
+                "phase": 410.395581,
+                "rx_width": 28.647395,
+                "rx_gap": 689.821319,
+                "setup": 320.248465,
+                "hold": 502.04158,
+                "input_width": 60.230451
+              },
+              "latency_ps": [
+                1126.92248,
+                1178.632435
+              ],
+              "phase_ps": [
+                -89.604419,
+                -6.282688
+              ],
+              "capture_phase_ps": [
+                -320.248465,
+                502.04158
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                221.33955,
+                229.9171
+              ],
+              "fast_gap_ps": 770.0829,
+              "tx_width_ps": [
+                166.25,
+                166.25
+              ],
+              "skew_ps": [
+                -74.336012,
+                -10.3759
+              ],
+              "errors": {}
+            },
+            "x-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 726.811995,
+                "overlap": 18.016703,
+                "recovery": 534.624461,
+                "output_gap": 745.287482,
+                "phase": 351.276361,
+                "rx_width": 26.161208,
+                "rx_gap": 674.31427,
+                "setup": 286.800079,
+                "hold": 499.953536,
+                "input_width": 55.708668
+              },
+              "latency_ps": [
+                1114.852131,
+                1214.098516
+              ],
+              "phase_ps": [
+                -148.723639,
+                -13.397899
+              ],
+              "capture_phase_ps": [
+                -286.800079,
+                499.953536
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                221.598427,
+                249.681903
+              ],
+              "fast_gap_ps": 750.318097,
+              "tx_width_ps": [
+                181.967593,
+                181.967593
+              ],
+              "skew_ps": [
+                -1.49111,
+                19.041628
+              ],
+              "errors": {}
+            },
+            "x+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 695.274525,
+                "overlap": 9.261541,
+                "recovery": 483.529978,
+                "output_gap": 715.801709,
+                "phase": 321.903248,
+                "rx_width": 24.673551,
+                "rx_gap": 632.529353,
+                "setup": 261.97922,
+                "hold": 489.413052,
+                "input_width": 55.344232
+              },
+              "latency_ps": [
+                1120.474458,
+                1243.082186
+              ],
+              "phase_ps": [
+                -178.096752,
+                -14.460101
+              ],
+              "capture_phase_ps": [
+                -261.97922,
+                489.413052
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                227.117706,
+                244.928048
+              ],
+              "fast_gap_ps": 755.070952,
+              "tx_width_ps": [
+                168.032407,
+                168.032407
+              ],
+              "skew_ps": [
+                -19.041628,
+                1.49111
+              ],
+              "errors": {}
+            },
+            "y-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 694.606553,
+                "overlap": 9.755243,
+                "recovery": 496.023143,
+                "output_gap": 721.541029,
+                "phase": 327.552637,
+                "rx_width": 24.297897,
+                "rx_gap": 643.713904,
+                "setup": 208.904365,
+                "hold": 433.194408,
+                "input_width": 54.018553
+              },
+              "latency_ps": [
+                1048.724909,
+                1275.906575
+              ],
+              "phase_ps": [
+                -172.447363,
+                1.248805
+              ],
+              "capture_phase_ps": [
+                -208.904365,
+                433.194408
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                224.251913,
+                251.093675
+              ],
+              "fast_gap_ps": 748.906325,
+              "tx_width_ps": [
+                168.4375,
+                181.5625
+              ],
+              "skew_ps": [
+                -54.826111,
+                56.883662
+              ],
+              "errors": {}
+            },
+            "y+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 710.403871,
+                "overlap": 18.445533,
+                "recovery": 491.477171,
+                "output_gap": 726.965526,
+                "phase": 334.239465,
+                "rx_width": 25.192555,
+                "rx_gap": 642.755423,
+                "setup": 209.458172,
+                "hold": 441.217579,
+                "input_width": 53.511067
+              },
+              "latency_ps": [
+                1079.147078,
+                1295.121327
+              ],
+              "phase_ps": [
+                -165.760535,
+                1.263033
+              ],
+              "capture_phase_ps": [
+                -209.458172,
+                441.217579
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                224.251913,
+                251.093675
+              ],
+              "fast_gap_ps": 748.906325,
+              "tx_width_ps": [
+                168.4375,
+                181.5625
+              ],
+              "skew_ps": [
+                -56.883662,
+                54.826111
+              ],
+              "errors": {}
+            },
+            "split-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 697.668095,
+                "overlap": 14.685711,
+                "recovery": 489.343514,
+                "output_gap": 720.53827,
+                "phase": 330.143794,
+                "rx_width": 24.677966,
+                "rx_gap": 641.027362,
+                "setup": 185.834102,
+                "hold": 421.41438,
+                "input_width": 54.251473
+              },
+              "latency_ps": [
+                1035.54348,
+                1292.294998
+              ],
+              "phase_ps": [
+                -169.856206,
+                14.469112
+              ],
+              "capture_phase_ps": [
+                -185.834102,
+                421.41438
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                221.33955,
+                254.1189
+              ],
+              "fast_gap_ps": 745.8811,
+              "tx_width_ps": [
+                166.25,
+                183.75
+              ],
+              "skew_ps": [
+                -74.336012,
+                74.336012
+              ],
+              "errors": {}
+            },
+            "split+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 695.865265,
+                "overlap": 13.858585,
+                "recovery": 483.832028,
+                "output_gap": 716.399453,
+                "phase": 330.713108,
+                "rx_width": 24.669737,
+                "rx_gap": 635.426476,
+                "setup": 187.900483,
+                "hold": 421.255717,
+                "input_width": 54.248536
+              },
+              "latency_ps": [
+                1063.086617,
+                1317.930417
+              ],
+              "phase_ps": [
+                -169.286892,
+                14.469112
+              ],
+              "capture_phase_ps": [
+                -187.900483,
+                421.255717
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                221.33955,
+                254.1189
+              ],
+              "fast_gap_ps": 745.8811,
+              "tx_width_ps": [
+                166.25,
+                183.75
+              ],
+              "skew_ps": [
+                -74.336012,
+                74.336012
+              ],
+              "errors": {}
+            }
+          },
+          "independent": [
+            0,
+            null,
+            335,
+            87,
+            231,
+            103,
+            null,
+            0,
+            167,
+            168,
+            0,
+            145,
+            440,
+            null,
+            163,
+            189,
+            95,
+            167,
+            0,
+            0,
+            164,
+            null,
+            299,
+            null,
+            210,
+            181,
+            168,
+            163,
+            96,
+            0,
+            80,
+            99
+          ]
+        }
+      }
+    },
+    "ff": {
+      "sha256": {
+        "graph": "d302b92379d1992ff05e3b419752334d6466ea3eb3ac7b350c3f5a36724034cd",
+        "cells": "75daa93190d0435e1685a150db94d223b09c841283dd8607cb4c87e5fe78f032",
+        "io": "21b606a70987a7b69961ed669f203c2fb4edc78e3b70882e91f57c1a22df1b0e",
+        "short": "9a33b3de7fddeb3a718a13457bb066e0a5f76a503d9c508e23cf8e84081d52de",
+        "faster": "d1a83ad71d24df0837aca6e542403f44fa4dfbb3058093bd4d8a5cbcf89daf33"
+      },
+      "variants": {
+        "grouped": {
+          "period_ps": 700,
+          "runs": {
+            "nominal": {
+              "passed": false,
+              "good": 162,
+              "first_error": {
+                "kind": "rx_width",
+                "check": "rx_width",
+                "launch": 80,
+                "node": 1960,
+                "time_ps": 57232.772055,
+                "margin_ps": -6.090962,
+                "word": 18446744073709551614,
+                "expected": 967312267125,
+                "observed": 967312267125,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 487.440421,
+                "overlap": -34.869313,
+                "recovery": 354.223779,
+                "output_gap": 504.035016,
+                "phase": 172.668414,
+                "rx_width": -6.090962,
+                "rx_gap": 434.769857,
+                "setup": 272.846668,
+                "hold": 239.446414,
+                "input_width": 13.819038
+              },
+              "latency_ps": [
+                701.489414,
+                809.196332
+              ],
+              "phase_ps": [
+                -177.331586,
+                -11.541
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 54797,
+              "fast_width_ps": [
+                158.313,
+                160.364
+              ],
+              "fast_gap_ps": 539.636,
+              "tx_width_ps": [
+                116.0,
+                116.0
+              ],
+              "skew_ps": [
+                0.0,
+                0.0
+              ],
+              "errors": {
+                "overlap": 625,
+                "rx_width": 158
+              }
+            },
+            "common-2": {
+              "passed": false,
+              "good": 172,
+              "first_error": {
+                "kind": "rx_width",
+                "check": "rx_width",
+                "launch": 80,
+                "node": 1960,
+                "time_ps": 57213.694641,
+                "margin_ps": -5.969143,
+                "word": 18446744073709551614,
+                "expected": 967312267125,
+                "observed": 967312267125,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 491.986011,
+                "overlap": -33.857382,
+                "recovery": 361.251703,
+                "output_gap": 508.047393,
+                "phase": 175.728053,
+                "rx_width": -5.969143,
+                "rx_gap": 440.184068,
+                "setup": 296.198152,
+                "hold": 220.170816,
+                "input_width": 13.542657
+              },
+              "latency_ps": [
+                686.972956,
+                792.203988
+              ],
+              "phase_ps": [
+                -174.271947,
+                -11.310263
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 51303,
+              "fast_width_ps": [
+                155.14674,
+                157.15672
+              ],
+              "fast_gap_ps": 542.84328,
+              "tx_width_ps": [
+                113.68,
+                113.68
+              ],
+              "skew_ps": [
+                -20.234797,
+                -2.71914
+              ],
+              "errors": {
+                "overlap": 599,
+                "rx_width": 141
+              }
+            },
+            "common+2": {
+              "passed": false,
+              "good": 123,
+              "first_error": {
+                "kind": "rx_width",
+                "check": "rx_width",
+                "launch": 1,
+                "node": 1960,
+                "time_ps": 1932.75047,
+                "margin_ps": -0.07929,
+                "word": 18446744073709551615,
+                "expected": 967312282500,
+                "observed": 967312282500,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 482.883024,
+                "overlap": -35.750477,
+                "recovery": 348.874776,
+                "output_gap": 501.702695,
+                "phase": 171.243625,
+                "rx_width": -6.212781,
+                "rx_gap": 431.034723,
+                "setup": 249.524021,
+                "hold": 260.356862,
+                "input_width": 14.095419
+              },
+              "latency_ps": [
+                717.640722,
+                826.159839
+              ],
+              "phase_ps": [
+                -178.756375,
+                -11.771737
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 58195,
+              "fast_width_ps": [
+                161.47926,
+                163.57128
+              ],
+              "fast_gap_ps": 536.42872,
+              "tx_width_ps": [
+                118.32,
+                118.32
+              ],
+              "skew_ps": [
+                2.71914,
+                20.234797
+              ],
+              "errors": {
+                "overlap": 627,
+                "rx_width": 346
+              }
+            },
+            "differential-2": {
+              "passed": false,
+              "good": 77,
+              "first_error": {
+                "kind": "rx_width",
+                "check": "rx_width",
+                "launch": 1,
+                "node": 1960,
+                "time_ps": 1907.855979,
+                "margin_ps": -0.542551,
+                "word": 18446744073709551615,
+                "expected": 967312282500,
+                "observed": 967312282500,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 488.245304,
+                "overlap": -36.713847,
+                "recovery": 360.439705,
+                "output_gap": 507.999304,
+                "phase": 148.041918,
+                "rx_width": -6.057343,
+                "rx_gap": 440.130431,
+                "setup": 279.871641,
+                "hold": 232.954275,
+                "input_width": 13.542657
+              },
+              "latency_ps": [
+                694.318135,
+                803.092219
+              ],
+              "phase_ps": [
+                -201.958082,
+                -13.451737
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 97545,
+              "fast_width_ps": [
+                161.47926,
+                163.57128
+              ],
+              "fast_gap_ps": 536.42872,
+              "tx_width_ps": [
+                118.32,
+                118.32
+              ],
+              "skew_ps": [
+                2.71914,
+                20.234797
+              ],
+              "errors": {
+                "overlap": 787,
+                "rx_width": 1077
+              }
+            },
+            "differential+2": {
+              "passed": false,
+              "good": 285,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 85,
+                "node": 1960,
+                "time_ps": 60703.428547,
+                "margin_ps": -0.358817,
+                "word": 18446744073709551583,
+                "expected": 967312251750,
+                "observed": 967312251750,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 490.016892,
+                "overlap": -30.434458,
+                "recovery": 353.021472,
+                "output_gap": 504.857458,
+                "phase": 197.470416,
+                "rx_width": -1.651141,
+                "rx_gap": 435.107503,
+                "setup": 271.661421,
+                "hold": 246.114058,
+                "input_width": 20.590315
+              },
+              "latency_ps": [
+                708.836198,
+                809.460719
+              ],
+              "phase_ps": [
+                -152.529584,
+                -9.630263
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 22261,
+              "fast_width_ps": [
+                155.14674,
+                157.15672
+              ],
+              "fast_gap_ps": 542.84328,
+              "tx_width_ps": [
+                113.68,
+                113.68
+              ],
+              "skew_ps": [
+                -20.234797,
+                -2.71914
+              ],
+              "errors": {
+                "overlap": 354,
+                "rx_width": 5
+              }
+            },
+            "x-2": {
+              "passed": false,
+              "good": 182,
+              "first_error": {
+                "kind": "rx_width",
+                "check": "rx_width",
+                "launch": 84,
+                "node": 1960,
+                "time_ps": 60032.215355,
+                "margin_ps": -5.722779,
+                "word": 18446744073709551599,
+                "expected": 967312267125,
+                "observed": 967312267125,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 489.747259,
+                "overlap": -34.229295,
+                "recovery": 359.543167,
+                "output_gap": 506.554944,
+                "phase": 177.127906,
+                "rx_width": -5.722779,
+                "rx_gap": 438.9679,
+                "setup": 274.136158,
+                "hold": 241.346195,
+                "input_width": 14.689251
+              },
+              "latency_ps": [
+                701.227785,
+                807.345432
+              ],
+              "phase_ps": [
+                -172.872094,
+                -11.445528
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 48440,
+              "fast_width_ps": [
+                155.443584,
+                161.669442
+              ],
+              "fast_gap_ps": 538.330558,
+              "tx_width_ps": [
+                117.847407,
+                117.847407
+              ],
+              "skew_ps": [
+                -0.609344,
+                5.01058
+              ],
+              "errors": {
+                "overlap": 602,
+                "rx_width": 116
+              }
+            },
+            "x+2": {
+              "passed": false,
+              "good": 118,
+              "first_error": {
+                "kind": "rx_width",
+                "check": "rx_width",
+                "launch": 1,
+                "node": 1960,
+                "time_ps": 1911.006929,
+                "margin_ps": -0.15062,
+                "word": 18446744073709551615,
+                "expected": 967312282500,
+                "observed": 967312282500,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 485.175481,
+                "overlap": -35.286439,
+                "recovery": 350.530441,
+                "output_gap": 503.143795,
+                "phase": 169.918332,
+                "rx_width": -6.459145,
+                "rx_gap": 432.198292,
+                "setup": 271.634038,
+                "hold": 239.256043,
+                "input_width": 13.885313
+              },
+              "latency_ps": [
+                703.460453,
+                810.970372
+              ],
+              "phase_ps": [
+                -180.081668,
+                -11.636472
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 60639,
+              "fast_width_ps": [
+                156.307702,
+                162.96546
+              ],
+              "fast_gap_ps": 537.03454,
+              "tx_width_ps": [
+                114.152593,
+                114.152593
+              ],
+              "skew_ps": [
+                -5.01058,
+                0.609344
+              ],
+              "errors": {
+                "overlap": 614,
+                "rx_width": 370
+              }
+            },
+            "y-2": {
+              "passed": false,
+              "good": 111,
+              "first_error": {
+                "kind": "rx_width",
+                "check": "rx_width",
+                "launch": 1,
+                "node": 1960,
+                "time_ps": 1928.072154,
+                "margin_ps": -0.582846,
+                "word": 18446744073709551615,
+                "expected": 967312282500,
+                "observed": 967312282500,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 484.959948,
+                "overlap": -37.395562,
+                "recovery": 357.891491,
+                "output_gap": 504.011022,
+                "phase": 171.050586,
+                "rx_width": -6.209736,
+                "rx_gap": 436.858213,
+                "setup": 254.683773,
+                "hold": 224.908051,
+                "input_width": 13.748376
+              },
+              "latency_ps": [
+                684.954078,
+                821.462254
+              ],
+              "phase_ps": [
+                -178.949414,
+                -7.613898
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 54072,
+              "fast_width_ps": [
+                155.938305,
+                162.76946
+              ],
+              "fast_gap_ps": 537.23054,
+              "tx_width_ps": [
+                114.26,
+                117.74
+              ],
+              "skew_ps": [
+                -14.928427,
+                15.478807
+              ],
+              "errors": {
+                "overlap": 704,
+                "rx_width": 284
+              }
+            },
+            "y+2": {
+              "passed": false,
+              "good": 180,
+              "first_error": {
+                "kind": "rx_width",
+                "check": "rx_width",
+                "launch": 80,
+                "node": 1961,
+                "time_ps": 57229.555083,
+                "margin_ps": -6.033098,
+                "word": 18446744073709551614,
+                "expected": 967312267125,
+                "observed": 967312267125,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 487.639517,
+                "overlap": -33.023449,
+                "recovery": 350.420332,
+                "output_gap": 503.905823,
+                "phase": 172.359235,
+                "rx_width": -6.154917,
+                "rx_gap": 432.543658,
+                "setup": 257.684615,
+                "hold": 227.676615,
+                "input_width": 13.8897
+              },
+              "latency_ps": [
+                693.516589,
+                825.686439
+              ],
+              "phase_ps": [
+                -177.640765,
+                -7.611039
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 53799,
+              "fast_width_ps": [
+                155.938305,
+                162.76946
+              ],
+              "fast_gap_ps": 537.23054,
+              "tx_width_ps": [
+                114.26,
+                117.74
+              ],
+              "skew_ps": [
+                -15.478807,
+                14.928427
+              ],
+              "errors": {
+                "overlap": 528,
+                "rx_width": 147
+              }
+            },
+            "split-2": {
+              "passed": false,
+              "good": 140,
+              "first_error": {
+                "kind": "rx_width",
+                "check": "rx_width",
+                "launch": 1,
+                "node": 1960,
+                "time_ps": 1932.433482,
+                "margin_ps": -0.089213,
+                "word": 18446744073709551615,
+                "expected": 967312282500,
+                "observed": 967312282500,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 484.612141,
+                "overlap": -35.209652,
+                "recovery": 359.173544,
+                "output_gap": 508.237952,
+                "phase": 171.057236,
+                "rx_width": -6.212781,
+                "rx_gap": 440.397009,
+                "setup": 251.343107,
+                "hold": 222.26148,
+                "input_width": 13.542657
+              },
+              "latency_ps": [
+                681.94534,
+                824.340753
+              ],
+              "phase_ps": [
+                -178.942764,
+                -4.191983
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 53593,
+              "fast_width_ps": [
+                155.14674,
+                163.57128
+              ],
+              "fast_gap_ps": 536.42872,
+              "tx_width_ps": [
+                113.68,
+                118.32
+              ],
+              "skew_ps": [
+                -20.234797,
+                20.234797
+              ],
+              "errors": {
+                "overlap": 603,
+                "rx_width": 231
+              }
+            },
+            "split+2": {
+              "passed": false,
+              "good": 133,
+              "first_error": {
+                "kind": "rx_width",
+                "check": "rx_width",
+                "launch": 1,
+                "node": 1962,
+                "time_ps": 1932.594971,
+                "margin_ps": -0.084107,
+                "word": 18446744073709551615,
+                "expected": 967312282500,
+                "observed": 967312282500,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 482.80665,
+                "overlap": -35.819773,
+                "recovery": 348.834211,
+                "output_gap": 501.665153,
+                "phase": 171.210843,
+                "rx_width": -6.212781,
+                "rx_gap": 430.994545,
+                "setup": 249.600872,
+                "hold": 221.758391,
+                "input_width": 14.095419
+              },
+              "latency_ps": [
+                688.560531,
+                833.201268
+              ],
+              "phase_ps": [
+                -178.789157,
+                -4.191983
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 53466,
+              "fast_width_ps": [
+                155.14674,
+                163.57128
+              ],
+              "fast_gap_ps": 536.42872,
+              "tx_width_ps": [
+                113.68,
+                118.32
+              ],
+              "skew_ps": [
+                -20.234797,
+                20.234797
+              ],
+              "errors": {
+                "overlap": 605,
+                "rx_width": 241
+              }
+            },
+            "common-5": {
+              "passed": false,
+              "good": 187,
+              "first_error": {
+                "kind": "rx_width",
+                "check": "rx_width",
+                "launch": 84,
+                "node": 1960,
+                "time_ps": 59981.811614,
+                "margin_ps": -5.786414,
+                "word": 18446744073709551599,
+                "expected": 967312267125,
+                "observed": 967312267125,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 498.816182,
+                "overlap": -32.446387,
+                "recovery": 371.791302,
+                "output_gap": 514.064564,
+                "phase": 180.339585,
+                "rx_width": -5.786414,
+                "rx_gap": 448.303228,
+                "setup": 331.198302,
+                "hold": 191.279492,
+                "input_width": 13.972635
+              },
+              "latency_ps": [
+                665.220342,
+                766.742548
+              ],
+              "phase_ps": [
+                -169.660415,
+                -10.964157
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 45488,
+              "fast_width_ps": [
+                150.39735,
+                152.3458
+              ],
+              "fast_gap_ps": 547.6542,
+              "tx_width_ps": [
+                110.2,
+                110.2
+              ],
+              "skew_ps": [
+                -50.586993,
+                -6.79785
+              ],
+              "errors": {
+                "overlap": 577,
+                "rx_width": 105
+              }
+            },
+            "common+5": {
+              "passed": false,
+              "good": 119,
+              "first_error": {
+                "kind": "rx_width",
+                "check": "rx_width",
+                "launch": 1,
+                "node": 1960,
+                "time_ps": 1960.699076,
+                "margin_ps": -0.277808,
+                "word": 18446744073709551615,
+                "expected": 967312282500,
+                "observed": 967312282500,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 477.982517,
+                "overlap": -36.792187,
+                "recovery": 338.338543,
+                "output_gap": 495.693888,
+                "phase": 166.817984,
+                "rx_width": -6.39551,
+                "rx_gap": 422.919615,
+                "setup": 214.599367,
+                "hold": 289.434077,
+                "input_width": 14.50999
+              },
+              "latency_ps": [
+                739.579227,
+                851.545783
+              ],
+              "phase_ps": [
+                -183.182016,
+                -12.117843
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 63309,
+              "fast_width_ps": [
+                166.22865,
+                168.3822
+              ],
+              "fast_gap_ps": 531.6178,
+              "tx_width_ps": [
+                121.8,
+                121.8
+              ],
+              "skew_ps": [
+                6.79785,
+                50.586993
+              ],
+              "errors": {
+                "overlap": 639,
+                "rx_width": 370
+              }
+            },
+            "differential-5": {
+              "passed": false,
+              "good": 72,
+              "first_error": {
+                "kind": "rx_width",
+                "check": "rx_width",
+                "launch": 1,
+                "node": 1960,
+                "time_ps": 1902.194796,
+                "margin_ps": -3.619475,
+                "word": 18446744073709551615,
+                "expected": 967312282500,
+                "observed": 967312282500,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 491.430341,
+                "overlap": -38.619796,
+                "recovery": 358.487443,
+                "output_gap": 502.610989,
+                "phase": 106.531596,
+                "rx_width": -5.871914,
+                "rx_gap": 446.802293,
+                "setup": 287.164298,
+                "hold": 218.645489,
+                "input_width": 13.128086
+              },
+              "latency_ps": [
+                678.990639,
+                797.180852
+              ],
+              "phase_ps": [
+                -243.468404,
+                -16.317843
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 176730,
+              "fast_width_ps": [
+                166.22865,
+                168.3822
+              ],
+              "fast_gap_ps": 531.6178,
+              "tx_width_ps": [
+                121.8,
+                121.8
+              ],
+              "skew_ps": [
+                6.79785,
+                50.586993
+              ],
+              "errors": {
+                "overlap": 1094,
+                "rx_width": 1422
+              }
+            },
+            "differential+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 501.026865,
+                "overlap": 0.941634,
+                "recovery": 361.046803,
+                "output_gap": 514.713292,
+                "phase": 229.351169,
+                "rx_width": 7.883231,
+                "rx_gap": 443.639629,
+                "setup": 281.833813,
+                "hold": 248.897035,
+                "input_width": 28.954781
+              },
+              "latency_ps": [
+                712.637885,
+                797.907037
+              ],
+              "phase_ps": [
+                -120.648831,
+                -6.764157
+              ],
+              "capture_phase_ps": [
+                -281.833813,
+                248.897035
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                150.39735,
+                152.3458
+              ],
+              "fast_gap_ps": 547.6542,
+              "tx_width_ps": [
+                110.2,
+                110.2
+              ],
+              "skew_ps": [
+                -50.586993,
+                -6.79785
+              ],
+              "errors": {}
+            },
+            "x-5": {
+              "passed": false,
+              "good": 195,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 85,
+                "node": 1960,
+                "time_ps": 60707.226169,
+                "margin_ps": -2.78333,
+                "word": 18446744073709551583,
+                "expected": 967312251750,
+                "observed": 967312251750,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 493.325085,
+                "overlap": -33.791391,
+                "recovery": 367.631339,
+                "output_gap": 510.401095,
+                "phase": 183.807727,
+                "rx_width": -4.713593,
+                "rx_gap": 445.376068,
+                "setup": 276.169937,
+                "hold": 244.18645,
+                "input_width": 13.928523
+              },
+              "latency_ps": [
+                700.825925,
+                804.469538
+              ],
+              "phase_ps": [
+                -166.192273,
+                -11.302319
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 41308,
+              "fast_width_ps": [
+                150.79296,
+                163.647104
+              ],
+              "fast_gap_ps": 536.352896,
+              "tx_width_ps": [
+                120.618519,
+                120.618519
+              ],
+              "skew_ps": [
+                -1.523361,
+                12.526451
+              ],
+              "errors": {
+                "overlap": 626,
+                "rx_width": 51
+              }
+            },
+            "x+5": {
+              "passed": false,
+              "good": 111,
+              "first_error": {
+                "kind": "rx_width",
+                "check": "rx_width",
+                "launch": 1,
+                "node": 1960,
+                "time_ps": 1907.20333,
+                "margin_ps": -0.877149,
+                "word": 18446744073709551615,
+                "expected": 967312282500,
+                "observed": 967312282500,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 483.635247,
+                "overlap": -35.709086,
+                "recovery": 342.475865,
+                "output_gap": 499.298638,
+                "phase": 163.279758,
+                "rx_width": -7.011419,
+                "rx_gap": 425.827336,
+                "setup": 270.272712,
+                "hold": 236.457035,
+                "input_width": 13.984725
+              },
+              "latency_ps": [
+                703.90356,
+                813.173813
+              ],
+              "phase_ps": [
+                -186.720242,
+                -11.779681
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 69290,
+              "fast_width_ps": [
+                153.299755,
+                166.867651
+              ],
+              "fast_gap_ps": 533.132349,
+              "tx_width_ps": [
+                111.381481,
+                111.381481
+              ],
+              "skew_ps": [
+                -12.526451,
+                1.523361
+              ],
+              "errors": {
+                "overlap": 598,
+                "rx_width": 506
+              }
+            },
+            "y-5": {
+              "passed": false,
+              "good": 105,
+              "first_error": {
+                "kind": "rx_width",
+                "check": "rx_width",
+                "launch": 1,
+                "node": 1960,
+                "time_ps": 1949.190052,
+                "margin_ps": -0.795356,
+                "word": 18446744073709551615,
+                "expected": 967312282500,
+                "observed": 967312282500,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 478.985642,
+                "overlap": -40.529333,
+                "recovery": 352.827838,
+                "output_gap": 501.927829,
+                "phase": 165.777344,
+                "rx_width": -6.387896,
+                "rx_gap": 440.160079,
+                "setup": 224.784703,
+                "hold": 202.161559,
+                "input_width": 13.642382
+              },
+              "latency_ps": [
+                659.212125,
+                842.515864
+              ],
+              "phase_ps": [
+                -184.222656,
+                -1.723245
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 53569,
+              "fast_width_ps": [
+                152.376262,
+                166.37765
+              ],
+              "fast_gap_ps": 533.62235,
+              "tx_width_ps": [
+                111.65,
+                120.35
+              ],
+              "skew_ps": [
+                -37.321067,
+                38.697018
+              ],
+              "errors": {
+                "overlap": 834,
+                "rx_width": 336
+              }
+            },
+            "y+5": {
+              "passed": false,
+              "good": 213,
+              "first_error": {
+                "kind": "rx_width",
+                "check": "rx_width",
+                "launch": 84,
+                "node": 1961,
+                "time_ps": 60020.556832,
+                "margin_ps": -5.946302,
+                "word": 18446744073709551599,
+                "expected": 967312267125,
+                "observed": 967312267125,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 487.899962,
+                "overlap": -29.956892,
+                "recovery": 344.671902,
+                "output_gap": 502.574238,
+                "phase": 170.811257,
+                "rx_width": -6.25085,
+                "rx_gap": 429.161738,
+                "setup": 232.461528,
+                "hold": 209.720869,
+                "input_width": 13.721022
+              },
+              "latency_ps": [
+                681.256303,
+                850.673905
+              ],
+              "phase_ps": [
+                -179.188743,
+                -1.716096
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 51852,
+              "fast_width_ps": [
+                152.376262,
+                166.37765
+              ],
+              "fast_gap_ps": 533.62235,
+              "tx_width_ps": [
+                111.65,
+                120.35
+              ],
+              "skew_ps": [
+                -38.697018,
+                37.321067
+              ],
+              "errors": {
+                "overlap": 418,
+                "rx_width": 118
+              }
+            },
+            "split-5": {
+              "passed": false,
+              "good": 134,
+              "first_error": {
+                "kind": "rx_width",
+                "check": "rx_width",
+                "launch": 1,
+                "node": 1960,
+                "time_ps": 1959.749373,
+                "margin_ps": -0.299181,
+                "word": 18446744073709551615,
+                "expected": 967312282500,
+                "observed": 967312282500,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 479.435608,
+                "overlap": -34.86145,
+                "recovery": 350.550389,
+                "output_gap": 502.797748,
+                "phase": 166.00354,
+                "rx_width": -6.39551,
+                "rx_gap": 435.169928,
+                "setup": 216.847917,
+                "hold": 195.391506,
+                "input_width": 14.50999
+              },
+              "latency_ps": [
+                651.536656,
+                849.297233
+              ],
+              "phase_ps": [
+                -183.99646,
+                6.831543
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 52663,
+              "fast_width_ps": [
+                150.39735,
+                168.3822
+              ],
+              "fast_gap_ps": 531.6178,
+              "tx_width_ps": [
+                110.2,
+                121.8
+              ],
+              "skew_ps": [
+                -50.586993,
+                50.586993
+              ],
+              "errors": {
+                "overlap": 610,
+                "rx_width": 227
+              }
+            },
+            "split+5": {
+              "passed": false,
+              "good": 136,
+              "first_error": {
+                "kind": "rx_width",
+                "check": "rx_width",
+                "launch": 1,
+                "node": 1962,
+                "time_ps": 1960.233233,
+                "margin_ps": -0.288157,
+                "word": 18446744073709551615,
+                "expected": 967312282500,
+                "observed": 967312282500,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 477.757772,
+                "overlap": -36.929398,
+                "recovery": 338.217206,
+                "output_gap": 495.581663,
+                "phase": 167.125356,
+                "rx_width": -6.39551,
+                "rx_gap": 422.799445,
+                "setup": 214.825747,
+                "hold": 195.136829,
+                "input_width": 14.50999
+              },
+              "latency_ps": [
+                669.077679,
+                869.115103
+              ],
+              "phase_ps": [
+                -182.874644,
+                6.831543
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 52315,
+              "fast_width_ps": [
+                150.39735,
+                168.3822
+              ],
+              "fast_gap_ps": 531.6178,
+              "tx_width_ps": [
+                110.2,
+                121.8
+              ],
+              "skew_ps": [
+                -50.586993,
+                50.586993
+              ],
+              "errors": {
+                "overlap": 601,
+                "rx_width": 226
+              }
+            }
+          },
+          "independent": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "grouped_faster": {
+          "period_ps": 700,
+          "runs": {
+            "nominal": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 507.983386,
+                "overlap": 0.165017,
+                "recovery": 376.291631,
+                "output_gap": 522.647953,
+                "phase": 232.232802,
+                "rx_width": 7.525964,
+                "rx_gap": 454.965659,
+                "setup": 311.947739,
+                "hold": 225.39402,
+                "input_width": 27.587076
+              },
+              "latency_ps": [
+                687.43702,
+                770.095261
+              ],
+              "phase_ps": [
+                -117.767198,
+                -11.546
+              ],
+              "capture_phase_ps": [
+                -311.947739,
+                225.39402
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                145.284,
+                152.593
+              ],
+              "fast_gap_ps": 547.407,
+              "tx_width_ps": [
+                116.0,
+                116.0
+              ],
+              "skew_ps": [
+                0.0,
+                0.0
+              ],
+              "errors": {}
+            },
+            "common-2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 511.977909,
+                "overlap": 0.148885,
+                "recovery": 382.8006,
+                "output_gap": 526.230326,
+                "phase": 234.096981,
+                "rx_width": 7.383023,
+                "rx_gap": 459.90868,
+                "setup": 334.306127,
+                "hold": 206.404694,
+                "input_width": 27.044268
+              },
+              "latency_ps": [
+                673.206834,
+                754.096013
+              ],
+              "phase_ps": [
+                -115.903019,
+                -11.315221
+              ],
+              "capture_phase_ps": [
+                -334.306127,
+                206.404694
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                142.37832,
+                149.54114
+              ],
+              "fast_gap_ps": 550.45886,
+              "tx_width_ps": [
+                113.68,
+                113.68
+              ],
+              "skew_ps": [
+                -18.797879,
+                -2.71914
+              ],
+              "errors": {}
+            },
+            "common+2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 503.974815,
+                "overlap": 0.188034,
+                "recovery": 369.775377,
+                "output_gap": 519.058074,
+                "phase": 230.372893,
+                "rx_width": 7.668491,
+                "rx_gap": 450.015011,
+                "setup": 289.588537,
+                "hold": 244.387271,
+                "input_width": 28.132724
+              },
+              "latency_ps": [
+                701.671131,
+                786.095323
+              ],
+              "phase_ps": [
+                -119.627107,
+                -11.776779
+              ],
+              "capture_phase_ps": [
+                -289.588537,
+                244.387271
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                148.18968,
+                155.64486
+              ],
+              "fast_gap_ps": 544.35514,
+              "tx_width_ps": [
+                118.32,
+                118.32
+              ],
+              "skew_ps": [
+                2.71914,
+                18.797879
+              ],
+              "errors": {}
+            },
+            "differential-2": {
+              "passed": false,
+              "good": 434,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 162,
+                "node": 1961,
+                "time_ps": 114611.021214,
+                "margin_ps": -9.24314,
+                "word": 18222307170241490486,
+                "expected": 330890997879,
+                "observed": 330890997879,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 497.808941,
+                "overlap": -16.473576,
+                "recovery": 366.743039,
+                "output_gap": 512.02985,
+                "phase": 209.635508,
+                "rx_width": 4.092902,
+                "rx_gap": 445.588409,
+                "setup": 304.726131,
+                "hold": 221.285947,
+                "input_width": 22.547046
+              },
+              "latency_ps": [
+                682.649807,
+                778.237729
+              ],
+              "phase_ps": [
+                -140.364492,
+                -13.456779
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 5809,
+              "fast_width_ps": [
+                148.18968,
+                155.64486
+              ],
+              "fast_gap_ps": 544.35514,
+              "tx_width_ps": [
+                118.32,
+                118.32
+              ],
+              "skew_ps": [
+                2.71914,
+                18.797879
+              ],
+              "errors": {
+                "overlap": 94
+              }
+            },
+            "differential+2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 522.422394,
+                "overlap": 11.976467,
+                "recovery": 386.732285,
+                "output_gap": 532.931147,
+                "phase": 255.013244,
+                "rx_width": 8.159407,
+                "rx_gap": 467.060818,
+                "setup": 322.866869,
+                "hold": 231.555382,
+                "input_width": 28.988163
+              },
+              "latency_ps": [
+                694.277522,
+                758.255271
+              ],
+              "phase_ps": [
+                -94.986756,
+                -9.635221
+              ],
+              "capture_phase_ps": [
+                -322.866869,
+                231.555382
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                142.37832,
+                149.54114
+              ],
+              "fast_gap_ps": 550.45886,
+              "tx_width_ps": [
+                113.68,
+                113.68
+              ],
+              "skew_ps": [
+                -18.797879,
+                -2.71914
+              ],
+              "errors": {}
+            },
+            "x-2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 511.997568,
+                "overlap": 1.540915,
+                "recovery": 383.317947,
+                "output_gap": 526.796448,
+                "phase": 236.36965,
+                "rx_width": 7.691387,
+                "rx_gap": 460.929064,
+                "setup": 314.950357,
+                "hold": 227.214881,
+                "input_width": 27.347036
+              },
+              "latency_ps": [
+                687.096471,
+                766.531233
+              ],
+              "phase_ps": [
+                -113.63035,
+                -11.450563
+              ],
+              "capture_phase_ps": [
+                -314.950357,
+                227.214881
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                142.525248,
+                154.525845
+              ],
+              "fast_gap_ps": 545.474155,
+              "tx_width_ps": [
+                117.847407,
+                117.847407
+              ],
+              "skew_ps": [
+                -0.415475,
+                4.852314
+              ],
+              "errors": {}
+            },
+            "x+2": {
+              "passed": false,
+              "good": 509,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 208,
+                "node": 1962,
+                "time_ps": 146800.716088,
+                "margin_ps": -0.276647,
+                "word": 1952442067763088745,
+                "expected": 176347645176,
+                "observed": 176347645176,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 503.949612,
+                "overlap": -1.214505,
+                "recovery": 369.171235,
+                "output_gap": 518.408136,
+                "phase": 228.069337,
+                "rx_width": 7.358677,
+                "rx_gap": 448.907216,
+                "setup": 308.92463,
+                "hold": 223.545731,
+                "input_width": 27.829001
+              },
+              "latency_ps": [
+                687.750141,
+                773.67978
+              ],
+              "phase_ps": [
+                -121.930663,
+                -11.641437
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 0,
+              "fast_width_ps": [
+                143.766589,
+                150.660155
+              ],
+              "fast_gap_ps": 549.339845,
+              "tx_width_ps": [
+                114.152593,
+                114.152593
+              ],
+              "skew_ps": [
+                -4.852314,
+                0.415475
+              ],
+              "errors": {
+                "overlap": 3
+              }
+            },
+            "y-2": {
+              "passed": false,
+              "good": 510,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 244,
+                "node": 1960,
+                "time_ps": 172016.456088,
+                "margin_ps": -0.11304,
+                "word": 3681170699599756187,
+                "expected": 83915560189,
+                "observed": 83915560189,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 505.723303,
+                "overlap": -1.118354,
+                "recovery": 377.148434,
+                "output_gap": 522.543844,
+                "phase": 229.756685,
+                "rx_width": 7.450187,
+                "rx_gap": 456.659078,
+                "setup": 295.669599,
+                "hold": 210.578925,
+                "input_width": 27.222972
+              },
+              "latency_ps": [
+                670.624952,
+                781.736428
+              ],
+              "phase_ps": [
+                -120.243315,
+                -7.618863
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 0,
+              "fast_width_ps": [
+                143.10474,
+                154.881895
+              ],
+              "fast_gap_ps": 545.118105,
+              "tx_width_ps": [
+                114.26,
+                117.74
+              ],
+              "skew_ps": [
+                -13.850741,
+                14.401115
+              ],
+              "errors": {
+                "overlap": 2
+              }
+            },
+            "y+2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 507.824369,
+                "overlap": 1.79974,
+                "recovery": 372.100456,
+                "output_gap": 522.131403,
+                "phase": 232.595646,
+                "rx_width": 7.450591,
+                "rx_gap": 452.311352,
+                "setup": 294.996646,
+                "hold": 213.600007,
+                "input_width": 26.976296
+              },
+              "latency_ps": [
+                679.439981,
+                787.483327
+              ],
+              "phase_ps": [
+                -117.404354,
+                -7.616009
+              ],
+              "capture_phase_ps": [
+                -294.996646,
+                213.600007
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                143.10474,
+                154.881895
+              ],
+              "fast_gap_ps": 545.118105,
+              "tx_width_ps": [
+                114.26,
+                117.74
+              ],
+              "skew_ps": [
+                -14.401115,
+                13.850741
+              ],
+              "errors": {}
+            },
+            "split-2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 504.68395,
+                "overlap": 0.102219,
+                "recovery": 374.113083,
+                "output_gap": 521.84,
+                "phase": 230.12151,
+                "rx_width": 7.385268,
+                "rx_gap": 454.372536,
+                "setup": 289.893164,
+                "hold": 207.829182,
+                "input_width": 27.048151
+              },
+              "latency_ps": [
+                667.513042,
+                785.790696
+              ],
+              "phase_ps": [
+                -119.87849,
+                -4.196941
+              ],
+              "capture_phase_ps": [
+                -289.893164,
+                207.829182
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                142.37832,
+                155.64486
+              ],
+              "fast_gap_ps": 544.35514,
+              "tx_width_ps": [
+                113.68,
+                118.32
+              ],
+              "skew_ps": [
+                -18.797879,
+                18.797879
+              ],
+              "errors": {}
+            },
+            "split+2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 503.814966,
+                "overlap": 0.646569,
+                "recovery": 369.692054,
+                "output_gap": 518.976858,
+                "phase": 230.766032,
+                "rx_width": 7.388897,
+                "rx_gap": 449.931264,
+                "setup": 289.593982,
+                "hold": 207.544355,
+                "input_width": 27.047718
+              },
+              "latency_ps": [
+                674.346495,
+                793.208158
+              ],
+              "phase_ps": [
+                -119.233968,
+                -4.196941
+              ],
+              "capture_phase_ps": [
+                -289.593982,
+                207.544355
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                142.37832,
+                155.64486
+              ],
+              "fast_gap_ps": 544.35514,
+              "tx_width_ps": [
+                113.68,
+                118.32
+              ],
+              "skew_ps": [
+                -18.797879,
+                18.797879
+              ],
+              "errors": {}
+            },
+            "common-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 517.973091,
+                "overlap": 0.138412,
+                "recovery": 392.580384,
+                "output_gap": 531.619663,
+                "phase": 236.895769,
+                "rx_width": 7.168107,
+                "rx_gap": 467.339042,
+                "setup": 367.841678,
+                "hold": 177.922549,
+                "input_width": 26.225762
+              },
+              "latency_ps": [
+                651.863399,
+                730.099172
+              ],
+              "phase_ps": [
+                -113.104231,
+                -10.969052
+              ],
+              "capture_phase_ps": [
+                -367.841678,
+                177.922549
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                138.0198,
+                144.96335
+              ],
+              "fast_gap_ps": 555.03665,
+              "tx_width_ps": [
+                110.2,
+                110.2
+              ],
+              "skew_ps": [
+                -46.994698,
+                -6.79785
+              ],
+              "errors": {}
+            },
+            "common+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 497.896875,
+                "overlap": 0.209176,
+                "recovery": 359.960199,
+                "output_gap": 513.633168,
+                "phase": 227.543741,
+                "rx_width": 7.858329,
+                "rx_gap": 442.54745,
+                "setup": 256.05109,
+                "hold": 272.836971,
+                "input_width": 28.903438
+              },
+              "latency_ps": [
+                722.982121,
+                810.09406
+              ],
+              "phase_ps": [
+                -122.456259,
+                -12.122948
+              ],
+              "capture_phase_ps": [
+                -256.05109,
+                272.836971
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                152.5482,
+                160.22265
+              ],
+              "fast_gap_ps": 539.77735,
+              "tx_width_ps": [
+                121.8,
+                121.8
+              ],
+              "skew_ps": [
+                6.79785,
+                46.994698
+              ],
+              "errors": {}
+            },
+            "differential-5": {
+              "passed": false,
+              "good": 156,
+              "first_error": {
+                "kind": "rx_width",
+                "check": "rx_width",
+                "launch": 80,
+                "node": 1960,
+                "time_ps": 57205.043532,
+                "margin_ps": -5.786414,
+                "word": 18446744073709551614,
+                "expected": 967312267125,
+                "observed": 967312267125,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 495.92685,
+                "overlap": -34.50383,
+                "recovery": 370.347277,
+                "output_gap": 512.718438,
+                "phase": 175.36062,
+                "rx_width": -5.786414,
+                "rx_gap": 446.87161,
+                "setup": 308.192346,
+                "hold": 212.057217,
+                "input_width": 13.128086
+              },
+              "latency_ps": [
+                672.402367,
+                776.152804
+              ],
+              "phase_ps": [
+                -174.63938,
+                -16.322948
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 54381,
+              "fast_width_ps": [
+                152.5482,
+                160.22265
+              ],
+              "fast_gap_ps": 539.77735,
+              "tx_width_ps": [
+                121.8,
+                121.8
+              ],
+              "skew_ps": [
+                6.79785,
+                46.994698
+              ],
+              "errors": {
+                "overlap": 654,
+                "rx_width": 147
+              }
+            },
+            "differential+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 538.847264,
+                "overlap": 27.919238,
+                "recovery": 398.812425,
+                "output_gap": 542.277103,
+                "phase": 283.084514,
+                "rx_width": 12.320675,
+                "rx_gap": 481.304829,
+                "setup": 340.530475,
+                "hold": 234.440525,
+                "input_width": 35.757405
+              },
+              "latency_ps": [
+                698.181375,
+                739.210375
+              ],
+              "phase_ps": [
+                -66.915486,
+                -6.769052
+              ],
+              "capture_phase_ps": [
+                -340.530475,
+                234.440525
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                138.0198,
+                144.96335
+              ],
+              "fast_gap_ps": 555.03665,
+              "tx_width_ps": [
+                110.2,
+                110.2
+              ],
+              "skew_ps": [
+                -46.994698,
+                -6.79785
+              ],
+              "errors": {}
+            },
+            "x-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 518.036991,
+                "overlap": 3.650478,
+                "recovery": 393.786964,
+                "output_gap": 532.508551,
+                "phase": 242.43389,
+                "rx_width": 7.974925,
+                "rx_gap": 469.802395,
+                "setup": 319.480892,
+                "hold": 229.803207,
+                "input_width": 26.980253
+              },
+              "latency_ps": [
+                686.442682,
+                761.158583
+              ],
+              "phase_ps": [
+                -107.56611,
+                -11.307406
+              ],
+              "capture_phase_ps": [
+                -319.480892,
+                229.803207
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                138.26112,
+                157.425112
+              ],
+              "fast_gap_ps": 542.574888,
+              "tx_width_ps": [
+                120.618519,
+                120.618519
+              ],
+              "skew_ps": [
+                -1.038687,
+                12.130785
+              ],
+              "errors": {}
+            },
+            "x+5": {
+              "passed": false,
+              "good": 503,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 167,
+                "node": 1963,
+                "time_ps": 118100.573834,
+                "margin_ps": -0.773128,
+                "word": 17556056254200078024,
+                "expected": 276151268602,
+                "observed": 276151268602,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 497.849282,
+                "overlap": -3.86329,
+                "recovery": 358.492092,
+                "output_gap": 512.082506,
+                "phase": 221.77547,
+                "rx_width": 4.580208,
+                "rx_gap": 439.819981,
+                "setup": 304.422147,
+                "hold": 222.643073,
+                "input_width": 27.855638
+              },
+              "latency_ps": [
+                690.089598,
+                779.024378
+              ],
+              "phase_ps": [
+                -128.22453,
+                -11.784594
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 460,
+              "fast_width_ps": [
+                141.490473,
+                152.785813
+              ],
+              "fast_gap_ps": 547.214187,
+              "tx_width_ps": [
+                111.381481,
+                111.381481
+              ],
+              "skew_ps": [
+                -12.130785,
+                1.038687
+              ],
+              "errors": {
+                "overlap": 9
+              }
+            },
+            "y-5": {
+              "passed": false,
+              "good": 508,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 208,
+                "node": 1962,
+                "time_ps": 146791.417086,
+                "margin_ps": -1.095591,
+                "word": 1952442067763088745,
+                "expected": 176347645176,
+                "observed": 176347645176,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 497.140647,
+                "overlap": -2.99712,
+                "recovery": 368.634209,
+                "output_gap": 517.947017,
+                "phase": 225.639438,
+                "rx_width": 5.169221,
+                "rx_gap": 449.361469,
+                "setup": 270.488992,
+                "hold": 187.683081,
+                "input_width": 26.670778
+              },
+              "latency_ps": [
+                644.733647,
+                799.651915
+              ],
+              "phase_ps": [
+                -124.360562,
+                -1.728158
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 89,
+              "fast_width_ps": [
+                139.83585,
+                158.315237
+              ],
+              "fast_gap_ps": 541.684763,
+              "tx_width_ps": [
+                111.65,
+                120.35
+              ],
+              "skew_ps": [
+                -34.626852,
+                36.002788
+              ],
+              "errors": {
+                "overlap": 4
+              }
+            },
+            "y+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 507.496493,
+                "overlap": 4.265142,
+                "recovery": 365.770195,
+                "output_gap": 521.276563,
+                "phase": 232.000899,
+                "rx_width": 7.289045,
+                "rx_gap": 448.286382,
+                "setup": 269.552472,
+                "hold": 194.372165,
+                "input_width": 25.47484
+              },
+              "latency_ps": [
+                665.907598,
+                813.582962
+              ],
+              "phase_ps": [
+                -117.999101,
+                -1.721021
+              ],
+              "capture_phase_ps": [
+                -269.552472,
+                194.372165
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                139.83585,
+                158.315237
+              ],
+              "fast_gap_ps": 541.684763,
+              "tx_width_ps": [
+                111.65,
+                120.35
+              ],
+              "skew_ps": [
+                -36.002788,
+                34.626852
+              ],
+              "errors": {}
+            },
+            "split-5": {
+              "passed": false,
+              "good": 511,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 433,
+                "node": 1876,
+                "time_ps": 304252.652605,
+                "margin_ps": -0.047507,
+                "word": 10777000953636880290,
+                "expected": 221350453494,
+                "observed": 221350453494,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 498.101359,
+                "overlap": -0.047507,
+                "recovery": 364.118945,
+                "output_gap": 516.19676,
+                "phase": 226.846609,
+                "rx_width": 5.28885,
+                "rx_gap": 446.725682,
+                "setup": 256.359031,
+                "hold": 180.499616,
+                "input_width": 26.242075
+              },
+              "latency_ps": [
+                636.644766,
+                809.786119
+              ],
+              "phase_ps": [
+                -123.153391,
+                6.826648
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 1,
+              "fast_width_ps": [
+                138.0198,
+                160.22265
+              ],
+              "fast_gap_ps": 539.77735,
+              "tx_width_ps": [
+                110.2,
+                121.8
+              ],
+              "skew_ps": [
+                -46.994698,
+                46.994698
+              ],
+              "errors": {
+                "overlap": 1
+              }
+            },
+            "split+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 497.460018,
+                "overlap": 1.146139,
+                "recovery": 359.728762,
+                "output_gap": 513.407181,
+                "phase": 227.724151,
+                "rx_width": 7.229349,
+                "rx_gap": 442.314802,
+                "setup": 256.064524,
+                "hold": 180.398944,
+                "input_width": 26.242675
+              },
+              "latency_ps": [
+                654.339794,
+                827.876326
+              ],
+              "phase_ps": [
+                -122.275849,
+                6.826648
+              ],
+              "capture_phase_ps": [
+                -256.064524,
+                180.398944
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                138.0198,
+                160.22265
+              ],
+              "fast_gap_ps": 539.77735,
+              "tx_width_ps": [
+                110.2,
+                121.8
+              ],
+              "skew_ps": [
+                -46.994698,
+                46.994698
+              ],
+              "errors": {}
+            }
+          },
+          "independent": [
+            0,
+            244,
+            138,
+            80,
+            231,
+            0,
+            162,
+            0,
+            80,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            87,
+            0,
+            0,
+            0,
+            87,
+            163,
+            1,
+            343,
+            80,
+            0,
+            101,
+            99,
+            85,
+            0,
+            0,
+            85
+          ]
+        }
+      }
+    },
+    "ss": {
+      "sha256": {
+        "graph": "d302b92379d1992ff05e3b419752334d6466ea3eb3ac7b350c3f5a36724034cd",
+        "cells": "caa9c5e97cd48b7eadcdb0a7b440ecd5c8544bdc6e665a89ac810fa5cadf5d31",
+        "io": "d18e700643a0f593d4cd7ccd32d9840e2757128e5f1f84753d43cddcc3b2ec30",
+        "short": "5c8675492e64564644c5513f76b9aa4bb12c51e84e11a94bc5e5a5fc6046c0bc",
+        "faster": "51cb573349b93843701a29433293accabbb71d86a80b952699297c5827839161"
+      },
+      "variants": {
+        "grouped": {
+          "period_ps": 3000,
+          "runs": {
+            "nominal": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2140.162844,
+                "overlap": 80.907739,
+                "recovery": 1495.078665,
+                "output_gap": 2201.074516,
+                "phase": 1117.149303,
+                "rx_width": 42.074011,
+                "rx_gap": 1998.702416,
+                "setup": 657.642373,
+                "hold": 1716.699977,
+                "input_width": 201.752427
+              },
+              "latency_ps": [
+                3623.164977,
+                3898.822627
+              ],
+              "phase_ps": [
+                -382.850697,
+                -30.137
+              ],
+              "capture_phase_ps": [
+                -657.642373,
+                1716.699977
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                835.177,
+                851.08
+              ],
+              "fast_gap_ps": 2148.92,
+              "tx_width_ps": [
+                595.0,
+                595.0
+              ],
+              "skew_ps": [
+                0.0,
+                0.0
+              ],
+              "errors": {}
+            },
+            "common-2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2155.635233,
+                "overlap": 78.356635,
+                "recovery": 1523.835384,
+                "output_gap": 2216.215291,
+                "phase": 1121.586372,
+                "rx_width": 41.232799,
+                "rx_gap": 2017.325776,
+                "setup": 766.089736,
+                "hold": 1619.132871,
+                "input_width": 197.709571
+              },
+              "latency_ps": [
+                3547.468521,
+                3819.245914
+              ],
+              "phase_ps": [
+                -378.413628,
+                -29.534022
+              ],
+              "capture_phase_ps": [
+                -766.089736,
+                1619.132871
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                818.47346,
+                834.0584
+              ],
+              "fast_gap_ps": 2165.9416,
+              "tx_width_ps": [
+                583.1,
+                583.1
+              ],
+              "skew_ps": [
+                -90.370828,
+                -10.65065
+              ],
+              "errors": {}
+            },
+            "common+2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2124.518219,
+                "overlap": 83.471839,
+                "recovery": 1466.380959,
+                "output_gap": 2185.991358,
+                "phase": 1112.536716,
+                "rx_width": 42.915695,
+                "rx_gap": 1979.908627,
+                "setup": 549.197455,
+                "hold": 1814.094953,
+                "input_width": 205.795401
+              },
+              "latency_ps": [
+                3698.689303,
+                3978.396895
+              ],
+              "phase_ps": [
+                -387.463284,
+                -30.739978
+              ],
+              "capture_phase_ps": [
+                -549.197455,
+                1814.094953
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                851.88054,
+                868.1016
+              ],
+              "fast_gap_ps": 2131.8984,
+              "tx_width_ps": [
+                606.9,
+                606.9
+              ],
+              "skew_ps": [
+                10.65065,
+                90.370828
+              ],
+              "errors": {}
+            },
+            "differential-2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2085.996827,
+                "overlap": 27.302529,
+                "recovery": 1478.847937,
+                "output_gap": 2157.452885,
+                "phase": 1013.988538,
+                "rx_width": 41.23282,
+                "rx_gap": 1951.897607,
+                "setup": 608.136986,
+                "hold": 1692.623112,
+                "input_width": 197.84612
+              },
+              "latency_ps": [
+                3599.657462,
+                3955.897364
+              ],
+              "phase_ps": [
+                -486.011462,
+                -39.179978
+              ],
+              "capture_phase_ps": [
+                -608.136986,
+                1692.623112
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                851.88054,
+                868.1016
+              ],
+              "fast_gap_ps": 2131.8984,
+              "tx_width_ps": [
+                606.9,
+                606.9
+              ],
+              "skew_ps": [
+                10.65065,
+                90.370828
+              ],
+              "errors": {}
+            },
+            "differential+2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2167.322069,
+                "overlap": 121.316236,
+                "recovery": 1499.887153,
+                "output_gap": 2231.889085,
+                "phase": 1199.77534,
+                "rx_width": 42.915512,
+                "rx_gap": 2036.538005,
+                "setup": 707.662263,
+                "hold": 1717.612902,
+                "input_width": 205.636969
+              },
+              "latency_ps": [
+                3623.508552,
+                3841.233387
+              ],
+              "phase_ps": [
+                -300.22466,
+                -10.215397
+              ],
+              "capture_phase_ps": [
+                -707.662263,
+                1717.612902
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                818.47346,
+                834.0584
+              ],
+              "fast_gap_ps": 2165.9416,
+              "tx_width_ps": [
+                583.1,
+                583.1
+              ],
+              "skew_ps": [
+                -90.370828,
+                -10.65065
+              ],
+              "errors": {}
+            },
+            "x-2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2153.98863,
+                "overlap": 83.962501,
+                "recovery": 1515.932924,
+                "output_gap": 2215.840695,
+                "phase": 1130.158693,
+                "rx_width": 42.789564,
+                "rx_gap": 2021.181524,
+                "setup": 674.592641,
+                "hold": 1716.366866,
+                "input_width": 199.744273
+              },
+              "latency_ps": [
+                3615.787363,
+                3881.827857
+              ],
+              "phase_ps": [
+                -369.841307,
+                -29.406501
+              ],
+              "capture_phase_ps": [
+                -674.592641,
+                1716.366866
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                818.84465,
+                857.922503
+              ],
+              "fast_gap_ps": 2142.077497,
+              "tx_width_ps": [
+                604.475926,
+                604.475926
+              ],
+              "skew_ps": [
+                -2.451437,
+                21.967554
+              ],
+              "errors": {}
+            },
+            "x+2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2125.151852,
+                "overlap": 77.481377,
+                "recovery": 1473.135091,
+                "output_gap": 2186.138388,
+                "phase": 1103.200263,
+                "rx_width": 41.358614,
+                "rx_gap": 1976.105839,
+                "setup": 640.460467,
+                "hold": 1716.10016,
+                "input_width": 198.709645
+              },
+              "latency_ps": [
+                3629.609662,
+                3916.049036
+              ],
+              "phase_ps": [
+                -396.799737,
+                -30.867499
+              ],
+              "capture_phase_ps": [
+                -640.460467,
+                1716.10016
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                834.531652,
+                864.886409
+              ],
+              "fast_gap_ps": 2135.113591,
+              "tx_width_ps": [
+                585.524074,
+                585.524074
+              ],
+              "skew_ps": [
+                -21.967554,
+                2.451437
+              ],
+              "errors": {}
+            },
+            "y-2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2128.392907,
+                "overlap": 76.922059,
+                "recovery": 1476.672321,
+                "output_gap": 2193.858039,
+                "phase": 1111.246282,
+                "rx_width": 41.305405,
+                "rx_gap": 1991.763787,
+                "setup": 577.940401,
+                "hold": 1645.049193,
+                "input_width": 197.289409
+              },
+              "latency_ps": [
+                3542.215187,
+                3957.850594
+              ],
+              "phase_ps": [
+                -388.753718,
+                -13.831843
+              ],
+              "capture_phase_ps": [
+                -577.940401,
+                1645.049193
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                822.649345,
+                863.8462
+              ],
+              "fast_gap_ps": 2136.1538,
+              "tx_width_ps": [
+                586.075,
+                603.925
+              ],
+              "skew_ps": [
+                -66.805512,
+                68.966865
+              ],
+              "errors": {}
+            },
+            "y+2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2138.037224,
+                "overlap": 84.761775,
+                "recovery": 1485.131488,
+                "output_gap": 2196.25546,
+                "phase": 1116.36938,
+                "rx_width": 41.464007,
+                "rx_gap": 1986.624936,
+                "setup": 579.41739,
+                "hold": 1643.595812,
+                "input_width": 197.434389
+              },
+              "latency_ps": [
+                3569.859818,
+                3976.721615
+              ],
+              "phase_ps": [
+                -383.63062,
+                -13.821968
+              ],
+              "capture_phase_ps": [
+                -579.41739,
+                1643.595812
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                822.649345,
+                863.8462
+              ],
+              "fast_gap_ps": 2136.1538,
+              "tx_width_ps": [
+                586.075,
+                603.925
+              ],
+              "skew_ps": [
+                -68.966865,
+                66.805512
+              ],
+              "errors": {}
+            },
+            "split-2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2130.382357,
+                "overlap": 83.327679,
+                "recovery": 1466.186946,
+                "output_gap": 2194.366906,
+                "phase": 1112.157239,
+                "rx_width": 41.232575,
+                "rx_gap": 1988.953937,
+                "setup": 549.206192,
+                "hold": 1620.436691,
+                "input_width": 197.680553
+              },
+              "latency_ps": [
+                3519.031041,
+                3978.388158
+              ],
+              "phase_ps": [
+                -387.842761,
+                0.207278
+              ],
+              "capture_phase_ps": [
+                -549.206192,
+                1620.436691
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                818.47346,
+                868.1016
+              ],
+              "fast_gap_ps": 2131.8984,
+              "tx_width_ps": [
+                583.1,
+                606.9
+              ],
+              "skew_ps": [
+                -90.370828,
+                90.370828
+              ],
+              "errors": {}
+            },
+            "split+2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2124.263366,
+                "overlap": 78.987818,
+                "recovery": 1467.393093,
+                "output_gap": 2185.793966,
+                "phase": 1112.20694,
+                "rx_width": 41.232737,
+                "rx_gap": 1979.719184,
+                "setup": 554.068585,
+                "hold": 1620.470921,
+                "input_width": 197.404441
+              },
+              "latency_ps": [
+                3548.806571,
+                4003.267065
+              ],
+              "phase_ps": [
+                -387.79306,
+                0.207278
+              ],
+              "capture_phase_ps": [
+                -554.068585,
+                1620.470921
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                818.47346,
+                868.1016
+              ],
+              "fast_gap_ps": 2131.8984,
+              "tx_width_ps": [
+                583.1,
+                606.9
+              ],
+              "skew_ps": [
+                -90.370828,
+                90.370828
+              ],
+              "errors": {}
+            },
+            "common-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2178.992046,
+                "overlap": 74.63564,
+                "recovery": 1566.991807,
+                "output_gap": 2238.942856,
+                "phase": 1128.283851,
+                "rx_width": 39.970369,
+                "rx_gap": 2045.309262,
+                "setup": 928.764426,
+                "hold": 1472.825025,
+                "input_width": 191.645529
+              },
+              "latency_ps": [
+                3433.96665,
+                3699.877199
+              ],
+              "phase_ps": [
+                -371.716149,
+                -28.629555
+              ],
+              "capture_phase_ps": [
+                -928.764426,
+                1472.825025
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                793.41815,
+                808.526
+              ],
+              "fast_gap_ps": 2191.474,
+              "tx_width_ps": [
+                565.25,
+                565.25
+              ],
+              "skew_ps": [
+                -225.92707,
+                -26.626625
+              ],
+              "errors": {}
+            },
+            "common+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2101.140284,
+                "overlap": 87.476262,
+                "recovery": 1423.423337,
+                "output_gap": 2163.470889,
+                "phase": 1105.645467,
+                "rx_width": 44.177704,
+                "rx_gap": 1951.728905,
+                "setup": 386.537426,
+                "hold": 1960.212801,
+                "input_width": 211.856825
+              },
+              "latency_ps": [
+                3812.001176,
+                4097.750949
+              ],
+              "phase_ps": [
+                -394.354533,
+                -31.644445
+              ],
+              "capture_phase_ps": [
+                -386.537426,
+                1960.212801
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                876.93585,
+                893.634
+              ],
+              "fast_gap_ps": 2106.366,
+              "tx_width_ps": [
+                624.75,
+                624.75
+              ],
+              "skew_ps": [
+                26.626625,
+                225.92707
+              ],
+              "errors": {}
+            },
+            "differential-5": {
+              "passed": false,
+              "good": 453,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 162,
+                "node": 1961,
+                "time_ps": 490825.964569,
+                "margin_ps": -35.141946,
+                "word": 18222307170241490486,
+                "expected": 330890997879,
+                "observed": 330890997879,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 2027.370862,
+                "overlap": -61.947486,
+                "recovery": 1453.922646,
+                "output_gap": 2103.37773,
+                "phase": 870.736279,
+                "rx_width": 3.0761,
+                "rx_gap": 1933.355292,
+                "setup": 569.379684,
+                "hold": 1680.353639,
+                "input_width": 155.0761
+              },
+              "latency_ps": [
+                3588.242014,
+                4006.008691
+              ],
+              "phase_ps": [
+                -629.263721,
+                -52.744445
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 27014,
+              "fast_width_ps": [
+                876.93585,
+                893.634
+              ],
+              "fast_gap_ps": 2106.366,
+              "tx_width_ps": [
+                624.75,
+                624.75
+              ],
+              "skew_ps": [
+                26.626625,
+                225.92707
+              ],
+              "errors": {
+                "overlap": 64
+              }
+            },
+            "differential+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2171.233525,
+                "overlap": 157.527018,
+                "recovery": 1472.075709,
+                "output_gap": 2229.06367,
+                "phase": 1311.043555,
+                "rx_width": 44.47713,
+                "rx_gap": 2073.309997,
+                "setup": 762.37819,
+                "hold": 1701.50016,
+                "input_width": 211.193372
+              },
+              "latency_ps": [
+                3606.541785,
+                3775.163435
+              ],
+              "phase_ps": [
+                -188.956445,
+                69.041165
+              ],
+              "capture_phase_ps": [
+                -762.37819,
+                1701.50016
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                793.41815,
+                808.526
+              ],
+              "fast_gap_ps": 2191.474,
+              "tx_width_ps": [
+                565.25,
+                565.25
+              ],
+              "skew_ps": [
+                -225.92707,
+                -26.626625
+              ],
+              "errors": {}
+            },
+            "x-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2173.88164,
+                "overlap": 88.340736,
+                "recovery": 1547.052164,
+                "output_gap": 2237.200583,
+                "phase": 1148.934275,
+                "rx_width": 43.862591,
+                "rx_gap": 2054.418646,
+                "setup": 699.800757,
+                "hold": 1715.132695,
+                "input_width": 196.249162
+              },
+              "latency_ps": [
+                3603.986438,
+                3856.552986
+              ],
+              "phase_ps": [
+                -351.065725,
+                -28.310752
+              ],
+              "capture_phase_ps": [
+                -699.800757,
+                1715.132695
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                794.346124,
+                872.007997
+              ],
+              "fast_gap_ps": 2127.992003,
+              "tx_width_ps": [
+                618.689815,
+                618.689815
+              ],
+              "skew_ps": [
+                -6.128592,
+                54.918884
+              ],
+              "errors": {}
+            },
+            "x+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2101.040135,
+                "overlap": 71.946626,
+                "recovery": 1440.096555,
+                "output_gap": 2163.250591,
+                "phase": 1081.880634,
+                "rx_width": 40.285535,
+                "rx_gap": 1942.073052,
+                "setup": 614.17331,
+                "hold": 1714.805517,
+                "input_width": 194.145177
+              },
+              "latency_ps": [
+                3638.881774,
+                3942.402947
+              ],
+              "phase_ps": [
+                -418.119366,
+                -31.963248
+              ],
+              "capture_phase_ps": [
+                -614.17331,
+                1714.805517
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                818.47213,
+                885.596022
+              ],
+              "fast_gap_ps": 2114.403978,
+              "tx_width_ps": [
+                571.310185,
+                571.310185
+              ],
+              "skew_ps": [
+                -54.918884,
+                6.128592
+              ],
+              "errors": {}
+            },
+            "y-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2096.972526,
+                "overlap": 71.285104,
+                "recovery": 1430.300884,
+                "output_gap": 2168.980577,
+                "phase": 1102.224169,
+                "rx_width": 40.07606,
+                "rx_gap": 1967.157556,
+                "setup": 458.491089,
+                "hold": 1537.869171,
+                "input_width": 190.800841
+              },
+              "latency_ps": [
+                3421.086658,
+                4046.288898
+              ],
+              "phase_ps": [
+                -397.775831,
+                10.625893
+              ],
+              "capture_phase_ps": [
+                -458.491089,
+                1537.869171
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                803.857863,
+                882.9955
+              ],
+              "fast_gap_ps": 2117.0045,
+              "tx_width_ps": [
+                572.6875,
+                617.3125
+              ],
+              "skew_ps": [
+                -167.013781,
+                172.417162
+              ],
+              "errors": {}
+            },
+            "y+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2134.169534,
+                "overlap": 88.829401,
+                "recovery": 1465.955559,
+                "output_gap": 2188.816418,
+                "phase": 1115.157875,
+                "rx_width": 40.550055,
+                "rx_gap": 1968.750391,
+                "setup": 454.756703,
+                "hold": 1534.51124,
+                "input_width": 190.937391
+              },
+              "latency_ps": [
+                3490.473753,
+                4100.89331
+              ],
+              "phase_ps": [
+                -384.842125,
+                10.65058
+              ],
+              "capture_phase_ps": [
+                -454.756703,
+                1534.51124
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                803.857863,
+                882.9955
+              ],
+              "fast_gap_ps": 2117.0045,
+              "tx_width_ps": [
+                572.6875,
+                617.3125
+              ],
+              "skew_ps": [
+                -172.417162,
+                167.013781
+              ],
+              "errors": {}
+            },
+            "split-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2106.489499,
+                "overlap": 84.820864,
+                "recovery": 1422.733814,
+                "output_gap": 2171.462044,
+                "phase": 1104.327854,
+                "rx_width": 39.970313,
+                "rx_gap": 1960.30494,
+                "setup": 386.5663,
+                "hold": 1477.252952,
+                "input_width": 191.511975
+              },
+              "latency_ps": [
+                3364.041327,
+                4097.722075
+              ],
+              "phase_ps": [
+                -395.672146,
+                45.723695
+              ],
+              "capture_phase_ps": [
+                -386.5663,
+                1477.252952
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                793.41815,
+                893.634
+              ],
+              "fast_gap_ps": 2106.366,
+              "tx_width_ps": [
+                565.25,
+                624.75
+              ],
+              "skew_ps": [
+                -225.92707,
+                225.92707
+              ],
+              "errors": {}
+            },
+            "split+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2100.267496,
+                "overlap": 77.416084,
+                "recovery": 1423.42959,
+                "output_gap": 2162.799098,
+                "phase": 1104.500448,
+                "rx_width": 39.970326,
+                "rx_gap": 1951.073419,
+                "setup": 391.258745,
+                "hold": 1477.335392,
+                "input_width": 190.504204
+              },
+              "latency_ps": [
+                3438.477017,
+                4167.38288
+              ],
+              "phase_ps": [
+                -395.499552,
+                45.723695
+              ],
+              "capture_phase_ps": [
+                -391.258745,
+                1477.335392
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                793.41815,
+                893.634
+              ],
+              "fast_gap_ps": 2106.366,
+              "tx_width_ps": [
+                565.25,
+                624.75
+              ],
+              "skew_ps": [
+                -225.92707,
+                225.92707
+              ],
+              "errors": {}
+            }
+          },
+          "independent": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "grouped_faster": {
+          "period_ps": 3000,
+          "runs": {
+            "nominal": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2164.217609,
+                "overlap": 101.905051,
+                "recovery": 1512.888213,
+                "output_gap": 2226.934275,
+                "phase": 1164.578065,
+                "rx_width": 42.07406,
+                "rx_gap": 2030.13167,
+                "setup": 710.294571,
+                "hold": 1698.652265,
+                "input_width": 201.722673
+              },
+              "latency_ps": [
+                3605.111265,
+                3846.164429
+              ],
+              "phase_ps": [
+                -335.421935,
+                -29.604215
+              ],
+              "capture_phase_ps": [
+                -710.294571,
+                1698.652265
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                812.823,
+                837.617
+              ],
+              "fast_gap_ps": 2162.383,
+              "tx_width_ps": [
+                595.0,
+                595.0
+              ],
+              "skew_ps": [
+                0.0,
+                0.0
+              ],
+              "errors": {}
+            },
+            "common-2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2179.065127,
+                "overlap": 98.880869,
+                "recovery": 1541.282866,
+                "output_gap": 2241.534784,
+                "phase": 1168.077133,
+                "rx_width": 41.232629,
+                "rx_gap": 2048.06533,
+                "setup": 817.396512,
+                "hold": 1601.256296,
+                "input_width": 197.68486
+              },
+              "latency_ps": [
+                3529.586046,
+                3767.933238
+              ],
+              "phase_ps": [
+                -331.922867,
+                -29.51638
+              ],
+              "capture_phase_ps": [
+                -817.396512,
+                1601.256296
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                796.56654,
+                820.86466
+              ],
+              "fast_gap_ps": 2179.13534,
+              "tx_width_ps": [
+                583.1,
+                583.1
+              ],
+              "skew_ps": [
+                -89.07499,
+                -10.65075
+              ],
+              "errors": {}
+            },
+            "common+2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2149.302672,
+                "overlap": 104.982867,
+                "recovery": 1484.548222,
+                "output_gap": 2212.368598,
+                "phase": 1161.143593,
+                "rx_width": 42.915504,
+                "rx_gap": 2012.31679,
+                "setup": 603.198201,
+                "hold": 1796.11747,
+                "input_width": 205.760363
+              },
+              "latency_ps": [
+                3680.70572,
+                3924.390049
+              ],
+              "phase_ps": [
+                -338.856407,
+                -29.284963
+              ],
+              "capture_phase_ps": [
+                -603.198201,
+                1796.11747
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                829.07946,
+                854.36934
+              ],
+              "fast_gap_ps": 2145.63066,
+              "tx_width_ps": [
+                606.9,
+                606.9
+              ],
+              "skew_ps": [
+                10.65075,
+                89.07499
+              ],
+              "errors": {}
+            },
+            "differential-2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2123.976767,
+                "overlap": 55.273822,
+                "recovery": 1502.789361,
+                "output_gap": 2190.787478,
+                "phase": 1071.931136,
+                "rx_width": 41.232567,
+                "rx_gap": 1988.180228,
+                "setup": 660.691679,
+                "hold": 1684.310141,
+                "input_width": 197.837402
+              },
+              "latency_ps": [
+                3591.338391,
+                3903.336571
+              ],
+              "phase_ps": [
+                -428.068864,
+                -39.16162
+              ],
+              "capture_phase_ps": [
+                -660.691679,
+                1684.310141
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                829.07946,
+                854.36934
+              ],
+              "fast_gap_ps": 2145.63066,
+              "tx_width_ps": [
+                606.9,
+                606.9
+              ],
+              "skew_ps": [
+                10.65075,
+                89.07499
+              ],
+              "errors": {}
+            },
+            "differential+2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2178.679336,
+                "overlap": 136.952265,
+                "recovery": 1512.613006,
+                "output_gap": 2244.336745,
+                "phase": 1242.093593,
+                "rx_width": 42.964283,
+                "rx_gap": 2062.194082,
+                "setup": 756.512828,
+                "hold": 1693.741501,
+                "input_width": 205.561093
+              },
+              "latency_ps": [
+                3599.631251,
+                3792.376922
+              ],
+              "phase_ps": [
+                -257.906407,
+                12.160626
+              ],
+              "capture_phase_ps": [
+                -756.512828,
+                1693.741501
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                796.56654,
+                820.86466
+              ],
+              "fast_gap_ps": 2179.13534,
+              "tx_width_ps": [
+                583.1,
+                583.1
+              ],
+              "skew_ps": [
+                -89.07499,
+                -10.65075
+              ],
+              "errors": {}
+            },
+            "x-2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2176.825777,
+                "overlap": 104.181356,
+                "recovery": 1533.470472,
+                "output_gap": 2240.264928,
+                "phase": 1176.431604,
+                "rx_width": 42.789696,
+                "rx_gap": 2051.397988,
+                "setup": 726.691616,
+                "hold": 1696.815413,
+                "input_width": 199.744615
+              },
+              "latency_ps": [
+                3596.229815,
+                3829.722787
+              ],
+              "phase_ps": [
+                -323.568396,
+                -25.131526
+              ],
+              "capture_phase_ps": [
+                -726.691616,
+                1696.815413
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                796.927795,
+                848.226815
+              ],
+              "fast_gap_ps": 2151.773185,
+              "tx_width_ps": [
+                604.475926,
+                604.475926
+              ],
+              "skew_ps": [
+                -2.122603,
+                21.915972
+              ],
+              "errors": {}
+            },
+            "x+2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2150.820535,
+                "overlap": 99.683842,
+                "recovery": 1492.503387,
+                "output_gap": 2213.425206,
+                "phase": 1152.579321,
+                "rx_width": 41.358606,
+                "rx_gap": 2008.692839,
+                "setup": 693.808234,
+                "hold": 1700.204449,
+                "input_width": 198.718436
+              },
+              "latency_ps": [
+                3613.708046,
+                3862.695363
+              ],
+              "phase_ps": [
+                -347.420679,
+                -30.849809
+              ],
+              "capture_phase_ps": [
+                -693.808234,
+                1700.204449
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                813.461176,
+                840.021484
+              ],
+              "fast_gap_ps": 2159.978516,
+              "tx_width_ps": [
+                585.524074,
+                585.524074
+              ],
+              "skew_ps": [
+                -21.915972,
+                2.122603
+              ],
+              "errors": {}
+            },
+            "y-2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2153.321503,
+                "overlap": 98.452055,
+                "recovery": 1496.318461,
+                "output_gap": 2220.182948,
+                "phase": 1159.730892,
+                "rx_width": 41.300997,
+                "rx_gap": 2021.858441,
+                "setup": 631.496073,
+                "hold": 1627.130157,
+                "input_width": 197.301163
+              },
+              "latency_ps": [
+                3524.290059,
+                3904.28883
+              ],
+              "phase_ps": [
+                -340.269108,
+                -13.813991
+              ],
+              "capture_phase_ps": [
+                -631.496073,
+                1627.130157
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                800.630655,
+                850.181255
+              ],
+              "fast_gap_ps": 2149.818745,
+              "tx_width_ps": [
+                586.075,
+                603.925
+              ],
+              "skew_ps": [
+                -65.833636,
+                67.994983
+              ],
+              "errors": {}
+            },
+            "y+2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2162.449806,
+                "overlap": 105.89543,
+                "recovery": 1508.184564,
+                "output_gap": 2222.750368,
+                "phase": 1164.399736,
+                "rx_width": 41.42188,
+                "rx_gap": 2018.237066,
+                "setup": 634.231045,
+                "hold": 1625.258096,
+                "input_width": 197.400481
+              },
+              "latency_ps": [
+                3551.516193,
+                3921.902053
+              ],
+              "phase_ps": [
+                -335.600264,
+                -13.804146
+              ],
+              "capture_phase_ps": [
+                -634.231045,
+                1625.258096
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                800.630655,
+                850.181255
+              ],
+              "fast_gap_ps": 2149.818745,
+              "tx_width_ps": [
+                586.075,
+                603.925
+              ],
+              "skew_ps": [
+                -67.994983,
+                65.833636
+              ],
+              "errors": {}
+            },
+            "split-2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2156.56755,
+                "overlap": 104.82898,
+                "recovery": 1484.364418,
+                "output_gap": 2220.617032,
+                "phase": 1160.88911,
+                "rx_width": 41.232794,
+                "rx_gap": 2018.477941,
+                "setup": 603.208657,
+                "hold": 1602.190959,
+                "input_width": 197.647014
+              },
+              "latency_ps": [
+                3500.779209,
+                3924.379593
+              ],
+              "phase_ps": [
+                -339.11089,
+                0.22512
+              ],
+              "capture_phase_ps": [
+                -603.208657,
+                1602.190959
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                796.56654,
+                854.36934
+              ],
+              "fast_gap_ps": 2145.63066,
+              "tx_width_ps": [
+                583.1,
+                606.9
+              ],
+              "skew_ps": [
+                -89.07499,
+                89.07499
+              ],
+              "errors": {}
+            },
+            "split+2": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2149.058319,
+                "overlap": 99.442481,
+                "recovery": 1486.19022,
+                "output_gap": 2212.187119,
+                "phase": 1160.922532,
+                "rx_width": 41.232546,
+                "rx_gap": 2012.151044,
+                "setup": 609.506097,
+                "hold": 1602.214846,
+                "input_width": 197.413283
+              },
+              "latency_ps": [
+                3530.544596,
+                3947.823653
+              ],
+              "phase_ps": [
+                -339.077468,
+                0.22512
+              ],
+              "capture_phase_ps": [
+                -609.506097,
+                1602.214846
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                796.56654,
+                854.36934
+              ],
+              "fast_gap_ps": 2145.63066,
+              "tx_width_ps": [
+                583.1,
+                606.9
+              ],
+              "skew_ps": [
+                -89.07499,
+                89.07499
+              ],
+              "errors": {}
+            },
+            "common-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2201.374335,
+                "overlap": 94.555889,
+                "recovery": 1584.05876,
+                "output_gap": 2263.575667,
+                "phase": 1173.422118,
+                "rx_width": 39.970326,
+                "rx_gap": 2075.07195,
+                "setup": 978.060322,
+                "hold": 1455.269625,
+                "input_width": 191.627927
+              },
+              "latency_ps": [
+                3416.4055,
+                3650.575553
+              ],
+              "phase_ps": [
+                -326.577882,
+                -28.61245
+              ],
+              "capture_phase_ps": [
+                -978.060322,
+                1455.269625
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                772.18185,
+                795.73615
+              ],
+              "fast_gap_ps": 2204.26385,
+              "tx_width_ps": [
+                565.25,
+                565.25
+              ],
+              "skew_ps": [
+                -222.687475,
+                -26.626875
+              ],
+              "errors": {}
+            },
+            "common+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2127.056718,
+                "overlap": 109.699721,
+                "recovery": 1442.136607,
+                "output_gap": 2190.609826,
+                "phase": 1156.108783,
+                "rx_width": 44.178017,
+                "rx_gap": 1985.705745,
+                "setup": 442.564517,
+                "hold": 1942.440627,
+                "input_width": 211.816648
+              },
+              "latency_ps": [
+                3794.222752,
+                4041.717608
+              ],
+              "phase_ps": [
+                -343.891217,
+                -28.809211
+              ],
+              "capture_phase_ps": [
+                -442.564517,
+                1942.440627
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                853.46415,
+                879.49785
+              ],
+              "fast_gap_ps": 2120.50215,
+              "tx_width_ps": [
+                624.75,
+                624.75
+              ],
+              "skew_ps": [
+                26.626875,
+                222.687475
+              ],
+              "errors": {}
+            },
+            "differential-5": {
+              "passed": false,
+              "good": 493,
+              "first_error": {
+                "kind": "overlap",
+                "check": "overlap",
+                "launch": 162,
+                "node": 1961,
+                "time_ps": 490794.088228,
+                "margin_ps": -13.450207,
+                "word": 18222307170241490486,
+                "expected": 330890997879,
+                "observed": 330890997879,
+                "valid_mask": 1099511627775
+              },
+              "margins_ps": {
+                "separation": 2044.334734,
+                "overlap": -28.834606,
+                "recovery": 1474.387061,
+                "output_gap": 2125.566592,
+                "phase": 923.470232,
+                "rx_width": 3.0761,
+                "rx_gap": 1928.052819,
+                "setup": 601.413576,
+                "hold": 1665.070604,
+                "input_width": 155.0761
+              },
+              "latency_ps": [
+                3572.952729,
+                3973.968549
+              ],
+              "phase_ps": [
+                -576.529768,
+                -52.72555
+              ],
+              "capture_phase_ps": null,
+              "outside_table": 11607,
+              "fast_width_ps": [
+                853.46415,
+                879.49785
+              ],
+              "fast_gap_ps": 2120.50215,
+              "tx_width_ps": [
+                624.75,
+                624.75
+              ],
+              "skew_ps": [
+                26.626875,
+                222.687475
+              ],
+              "errors": {
+                "overlap": 21
+              }
+            },
+            "differential+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2170.04862,
+                "overlap": 144.026349,
+                "recovery": 1461.612824,
+                "output_gap": 2217.037027,
+                "phase": 1350.6092,
+                "rx_width": 44.592522,
+                "rx_gap": 2072.328153,
+                "setup": 793.301376,
+                "hold": 1677.255133,
+                "input_width": 211.120241
+              },
+              "latency_ps": [
+                3582.291008,
+                3744.234499
+              ],
+              "phase_ps": [
+                -149.3908,
+                95.90665
+              ],
+              "capture_phase_ps": [
+                -793.301376,
+                1677.255133
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                772.18185,
+                795.73615
+              ],
+              "fast_gap_ps": 2204.26385,
+              "tx_width_ps": [
+                565.25,
+                565.25
+              ],
+              "skew_ps": [
+                -222.687475,
+                -26.626875
+              ],
+              "errors": {}
+            },
+            "x-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2195.677728,
+                "overlap": 106.721315,
+                "recovery": 1564.134373,
+                "output_gap": 2259.8836,
+                "phase": 1193.923115,
+                "rx_width": 43.862652,
+                "rx_gap": 2082.709289,
+                "setup": 750.935261,
+                "hold": 1693.834797,
+                "input_width": 196.252631
+              },
+              "latency_ps": [
+                3582.682304,
+                3805.412246
+              ],
+              "phase_ps": [
+                -306.076885,
+                -17.657138
+              ],
+              "capture_phase_ps": [
+                -750.935261,
+                1693.834797
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                773.084987,
+                864.141538
+              ],
+              "fast_gap_ps": 2135.858462,
+              "tx_width_ps": [
+                618.689815,
+                618.689815
+              ],
+              "skew_ps": [
+                -5.306507,
+                54.789929
+              ],
+              "errors": {}
+            },
+            "x+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2130.848374,
+                "overlap": 95.757075,
+                "recovery": 1461.375658,
+                "output_gap": 2192.238394,
+                "phase": 1134.530285,
+                "rx_width": 40.285438,
+                "rx_gap": 1975.915046,
+                "setup": 668.854007,
+                "hold": 1701.673768,
+                "input_width": 194.15419
+              },
+              "latency_ps": [
+                3625.744262,
+                3887.716486
+              ],
+              "phase_ps": [
+                -365.469715,
+                -31.946022
+              ],
+              "capture_phase_ps": [
+                -668.854007,
+                1701.673768
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                800.582439,
+                860.135709
+              ],
+              "fast_gap_ps": 2139.864291,
+              "tx_width_ps": [
+                571.310185,
+                571.310185
+              ],
+              "skew_ps": [
+                -54.789929,
+                5.306507
+              ],
+              "errors": {}
+            },
+            "y-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2123.254493,
+                "overlap": 93.080104,
+                "recovery": 1452.529515,
+                "output_gap": 2196.230683,
+                "phase": 1152.321943,
+                "rx_width": 40.092451,
+                "rx_gap": 1999.615734,
+                "setup": 512.270385,
+                "hold": 1520.030743,
+                "input_width": 190.80661
+              },
+              "latency_ps": [
+                3403.242,
+                3991.363071
+              ],
+              "phase_ps": [
+                -347.678057,
+                10.643523
+              ],
+              "capture_phase_ps": [
+                -512.270385,
+                1520.030743
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                782.342138,
+                869.027638
+              ],
+              "fast_gap_ps": 2130.972362,
+              "tx_width_ps": [
+                572.6875,
+                617.3125
+              ],
+              "skew_ps": [
+                -164.584091,
+                169.987458
+              ],
+              "errors": {}
+            },
+            "y+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2159.371296,
+                "overlap": 111.777053,
+                "recovery": 1489.677936,
+                "output_gap": 2216.316059,
+                "phase": 1164.185731,
+                "rx_width": 40.44437,
+                "rx_gap": 2000.089263,
+                "setup": 510.640966,
+                "hold": 1515.408854,
+                "input_width": 190.907445
+              },
+              "latency_ps": [
+                3471.365598,
+                4045.003277
+              ],
+              "phase_ps": [
+                -335.814269,
+                10.668135
+              ],
+              "capture_phase_ps": [
+                -510.640966,
+                1515.408854
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                782.342138,
+                869.027638
+              ],
+              "fast_gap_ps": 2130.972362,
+              "tx_width_ps": [
+                572.6875,
+                617.3125
+              ],
+              "skew_ps": [
+                -169.987458,
+                164.584091
+              ],
+              "errors": {}
+            },
+            "split-5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2134.021504,
+                "overlap": 107.236095,
+                "recovery": 1441.600354,
+                "output_gap": 2198.550056,
+                "phase": 1155.341066,
+                "rx_width": 39.970504,
+                "rx_gap": 1991.037475,
+                "setup": 442.59349,
+                "hold": 1458.438109,
+                "input_width": 191.449806
+              },
+              "latency_ps": [
+                3345.220234,
+                4041.688635
+              ],
+              "phase_ps": [
+                -344.658934,
+                45.7413
+              ],
+              "capture_phase_ps": [
+                -442.59349,
+                1458.438109
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                772.18185,
+                879.49785
+              ],
+              "fast_gap_ps": 2120.50215,
+              "tx_width_ps": [
+                565.25,
+                624.75
+              ],
+              "skew_ps": [
+                -222.687475,
+                222.687475
+              ],
+              "errors": {}
+            },
+            "split+5": {
+              "passed": true,
+              "good": 512,
+              "first_error": null,
+              "margins_ps": {
+                "separation": 2126.31294,
+                "overlap": 96.714752,
+                "recovery": 1442.861668,
+                "output_gap": 2190.036575,
+                "phase": 1155.441927,
+                "rx_width": 39.970875,
+                "rx_gap": 1985.21083,
+                "setup": 448.904747,
+                "hold": 1458.51206,
+                "input_width": 190.534202
+              },
+              "latency_ps": [
+                3419.647935,
+                4109.731128
+              ],
+              "phase_ps": [
+                -344.558073,
+                45.7413
+              ],
+              "capture_phase_ps": [
+                -448.904747,
+                1458.51206
+              ],
+              "outside_table": 0,
+              "fast_width_ps": [
+                772.18185,
+                879.49785
+              ],
+              "fast_gap_ps": 2120.50215,
+              "tx_width_ps": [
+                565.25,
+                624.75
+              ],
+              "skew_ps": [
+                -222.687475,
+                222.687475
+              ],
+              "errors": {}
+            }
+          },
+          "independent": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

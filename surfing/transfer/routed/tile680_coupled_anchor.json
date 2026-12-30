@@ -1,0 +1,9 @@
+{
+  "case": "tile680_coupled",
+  "reference": "tile640_coupled",
+  "reference_sha256": "50e2e2be6dc281511464aa3b8c41da42536f6c6990462fba4bf6205b3fccdd9c",
+  "q_ps": [
+    1890.114,
+    2008.926
+  ]
+}

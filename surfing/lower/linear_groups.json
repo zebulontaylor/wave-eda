@@ -1,0 +1,117 @@
+{
+  "capture_lead": 0,
+  "cases": {
+    "fec4_wave": {
+      "groups_3": {
+        "components_fj": {
+          "assist": 12393.60005,
+          "logic": 5355.34044,
+          "relays": 5066.905646,
+          "surf_rx": 551.983958,
+          "surf_tx": 1151.418924,
+          "surf_tx2": 2978.117187,
+          "timing": 7735.528413,
+          "wire": 1896.186607
+        },
+        "components_um2": {
+          "io": 2081.9968,
+          "logic": 2407.3088,
+          "relays": 1351.296,
+          "timing": 1111.0656
+        },
+        "core_area_um2": 6951.6672,
+        "counts": {
+          "sbuf": 60,
+          "sxor": 28,
+          "sxor3": 38
+        },
+        "depth": 4,
+        "energy_model_sha256": "60db7ca6a2ced3c99783e334b7d4132ffdf574a8b440f6922a7240c963f15ecb",
+        "estimated_fj": 37129.081226,
+        "graph_sha256": "9a40e1215001ae5ea10b69b2dab0842c9510e098ca88d0e65cdd5d8b14a33806",
+        "nodes": 126,
+        "physical_pairs": 64,
+        "registered_area_um2": 9482.8448,
+        "spines": 2
+      },
+      "inputs": 40,
+      "outputs": 10,
+      "source_sha256": "5788da2e5757d3e4fc06dcd13e3f576e4b6fa4a476a7f3977e7903508890de22"
+    },
+    "fec8_wave": {
+      "groups_3": {
+        "components_fj": {
+          "assist": 31100.21476,
+          "logic": 14106.486995,
+          "relays": 11822.779841,
+          "surf_rx": 551.983958,
+          "surf_tx": 2374.801531,
+          "surf_tx2": 6328.499022,
+          "timing": 16416.547372,
+          "wire": 4337.691491
+        },
+        "components_um2": {
+          "io": 3936.2752,
+          "logic": 6358.5984,
+          "relays": 3153.024,
+          "timing": 2194.6048
+        },
+        "core_area_um2": 15642.5024,
+        "counts": {
+          "sbuf": 140,
+          "sxor": 84,
+          "sxor3": 91
+        },
+        "depth": 5,
+        "energy_model_sha256": "60db7ca6a2ced3c99783e334b7d4132ffdf574a8b440f6922a7240c963f15ecb",
+        "estimated_fj": 87039.00497,
+        "graph_sha256": "d6c9d5da2e0fc7734735bc591a4adb2eba1e2922d83d4e490c27ec98ae6c1f48",
+        "nodes": 315,
+        "physical_pairs": 135,
+        "registered_area_um2": 20388.304,
+        "spines": 3
+      },
+      "inputs": 80,
+      "outputs": 10,
+      "source_sha256": "4e563caa37cc1375a3150dc3a6f2b468131dba5f29c51138b621686d19b261e6"
+    },
+    "fec8x30_wave": {
+      "groups_10": {
+        "components_fj": {
+          "assist": 565690.278872,
+          "logic": 184872.281383,
+          "relays": 289573.657689,
+          "surf_rx": 16559.518733,
+          "surf_tx2": 9927.05729,
+          "timing": 179813.511445,
+          "wire": 58188.195634
+        },
+        "components_um2": {
+          "io": 15614.976,
+          "logic": 83112.2112,
+          "relays": 77226.5664,
+          "timing": 23122.176
+        },
+        "core_area_um2": 199075.9296,
+        "counts": {
+          "sbuf": 3429,
+          "sxor": 972,
+          "sxor3": 1307
+        },
+        "depth": 8,
+        "energy_model_sha256": "60db7ca6a2ced3c99783e334b7d4132ffdf574a8b440f6922a7240c963f15ecb",
+        "estimated_fj": 1304624.501046,
+        "graph_sha256": "0c70695f32f5e2764276936904495e1b498a3ddaff4b71a4a4950de9e6428b3c",
+        "nodes": 5708,
+        "physical_pairs": 160,
+        "registered_area_um2": 212613.9136,
+        "spines": 21
+      },
+      "inputs": 80,
+      "outputs": 300,
+      "source_sha256": "58bf8a5cdf779201f1ea0874cf0304a044cbe609331de511fe7df85eb83b202c"
+    }
+  },
+  "duplicate": true,
+  "scheduler": "relay"
+}

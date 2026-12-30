@@ -1,0 +1,6 @@
+{
+  "top": "add8_wave",
+  "clock": "clk",
+  "launch": ["a", "b"],
+  "capture": ["sum"]
+}

@@ -1,0 +1,4179 @@
+[
+  {
+    "file": "arithmetic/traces/tt_add2.json",
+    "name": "add2",
+    "depth": 3,
+    "corner": "tt",
+    "period_ps": 1000,
+    "assist": true,
+    "launches": 16,
+    "measured_pass": true,
+    "bit_checks": 48,
+    "trace_sha256": "32e5c5ff8cc863957a2b253ffe82cf29ec2c92acc9785cb4b78029cf0da7e4a0",
+    "balance_ff": 0,
+    "models": {
+      "cells": {
+        "passed": true,
+        "first_failure": null,
+        "errors": {},
+        "phase_ps": [
+          -55.2430024485692,
+          -20.45430000000033
+        ],
+        "margins_ps": {
+          "phase": 444.7142263290907,
+          "overlap": 101.43525976295041,
+          "input_width": 66.27322754658985,
+          "separation": 808.2210790129757,
+          "recovery": 594.0156920161917,
+          "output_gap": 808.2210790129757
+        },
+        "outside_table": 0,
+        "id_errors": null,
+        "rise": {
+          "worst_signed_ps": 15.4865,
+          "worst_launch": 14,
+          "worst_bit": 2,
+          "mean_absolute_ps": 11.3264
+        },
+        "width": {
+          "worst_signed_ps": -14.0097,
+          "worst_launch": 14,
+          "worst_bit": 2,
+          "mean_absolute_ps": 5.1023
+        },
+        "table_sha256": "b455ea98bd4ddf08f3d204968636fc13b2446ccbd0ff96b48ec6146762cda0c3"
+      },
+      "fitted": {
+        "passed": true,
+        "first_failure": null,
+        "errors": {},
+        "phase_ps": [
+          -67.37585113444504,
+          -20.45430000000033
+        ],
+        "margins_ps": {
+          "phase": 432.6110045565956,
+          "overlap": 95.1639724678198,
+          "input_width": 58.76506467834298,
+          "separation": 808.739461875417,
+          "recovery": 588.2872059555266,
+          "output_gap": 808.739461875417
+        },
+        "outside_table": 0,
+        "id_errors": null,
+        "rise": {
+          "worst_signed_ps": -10.5624,
+          "worst_launch": 1,
+          "worst_bit": 1,
+          "mean_absolute_ps": 3.4576
+        },
+        "width": {
+          "worst_signed_ps": -20.5757,
+          "worst_launch": 14,
+          "worst_bit": 2,
+          "mean_absolute_ps": 3.7984
+        },
+        "table_sha256": "3d18ebc2305fb9e8c60ea37eed50b10391d5491ce50b37de7de83385d1a7139b"
+      }
+    }
+  },
+  {
+    "file": "arithmetic/traces/tt_links.json",
+    "name": "add2",
+    "depth": 10,
+    "corner": "tt",
+    "period_ps": 550,
+    "assist": true,
+    "launches": 16,
+    "measured_pass": true,
+    "bit_checks": 48,
+    "trace_sha256": "a83dda540f9f892b74e991272115b95642dda56c7e32d502c5d306a980593ab5",
+    "balance_ff": 0,
+    "models": {
+      "cells": {
+        "passed": true,
+        "first_failure": null,
+        "errors": {},
+        "phase_ps": [
+          -34.7283443913625,
+          -17.286348958333292
+        ],
+        "margins_ps": {
+          "phase": 240.16375715407503,
+          "overlap": 103.31995778453074,
+          "input_width": 67.57584807924158,
+          "separation": 357.5251654738222,
+          "recovery": 148.2661246603475,
+          "output_gap": 357.5251654738222
+        },
+        "outside_table": 0,
+        "id_errors": null,
+        "rise": {
+          "worst_signed_ps": 17.3518,
+          "worst_launch": 14,
+          "worst_bit": 2,
+          "mean_absolute_ps": 12.5021
+        },
+        "width": {
+          "worst_signed_ps": 8.9872,
+          "worst_launch": 11,
+          "worst_bit": 2,
+          "mean_absolute_ps": 7.5788
+        },
+        "table_sha256": "b455ea98bd4ddf08f3d204968636fc13b2446ccbd0ff96b48ec6146762cda0c3"
+      },
+      "fitted": {
+        "passed": true,
+        "first_failure": null,
+        "errors": {},
+        "phase_ps": [
+          -57.12334508301001,
+          -19.576623966447187
+        ],
+        "margins_ps": {
+          "phase": 217.8231925487371,
+          "overlap": 92.79713452078522,
+          "input_width": 58.31299206076821,
+          "separation": 362.7629516861125,
+          "recovery": 140.6442370529112,
+          "output_gap": 362.7629516861125
+        },
+        "outside_table": 0,
+        "id_errors": null,
+        "rise": {
+          "worst_signed_ps": -13.7155,
+          "worst_launch": 1,
+          "worst_bit": 2,
+          "mean_absolute_ps": 7.566
+        },
+        "width": {
+          "worst_signed_ps": -4.7282,
+          "worst_launch": 14,
+          "worst_bit": 2,
+          "mean_absolute_ps": 1.954
+        },
+        "table_sha256": "3d18ebc2305fb9e8c60ea37eed50b10391d5491ce50b37de7de83385d1a7139b"
+      }
+    }
+  },
+  {
+    "file": "arithmetic/traces/ff_add2.json",
+    "name": "add2",
+    "depth": 3,
+    "corner": "ff",
+    "period_ps": 700,
+    "assist": true,
+    "launches": 16,
+    "measured_pass": true,
+    "bit_checks": 48,
+    "trace_sha256": "cf0375f7e7cbf2b6f5daf04a1a1dfc9d4f83ebabc4df30d4f46111c8943d53cb",
+    "balance_ff": 0,
+    "models": {
+      "cells": {
+        "passed": true,
+        "first_failure": null,
+        "errors": {},
+        "phase_ps": [
+          -36.434047346875104,
+          -9.959699999999884
+        ],
+        "margins_ps": {
+          "phase": 313.5347989468755,
+          "overlap": 69.94008587046119,
+          "input_width": 45.79947352795375,
+          "separation": 569.5683066536249,
+          "recovery": 440.4801844111189,
+          "output_gap": 569.5683066536249
+        },
+        "outside_table": 0,
+        "id_errors": null,
+        "rise": {
+          "worst_signed_ps": 10.4907,
+          "worst_launch": 2,
+          "worst_bit": 2,
+          "mean_absolute_ps": 7.8434
+        },
+        "width": {
+          "worst_signed_ps": -18.1258,
+          "worst_launch": 14,
+          "worst_bit": 2,
+          "mean_absolute_ps": 5.8188
+        },
+        "table_sha256": "c35e843d05044bf3aa07b2be19f1d2dca6fd8ee1ca8f99270192b3cf40adf501"
+      },
+      "fitted": {
+        "passed": true,
+        "first_failure": null,
+        "errors": {},
+        "phase_ps": [
+          -45.72066510651666,
+          -9.959699999999884
+        ],
+        "margins_ps": {
+          "phase": 304.25798216558906,
+          "overlap": 64.46483349800292,
+          "input_width": 42.582597008245415,
+          "separation": 572.1538780178039,
+          "recovery": 436.13868318310233,
+          "output_gap": 572.1538780178039
+        },
+        "outside_table": 0,
+        "id_errors": null,
+        "rise": {
+          "worst_signed_ps": -8.2222,
+          "worst_launch": 1,
+          "worst_bit": 1,
+          "mean_absolute_ps": 3.7069
+        },
+        "width": {
+          "worst_signed_ps": -20.8368,
+          "worst_launch": 14,
+          "worst_bit": 2,
+          "mean_absolute_ps": 3.2437
+        },
+        "table_sha256": "b710a06b3e035d3e46e2f1d6db9993de5a0417ee9a25aea3f7ca77c13f7ff15f"
+      }
+    }
+  },
+  {
+    "file": "arithmetic/traces/ff_links.json",
+    "name": "add2",
+    "depth": 10,
+    "corner": "ff",
+    "period_ps": 360,
+    "assist": true,
+    "launches": 16,
+    "measured_pass": true,
+    "bit_checks": 48,
+    "trace_sha256": "8527c015dcd7cd216976ca69480f97f07ee237f24700e09f3cb080a3fe68df0b",
+    "balance_ff": 0,
+    "models": {
+      "cells": {
+        "passed": true,
+        "first_failure": null,
+        "errors": {},
+        "phase_ps": [
+          -23.579925983445264,
+          -9.51793540000017
+        ],
+        "margins_ps": {
+          "phase": 156.33993488060378,
+          "overlap": 71.28369773735085,
+          "input_width": 46.60523031520724,
+          "separation": 228.125806170651,
+          "recovery": 103.07468905291717,
+          "output_gap": 228.125806170651
+        },
+        "outside_table": 0,
+        "id_errors": null,
+        "rise": {
+          "worst_signed_ps": 13.9934,
+          "worst_launch": 14,
+          "worst_bit": 2,
+          "mean_absolute_ps": 9.7577
+        },
+        "width": {
+          "worst_signed_ps": 14.6317,
+          "worst_launch": 11,
+          "worst_bit": 2,
+          "mean_absolute_ps": 13.3575
+        },
+        "table_sha256": "c35e843d05044bf3aa07b2be19f1d2dca6fd8ee1ca8f99270192b3cf40adf501"
+      },
+      "fitted": {
+        "passed": true,
+        "first_failure": null,
+        "errors": {},
+        "phase_ps": [
+          -41.135269005776536,
+          -9.986399999999776
+        ],
+        "margins_ps": {
+          "phase": 138.83000338161628,
+          "overlap": 64.52591697366643,
+          "input_width": 41.13511817481253,
+          "separation": 232.51276901600068,
+          "recovery": 97.01469570689005,
+          "output_gap": 232.51276901600068
+        },
+        "outside_table": 0,
+        "id_errors": null,
+        "rise": {
+          "worst_signed_ps": -10.7625,
+          "worst_launch": 1,
+          "worst_bit": 2,
+          "mean_absolute_ps": 6.2579
+        },
+        "width": {
+          "worst_signed_ps": 8.8467,
+          "worst_launch": 11,
+          "worst_bit": 2,
+          "mean_absolute_ps": 7.246
+        },
+        "table_sha256": "b710a06b3e035d3e46e2f1d6db9993de5a0417ee9a25aea3f7ca77c13f7ff15f"
+      }
+    }
+  },
+  {
+    "file": "arithmetic/traces/ss_add2.json",
+    "name": "add2",
+    "depth": 3,
+    "corner": "ss",
+    "period_ps": 3000,
+    "assist": true,
+    "launches": 16,
+    "measured_pass": true,
+    "bit_checks": 48,
+    "trace_sha256": "7299c02d072f9aa93dbfc7657fc3f08f543d19eecceafb5d2f1f0bf2d034b42c",
+    "balance_ff": 0,
+    "models": {
+      "cells": {
+        "passed": true,
+        "first_failure": null,
+        "errors": {},
+        "phase_ps": [
+          -98.25942076588399,
+          -21.287572189474304
+        ],
+        "margins_ps": {
+          "phase": 1401.7287169842912,
+          "overlap": 262.195137729439,
+          "input_width": 214.2807194154501,
+          "separation": 2387.2973535368474,
+          "recovery": 1688.0,
+          "output_gap": 2387.3214086947373
+        },
+        "outside_table": 0,
+        "id_errors": null,
+        "rise": {
+          "worst_signed_ps": 64.1237,
+          "worst_launch": 9,
+          "worst_bit": 0,
+          "mean_absolute_ps": 48.3155
+        },
+        "width": {
+          "worst_signed_ps": -11.093,
+          "worst_launch": 9,
+          "worst_bit": 1,
+          "mean_absolute_ps": 2.8723
+        },
+        "table_sha256": "fab5b9bc02a3655666a82a28182c4ca00d77292d11954179f2e4113b5620ffe7"
+      },
+      "fitted": {
+        "passed": true,
+        "first_failure": null,
+        "errors": {},
+        "phase_ps": [
+          -125.79041294655326,
+          -23.98820855561644
+        ],
+        "margins_ps": {
+          "phase": 1374.2098927196967,
+          "overlap": 256.5154669337426,
+          "input_width": 203.51546693374536,
+          "separation": 2372.5850350006767,
+          "recovery": 1688.0,
+          "output_gap": 2388.7932270499514
+        },
+        "outside_table": 0,
+        "id_errors": null,
+        "rise": {
+          "worst_signed_ps": 30.2356,
+          "worst_launch": 6,
+          "worst_bit": 2,
+          "mean_absolute_ps": 14.9964
+        },
+        "width": {
+          "worst_signed_ps": -22.7312,
+          "worst_launch": 9,
+          "worst_bit": 1,
+          "mean_absolute_ps": 13.9899
+        },
+        "table_sha256": "4499d3615c06cd92087c385069132141a2549fdb223d369ea800d5a006ffc164"
+      }
+    }
+  },
+  {
+    "file": "arithmetic/traces/ss_links.json",
+    "name": "add2",
+    "depth": 10,
+    "corner": "ss",
+    "period_ps": 1600,
+    "assist": true,
+    "launches": 16,
+    "measured_pass": true,
+    "bit_checks": 48,
+    "trace_sha256": "50896ae770d0e20b1ca5a2cc49c65c9c1984ea37d79f5bd42d38de7e8d6de02d",
+    "balance_ff": 0,
+    "models": {
+      "cells": {
+        "passed": true,
+        "first_failure": null,
+        "errors": {},
+        "phase_ps": [
+          -39.51000000000022,
+          34.92463170346309
+        ],
+        "margins_ps": {
+          "phase": 760.5477999999994,
+          "overlap": 260.60855422160694,
+          "input_width": 214.43282078947368,
+          "separation": 1017.3659715687281,
+          "recovery": 373.55136963320365,
+          "output_gap": 1017.3659715687281
+        },
+        "outside_table": 0,
+        "id_errors": null,
+        "rise": {
+          "worst_signed_ps": 65.6939,
+          "worst_launch": 11,
+          "worst_bit": 1,
+          "mean_absolute_ps": 54.4783
+        },
+        "width": {
+          "worst_signed_ps": -13.0609,
+          "worst_launch": 13,
+          "worst_bit": 1,
+          "mean_absolute_ps": 6.3461
+        },
+        "table_sha256": "fab5b9bc02a3655666a82a28182c4ca00d77292d11954179f2e4113b5620ffe7"
+      },
+      "fitted": {
+        "passed": true,
+        "first_failure": null,
+        "errors": {},
+        "phase_ps": [
+          -58.15761740737662,
+          2.9359079956262804
+        ],
+        "margins_ps": {
+          "phase": 741.9691725236567,
+          "overlap": 250.8013135563051,
+          "input_width": 201.07670464215755,
+          "separation": 1009.4011882721752,
+          "recovery": 372.88704162695467,
+          "output_gap": 1009.4011882721752
+        },
+        "outside_table": 0,
+        "id_errors": null,
+        "rise": {
+          "worst_signed_ps": -28.1831,
+          "worst_launch": 1,
+          "worst_bit": 1,
+          "mean_absolute_ps": 8.4117
+        },
+        "width": {
+          "worst_signed_ps": -24.0827,
+          "worst_launch": 13,
+          "worst_bit": 1,
+          "mean_absolute_ps": 17.4697
+        },
+        "table_sha256": "4499d3615c06cd92087c385069132141a2549fdb223d369ea800d5a006ffc164"
+      }
+    }
+  },
+  {
+    "file": "tile/dot4.json",
+    "name": "dot4",
+    "depth": 15,
+    "corner": "tt",
+    "period_ps": 1000,
+    "assist": true,
+    "launches": 4,
+    "measured_pass": true,
+    "bit_checks": 40,
+    "trace_sha256": "963911257f2098c68bc5ead77f3e45118429939aaecdb4b82ab2212d750af7c8",
+    "balance_ff": 0,
+    "models": {
+      "cells": {
+        "passed": true,
+        "first_failure": null,
+        "errors": {},
+        "phase_ps": [
+          -130.55049878156024,
+          -20.437999999999988
+        ],
+        "margins_ps": {
+          "phase": 369.44950121843976,
+          "overlap": 62.587929851172476,
+          "input_width": 62.88116378102791,
+          "separation": 764.3977729230514,
+          "recovery": 572.22117229794,
+          "output_gap": 792.2370271421009,
+          "rx_width": 32.881217183334485,
+          "setup": 290.47142277316334,
+          "rx_gap": 708.5405719147043,
+          "hold": 524.8952635548571
+        },
+        "outside_table": 0,
+        "id_errors": 0,
+        "rise": {
+          "worst_signed_ps": 69.3503,
+          "worst_launch": 1,
+          "worst_bit": 0,
+          "mean_absolute_ps": 44.3328
+        },
+        "width": {
+          "worst_signed_ps": 17.6317,
+          "worst_launch": 1,
+          "worst_bit": 0,
+          "mean_absolute_ps": 8.4549
+        },
+        "stages": [
+          {
+            "enable_minus_fast_ps": [
+              -20.686,
+              -20.438
+            ],
+            "data_delay_ps": [
+              340.719,
+              340.914
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -32.972,
+              -32.425
+            ],
+            "data_delay_ps": [
+              409.542,
+              424.683
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -46.278,
+              -31.164
+            ],
+            "data_delay_ps": [
+              479.931,
+              507.98
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -60.283,
+              -32.489
+            ],
+            "data_delay_ps": [
+              558.812,
+              591.657
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -66.253,
+              -33.268
+            ],
+            "data_delay_ps": [
+              629.513,
+              670.442
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -79.962,
+              -38.867
+            ],
+            "data_delay_ps": [
+              709.612,
+              756.97
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -84.513,
+              -37.178
+            ],
+            "data_delay_ps": [
+              786.946,
+              841.558
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -91.944,
+              -37.36
+            ],
+            "data_delay_ps": [
+              864.732,
+              918.467
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -98.705,
+              -45.323
+            ],
+            "data_delay_ps": [
+              942.891,
+              1007.341
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -105.191,
+              -41.378
+            ],
+            "data_delay_ps": [
+              1021.182,
+              1095.072
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -111.578,
+              -38.671
+            ],
+            "data_delay_ps": [
+              1099.605,
+              1181.264
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -118.262,
+              -37.767
+            ],
+            "data_delay_ps": [
+              1178.165,
+              1267.449
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -124.888,
+              -36.615
+            ],
+            "data_delay_ps": [
+              1267.635,
+              1337.711
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -121.148,
+              -51.072
+            ],
+            "data_delay_ps": [
+              1342.908,
+              1414.693
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -130.55,
+              -58.946
+            ],
+            "data_delay_ps": [
+              1421.55,
+              1489.529
+            ]
+          }
+        ],
+        "projected": {
+          "passed": true,
+          "first_failure": null,
+          "errors": {},
+          "phase_ps": [
+            -132.92128567289387,
+            -13.923000000000002
+          ],
+          "margins_ps": {
+            "phase": 367.0787143271061,
+            "overlap": 62.6744088565149,
+            "input_width": 62.88109848044533,
+            "separation": 763.3104784359516,
+            "recovery": 571.5645327524976,
+            "output_gap": 791.5912078021643,
+            "rx_width": 32.8856847201242,
+            "setup": 284.79572029575365,
+            "rx_gap": 707.8096919799268,
+            "hold": 529.1041730805941
+          },
+          "outside_table": 0,
+          "id_errors": 0,
+          "rise": {
+            "worst_signed_ps": 73.5592,
+            "worst_launch": 1,
+            "worst_bit": 0,
+            "mean_absolute_ps": 49.412
+          },
+          "width": {
+            "worst_signed_ps": 17.6079,
+            "worst_launch": 1,
+            "worst_bit": 0,
+            "mean_absolute_ps": 8.4457
+          }
+        },
+        "table_sha256": "b455ea98bd4ddf08f3d204968636fc13b2446ccbd0ff96b48ec6146762cda0c3"
+      },
+      "fitted": {
+        "passed": true,
+        "first_failure": null,
+        "errors": {},
+        "phase_ps": [
+          -217.40117678138108,
+          -20.437999999999988
+        ],
+        "margins_ps": {
+          "phase": 282.5988232186189,
+          "overlap": 12.564043168360513,
+          "input_width": 43.54599999999999,
+          "separation": 748.3527386703959,
+          "recovery": 553.8835910406092,
+          "output_gap": 781.3576949026992,
+          "rx_width": 13.545999999999992,
+          "setup": 340.69500113915274,
+          "rx_gap": 698.9101217456791,
+          "hold": 437.99613411937844
+        },
+        "outside_table": 35,
+        "id_errors": 0,
+        "rise": {
+          "worst_signed_ps": -71.811,
+          "worst_launch": 1,
+          "worst_bit": 8,
+          "mean_absolute_ps": 32.7007
+        },
+        "width": {
+          "worst_signed_ps": -14.329,
+          "worst_launch": 1,
+          "worst_bit": 9,
+          "mean_absolute_ps": 4.8896
+        },
+        "stages": [
+          {
+            "enable_minus_fast_ps": [
+              -20.686,
+              -20.438
+            ],
+            "data_delay_ps": [
+              331.502,
+              331.698
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -42.189,
+              -41.641
+            ],
+            "data_delay_ps": [
+              400.484,
+              413.52
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -55.291,
+              -42.328
+            ],
+            "data_delay_ps": [
+              463.202,
+              496.057
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -77.012,
+              -44.338
+            ],
+            "data_delay_ps": [
+              534.438,
+              579.464
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -90.293,
+              -45.461
+            ],
+            "data_delay_ps": [
+              597.922,
+              651.933
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -111.553,
+              -57.165
+            ],
+            "data_delay_ps": [
+              673.681,
+              738.414
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -120.444,
+              -55.734
+            ],
+            "data_delay_ps": [
+              745.076,
+              817.028
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -133.814,
+              -61.89
+            ],
+            "data_delay_ps": [
+              816.544,
+              897.151
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -146.893,
+              -66.639
+            ],
+            "data_delay_ps": [
+              887.969,
+              969.344
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -160.113,
+              -79.375
+            ],
+            "data_delay_ps": [
+              959.351,
+              1060.352
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -173.409,
+              -73.391
+            ],
+            "data_delay_ps": [
+              1030.688,
+              1136.772
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -187.179,
+              -82.259
+            ],
+            "data_delay_ps": [
+              1105.396,
+              1227.262
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -197.657,
+              -76.802
+            ],
+            "data_delay_ps": [
+              1187.654,
+              1296.998
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -195.005,
+              -91.785
+            ],
+            "data_delay_ps": [
+              1256.057,
+              1368.215
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -217.401,
+              -105.424
+            ],
+            "data_delay_ps": [
+              1330.765,
+              1439.305
+            ]
+          }
+        ],
+        "projected": {
+          "passed": true,
+          "first_failure": null,
+          "errors": {},
+          "phase_ps": [
+            -218.38621376943547,
+            -13.923000000000002
+          ],
+          "margins_ps": {
+            "phase": 281.61378623056453,
+            "overlap": 11.803331606128268,
+            "input_width": 43.54599999999999,
+            "separation": 747.8389473103412,
+            "recovery": 553.7035496681979,
+            "output_gap": 781.2714554689624,
+            "rx_width": 13.545999999999992,
+            "setup": 335.75786448704093,
+            "rx_gap": 698.867985850377,
+            "hold": 445.4003471780243
+          },
+          "outside_table": 40,
+          "id_errors": 0,
+          "rise": {
+            "worst_signed_ps": -67.0179,
+            "worst_launch": 1,
+            "worst_bit": 8,
+            "mean_absolute_ps": 27.9307
+          },
+          "width": {
+            "worst_signed_ps": -14.329,
+            "worst_launch": 1,
+            "worst_bit": 9,
+            "mean_absolute_ps": 4.8806
+          }
+        },
+        "table_sha256": "3d18ebc2305fb9e8c60ea37eed50b10391d5491ce50b37de7de83385d1a7139b"
+      }
+    },
+    "measured_reads": {
+      "words": [
+        0,
+        900,
+        333,
+        155
+      ],
+      "setup_ps": 327.5,
+      "hold_ps": 512.5,
+      "min_rail_width_ps": 135.388
+    },
+    "boundary_sha256": "ab5b0c7322e9f3360722a489aede71ab1d6d17832da562812b1ac076738e0df4",
+    "stages": [
+      {
+        "enable_minus_fast_ps": [
+          -20.686,
+          -20.438
+        ],
+        "data_delay_ps": [
+          330.67,
+          334.883
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -41.033,
+          -38.496
+        ],
+        "data_delay_ps": [
+          400.565,
+          421.007
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -55.279,
+          -35.14
+        ],
+        "data_delay_ps": [
+          469.248,
+          506.204
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -71.119,
+          -34.147
+        ],
+        "data_delay_ps": [
+          543.021,
+          585.956
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -81.572,
+          -39.455
+        ],
+        "data_delay_ps": [
+          616.029,
+          662.632
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -93.271,
+          -47.304
+        ],
+        "data_delay_ps": [
+          691.107,
+          749.956
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -106.347,
+          -44.625
+        ],
+        "data_delay_ps": [
+          762.412,
+          822.167
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -117.78,
+          -57.349
+        ],
+        "data_delay_ps": [
+          834.361,
+          901.51
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -129.4,
+          -62.248
+        ],
+        "data_delay_ps": [
+          906.619,
+          985.333
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -142.02,
+          -63.385
+        ],
+        "data_delay_ps": [
+          979.223,
+          1071.784
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -155.299,
+          -62.122
+        ],
+        "data_delay_ps": [
+          1051.899,
+          1161.755
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -166.889,
+          -57.275
+        ],
+        "data_delay_ps": [
+          1124.748,
+          1251.22
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -179.02,
+          -52.844
+        ],
+        "data_delay_ps": [
+          1205.122,
+          1327.493
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -183.064,
+          -61.29
+        ],
+        "data_delay_ps": [
+          1278.562,
+          1397.941
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -195.081,
+          -80.917
+        ],
+        "data_delay_ps": [
+          1355.545,
+          1472.672
+        ]
+      }
+    ],
+    "profile": "short",
+    "measured_period_ps": 1000,
+    "spacing_changed": false,
+    "chain_sha256": "8d2cfde9d49c0e3e1c2366d44e8d2fa4a2258b54b59e5df34b038cf5075fdfff"
+  },
+  {
+    "file": "tile/dot4_ff.json",
+    "name": "dot4",
+    "depth": 15,
+    "corner": "ff",
+    "period_ps": 700,
+    "assist": true,
+    "launches": 4,
+    "measured_pass": false,
+    "bit_checks": 0,
+    "trace_sha256": "9c0e49b8bae2b54e6c4f18829312cd5f449547e75fe0d4af58f196fd89fbbd59",
+    "balance_ff": 0,
+    "models": {
+      "cells": {
+        "passed": null,
+        "projected": {
+          "passed": true,
+          "first_failure": null,
+          "margins_ps": {
+            "phase": 252.25618840325365,
+            "overlap": 34.75637925736419,
+            "input_width": 41.1424658853452,
+            "separation": 542.1907819759963,
+            "recovery": 422.57563850268934,
+            "output_gap": 562.2063609735656,
+            "rx_width": 21.04097196418438,
+            "setup": 297.53870188174096,
+            "rx_gap": 499.42471525789233,
+            "hold": 270.00990882545466
+          },
+          "outside_table": 0,
+          "errors": {},
+          "limiting": {
+            "phase": {
+              "launch": 0,
+              "node": 483
+            },
+            "overlap": {
+              "launch": 3,
+              "node": 474
+            },
+            "input_width": {
+              "launch": 1,
+              "node": 475
+            },
+            "separation": {
+              "launch": 3,
+              "node": 465
+            },
+            "recovery": {
+              "launch": 3,
+              "node": 483
+            },
+            "output_gap": {
+              "launch": 3,
+              "node": 465
+            },
+            "rx_width": {
+              "launch": 0,
+              "node": 483
+            },
+            "setup": {
+              "launch": 1,
+              "node": 482
+            },
+            "rx_gap": {
+              "launch": 3,
+              "node": 483
+            },
+            "hold": {
+              "launch": 1,
+              "node": 475
+            }
+          },
+          "affected_outputs": [
+            {
+              "node": 474,
+              "launches": [
+                {
+                  "pattern": "00",
+                  "overlap_ps": 94.28,
+                  "required_ps": 36,
+                  "width_ps": 103.057
+                },
+                {
+                  "pattern": "01",
+                  "overlap_ps": 87.47,
+                  "required_ps": 36,
+                  "width_ps": 103.18
+                },
+                {
+                  "pattern": "01",
+                  "overlap_ps": 85.273,
+                  "required_ps": 36,
+                  "width_ps": 103.65
+                },
+                {
+                  "pattern": "00",
+                  "overlap_ps": 70.756,
+                  "required_ps": 36,
+                  "width_ps": 103.694
+                }
+              ]
+            }
+          ]
+        },
+        "table_sha256": "c35e843d05044bf3aa07b2be19f1d2dca6fd8ee1ca8f99270192b3cf40adf501"
+      },
+      "fitted": {
+        "passed": null,
+        "projected": {
+          "passed": false,
+          "first_failure": {
+            "check": "rx_width",
+            "launch": 1,
+            "node": 474,
+            "margin_ps": -0.12158608467167653
+          },
+          "margins_ps": {
+            "phase": 178.6544557101788,
+            "overlap": -0.18241170791316108,
+            "input_width": 21.596969105585984,
+            "separation": 541.2051525270022,
+            "recovery": 412.45630260210055,
+            "output_gap": 562.4339436090954,
+            "rx_width": -0.12158608467167653,
+            "setup": 351.97850898947854,
+            "rx_gap": 505.41930260210074,
+            "hold": 195.42485359642046
+          },
+          "outside_table": 107,
+          "errors": {
+            "overlap": 1,
+            "rx_width": 1
+          },
+          "limiting": {
+            "phase": {
+              "launch": 0,
+              "node": 483
+            },
+            "overlap": {
+              "launch": 3,
+              "node": 474
+            },
+            "input_width": {
+              "launch": 1,
+              "node": 474
+            },
+            "separation": {
+              "launch": 3,
+              "node": 465
+            },
+            "recovery": {
+              "launch": 3,
+              "node": 483
+            },
+            "output_gap": {
+              "launch": 3,
+              "node": 298
+            },
+            "rx_width": {
+              "launch": 1,
+              "node": 474
+            },
+            "setup": {
+              "launch": 3,
+              "node": 482
+            },
+            "rx_gap": {
+              "launch": 3,
+              "node": 483
+            },
+            "hold": {
+              "launch": 1,
+              "node": 483
+            }
+          },
+          "affected_outputs": [
+            {
+              "node": 474,
+              "launches": [
+                {
+                  "pattern": "00",
+                  "overlap_ps": 80.733,
+                  "required_ps": 36,
+                  "width_ps": 85.259
+                },
+                {
+                  "pattern": "01",
+                  "overlap_ps": 67.763,
+                  "required_ps": 36,
+                  "width_ps": 79.878
+                },
+                {
+                  "pattern": "01",
+                  "overlap_ps": 66.774,
+                  "required_ps": 36,
+                  "width_ps": 88.577
+                },
+                {
+                  "pattern": "00",
+                  "overlap_ps": 35.818,
+                  "required_ps": 36,
+                  "width_ps": 85.747
+                }
+              ]
+            }
+          ]
+        },
+        "table_sha256": "b710a06b3e035d3e46e2f1d6db9993de5a0417ee9a25aea3f7ca77c13f7ff15f"
+      }
+    },
+    "physical_reject": {
+      "kind": "rail",
+      "reason": "wrong rail sequence at 474",
+      "nodes": [
+        "t474",
+        "n474"
+      ],
+      "input_overlap_ps": [
+        70.384,
+        35.273,
+        57.202,
+        19.106
+      ],
+      "peak_v": {
+        "t474": [
+          0.23548,
+          0.91155,
+          1.96216,
+          0.23383
+        ],
+        "n474": [
+          1.99465,
+          0.23562,
+          0.23506,
+          0.25471
+        ]
+      },
+      "expected_words": [
+        0,
+        900,
+        333,
+        155
+      ],
+      "stored_words": [
+        0,
+        644,
+        333,
+        411
+      ]
+    },
+    "read_issues": [
+      {
+        "launch": 1,
+        "sample_ps": 2300,
+        "node": 474,
+        "bit": 8,
+        "expected": 1,
+        "rises": [],
+        "q_at_half_supply": 0
+      },
+      {
+        "launch": 3,
+        "sample_ps": 3700,
+        "node": 474,
+        "bit": 8,
+        "expected": 0,
+        "rises": [],
+        "q_at_half_supply": 1
+      }
+    ],
+    "profile": "short",
+    "measured_period_ps": 700,
+    "spacing_changed": false,
+    "chain_sha256": "8d2cfde9d49c0e3e1c2366d44e8d2fa4a2258b54b59e5df34b038cf5075fdfff",
+    "boundary_sha256": "ab5b0c7322e9f3360722a489aede71ab1d6d17832da562812b1ac076738e0df4"
+  },
+  {
+    "file": "tile/dot4_ss.json",
+    "name": "dot4",
+    "depth": 15,
+    "corner": "ss",
+    "period_ps": 3000,
+    "assist": true,
+    "launches": 4,
+    "measured_pass": true,
+    "bit_checks": 40,
+    "trace_sha256": "07e19ce45f83eb1839e7315541c77f509aae1b850de9944f29f62abf250428c4",
+    "balance_ff": 0,
+    "models": {
+      "cells": {
+        "passed": true,
+        "first_failure": null,
+        "errors": {},
+        "phase_ps": [
+          -205.03422346296338,
+          -23.710175092747704
+        ],
+        "margins_ps": {
+          "phase": 1294.5777765370367,
+          "overlap": 245.63289726217772,
+          "input_width": 212.91015519782707,
+          "separation": 2306.1494499875334,
+          "recovery": 1642.351129009432,
+          "output_gap": 2368.9250254300805,
+          "rx_width": 52.86318089474025,
+          "setup": 904.8382377237431,
+          "rx_gap": 2168.888350023157,
+          "hold": 1634.664327877179
+        },
+        "outside_table": 0,
+        "id_errors": 0,
+        "rise": {
+          "worst_signed_ps": 139.4023,
+          "worst_launch": 1,
+          "worst_bit": 0,
+          "mean_absolute_ps": 64.1611
+        },
+        "width": {
+          "worst_signed_ps": 22.3939,
+          "worst_launch": 3,
+          "worst_bit": 8,
+          "mean_absolute_ps": 13.2912
+        },
+        "stages": [
+          {
+            "enable_minus_fast_ps": [
+              -37.756,
+              -36.752
+            ],
+            "data_delay_ps": [
+              959.64,
+              960.609
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -46.375,
+              -45.451
+            ],
+            "data_delay_ps": [
+              1171.491,
+              1220.324
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -79.5,
+              -30.537
+            ],
+            "data_delay_ps": [
+              1404.242,
+              1474.361
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -97.124,
+              -26.718
+            ],
+            "data_delay_ps": [
+              1646.363,
+              1727.321
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -104.668,
+              -24.254
+            ],
+            "data_delay_ps": [
+              1880.403,
+              1960.599
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -121.402,
+              -41.68
+            ],
+            "data_delay_ps": [
+              2127.208,
+              2218.448
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -124.815,
+              -33.87
+            ],
+            "data_delay_ps": [
+              2364.493,
+              2468.494
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -137.632,
+              -33.992
+            ],
+            "data_delay_ps": [
+              2602.365,
+              2702.752
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -149.933,
+              -50.029
+            ],
+            "data_delay_ps": [
+              2840.802,
+              2964.65
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -161.595,
+              -38.224
+            ],
+            "data_delay_ps": [
+              3079.671,
+              3217.32
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -173.142,
+              -35.568
+            ],
+            "data_delay_ps": [
+              3318.945,
+              3471.904
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -182.271,
+              -29.312
+            ],
+            "data_delay_ps": [
+              3558.539,
+              3725.511
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -191.155,
+              -23.71
+            ],
+            "data_delay_ps": [
+              3803.498,
+              3944.617
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -195.062,
+              -53.064
+            ],
+            "data_delay_ps": [
+              4043.725,
+              4160.022
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -205.034,
+              -88.449
+            ],
+            "data_delay_ps": [
+              4284.664,
+              4395.162
+            ]
+          }
+        ],
+        "projected": {
+          "passed": true,
+          "first_failure": null,
+          "errors": {},
+          "phase_ps": [
+            -207.76719184791637,
+            -22.715573460419364
+          ],
+          "margins_ps": {
+            "phase": 1292.2493081520838,
+            "overlap": 245.09043396815537,
+            "input_width": 212.89557013545016,
+            "separation": 2305.4857767777976,
+            "recovery": 1642.0506273992405,
+            "output_gap": 2368.4496576301735,
+            "rx_width": 52.85030717524273,
+            "setup": 885.5914699315945,
+            "rx_gap": 2167.0433370669416,
+            "hold": 1651.9076948115298
+          },
+          "outside_table": 0,
+          "id_errors": 0,
+          "rise": {
+            "worst_signed_ps": 156.6457,
+            "worst_launch": 1,
+            "worst_bit": 0,
+            "mean_absolute_ps": 80.3953
+          },
+          "width": {
+            "worst_signed_ps": 22.3986,
+            "worst_launch": 3,
+            "worst_bit": 8,
+            "mean_absolute_ps": 13.2574
+          }
+        },
+        "table_sha256": "fab5b9bc02a3655666a82a28182c4ca00d77292d11954179f2e4113b5620ffe7"
+      },
+      "fitted": {
+        "passed": true,
+        "first_failure": null,
+        "errors": {},
+        "phase_ps": [
+          -376.71379527866884,
+          -36.75199999999995
+        ],
+        "margins_ps": {
+          "phase": 1122.8982047213312,
+          "overlap": 139.32731752958352,
+          "input_width": 201.64343941839178,
+          "separation": 2233.090527329143,
+          "recovery": 1591.7177233304574,
+          "output_gap": 2322.0521696094474,
+          "rx_width": 42.100617670872225,
+          "setup": 981.6537767913596,
+          "rx_gap": 2123.769293998932,
+          "hold": 1452.9890864583103
+        },
+        "outside_table": 0,
+        "id_errors": 0,
+        "rise": {
+          "worst_signed_ps": -153.2604,
+          "worst_launch": 1,
+          "worst_bit": 8,
+          "mean_absolute_ps": 82.1698
+        },
+        "width": {
+          "worst_signed_ps": 5.823,
+          "worst_launch": 2,
+          "worst_bit": 0,
+          "mean_absolute_ps": 3.0445
+        },
+        "stages": [
+          {
+            "enable_minus_fast_ps": [
+              -37.756,
+              -36.752
+            ],
+            "data_delay_ps": [
+              928.885,
+              929.831
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -77.13,
+              -76.229
+            ],
+            "data_delay_ps": [
+              1153.206,
+              1194.169
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -97.785,
+              -56.687
+            ],
+            "data_delay_ps": [
+              1373.33,
+              1452.949
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -128.036,
+              -48.187
+            ],
+            "data_delay_ps": [
+              1606.527,
+              1709.33
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -144.997,
+              -42.245
+            ],
+            "data_delay_ps": [
+              1821.412,
+              1927.889
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -180.602,
+              -74.39
+            ],
+            "data_delay_ps": [
+              2058.556,
+              2185.706
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -193.467,
+              -66.612
+            ],
+            "data_delay_ps": [
+              2278.322,
+              2427.514
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -223.803,
+              -74.972
+            ],
+            "data_delay_ps": [
+              2501.003,
+              2665.853
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -251.295,
+              -86.518
+            ],
+            "data_delay_ps": [
+              2726.001,
+              2918.852
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -276.396,
+              -84.022
+            ],
+            "data_delay_ps": [
+              2952.571,
+              3175.598
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -300.242,
+              -77.29
+            ],
+            "data_delay_ps": [
+              3180.635,
+              3427.969
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -320.581,
+              -73.247
+            ],
+            "data_delay_ps": [
+              3409.974,
+              3682.435
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -339.77,
+              -66.786
+            ],
+            "data_delay_ps": [
+              3641.164,
+              3885.414
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -357.396,
+              -113.146
+            ],
+            "data_delay_ps": [
+              3872.045,
+              4101.266
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -376.714,
+              -147.493
+            ],
+            "data_delay_ps": [
+              4102.989,
+              4318.346
+            ]
+          }
+        ],
+        "projected": {
+          "passed": true,
+          "first_failure": null,
+          "errors": {},
+          "phase_ps": [
+            -378.9387405180041,
+            -30.13700000000017
+          ],
+          "margins_ps": {
+            "phase": 1121.077759481996,
+            "overlap": 140.10127608036055,
+            "input_width": 201.59133693477543,
+            "separation": 2233.0653752472253,
+            "recovery": 1592.1373686175684,
+            "output_gap": 2322.2362723093265,
+            "rx_width": 42.18432534843265,
+            "setup": 963.7793047136402,
+            "rx_gap": 2124.0945524578874,
+            "hold": 1470.5523919524376
+          },
+          "outside_table": 0,
+          "id_errors": 0,
+          "rise": {
+            "worst_signed_ps": -135.8624,
+            "worst_launch": 1,
+            "worst_bit": 8,
+            "mean_absolute_ps": 64.7817
+          },
+          "width": {
+            "worst_signed_ps": 5.8916,
+            "worst_launch": 2,
+            "worst_bit": 0,
+            "mean_absolute_ps": 3.0701
+          }
+        },
+        "table_sha256": "4499d3615c06cd92087c385069132141a2549fdb223d369ea800d5a006ffc164"
+      }
+    },
+    "measured_reads": {
+      "words": [
+        0,
+        900,
+        333,
+        155
+      ],
+      "setup_ps": 946.0,
+      "hold_ps": 1630.0,
+      "min_rail_width_ps": 463.927
+    },
+    "boundary_sha256": "ab5b0c7322e9f3360722a489aede71ab1d6d17832da562812b1ac076738e0df4",
+    "stages": [
+      {
+        "enable_minus_fast_ps": [
+          -37.756,
+          -36.751
+        ],
+        "data_delay_ps": [
+          925.674,
+          934.405
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -77.816,
+          -71.613
+        ],
+        "data_delay_ps": [
+          1158.039,
+          1219.346
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -93.147,
+          -31.097
+        ],
+        "data_delay_ps": [
+          1396.444,
+          1493.93
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -103.957,
+          -6.624
+        ],
+        "data_delay_ps": [
+          1641.919,
+          1738.69
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -109.836,
+          -12.606
+        ],
+        "data_delay_ps": [
+          1862.598,
+          1967.987
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -139.676,
+          -33.57
+        ],
+        "data_delay_ps": [
+          2104.507,
+          2232.891
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -160.12,
+          -19.035
+        ],
+        "data_delay_ps": [
+          2321.666,
+          2456.714
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -186.147,
+          -45.314
+        ],
+        "data_delay_ps": [
+          2540.179,
+          2698.233
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -224.1,
+          -53.31
+        ],
+        "data_delay_ps": [
+          2761.31,
+          2956.312
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -241.733,
+          -46.084
+        ],
+        "data_delay_ps": [
+          2985.129,
+          3223.33
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -269.436,
+          -29.483
+        ],
+        "data_delay_ps": [
+          3211.746,
+          3484.809
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -295.222,
+          -16.407
+        ],
+        "data_delay_ps": [
+          3440.186,
+          3744.638
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -309.032,
+          -4.583
+        ],
+        "data_delay_ps": [
+          3670.357,
+          3978.08
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -328.2,
+          -20.48
+        ],
+        "data_delay_ps": [
+          3901.602,
+          4180.123
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -347.153,
+          -85.104
+        ],
+        "data_delay_ps": [
+          4145.262,
+          4411.99
+        ]
+      }
+    ],
+    "profile": "short",
+    "measured_period_ps": 3000,
+    "spacing_changed": false,
+    "chain_sha256": "8d2cfde9d49c0e3e1c2366d44e8d2fa4a2258b54b59e5df34b038cf5075fdfff"
+  },
+  {
+    "file": "tile/v1b/dot4.json",
+    "name": "dot4",
+    "depth": 15,
+    "corner": "tt",
+    "period_ps": 1000,
+    "assist": true,
+    "launches": 6,
+    "measured_pass": true,
+    "bit_checks": 60,
+    "trace_sha256": "6ed0025f767c08ea995c827911023ca6c2c56e3644913a9305b54c351c644117",
+    "balance_ff": 0,
+    "models": {
+      "cells": {
+        "passed": true,
+        "first_failure": null,
+        "errors": {},
+        "phase_ps": [
+          -81.76897038027073,
+          -15.27800000000002
+        ],
+        "margins_ps": {
+          "phase": 418.23102961972927,
+          "overlap": 69.27686490114911,
+          "input_width": 63.1536718912665,
+          "separation": 782.3231038772292,
+          "recovery": 587.8477235177324,
+          "output_gap": 797.5303018737304,
+          "rx_width": 33.037621720746756,
+          "setup": 356.523799894012,
+          "rx_gap": 739.188188923923,
+          "hold": 485.79450100445774
+        },
+        "outside_table": 0,
+        "id_errors": 0,
+        "rise": {
+          "worst_signed_ps": 55.6404,
+          "worst_launch": 1,
+          "worst_bit": 0,
+          "mean_absolute_ps": 29.4545
+        },
+        "width": {
+          "worst_signed_ps": 11.2872,
+          "worst_launch": 4,
+          "worst_bit": 8,
+          "mean_absolute_ps": 8.1366
+        },
+        "stages": [
+          {
+            "enable_minus_fast_ps": [
+              -15.554,
+              -15.278
+            ],
+            "data_delay_ps": [
+              338.631,
+              338.876
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -24.1,
+              -23.468
+            ],
+            "data_delay_ps": [
+              404.02,
+              418.741
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -35.997,
+              -21.023
+            ],
+            "data_delay_ps": [
+              471.402,
+              497.747
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -47.905,
+              -21.391
+            ],
+            "data_delay_ps": [
+              546.621,
+              576.835
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -51.669,
+              -21.115
+            ],
+            "data_delay_ps": [
+              617.624,
+              655.895
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -59.618,
+              -21.081
+            ],
+            "data_delay_ps": [
+              693.672,
+              734.874
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -62.476,
+              -21.37
+            ],
+            "data_delay_ps": [
+              768.91,
+              810.12
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -66.301,
+              -25.313
+            ],
+            "data_delay_ps": [
+              844.551,
+              888.453
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -69.347,
+              -26.495
+            ],
+            "data_delay_ps": [
+              920.511,
+              964.545
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -72.255,
+              -29.374
+            ],
+            "data_delay_ps": [
+              996.778,
+              1046.385
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -74.795,
+              -26.571
+            ],
+            "data_delay_ps": [
+              1073.277,
+              1127.508
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -77.0,
+              -24.159
+            ],
+            "data_delay_ps": [
+              1149.966,
+              1207.533
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -79.107,
+              -22.594
+            ],
+            "data_delay_ps": [
+              1232.31,
+              1281.785
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -76.59,
+              -27.593
+            ],
+            "data_delay_ps": [
+              1305.615,
+              1354.517
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -81.769,
+              -33.269
+            ],
+            "data_delay_ps": [
+              1382.713,
+              1423.476
+            ]
+          }
+        ],
+        "table_sha256": "b455ea98bd4ddf08f3d204968636fc13b2446ccbd0ff96b48ec6146762cda0c3"
+      },
+      "fitted": {
+        "passed": true,
+        "first_failure": null,
+        "errors": {},
+        "phase_ps": [
+          -155.20530489024554,
+          -15.27800000000002
+        ],
+        "margins_ps": {
+          "phase": 344.79469510975446,
+          "overlap": 40.22496210355803,
+          "input_width": 57.07730099817033,
+          "separation": 755.5391847564206,
+          "recovery": 572.5043657608285,
+          "output_gap": 781.1311410878911,
+          "rx_width": 25.900217418478462,
+          "setup": 376.9680173661418,
+          "rx_gap": 736.3936485806344,
+          "hold": 413.63860744864087
+        },
+        "outside_table": 0,
+        "id_errors": 0,
+        "rise": {
+          "worst_signed_ps": -49.0754,
+          "worst_launch": 1,
+          "worst_bit": 9,
+          "mean_absolute_ps": 19.9311
+        },
+        "width": {
+          "worst_signed_ps": -3.9398,
+          "worst_launch": 0,
+          "worst_bit": 9,
+          "mean_absolute_ps": 1.571
+        },
+        "stages": [
+          {
+            "enable_minus_fast_ps": [
+              -15.554,
+              -15.278
+            ],
+            "data_delay_ps": [
+              329.449,
+              329.695
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -33.282,
+              -32.649
+            ],
+            "data_delay_ps": [
+              395.832,
+              407.516
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -44.185,
+              -32.259
+            ],
+            "data_delay_ps": [
+              457.254,
+              485.418
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -62.053,
+              -33.726
+            ],
+            "data_delay_ps": [
+              527.661,
+              563.93
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -70.66,
+              -34.076
+            ],
+            "data_delay_ps": [
+              589.824,
+              642.015
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -87.418,
+              -34.961
+            ],
+            "data_delay_ps": [
+              663.34,
+              719.787
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -92.808,
+              -36.457
+            ],
+            "data_delay_ps": [
+              734.175,
+              792.664
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -101.036,
+              -42.769
+            ],
+            "data_delay_ps": [
+              805.178,
+              869.449
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -108.72,
+              -45.335
+            ],
+            "data_delay_ps": [
+              876.335,
+              941.294
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -116.431,
+              -52.432
+            ],
+            "data_delay_ps": [
+              947.649,
+              1021.013
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -123.924,
+              -51.74
+            ],
+            "data_delay_ps": [
+              1019.113,
+              1106.377
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -131.164,
+              -45.076
+            ],
+            "data_delay_ps": [
+              1090.591,
+              1188.049
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -138.482,
+              -41.938
+            ],
+            "data_delay_ps": [
+              1169.447,
+              1258.499
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -133.979,
+              -50.879
+            ],
+            "data_delay_ps": [
+              1232.179,
+              1336.089
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -155.205,
+              -51.697
+            ],
+            "data_delay_ps": [
+              1303.576,
+              1403.032
+            ]
+          }
+        ],
+        "table_sha256": "3d18ebc2305fb9e8c60ea37eed50b10391d5491ce50b37de7de83385d1a7139b"
+      }
+    },
+    "measured_reads": {
+      "words": [
+        0,
+        900,
+        123,
+        552,
+        471,
+        471
+      ],
+      "setup_ps": 382.5,
+      "hold_ps": 447.5,
+      "min_rail_width_ps": 145.221
+    },
+    "boundary_sha256": "ab5b0c7322e9f3360722a489aede71ab1d6d17832da562812b1ac076738e0df4",
+    "stages": [
+      {
+        "enable_minus_fast_ps": [
+          -15.554,
+          -15.278
+        ],
+        "data_delay_ps": [
+          329.095,
+          333.384
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -31.737,
+          -29.01
+        ],
+        "data_delay_ps": [
+          396.551,
+          416.493
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -43.257,
+          -23.246
+        ],
+        "data_delay_ps": [
+          463.78,
+          498.301
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -55.425,
+          -20.765
+        ],
+        "data_delay_ps": [
+          536.652,
+          571.093
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -61.161,
+          -26.857
+        ],
+        "data_delay_ps": [
+          606.305,
+          651.453
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -70.493,
+          -26.183
+        ],
+        "data_delay_ps": [
+          681.857,
+          729.86
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -76.261,
+          -26.568
+        ],
+        "data_delay_ps": [
+          752.786,
+          799.31
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -82.98,
+          -36.208
+        ],
+        "data_delay_ps": [
+          824.537,
+          876.492
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -92.099,
+          -38.624
+        ],
+        "data_delay_ps": [
+          894.829,
+          952.416
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -97.856,
+          -41.581
+        ],
+        "data_delay_ps": [
+          965.817,
+          1037.221
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -106.306,
+          -35.773
+        ],
+        "data_delay_ps": [
+          1037.178,
+          1119.604
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -115.157,
+          -32.068
+        ],
+        "data_delay_ps": [
+          1109.085,
+          1201.134
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -121.043,
+          -28.997
+        ],
+        "data_delay_ps": [
+          1181.253,
+          1272.511
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -127.5,
+          -36.228
+        ],
+        "data_delay_ps": [
+          1253.614,
+          1344.081
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -134.186,
+          -46.488
+        ],
+        "data_delay_ps": [
+          1330.238,
+          1414.714
+        ]
+      }
+    ],
+    "profile": "faster",
+    "measured_period_ps": 1000,
+    "spacing_changed": false,
+    "chain_sha256": "54475966ea1896a7c4fe9afdfa99cd97646a012d59edb673447f7e19617afd1d",
+    "projection_rejected": "launch peak below 90% of supply"
+  },
+  {
+    "file": "tile/tapered/dot4_ff.json",
+    "name": "dot4",
+    "depth": 15,
+    "corner": "ff",
+    "period_ps": 700,
+    "assist": true,
+    "launches": 6,
+    "measured_pass": true,
+    "bit_checks": 60,
+    "trace_sha256": "28ea54c2f054e3bd8d981be5653d138b5fff2df2004d7c52960189dc7e26902c",
+    "balance_ff": 0,
+    "models": {
+      "cells": {
+        "passed": true,
+        "first_failure": null,
+        "errors": {},
+        "phase_ps": [
+          -48.862696434438476,
+          -14.608413932836811
+        ],
+        "margins_ps": {
+          "phase": 301.1373035655615,
+          "overlap": 47.777170818820196,
+          "input_width": 42.04788719165029,
+          "separation": 563.0865928231565,
+          "recovery": 437.0267684187502,
+          "output_gap": 567.2682374257532,
+          "rx_width": 21.958384615798607,
+          "setup": 352.8088006416183,
+          "rx_gap": 522.797538396464,
+          "hold": 246.28449694757182
+        },
+        "outside_table": 0,
+        "id_errors": 0,
+        "rise": {
+          "worst_signed_ps": 53.6975,
+          "worst_launch": 1,
+          "worst_bit": 0,
+          "mean_absolute_ps": 29.4103
+        },
+        "width": {
+          "worst_signed_ps": 15.6778,
+          "worst_launch": 4,
+          "worst_bit": 8,
+          "mean_absolute_ps": 12.907
+        },
+        "stages": [
+          {
+            "enable_minus_fast_ps": [
+              -17.969,
+              -17.793
+            ],
+            "data_delay_ps": [
+              217.597,
+              217.683
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -26.355,
+              -26.061
+            ],
+            "data_delay_ps": [
+              262.488,
+              272.848
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -29.583,
+              -19.278
+            ],
+            "data_delay_ps": [
+              306.96,
+              324.673
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -34.271,
+              -16.663
+            ],
+            "data_delay_ps": [
+              356.089,
+              375.139
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -34.811,
+              -15.464
+            ],
+            "data_delay_ps": [
+              400.567,
+              425.193
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -39.662,
+              -14.954
+            ],
+            "data_delay_ps": [
+              449.833,
+              475.098
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -39.809,
+              -14.608
+            ],
+            "data_delay_ps": [
+              497.531,
+              522.633
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -41.614,
+              -16.695
+            ],
+            "data_delay_ps": [
+              545.383,
+              571.93
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -43.066,
+              -17.263
+            ],
+            "data_delay_ps": [
+              593.352,
+              619.697
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -44.503,
+              -18.973
+            ],
+            "data_delay_ps": [
+              641.439,
+              670.916
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -45.775,
+              -17.225
+            ],
+            "data_delay_ps": [
+              689.627,
+              721.764
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -46.954,
+              -15.84
+            ],
+            "data_delay_ps": [
+              737.91,
+              771.96
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -48.037,
+              -14.873
+            ],
+            "data_delay_ps": [
+              789.73,
+              818.678
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -46.359,
+              -17.701
+            ],
+            "data_delay_ps": [
+              836.219,
+              863.967
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -48.863,
+              -21.535
+            ],
+            "data_delay_ps": [
+              884.628,
+              907.191
+            ]
+          }
+        ],
+        "projected": {
+          "passed": true,
+          "first_failure": null,
+          "errors": {},
+          "phase_ps": [
+            -50.48731413126529,
+            -11.545999999999822
+          ],
+          "margins_ps": {
+            "phase": 299.5126858687347,
+            "overlap": 47.57065418149068,
+            "input_width": 41.972151221774624,
+            "separation": 562.8406416159232,
+            "recovery": 437.11446798355337,
+            "output_gap": 567.0195602145466,
+            "rx_width": 21.882839892896172,
+            "setup": 348.4621666112498,
+            "rx_gap": 523.2334287495696,
+            "hold": 249.77316629837014
+          },
+          "outside_table": 0,
+          "id_errors": 0,
+          "rise": {
+            "worst_signed_ps": 57.1022,
+            "worst_launch": 1,
+            "worst_bit": 0,
+            "mean_absolute_ps": 33.4115
+          },
+          "width": {
+            "worst_signed_ps": 15.4836,
+            "worst_launch": 4,
+            "worst_bit": 8,
+            "mean_absolute_ps": 12.8123
+          }
+        },
+        "table_sha256": "c35e843d05044bf3aa07b2be19f1d2dca6fd8ee1ca8f99270192b3cf40adf501"
+      },
+      "fitted": {
+        "passed": true,
+        "first_failure": null,
+        "errors": {},
+        "phase_ps": [
+          -113.50062926841065,
+          -17.793000000000006
+        ],
+        "margins_ps": {
+          "phase": 236.49937073158935,
+          "overlap": 19.122764730399922,
+          "input_width": 28.805977999361232,
+          "separation": 542.376350989794,
+          "recovery": 426.71088841492247,
+          "output_gap": 562.9564236660017,
+          "rx_width": 8.268485854201487,
+          "setup": 370.33196949862304,
+          "rx_gap": 518.2941182119362,
+          "hold": 180.7249347794409
+        },
+        "outside_table": 0,
+        "id_errors": 0,
+        "rise": {
+          "worst_signed_ps": -36.7451,
+          "worst_launch": 1,
+          "worst_bit": 9,
+          "mean_absolute_ps": 14.285
+        },
+        "width": {
+          "worst_signed_ps": 9.9333,
+          "worst_launch": 2,
+          "worst_bit": 7,
+          "mean_absolute_ps": 8.177
+        },
+        "stages": [
+          {
+            "enable_minus_fast_ps": [
+              -17.969,
+              -17.793
+            ],
+            "data_delay_ps": [
+              210.992,
+              211.094
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -32.944,
+              -32.658
+            ],
+            "data_delay_ps": [
+              254.518,
+              264.362
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -37.567,
+              -27.763
+            ],
+            "data_delay_ps": [
+              293.186,
+              315.606
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -48.045,
+              -25.569
+            ],
+            "data_delay_ps": [
+              337.037,
+              365.899
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -53.69,
+              -24.698
+            ],
+            "data_delay_ps": [
+              375.236,
+              415.398
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -64.993,
+              -24.749
+            ],
+            "data_delay_ps": [
+              422.533,
+              463.893
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -67.109,
+              -25.813
+            ],
+            "data_delay_ps": [
+              465.791,
+              509.558
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -73.354,
+              -29.77
+            ],
+            "data_delay_ps": [
+              509.092,
+              557.064
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -79.357,
+              -32.053
+            ],
+            "data_delay_ps": [
+              552.432,
+              601.8
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -85.423,
+              -36.702
+            ],
+            "data_delay_ps": [
+              595.814,
+              649.026
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -91.386,
+              -38.985
+            ],
+            "data_delay_ps": [
+              639.174,
+              703.196
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -97.38,
+              -34.276
+            ],
+            "data_delay_ps": [
+              682.504,
+              755.131
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -103.443,
+              -31.565
+            ],
+            "data_delay_ps": [
+              730.682,
+              799.647
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -99.43,
+              -36.732
+            ],
+            "data_delay_ps": [
+              771.581,
+              847.944
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -113.501,
+              -37.558
+            ],
+            "data_delay_ps": [
+              814.833,
+              889.668
+            ]
+          }
+        ],
+        "projected": {
+          "passed": true,
+          "first_failure": null,
+          "errors": {},
+          "phase_ps": [
+            -115.52702493055585,
+            -11.545999999999822
+          ],
+          "margins_ps": {
+            "phase": 234.47297506944415,
+            "overlap": 18.967816552064505,
+            "input_width": 28.745091493762033,
+            "separation": 542.5185132803763,
+            "recovery": 426.65763125311423,
+            "output_gap": 562.9049074333489,
+            "rx_width": 8.173864929506294,
+            "setup": 366.68471456689895,
+            "rx_gap": 518.1780433833119,
+            "hold": 184.6017301449615
+          },
+          "outside_table": 0,
+          "id_errors": 0,
+          "rise": {
+            "worst_signed_ps": -32.8683,
+            "worst_launch": 1,
+            "worst_bit": 9,
+            "mean_absolute_ps": 10.9354
+          },
+          "width": {
+            "worst_signed_ps": 9.8537,
+            "worst_launch": 1,
+            "worst_bit": 7,
+            "mean_absolute_ps": 8.1232
+          }
+        },
+        "table_sha256": "b710a06b3e035d3e46e2f1d6db9993de5a0417ee9a25aea3f7ca77c13f7ff15f"
+      }
+    },
+    "measured_reads": {
+      "words": [
+        0,
+        900,
+        123,
+        552,
+        471,
+        471
+      ],
+      "setup_ps": 380.5,
+      "hold_ps": 205.5,
+      "min_rail_width_ps": 88.702
+    },
+    "boundary_sha256": "ab5b0c7322e9f3360722a489aede71ab1d6d17832da562812b1ac076738e0df4",
+    "stages": [
+      {
+        "enable_minus_fast_ps": [
+          -17.97,
+          -17.793
+        ],
+        "data_delay_ps": [
+          209.541,
+          212.753
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -32.7,
+          -31.089
+        ],
+        "data_delay_ps": [
+          254.078,
+          267.801
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -38.08,
+          -24.461
+        ],
+        "data_delay_ps": [
+          296.439,
+          320.157
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -44.916,
+          -21.146
+        ],
+        "data_delay_ps": [
+          342.105,
+          367.279
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -48.489,
+          -23.394
+        ],
+        "data_delay_ps": [
+          386.505,
+          418.357
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -53.574,
+          -22.529
+        ],
+        "data_delay_ps": [
+          434.085,
+          467.516
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -57.688,
+          -22.408
+        ],
+        "data_delay_ps": [
+          478.058,
+          510.881
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -61.915,
+          -28.58
+        ],
+        "data_delay_ps": [
+          522.381,
+          560.194
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -66.69,
+          -29.069
+        ],
+        "data_delay_ps": [
+          566.99,
+          607.192
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -70.994,
+          -31.502
+        ],
+        "data_delay_ps": [
+          610.708,
+          659.878
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -77.26,
+          -28.359
+        ],
+        "data_delay_ps": [
+          654.336,
+          711.632
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -83.745,
+          -25.977
+        ],
+        "data_delay_ps": [
+          698.105,
+          762.865
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -88.596,
+          -23.975
+        ],
+        "data_delay_ps": [
+          742.103,
+          807.278
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -93.904,
+          -28.725
+        ],
+        "data_delay_ps": [
+          785.889,
+          851.531
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -99.659,
+          -34.528
+        ],
+        "data_delay_ps": [
+          832.671,
+          896.707
+        ]
+      }
+    ],
+    "profile": "tapered",
+    "measured_period_ps": 700,
+    "spacing_changed": false,
+    "chain_sha256": "54475966ea1896a7c4fe9afdfa99cd97646a012d59edb673447f7e19617afd1d"
+  },
+  {
+    "file": "tile/repair/dot4_ff.json",
+    "name": "dot4",
+    "depth": 15,
+    "corner": "ff",
+    "period_ps": 700,
+    "assist": true,
+    "launches": 4,
+    "measured_pass": true,
+    "bit_checks": 40,
+    "trace_sha256": "07bf19385547c2e756e42e0c7b0a88c0bd946c64071446807b0dee3bc1791182",
+    "balance_ff": 0,
+    "models": {
+      "cells": {
+        "passed": true,
+        "first_failure": null,
+        "errors": {},
+        "phase_ps": [
+          -30.113787128042304,
+          -4.153953331810271
+        ],
+        "margins_ps": {
+          "phase": 319.94171287195775,
+          "overlap": 49.70004922191242,
+          "input_width": 43.98890656761688,
+          "separation": 562.9514633835647,
+          "recovery": 435.616289978007,
+          "output_gap": 562.9514633835647,
+          "rx_width": 23.827551734424432,
+          "setup": 396.16039561848993,
+          "rx_gap": 516.5320924257194,
+          "hold": 215.5526656008983
+        },
+        "outside_table": 0,
+        "id_errors": 0,
+        "rise": {
+          "worst_signed_ps": 35.6052,
+          "worst_launch": 1,
+          "worst_bit": 0,
+          "mean_absolute_ps": 17.3785
+        },
+        "width": {
+          "worst_signed_ps": 17.6662,
+          "worst_launch": 1,
+          "worst_bit": 7,
+          "mean_absolute_ps": 14.6889
+        },
+        "stages": [
+          {
+            "enable_minus_fast_ps": [
+              -17.971,
+              -17.796
+            ],
+            "data_delay_ps": [
+              217.598,
+              217.684
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -28.39,
+              -28.055
+            ],
+            "data_delay_ps": [
+              263.11,
+              273.962
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -27.456,
+              -16.847
+            ],
+            "data_delay_ps": [
+              307.342,
+              324.636
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -29.138,
+              -12.121
+            ],
+            "data_delay_ps": [
+              354.561,
+              373.351
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -27.8,
+              -9.119
+            ],
+            "data_delay_ps": [
+              398.028,
+              416.609
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -30.114,
+              -11.457
+            ],
+            "data_delay_ps": [
+              444.666,
+              465.283
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -29.19,
+              -8.739
+            ],
+            "data_delay_ps": [
+              490.513,
+              511.761
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -29.198,
+              -8.049
+            ],
+            "data_delay_ps": [
+              536.362,
+              553.62
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -28.96,
+              -12.015
+            ],
+            "data_delay_ps": [
+              582.11,
+              602.107
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -29.03,
+              -9.332
+            ],
+            "data_delay_ps": [
+              627.824,
+              649.291
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -28.82,
+              -7.8
+            ],
+            "data_delay_ps": [
+              673.481,
+              696.616
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -28.406,
+              -5.947
+            ],
+            "data_delay_ps": [
+              719.076,
+              743.795
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -28.351,
+              -4.154
+            ],
+            "data_delay_ps": [
+              765.023,
+              780.936
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -27.996,
+              -12.392
+            ],
+            "data_delay_ps": [
+              809.184,
+              821.959
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -29.844,
+              -17.158
+            ],
+            "data_delay_ps": [
+              855.236,
+              863.84
+            ]
+          }
+        ],
+        "projected": {
+          "passed": true,
+          "first_failure": null,
+          "errors": {},
+          "phase_ps": [
+            -30.14298139489938,
+            -5.119253403410312
+          ],
+          "margins_ps": {
+            "phase": 319.8570186051006,
+            "overlap": 49.66358723538133,
+            "input_width": 43.99933147137804,
+            "separation": 562.7446408389669,
+            "recovery": 435.8683454187651,
+            "output_gap": 562.7446408389669,
+            "rx_width": 23.74989632802361,
+            "setup": 392.70367869154416,
+            "rx_gap": 516.5924176969816,
+            "hold": 218.89161825173142
+          },
+          "outside_table": 0,
+          "id_errors": 0,
+          "rise": {
+            "worst_signed_ps": 38.7694,
+            "worst_launch": 1,
+            "worst_bit": 0,
+            "mean_absolute_ps": 20.763
+          },
+          "width": {
+            "worst_signed_ps": 17.3854,
+            "worst_launch": 1,
+            "worst_bit": 7,
+            "mean_absolute_ps": 14.5251
+          }
+        },
+        "table_sha256": "c35e843d05044bf3aa07b2be19f1d2dca6fd8ee1ca8f99270192b3cf40adf501"
+      },
+      "fitted": {
+        "passed": true,
+        "first_failure": null,
+        "errors": {},
+        "phase_ps": [
+          -73.19529787443332,
+          -17.795999999999992
+        ],
+        "margins_ps": {
+          "phase": 276.8047021255667,
+          "overlap": 38.014447012868914,
+          "input_width": 34.48470665018502,
+          "separation": 555.8049876218965,
+          "recovery": 423.73087977635805,
+          "output_gap": 563.518194526197,
+          "rx_width": 10.788158634981912,
+          "setup": 411.3558318193784,
+          "rx_gap": 502.4125307340055,
+          "hold": 173.96291453081267
+        },
+        "outside_table": 0,
+        "id_errors": 0,
+        "rise": {
+          "worst_signed_ps": -22.9331,
+          "worst_launch": 1,
+          "worst_bit": 9,
+          "mean_absolute_ps": 9.7883
+        },
+        "width": {
+          "worst_signed_ps": 11.5778,
+          "worst_launch": 1,
+          "worst_bit": 7,
+          "mean_absolute_ps": 8.9318
+        },
+        "stages": [
+          {
+            "enable_minus_fast_ps": [
+              -17.971,
+              -17.796
+            ],
+            "data_delay_ps": [
+              210.993,
+              211.095
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -34.979,
+              -34.653
+            ],
+            "data_delay_ps": [
+              254.926,
+              265.19
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -35.635,
+              -25.576
+            ],
+            "data_delay_ps": [
+              293.622,
+              315.435
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -42.858,
+              -21.229
+            ],
+            "data_delay_ps": [
+              337.297,
+              363.546
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -45.036,
+              -18.924
+            ],
+            "data_delay_ps": [
+              375.036,
+              406.06
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -53.106,
+              -21.927
+            ],
+            "data_delay_ps": [
+              421.946,
+              454.022
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -51.91,
+              -20.0
+            ],
+            "data_delay_ps": [
+              464.776,
+              499.177
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -54.935,
+              -20.633
+            ],
+            "data_delay_ps": [
+              507.715,
+              543.265
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -57.522,
+              -22.37
+            ],
+            "data_delay_ps": [
+              550.746,
+              589.127
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -60.132,
+              -22.312
+            ],
+            "data_delay_ps": [
+              593.871,
+              636.725
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -62.536,
+              -20.366
+            ],
+            "data_delay_ps": [
+              637.083,
+              682.406
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -64.787,
+              -20.157
+            ],
+            "data_delay_ps": [
+              680.325,
+              729.012
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -67.102,
+              -18.937
+            ],
+            "data_delay_ps": [
+              728.389,
+              766.925
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -62.392,
+              -26.433
+            ],
+            "data_delay_ps": [
+              765.833,
+              807.597
+            ]
+          },
+          {
+            "enable_minus_fast_ps": [
+              -73.195,
+              -31.52
+            ],
+            "data_delay_ps": [
+              809.132,
+              848.644
+            ]
+          }
+        ],
+        "projected": {
+          "passed": true,
+          "first_failure": null,
+          "errors": {},
+          "phase_ps": [
+            -74.3374697680049,
+            -11.548999999999978
+          ],
+          "margins_ps": {
+            "phase": 275.6625302319951,
+            "overlap": 37.65910071467306,
+            "input_width": 34.468667665960126,
+            "separation": 555.9906652513441,
+            "recovery": 423.78770469700066,
+            "output_gap": 563.8489064531213,
+            "rx_width": 10.52841961380311,
+            "setup": 408.27414339816505,
+            "rx_gap": 502.48183291188707,
+            "hold": 176.87468775960247
+          },
+          "outside_table": 0,
+          "id_errors": 0,
+          "rise": {
+            "worst_signed_ps": -20.0213,
+            "worst_launch": 1,
+            "worst_bit": 9,
+            "mean_absolute_ps": 7.03
+          },
+          "width": {
+            "worst_signed_ps": 11.4963,
+            "worst_launch": 1,
+            "worst_bit": 7,
+            "mean_absolute_ps": 8.8785
+          }
+        },
+        "table_sha256": "b710a06b3e035d3e46e2f1d6db9993de5a0417ee9a25aea3f7ca77c13f7ff15f"
+      }
+    },
+    "measured_reads": {
+      "words": [
+        0,
+        900,
+        333,
+        155
+      ],
+      "setup_ps": 416.5,
+      "hold_ps": 203.5,
+      "min_rail_width_ps": 89.668
+    },
+    "boundary_sha256": "ab5b0c7322e9f3360722a489aede71ab1d6d17832da562812b1ac076738e0df4",
+    "stages": [
+      {
+        "enable_minus_fast_ps": [
+          -17.973,
+          -17.796
+        ],
+        "data_delay_ps": [
+          209.533,
+          212.754
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -34.825,
+          -33.022
+        ],
+        "data_delay_ps": [
+          254.429,
+          268.551
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -36.181,
+          -22.308
+        ],
+        "data_delay_ps": [
+          296.834,
+          320.072
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -39.675,
+          -16.364
+        ],
+        "data_delay_ps": [
+          342.25,
+          366.164
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -39.714,
+          -16.41
+        ],
+        "data_delay_ps": [
+          385.448,
+          410.349
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -42.388,
+          -17.76
+        ],
+        "data_delay_ps": [
+          430.381,
+          459.378
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -44.792,
+          -14.555
+        ],
+        "data_delay_ps": [
+          472.434,
+          500.856
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -47.507,
+          -19.056
+        ],
+        "data_delay_ps": [
+          514.741,
+          545.034
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -50.56,
+          -20.271
+        ],
+        "data_delay_ps": [
+          557.184,
+          593.08
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -53.395,
+          -18.365
+        ],
+        "data_delay_ps": [
+          599.819,
+          640.793
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -56.63,
+          -16.455
+        ],
+        "data_delay_ps": [
+          642.648,
+          688.1
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -59.75,
+          -14.465
+        ],
+        "data_delay_ps": [
+          685.673,
+          735.016
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -62.102,
+          -12.935
+        ],
+        "data_delay_ps": [
+          731.693,
+          776.886
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -61.661,
+          -16.472
+        ],
+        "data_delay_ps": [
+          774.837,
+          816.693
+        ]
+      },
+      {
+        "enable_minus_fast_ps": [
+          -64.282,
+          -25.373
+        ],
+        "data_delay_ps": [
+          820.884,
+          859.85
+        ]
+      }
+    ],
+    "profile": "repair",
+    "measured_period_ps": 700,
+    "spacing_changed": false,
+    "chain_sha256": "3fe3621b2074c34dc49a224c7bd54b9f3d46d689daf8f20f6abe3600d9b08251"
+  },
+  {
+    "file": "tile/witness/dot4_tt.json",
+    "name": "dot4",
+    "depth": 15,
+    "corner": "tt",
+    "period_ps": 1000,
+    "assist": true,
+    "launches": 8,
+    "measured_pass": false,
+    "bit_checks": 0,
+    "trace_sha256": "abd689c50117a6cfdd5a8a7a7db257c6e683445819b8e15637ea8a7237ece522",
+    "balance_ff": 0,
+    "models": {
+      "cells": {
+        "passed": null,
+        "projected": {
+          "passed": true,
+          "first_failure": null,
+          "margins_ps": {
+            "phase": 368.75659781984723,
+            "overlap": 46.41818920491187,
+            "input_width": 62.88046373289686,
+            "separation": 733.9904932299551,
+            "recovery": 554.8374889245988,
+            "output_gap": 760.4524976432372,
+            "rx_width": 32.88077869151297,
+            "setup": 274.17203436033833,
+            "rx_gap": 696.5199101500502,
+            "hold": 527.3738229682549
+          },
+          "outside_table": 0,
+          "errors": {},
+          "limiting": {
+            "phase": {
+              "launch": 7,
+              "node": 483
+            },
+            "overlap": {
+              "launch": 2,
+              "node": 440
+            },
+            "input_width": {
+              "launch": 7,
+              "node": 477
+            },
+            "separation": {
+              "launch": 7,
+              "node": 465
+            },
+            "recovery": {
+              "launch": 3,
+              "node": 466
+            },
+            "output_gap": {
+              "launch": 3,
+              "node": 453
+            },
+            "rx_width": {
+              "launch": 0,
+              "node": 478
+            },
+            "setup": {
+              "launch": 2,
+              "node": 474
+            },
+            "rx_gap": {
+              "launch": 3,
+              "node": 474
+            },
+            "hold": {
+              "launch": 7,
+              "node": 483
+            }
+          },
+          "affected_outputs": [
+            {
+              "node": 474,
+              "launches": [
+                {
+                  "pattern": "01",
+                  "overlap_ps": 123.803,
+                  "required_ps": 54,
+                  "width_ps": 158.638
+                },
+                {
+                  "pattern": "01",
+                  "overlap_ps": 136.441,
+                  "required_ps": 54,
+                  "width_ps": 158.137
+                },
+                {
+                  "pattern": "00",
+                  "overlap_ps": 107.614,
+                  "required_ps": 54,
+                  "width_ps": 158.904
+                },
+                {
+                  "pattern": "00",
+                  "overlap_ps": 149.742,
+                  "required_ps": 54,
+                  "width_ps": 157.683
+                },
+                {
+                  "pattern": "00",
+                  "overlap_ps": 142.787,
+                  "required_ps": 54,
+                  "width_ps": 157.672
+                },
+                {
+                  "pattern": "01",
+                  "overlap_ps": 138.128,
+                  "required_ps": 54,
+                  "width_ps": 158.157
+                },
+                {
+                  "pattern": "00",
+                  "overlap_ps": 101.234,
+                  "required_ps": 54,
+                  "width_ps": 158.89
+                },
+                {
+                  "pattern": "00",
+                  "overlap_ps": 145.962,
+                  "required_ps": 54,
+                  "width_ps": 157.685
+                }
+              ]
+            }
+          ]
+        },
+        "table_sha256": "b455ea98bd4ddf08f3d204968636fc13b2446ccbd0ff96b48ec6146762cda0c3"
+      },
+      "fitted": {
+        "passed": null,
+        "projected": {
+          "passed": false,
+          "first_failure": {
+            "check": "overlap",
+            "launch": 2,
+            "node": 474,
+            "margin_ps": -5.389006344863446
+          },
+          "margins_ps": {
+            "phase": 284.8327266056094,
+            "overlap": -30.952113604203078,
+            "input_width": 43.54599999999999,
+            "separation": 683.5014019495093,
+            "recovery": 497.4505224881905,
+            "output_gap": 707.0257384955721,
+            "rx_width": 13.545999999999992,
+            "setup": 308.66537793045245,
+            "rx_gap": 647.1482508861427,
+            "hold": 439.5147266056101
+          },
+          "outside_table": 58,
+          "errors": {
+            "overlap": 2
+          },
+          "limiting": {
+            "phase": {
+              "launch": 7,
+              "node": 483
+            },
+            "overlap": {
+              "launch": 6,
+              "node": 474
+            },
+            "input_width": {
+              "launch": 0,
+              "node": 467
+            },
+            "separation": {
+              "launch": 7,
+              "node": 465
+            },
+            "recovery": {
+              "launch": 7,
+              "node": 474
+            },
+            "output_gap": {
+              "launch": 7,
+              "node": 453
+            },
+            "rx_width": {
+              "launch": 0,
+              "node": 475
+            },
+            "setup": {
+              "launch": 2,
+              "node": 474
+            },
+            "rx_gap": {
+              "launch": 7,
+              "node": 474
+            },
+            "hold": {
+              "launch": 7,
+              "node": 483
+            }
+          },
+          "affected_outputs": [
+            {
+              "node": 474,
+              "launches": [
+                {
+                  "pattern": "01",
+                  "overlap_ps": 90.438,
+                  "required_ps": 54,
+                  "width_ps": 148.356
+                },
+                {
+                  "pattern": "01",
+                  "overlap_ps": 117.69,
+                  "required_ps": 54,
+                  "width_ps": 149.414
+                },
+                {
+                  "pattern": "00",
+                  "overlap_ps": 48.611,
+                  "required_ps": 54,
+                  "width_ps": 148.161
+                },
+                {
+                  "pattern": "00",
+                  "overlap_ps": 126.624,
+                  "required_ps": 54,
+                  "width_ps": 135.726
+                },
+                {
+                  "pattern": "00",
+                  "overlap_ps": 109.979,
+                  "required_ps": 54,
+                  "width_ps": 147.487
+                },
+                {
+                  "pattern": "01",
+                  "overlap_ps": 120.245,
+                  "required_ps": 54,
+                  "width_ps": 149.835
+                },
+                {
+                  "pattern": "00",
+                  "overlap_ps": 23.048,
+                  "required_ps": 54,
+                  "width_ps": 148.173
+                },
+                {
+                  "pattern": "00",
+                  "overlap_ps": 127.531,
+                  "required_ps": 54,
+                  "width_ps": 135.809
+                }
+              ]
+            }
+          ]
+        },
+        "table_sha256": "3d18ebc2305fb9e8c60ea37eed50b10391d5491ce50b37de7de83385d1a7139b"
+      }
+    },
+    "physical_reject": {
+      "kind": "rail",
+      "reason": "wrong rail sequence at 474",
+      "nodes": [
+        "t474",
+        "n474"
+      ],
+      "input_overlap_ps": [
+        95.351,
+        106.002,
+        44.886,
+        84.659,
+        83.316,
+        97.574,
+        39.93,
+        90.948
+      ],
+      "peak_v": {
+        "t474": [
+          1.89033,
+          1.89056,
+          0.24597,
+          0.23585,
+          0.23514,
+          1.89129,
+          0.24445,
+          0.23509
+        ],
+        "n474": [
+          0.24912,
+          0.24079,
+          0.87386,
+          1.8625,
+          1.86105,
+          0.24992,
+          0.60405,
+          1.86119
+        ]
+      },
+      "expected_words": [
+        302,
+        315,
+        249,
+        118,
+        96,
+        314,
+        248,
+        81
+      ],
+      "stored_words": [
+        302,
+        315,
+        505,
+        118,
+        96,
+        314,
+        504,
+        81
+      ]
+    },
+    "read_issues": [
+      {
+        "launch": 2,
+        "sample_ps": 4200,
+        "node": 474,
+        "bit": 8,
+        "expected": 0,
+        "rises": [],
+        "q_at_half_supply": 1
+      },
+      {
+        "launch": 6,
+        "sample_ps": 8200,
+        "node": 474,
+        "bit": 8,
+        "expected": 0,
+        "rises": [],
+        "q_at_half_supply": 1
+      }
+    ],
+    "profile": "short",
+    "measured_period_ps": 1000,
+    "spacing_changed": false,
+    "chain_sha256": "8d2cfde9d49c0e3e1c2366d44e8d2fa4a2258b54b59e5df34b038cf5075fdfff",
+    "boundary_sha256": "ab5b0c7322e9f3360722a489aede71ab1d6d17832da562812b1ac076738e0df4"
+  }
+]

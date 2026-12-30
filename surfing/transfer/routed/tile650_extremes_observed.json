@@ -1,0 +1,100 @@
+{
+  "verdict": "pass",
+  "errors": {},
+  "contexts": {
+    "reset": {
+      "edges_ps": [
+        620.977,
+        1041.586
+      ],
+      "trough_v": 0.03593,
+      "q_ps": []
+    }
+  },
+  "samples_sha256": "680569c1c4bd8101c75f67538f4ab903b78c9c9c31fd57444cec87fbb1750b6e",
+  "deck_sha256": "71bd3a38ec732759a58115b6d9680e984a70b07b4b3ca14b849d2d5a3dd6974a",
+  "q_ps": [
+    1894.927,
+    1984.369
+  ],
+  "sampled_q_ps": [
+    [
+      1897.5,
+      1982.5
+    ]
+  ],
+  "capture": {
+    "reference": "tile650_coupled",
+    "center_ps": 1950,
+    "trials": [
+      {
+        "delay_ps": 1930,
+        "bad_bits": 0
+      },
+      {
+        "delay_ps": 1950,
+        "bad_bits": 0
+      },
+      {
+        "delay_ps": 1970,
+        "bad_bits": 0
+      }
+    ],
+    "bits_per_trial": 240,
+    "inside": true
+  },
+  "worst_reset": {
+    "volts": 0.17761,
+    "pin": "n332",
+    "pulse_index": 4
+  },
+  "min_peak": {
+    "volts": 1.74857,
+    "pin": "n332",
+    "pulse_index": 0
+  },
+  "outputs": [
+    [
+      240,
+      4.056,
+      27.588
+    ],
+    [
+      240,
+      2.242,
+      10.922
+    ],
+    [
+      240,
+      4.155,
+      22.25
+    ],
+    [
+      200,
+      4.515,
+      27.582
+    ]
+  ],
+  "gates": [
+    [
+      5808,
+      3.273,
+      37.346
+    ],
+    [
+      5808,
+      2.393,
+      20.937
+    ],
+    [
+      5808,
+      3.695,
+      40.263
+    ],
+    [
+      4840,
+      4.191,
+      46.175
+    ]
+  ]
+}

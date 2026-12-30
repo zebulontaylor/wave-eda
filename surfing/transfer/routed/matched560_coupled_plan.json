@@ -1,0 +1,89 @@
+{
+  "case": "matched560_coupled",
+  "route": "dot4_matched",
+  "reference": "tight600_coupled",
+  "reference_sha256": "d4424b9f3131d0aaad441a84419bc1b3018efb3958af435fbbdb48a34ff5738d",
+  "period_ps": 560,
+  "spef_sha256": "972c06633d1f59c5007fa6f08e293e743377185556b5b67dc2787bf7247ea56b",
+  "deck_sha256": "db4d9915012115b5663ee9996e43f76672a64c9a6187e1ebb1d0c7ff1dc1c05d",
+  "probe_sha256": "e8736edd65bad00f6c023dc46ecda7e65524a6f0c7113f6c027ef296ce46a710",
+  "unanchored": {
+    "scale": 1.0,
+    "q_ps": [
+      1806.44,
+      1939.032
+    ],
+    "edges_fs_sha256": "77bd453430bbe40571465091687dadba393e9d0c85e8938c9af5dfd5c0591359",
+    "min_width_ps": 214.172,
+    "min_gap_ps": 110.793
+  },
+  "copy_reference_q_ps": [
+    1840.244,
+    1907.937
+  ],
+  "edges_fs_sha256": "1074bf1c921fa47072994b507629464f09cd6f719508179878e76f21d6ca1aeb",
+  "q_ps": [
+    1840.28,
+    1972.474
+  ],
+  "read_ps": 1905,
+  "min_gap_ps": 98.383,
+  "min_leaf_v": 1.3883,
+  "previous_reset": {
+    "volts": 0.09957,
+    "gate": 187,
+    "pin": "t187",
+    "pulse_index": 1
+  },
+  "predicted_reset": {
+    "volts": 0.21804,
+    "gate": 190,
+    "pin": "n190",
+    "pulse_index": 4
+  },
+  "cut": {
+    "targets": [
+      114,
+      187,
+      190
+    ],
+    "active_cells": 98,
+    "load_cells": 100,
+    "samples_sha256": "68760e2b32377b3a70b05c7251cf94d933e299898efa72216c95804772ef1d7f",
+    "worst": {
+      "volts": 0.23195,
+      "gate": 114,
+      "pin": "n114",
+      "pulse_index": 3
+    },
+    "troughs_v": {
+      "114": [
+        0.08782,
+        -0.0003,
+        0.23195,
+        0.10816,
+        0.11014
+      ],
+      "187": [
+        0.07776,
+        0.04048,
+        0.00342,
+        0.0025,
+        0.00247
+      ],
+      "190": [
+        0.00843,
+        0.20387,
+        0.00736,
+        0.1587,
+        -2e-05
+      ]
+    }
+  },
+  "warnings": [
+    "reset_cut",
+    "reset_projection",
+    "timing_peak"
+  ],
+  "prediction": "fail"
+}

@@ -1,0 +1,6 @@
+{
+  "top": "mul32",
+  "clock": "clk",
+  "launch": ["x"],
+  "capture": ["y"]
+}

@@ -1,0 +1,171 @@
+[
+  {
+    "counts": {
+      "branch": 9,
+      "leaf": 26,
+      "sand": 16,
+      "sbuf": 105,
+      "smaj": 7,
+      "spine": 26,
+      "surf_rx": 9,
+      "surf_tap_240": 9,
+      "surf_tx": 16,
+      "sxor": 15
+    },
+    "deck_sha256": "1dc2102689d14cb18ec02b6fa631c3342505258faefef723e9d046f731e863bd",
+    "energy_pj": 219.94907,
+    "graph_sha256": "a1e5a5631fcfc38bcfde3174c4220fbdd8e160cf70a9f466349fd7c43c998a25",
+    "includes_sha256": {
+      "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+      "folded.spice": "1775ebd72741190dd66b76627392135cc26a7ad4d0b3f2afffd9370d07f1c982",
+      "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+      "narrow.spice": "75cb1775b356797a1949e094899e5c435e9e19a455c7a9b64432d70a6766724b"
+    },
+    "launches": 6,
+    "min_margin_ps": 254.5,
+    "ngspice": "ngspice-45.2",
+    "probes_sha256": "49a7b1c832d443c14b98f6f7f0db1b3e957785bac5c314e764990fa505d0476f",
+    "sensor_fj": {
+      "branch": 1365.511057,
+      "leaf": 4460.378902,
+      "sand_assist": 1535.684715,
+      "sand_bias": 0.00327,
+      "sand_output": 490.413583,
+      "sand_precharge": 1036.278635,
+      "sbuf_assist": 10587.465645,
+      "sbuf_bias": -0.003851,
+      "sbuf_output": 2871.72896,
+      "sbuf_precharge": 6420.681683,
+      "smaj_assist": 642.64454,
+      "smaj_bias": 0.002633,
+      "smaj_output": 241.803283,
+      "smaj_precharge": 553.447921,
+      "spine": 896.829928,
+      "surf_rx": 496.9711,
+      "surf_tap_240": 959.197338,
+      "surf_tx": 1320.677783,
+      "sxor_assist": 1574.087709,
+      "sxor_bias": -0.012936,
+      "sxor_output": 443.234076,
+      "sxor_precharge": 761.152392
+    },
+    "spines": 1,
+    "terminals": {
+      "sand": 1,
+      "sbuf": 7,
+      "sxor": 1
+    }
+  },
+  {
+    "counts": {
+      "branch": 9,
+      "leaf": 20,
+      "sand": 1,
+      "sbuf": 84,
+      "smaj": 7,
+      "spine": 26,
+      "surf_rx": 9,
+      "surf_tap_240": 9,
+      "surf_tx": 16,
+      "sxor": 1,
+      "sxor3": 7
+    },
+    "deck_sha256": "888c510027c11095db9d6517c8d226bb37a15e17fa8e633612068d1ec387d16b",
+    "energy_pj": 161.186222,
+    "graph_sha256": "e567aa8ae385cb2f131114ef494aab5b8d502b65df72cc661154a3759dbc972d",
+    "includes_sha256": {
+      "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+      "folded.spice": "1775ebd72741190dd66b76627392135cc26a7ad4d0b3f2afffd9370d07f1c982",
+      "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+      "narrow.spice": "75cb1775b356797a1949e094899e5c435e9e19a455c7a9b64432d70a6766724b"
+    },
+    "launches": 6,
+    "min_margin_ps": 224.5,
+    "ngspice": "ngspice-45.2",
+    "probes_sha256": "6bc01505d215209809f1f486709089cdb3225a0c2bf2f01c42987a22502d8efb",
+    "sensor_fj": {
+      "branch": 1105.040848,
+      "leaf": 3315.927562,
+      "sand_assist": 120.07465,
+      "sand_bias": -0.002764,
+      "sand_output": 40.664692,
+      "sand_precharge": 31.549347,
+      "sbuf_assist": 8580.631706,
+      "sbuf_bias": 0.061525,
+      "sbuf_output": 2412.20563,
+      "sbuf_precharge": 4959.158839,
+      "smaj_assist": 638.509551,
+      "smaj_bias": 0.004778,
+      "smaj_output": 304.260379,
+      "smaj_precharge": 491.895685,
+      "spine": 896.833005,
+      "surf_rx": 496.600024,
+      "surf_tap_240": 959.423523,
+      "surf_tx": 1085.840065,
+      "sxor3_assist": 615.95289,
+      "sxor3_bias": -0.124534,
+      "sxor3_keeper": 21.60404,
+      "sxor3_output": 186.404676,
+      "sxor3_precharge": 417.65583,
+      "sxor_assist": 120.052588,
+      "sxor_bias": 0.000635,
+      "sxor_output": 24.328241,
+      "sxor_precharge": 39.81699
+    },
+    "spines": 1,
+    "terminals": {
+      "sbuf": 7,
+      "smaj": 1,
+      "sxor3": 1
+    }
+  },
+  {
+    "counts": {
+      "branch": 2,
+      "leaf": 4,
+      "sand": 4,
+      "spine": 12,
+      "surf_rx": 12,
+      "surf_tap_240": 2,
+      "surf_tx2": 8,
+      "sxor": 8
+    },
+    "deck_sha256": "7de8ed7e5a834f999bc1c06319e72838c549baa4714dfa912a061618ad70f41c",
+    "energy_pj": 31.623935,
+    "graph_sha256": "273a0f8fce9a00abe426f0504cebf38b6f71c622773d0d8d47ef0fa4bf68833f",
+    "includes_sha256": {
+      "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+      "folded.spice": "1775ebd72741190dd66b76627392135cc26a7ad4d0b3f2afffd9370d07f1c982",
+      "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+      "narrow.spice": "75cb1775b356797a1949e094899e5c435e9e19a455c7a9b64432d70a6766724b"
+    },
+    "launches": 6,
+    "min_margin_ps": 294.5,
+    "ngspice": "ngspice-45.2",
+    "only": [
+      "surf_tx2"
+    ],
+    "probes_sha256": "5581b4a2ee693be6e43bd3fb79bc7fbea8758a385cb869a27ffde818e8f4d970",
+    "sensor_fj": {
+      "branch": 227.278944,
+      "leaf": 621.604833,
+      "sand_assist": 583.927494,
+      "sand_bias": -0.004191,
+      "sand_output": 123.673703,
+      "sand_precharge": 119.438582,
+      "spine": 283.869657,
+      "surf_rx": 506.109974,
+      "surf_tap_240": 212.54942,
+      "surf_tx2": 1044.545729,
+      "sxor_assist": 935.755286,
+      "sxor_bias": 0.025137,
+      "sxor_output": 279.410356,
+      "sxor_precharge": 332.470831
+    },
+    "spines": 1,
+    "terminals": {
+      "sand": 4,
+      "sxor": 8
+    }
+  }
+]

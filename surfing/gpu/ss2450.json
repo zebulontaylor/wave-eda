@@ -1,0 +1,392 @@
+{
+  "word_seed": "0xd1b54a32d192ed03",
+  "warmup_ms": 230.02174500015826,
+  "batches": {
+    "ss2450_dot4_ss": {
+      "name": "dot4",
+      "corner": "ss",
+      "period_ps": 2450,
+      "launches_per_case": 10240,
+      "cases": [
+        "assisted"
+      ],
+      "passed": [
+        "assisted"
+      ],
+      "fired": 3901440,
+      "bit_checks": 102400,
+      "good": 10240,
+      "first_failures": {},
+      "input_sha256": {
+        "graph": "2c53ba1a3246864c2a2066ba6a53285581fcf9c8a0869833b7c6ac02a558665c",
+        "cells": "caa9c5e97cd48b7eadcdb0a7b440ecd5c8544bdc6e665a89ac810fa5cadf5d31",
+        "timing": "e4e7f6d51c22e7095280ccdf64116197417d199d278569a583ab9be18eead0a8",
+        "words": "6d1efbac43521400026533b7b6baeff6092e5b4094f35806f43753a704855436",
+        "expected": "6aeece7320ed391ebf6485f2684c6ad9bcb3631ebb28d335d85f52ac80e62e22"
+      },
+      "cpu_sha256": {
+        "waveforms": "e03dd53adf9cddbabb2ea79f2063ba93d23bf63613b28ffec3adb86840f8dff9",
+        "trace": "50067256d0c260365729ab49c2b121ca340e2aa0c9c0e5015a70e9fa758181eb",
+        "valid": "025c872f8188e157dc5a4263cbec53f7f4ba0c28541f2a3751428a77a4b6d0e1",
+        "reports": "1a02552e16e676b712874eb1117af6bed4b635be1d87bee45f2a764531208c76"
+      },
+      "gpu_sha256": {
+        "waveforms": "e03dd53adf9cddbabb2ea79f2063ba93d23bf63613b28ffec3adb86840f8dff9",
+        "trace": "50067256d0c260365729ab49c2b121ca340e2aa0c9c0e5015a70e9fa758181eb",
+        "valid": "025c872f8188e157dc5a4263cbec53f7f4ba0c28541f2a3751428a77a4b6d0e1",
+        "reports": "1a02552e16e676b712874eb1117af6bed4b635be1d87bee45f2a764531208c76"
+      },
+      "setup_ms": 52.16181100058748,
+      "cpu": {
+        "pack_ms": 245.00668800010317,
+        "solve_ms": 362.60927800049103,
+        "solve_process_ms": 222.52872700000003,
+        "unpack_hash_ms": 31.62265999981173,
+        "wall_ms": 639.2386260004059
+      },
+      "gpu": {
+        "h2d_ms": 2.995067,
+        "kernel_ms": 6.565887928009033,
+        "kernel_wall_ms": 6.580078,
+        "d2h_ms": 1.03138,
+        "merge_ms": 0.193432,
+        "allocated": 49676144,
+        "uploaded": 12991200,
+        "downloaded": 5227364,
+        "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "pack_ms": 133.87792800040188,
+        "solve_ms": 13.191705999815895,
+        "solve_process_ms": 11.795171999999909,
+        "unpack_hash_ms": 19.2639329998201,
+        "wall_ms": 166.33356700003787
+      },
+      "measurements": {
+        "graph_sha256": "2c53ba1a3246864c2a2066ba6a53285581fcf9c8a0869833b7c6ac02a558665c",
+        "cells_sha256": "caa9c5e97cd48b7eadcdb0a7b440ecd5c8544bdc6e665a89ac810fa5cadf5d31",
+        "timing_file_sha256": "86c12b1ab9aacc30a7b797098e69962ce692df9c786228fe33c3a83f7e450bcc",
+        "io_file_sha256": "ab5b0c7322e9f3360722a489aede71ab1d6d17832da562812b1ac076738e0df4",
+        "tx_file_sha256": "1c5d5f9e5f2203a8c8dd33736f0dc817db554f9eb7ecbafd6c1f7c8edb0b3560",
+        "tx_period_ps": 2450,
+        "tx_pairs": 2,
+        "tx_delay_ps": 254.697,
+        "tx_width_ps": 737.754,
+        "profile": "fanout/1.15",
+        "timing_table": "fanout_ss_2450_1_15",
+        "transmitter_table": "ss2450",
+        "tx_deck_sha256": "d7a2faf83be06597a14e494c42206f2e372c05b0779027719bdc388afeb528ec",
+        "timing_deck_sha256": "28d52f8f27da18b267e2dd49232db25d67627a7a4a0bd804d0d0cd922c77eae1"
+      },
+      "margins_ps": {
+        "assisted": {
+          "separation": 1649.9076505675912,
+          "overlap": 106.02666842006147,
+          "recovery": 970.1630552709103,
+          "output_gap": 1681.2391091696918,
+          "phase": 1088.0173160531822,
+          "rx_width": 42.30200949189009,
+          "rx_gap": 1511.1342439372092,
+          "setup": 240.65378129296005,
+          "hold": 1663.4755140133202,
+          "input_width": 200.4965546835581
+        }
+      },
+      "errors": {
+        "assisted": {}
+      }
+    },
+    "ss2450_dot4_ss_pairs": {
+      "name": "dot4",
+      "corner": "ss",
+      "period_ps": 2450,
+      "launches_per_case": 324,
+      "cases": [
+        "assisted"
+      ],
+      "passed": [
+        "assisted"
+      ],
+      "fired": 123444,
+      "bit_checks": 3240,
+      "good": 324,
+      "first_failures": {},
+      "input_sha256": {
+        "graph": "2c53ba1a3246864c2a2066ba6a53285581fcf9c8a0869833b7c6ac02a558665c",
+        "cells": "caa9c5e97cd48b7eadcdb0a7b440ecd5c8544bdc6e665a89ac810fa5cadf5d31",
+        "timing": "e4e7f6d51c22e7095280ccdf64116197417d199d278569a583ab9be18eead0a8",
+        "words": "8f0a39451622271bc4a8534d5dca934449920e76da546667a2241eeec1d40dcb",
+        "expected": "0fff4363ce6474d405f86b08b5494c8f6bab567e94b8c3a687802f9452bb779a"
+      },
+      "cpu_sha256": {
+        "waveforms": "4b5aa0701199b260a425a328547e4d6f3790bcf1d0fb5e028a479793725891e3",
+        "trace": "c75a62bb4381f338258c16dacd6379eec460d896b6c25ed0faf2149188acf191",
+        "valid": "b7e6e4946b6dcd09e1aba98002ebbe35ff99f7e4d9fc518297bb1244a08b1f4f",
+        "reports": "2f93855983e25ac65e9d02ae3d84e9a6bedde27a7bc2d1054b9914561d114e3c"
+      },
+      "gpu_sha256": {
+        "waveforms": "4b5aa0701199b260a425a328547e4d6f3790bcf1d0fb5e028a479793725891e3",
+        "trace": "c75a62bb4381f338258c16dacd6379eec460d896b6c25ed0faf2149188acf191",
+        "valid": "b7e6e4946b6dcd09e1aba98002ebbe35ff99f7e4d9fc518297bb1244a08b1f4f",
+        "reports": "2f93855983e25ac65e9d02ae3d84e9a6bedde27a7bc2d1054b9914561d114e3c"
+      },
+      "setup_ms": 1049.5797899993704,
+      "cpu": {
+        "pack_ms": 10.519492999264912,
+        "solve_ms": 6.309722000878537,
+        "solve_process_ms": 5.7286039999999705,
+        "unpack_hash_ms": 1.6651879996061325,
+        "wall_ms": 18.494402999749582
+      },
+      "gpu": {
+        "h2d_ms": 0.287418,
+        "kernel_ms": 0.4505600035190582,
+        "kernel_wall_ms": 0.460913,
+        "d2h_ms": 0.097492,
+        "merge_ms": 0.016381,
+        "allocated": 1662368,
+        "uploaded": 457376,
+        "downloaded": 209364,
+        "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "pack_ms": 12.253588999556086,
+        "solve_ms": 1.61230899993825,
+        "solve_process_ms": 1.5924869999999203,
+        "unpack_hash_ms": 0.6737710000379593,
+        "wall_ms": 14.539668999532296
+      },
+      "measurements": {
+        "graph_sha256": "2c53ba1a3246864c2a2066ba6a53285581fcf9c8a0869833b7c6ac02a558665c",
+        "cells_sha256": "caa9c5e97cd48b7eadcdb0a7b440ecd5c8544bdc6e665a89ac810fa5cadf5d31",
+        "timing_file_sha256": "86c12b1ab9aacc30a7b797098e69962ce692df9c786228fe33c3a83f7e450bcc",
+        "io_file_sha256": "ab5b0c7322e9f3360722a489aede71ab1d6d17832da562812b1ac076738e0df4",
+        "tx_file_sha256": "1c5d5f9e5f2203a8c8dd33736f0dc817db554f9eb7ecbafd6c1f7c8edb0b3560",
+        "tx_period_ps": 2450,
+        "tx_pairs": 2,
+        "tx_delay_ps": 254.697,
+        "tx_width_ps": 737.754,
+        "profile": "fanout/1.15",
+        "timing_table": "fanout_ss_2450_1_15",
+        "transmitter_table": "ss2450",
+        "tx_deck_sha256": "d7a2faf83be06597a14e494c42206f2e372c05b0779027719bdc388afeb528ec",
+        "timing_deck_sha256": "28d52f8f27da18b267e2dd49232db25d67627a7a4a0bd804d0d0cd922c77eae1",
+        "coverage": {
+          "launches": 324,
+          "cells": 381,
+          "incomplete_cells": 0,
+          "covered": 6972,
+          "total": 6972
+        }
+      },
+      "margins_ps": {
+        "assisted": {
+          "separation": 1658.5501813184237,
+          "overlap": 130.09826218546368,
+          "recovery": 979.1151722168433,
+          "output_gap": 1693.3033825352322,
+          "phase": 1088.0131782711687,
+          "rx_width": 42.30200949189009,
+          "rx_gap": 1541.1122884459037,
+          "setup": 256.421723061183,
+          "hold": 1663.4755140156485,
+          "input_width": 200.4965546835902
+        }
+      },
+      "errors": {
+        "assisted": {}
+      }
+    },
+    "ss2450_tile_ss": {
+      "name": "tile",
+      "corner": "ss",
+      "period_ps": 2450,
+      "launches_per_case": 10240,
+      "cases": [
+        "assisted"
+      ],
+      "passed": [
+        "assisted"
+      ],
+      "fired": 15605760,
+      "bit_checks": 409600,
+      "good": 10240,
+      "first_failures": {},
+      "input_sha256": {
+        "graph": "12a2879446b6c22079a0afbb55c06bd7cfe235b7216236ee8c66226348bf9c9f",
+        "cells": "caa9c5e97cd48b7eadcdb0a7b440ecd5c8544bdc6e665a89ac810fa5cadf5d31",
+        "timing": "98205544578e8ad223def0d0d1a0080fecdd59d44c57e2a4d68c6b8d3aa8a7d8",
+        "words": "e42ade11effaabcd5ecaca776e62e325c15065f9379ac97c9385a9a491aac28f",
+        "expected": "7c861ab778af6301e5dc099c4c61c3bfb32b4f544dff197b5f9b413b8a84072e"
+      },
+      "cpu_sha256": {
+        "waveforms": "4b2ba1cc8aa58d8f1e7e2b6a80c864fd76d9f440ee114668652de5bbe780df84",
+        "trace": "9b29e26116cb53989ea1a4c7e023650c45534c1bce7ed68b311d8aaf16d25e62",
+        "valid": "ca2446c773e283964eae6a3deb70a77d3b436996d58b355f7f3e92f184347e73",
+        "reports": "4307e4e8423828526ba3c654a3e6c7b57c4bf0f6cc3c7d3ffc767bce7ccd6828"
+      },
+      "gpu_sha256": {
+        "waveforms": "4b2ba1cc8aa58d8f1e7e2b6a80c864fd76d9f440ee114668652de5bbe780df84",
+        "trace": "9b29e26116cb53989ea1a4c7e023650c45534c1bce7ed68b311d8aaf16d25e62",
+        "valid": "ca2446c773e283964eae6a3deb70a77d3b436996d58b355f7f3e92f184347e73",
+        "reports": "4307e4e8423828526ba3c654a3e6c7b57c4bf0f6cc3c7d3ffc767bce7ccd6828"
+      },
+      "setup_ms": 70.3940520006654,
+      "cpu": {
+        "pack_ms": 346.46536499985814,
+        "solve_ms": 1493.5507130003316,
+        "solve_process_ms": 872.1715419999998,
+        "unpack_hash_ms": 104.45524699935049,
+        "wall_ms": 1944.4713249995402
+      },
+      "gpu": {
+        "h2d_ms": 6.732132,
+        "kernel_ms": 27.620351791381836,
+        "kernel_wall_ms": 27.653469,
+        "d2h_ms": 4.561289,
+        "merge_ms": 0.984343,
+        "allocated": 190657840,
+        "uploaded": 44532624,
+        "downloaded": 20295044,
+        "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "pack_ms": 277.3700240004473,
+        "solve_ms": 42.18958199999179,
+        "solve_process_ms": 35.748893999999694,
+        "unpack_hash_ms": 116.37385999983962,
+        "wall_ms": 435.9334660002787
+      },
+      "measurements": {
+        "graph_sha256": "12a2879446b6c22079a0afbb55c06bd7cfe235b7216236ee8c66226348bf9c9f",
+        "cells_sha256": "caa9c5e97cd48b7eadcdb0a7b440ecd5c8544bdc6e665a89ac810fa5cadf5d31",
+        "timing_file_sha256": "86c12b1ab9aacc30a7b797098e69962ce692df9c786228fe33c3a83f7e450bcc",
+        "io_file_sha256": "ab5b0c7322e9f3360722a489aede71ab1d6d17832da562812b1ac076738e0df4",
+        "tx_file_sha256": "1c5d5f9e5f2203a8c8dd33736f0dc817db554f9eb7ecbafd6c1f7c8edb0b3560",
+        "tx_period_ps": 2450,
+        "tx_pairs": 4,
+        "tx_delay_ps": 307.9765,
+        "tx_width_ps": 806.5840000000001,
+        "profile": "fanout/1.15",
+        "timing_table": "fanout_ss_2450_1_15",
+        "transmitter_table": "ss2450",
+        "tx_deck_sha256": "f40ca5d03f9e4df890594697a63f9237c3d95e92d6c2fcefcedd61b96bbcce30",
+        "timing_deck_sha256": "28d52f8f27da18b267e2dd49232db25d67627a7a4a0bd804d0d0cd922c77eae1"
+      },
+      "margins_ps": {
+        "assisted": {
+          "separation": 1641.5985707773361,
+          "overlap": 99.29911889135838,
+          "recovery": 958.2182566747069,
+          "output_gap": 1674.3324080742896,
+          "phase": 1090.9117347442962,
+          "rx_width": 42.3020015903586,
+          "rx_gap": 1492.9779774602503,
+          "setup": 223.54012845642865,
+          "hold": 1666.0670471149497,
+          "input_width": 199.9131201219821
+        }
+      },
+      "errors": {
+        "assisted": {}
+      }
+    },
+    "ss2450_tile_ss_pairs": {
+      "name": "tile",
+      "corner": "ss",
+      "period_ps": 2450,
+      "launches_per_case": 324,
+      "cases": [
+        "assisted"
+      ],
+      "passed": [
+        "assisted"
+      ],
+      "fired": 493776,
+      "bit_checks": 12960,
+      "good": 324,
+      "first_failures": {},
+      "input_sha256": {
+        "graph": "12a2879446b6c22079a0afbb55c06bd7cfe235b7216236ee8c66226348bf9c9f",
+        "cells": "caa9c5e97cd48b7eadcdb0a7b440ecd5c8544bdc6e665a89ac810fa5cadf5d31",
+        "timing": "98205544578e8ad223def0d0d1a0080fecdd59d44c57e2a4d68c6b8d3aa8a7d8",
+        "words": "424b52b309f300eb742c69bca7fff8fbb2fa84e19063949e5eab641f6adc97ee",
+        "expected": "726563b30c7bf8ab407b6d307e718640524c12850128ebd18ef46aee41d97e8f"
+      },
+      "cpu_sha256": {
+        "waveforms": "8d6ac0e54cc85a5570022509e897dc4c4946c04b873265e0eb04d99dec57fd39",
+        "trace": "68e1bbd9db52ba54292c0a616e0c3ba28e1e63c8e3f1f2c4c988c27cfae43d5b",
+        "valid": "64008eabb263a81c221c9bffce4c3f634c48c9fc58875a6e6551c6c7f4122bd1",
+        "reports": "7968efa889a43a552373ec15e911c798269b12a75302a2b4d0bfc9ec548b630f"
+      },
+      "gpu_sha256": {
+        "waveforms": "8d6ac0e54cc85a5570022509e897dc4c4946c04b873265e0eb04d99dec57fd39",
+        "trace": "68e1bbd9db52ba54292c0a616e0c3ba28e1e63c8e3f1f2c4c988c27cfae43d5b",
+        "valid": "64008eabb263a81c221c9bffce4c3f634c48c9fc58875a6e6551c6c7f4122bd1",
+        "reports": "7968efa889a43a552373ec15e911c798269b12a75302a2b4d0bfc9ec548b630f"
+      },
+      "setup_ms": 58.341218999885314,
+      "cpu": {
+        "pack_ms": 21.92582699990453,
+        "solve_ms": 37.84258299947396,
+        "solve_process_ms": 25.456774999999876,
+        "unpack_hash_ms": 4.761083000630606,
+        "wall_ms": 64.5294930000091
+      },
+      "gpu": {
+        "h2d_ms": 0.439613,
+        "kernel_ms": 1.2184959650039673,
+        "kernel_wall_ms": 3.330806,
+        "d2h_ms": 0.24028,
+        "merge_ms": 0.03731,
+        "allocated": 6337216,
+        "uploaded": 1536848,
+        "downloaded": 818004,
+        "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "pack_ms": 42.617572999915865,
+        "solve_ms": 4.746104999867384,
+        "solve_process_ms": 1.7159499999999106,
+        "unpack_hash_ms": 1.8420589995002956,
+        "wall_ms": 49.205736999283545
+      },
+      "measurements": {
+        "graph_sha256": "12a2879446b6c22079a0afbb55c06bd7cfe235b7216236ee8c66226348bf9c9f",
+        "cells_sha256": "caa9c5e97cd48b7eadcdb0a7b440ecd5c8544bdc6e665a89ac810fa5cadf5d31",
+        "timing_file_sha256": "86c12b1ab9aacc30a7b797098e69962ce692df9c786228fe33c3a83f7e450bcc",
+        "io_file_sha256": "ab5b0c7322e9f3360722a489aede71ab1d6d17832da562812b1ac076738e0df4",
+        "tx_file_sha256": "1c5d5f9e5f2203a8c8dd33736f0dc817db554f9eb7ecbafd6c1f7c8edb0b3560",
+        "tx_period_ps": 2450,
+        "tx_pairs": 4,
+        "tx_delay_ps": 307.9765,
+        "tx_width_ps": 806.5840000000001,
+        "profile": "fanout/1.15",
+        "timing_table": "fanout_ss_2450_1_15",
+        "transmitter_table": "ss2450",
+        "tx_deck_sha256": "f40ca5d03f9e4df890594697a63f9237c3d95e92d6c2fcefcedd61b96bbcce30",
+        "timing_deck_sha256": "28d52f8f27da18b267e2dd49232db25d67627a7a4a0bd804d0d0cd922c77eae1",
+        "coverage": {
+          "launches": 324,
+          "cells": 1524,
+          "incomplete_cells": 0,
+          "covered": 27888,
+          "total": 27888
+        }
+      },
+      "margins_ps": {
+        "assisted": {
+          "separation": 1643.4159999999683,
+          "overlap": 120.73240092687774,
+          "recovery": 969.5098235500045,
+          "output_gap": 1686.0966939533828,
+          "phase": 1090.9076646411,
+          "rx_width": 42.30205045904421,
+          "rx_gap": 1532.0837544553215,
+          "setup": 243.57013274217024,
+          "hold": 1666.0670471150079,
+          "input_width": 199.9131201220564
+        }
+      },
+      "errors": {
+        "assisted": {}
+      }
+    }
+  },
+  "host": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics",
+  "python": "3.10.13",
+  "nvcc": "Build cuda_13.0.r13.0/compiler.36424714_0",
+  "compiler": "g++ (GCC) 14.4.1 20260724 (Red Hat 14.4.1-5)"
+}

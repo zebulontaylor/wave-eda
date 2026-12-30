@@ -1,0 +1,80 @@
+{
+  "trim520": {
+    "case": "trim520",
+    "period_ps": 520,
+    "launches": 8,
+    "probe_sha256": "3bb48bb7606a2a1954bf980086b547ce49a14812d6fef6b88e18f46f0acd5eac",
+    "edges_fs_sha256": "a8f41ba2063aec284b3eb5adca15d1250ea1a671d42c25d445b01c7168832264",
+    "assist_fs_sha256": "7f5266bd077485e5afbb27cbd49ae7690586c04bb89a8cafb7896334a4897ffe",
+    "q_ps": [
+      1490.892,
+      1559.571
+    ],
+    "q_guard": {
+      "1510": false
+    },
+    "warnings": 0,
+    "least_assist": {
+      "gate": 1055,
+      "launch": 2,
+      "margin_ps": 35.406
+    },
+    "selected": {
+      "setup": {
+        "gate": 1219,
+        "launch": 2,
+        "rise_ps": 1293.396,
+        "width_ps": 172.194,
+        "assist_margin_ps": 49.366
+      },
+      "hold": {
+        "gate": 1188,
+        "launch": 5,
+        "rise_ps": 923.301,
+        "width_ps": 364.252,
+        "assist_margin_ps": 242.622
+      }
+    },
+    "plan_sha256": "b23cf26f0a17228910d39b209d0e0e53a909866ff9642a7f171a642789d610db"
+  },
+  "tail480": {
+    "case": "tail480",
+    "period_ps": 480,
+    "launches": 8,
+    "probe_sha256": "fa8c6051fb34a357093bfcabff9555bce0d78b11b069f9b50fe860ed99ef2a38",
+    "edges_fs_sha256": "3fe6683a3f9040013f1941be541993846f334527ccf838f0dcc1c0255fa00fa6",
+    "assist_fs_sha256": "a261dc61c09ed0ea83d29f24b6296771d6b83df45400cfa1e5b2e74445e57147",
+    "q_ps": [
+      1492.502,
+      1585.812
+    ],
+    "q_guard": {
+      "1500": false,
+      "1538": true,
+      "1540": true
+    },
+    "warnings": 0,
+    "least_assist": {
+      "gate": 1055,
+      "launch": 2,
+      "margin_ps": 21.77
+    },
+    "selected": {
+      "setup": {
+        "gate": 1231,
+        "launch": 2,
+        "rise_ps": 1295.006,
+        "width_ps": 162.121,
+        "assist_margin_ps": 39.624
+      },
+      "hold": {
+        "gate": 1179,
+        "launch": 5,
+        "rise_ps": 979.232,
+        "width_ps": 292.739,
+        "assist_margin_ps": 168.205
+      }
+    },
+    "plan_sha256": "120813f78b7524224cd0dfd8b740708e8eb1a7281caf7bbf79e25aef5eb3bca4"
+  }
+}

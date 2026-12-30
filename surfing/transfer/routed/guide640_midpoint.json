@@ -1,0 +1,25 @@
+{
+  "samples_sha256": "554edde10908a9aa7cf28d41f2958d815183330ab2883a89eaf4aeb70958c98e",
+  "predicted_guard": false,
+  "capture": {
+    "reference": "guide640_coupled",
+    "center_ps": 1930,
+    "trials": [
+      {
+        "delay_ps": 1910,
+        "bad_bits": 1,
+        "failure": "q18 wrong at read 2, 3390 ps"
+      },
+      {
+        "delay_ps": 1930,
+        "bad_bits": 0
+      },
+      {
+        "delay_ps": 1950,
+        "bad_bits": 0
+      }
+    ],
+    "bits_per_trial": 360,
+    "inside": false
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "graph_sha256": "e1c0ec23f433c0b30144e6be85f18f3940b6b607129824ca0a21b54cf8a17ed1",
+  "source": "ngspice TT estimated 4600 ps, phase -255 ps, electrical pass. Median data and projected assist, samples 587ebbdcdb5f6dfa.",
+  "period_ps": 4600,
+  "latency": 1,
+  "input_ps": 211,
+  "tx_ps": [
+    509,
+    783
+  ],
+  "receiver_ps": 2135,
+  "levels": [
+    {
+      "assist_ps": [
+        558,
+        882
+      ],
+      "pulse_ps": [
+        564,
+        990
+      ]
+    },
+    {
+      "assist_ps": [
+        637,
+        976
+      ],
+      "pulse_ps": [
+        638,
+        1084
+      ]
+    },
+    {
+      "assist_ps": [
+        714,
+        1061
+      ],
+      "pulse_ps": [
+        715,
+        1170
+      ]
+    },
+    {
+      "assist_ps": [
+        794,
+        1147
+      ],
+      "pulse_ps": [
+        795,
+        1257
+      ]
+    },
+    {
+      "assist_ps": [
+        886,
+        1255
+      ],
+      "pulse_ps": [
+        887,
+        1367
+      ]
+    },
+    {
+      "assist_ps": [
+        988,
+        1341
+      ],
+      "pulse_ps": [
+        989,
+        1461
+      ]
+    },
+    {
+      "assist_ps": [
+        1088,
+        1428
+      ],
+      "pulse_ps": [
+        1089,
+        1541
+      ]
+    },
+    {
+      "assist_ps": [
+        1169,
+        1514
+      ],
+      "pulse_ps": [
+        1170,
+        1625
+      ]
+    },
+    {
+      "assist_ps": [
+        1250,
+        1601
+      ],
+      "pulse_ps": [
+        1251,
+        1712
+      ]
+    },
+    {
+      "assist_ps": [
+        1336,
+        1688
+      ],
+      "pulse_ps": [
+        1337,
+        1798
+      ]
+    },
+    {
+      "assist_ps": [
+        1420,
+        1775
+      ],
+      "pulse_ps": [
+        1421,
+        1886
+      ]
+    },
+    {
+      "assist_ps": [
+        1498,
+        1863
+      ],
+      "pulse_ps": [
+        1499,
+        1973
+      ]
+    },
+    {
+      "assist_ps": [
+        1595,
+        1929
+      ],
+      "pulse_ps": [
+        1596,
+        2056
+      ]
+    },
+    {
+      "assist_ps": [
+        1753,
+        1993
+      ],
+      "pulse_ps": [
+        1776,
+        2128
+      ]
+    },
+    {
+      "assist_ps": [
+        1840,
+        2080
+      ],
+      "pulse_ps": [
+        1880,
+        2204
+      ]
+    }
+  ]
+}

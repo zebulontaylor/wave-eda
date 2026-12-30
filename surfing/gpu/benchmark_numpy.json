@@ -1,0 +1,111 @@
+{
+  "batch": "ocv_tapered_tt",
+  "sha256": {
+    "waveforms": "ba2a8ec6cd7a35f8fd974c9bddf2e65137656476b383b7e765f987d75ce80ab1",
+    "trace": "65fadd1574d29230b5da8796492032c0a9c179f39876ba7311ad9f377cef9d5f",
+    "valid": "83922c82ebf1d7ddab2dce3a886476c9b639a5690bed60c3bd22615f3282749b",
+    "reports": "ac562fe5d9ad3ec4da0eb28100619b58013fde12a6ead46c0c77b27e2d76c2ef"
+  },
+  "samples": 43,
+  "launches": 512,
+  "numpy": "2.2.6",
+  "numpy_source": true,
+  "setup_ms": 2185.441055999945,
+  "warmup_ms": 1739.0082850006365,
+  "medians": {
+    "cpu": {
+      "pack_ms": 406.73561500079813,
+      "solve_ms": 4465.698173999954,
+      "solve_process_ms": 1751.838541,
+      "unpack_hash_ms": 93.69794800022646,
+      "wall_ms": 4933.728887000143
+    },
+    "gpu": {
+      "h2d_ms": 16.55389,
+      "kernel_ms": 80.92262268066406,
+      "kernel_wall_ms": 80.956155,
+      "d2h_ms": 36.362012,
+      "merge_ms": 5.976228,
+      "pack_ms": 179.93463899983908,
+      "solve_ms": 198.13972100018873,
+      "solve_process_ms": 112.95128599999948,
+      "unpack_hash_ms": 115.90283700024884,
+      "wall_ms": 441.1387600002854
+    }
+  },
+  "trials": {
+    "cpu": [
+      {
+        "pack_ms": 406.73561500079813,
+        "solve_ms": 4465.698173999954,
+        "solve_process_ms": 1751.838541,
+        "unpack_hash_ms": 61.295097999391146,
+        "wall_ms": 4933.728887000143
+      },
+      {
+        "pack_ms": 250.02015399968514,
+        "solve_ms": 4360.054280999975,
+        "solve_process_ms": 1754.4294260000006,
+        "unpack_hash_ms": 93.69794800022646,
+        "wall_ms": 4703.772382999887
+      },
+      {
+        "pack_ms": 427.78058300064004,
+        "solve_ms": 5442.583835999358,
+        "solve_process_ms": 1737.6609480000002,
+        "unpack_hash_ms": 117.98249100047542,
+        "wall_ms": 5988.346910000473
+      }
+    ],
+    "gpu": [
+      {
+        "h2d_ms": 17.15749,
+        "kernel_ms": 80.92262268066406,
+        "kernel_wall_ms": 80.937621,
+        "d2h_ms": 31.729249,
+        "merge_ms": 5.976228,
+        "allocated": 361706400,
+        "uploaded": 28768400,
+        "downloaded": 62360492,
+        "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "pack_ms": 127.09620199984784,
+        "solve_ms": 198.13972100018873,
+        "solve_process_ms": 90.8604240000006,
+        "unpack_hash_ms": 115.90283700024884,
+        "wall_ms": 441.1387600002854
+      },
+      {
+        "h2d_ms": 16.55389,
+        "kernel_ms": 80.8826904296875,
+        "kernel_wall_ms": 83.721522,
+        "d2h_ms": 82.321671,
+        "merge_ms": 8.641768,
+        "allocated": 361706400,
+        "uploaded": 28768400,
+        "downloaded": 62360492,
+        "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "pack_ms": 316.32360799994785,
+        "solve_ms": 265.4205240005467,
+        "solve_process_ms": 112.95128599999948,
+        "unpack_hash_ms": 144.83433900022646,
+        "wall_ms": 726.578471000721
+      },
+      {
+        "h2d_ms": 10.637624,
+        "kernel_ms": 80.932861328125,
+        "kernel_wall_ms": 80.956155,
+        "d2h_ms": 36.362012,
+        "merge_ms": 2.639221,
+        "allocated": 361706400,
+        "uploaded": 28768400,
+        "downloaded": 62360492,
+        "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "pack_ms": 179.93463899983908,
+        "solve_ms": 162.42809600043984,
+        "solve_process_ms": 118.7393580000009,
+        "unpack_hash_ms": 54.504675999851315,
+        "wall_ms": 396.86741100013023
+      }
+    ]
+  }
+}

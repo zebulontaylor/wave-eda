@@ -1,0 +1,21 @@
+{
+  "unseen": 2230667,
+  "pooled": {
+    "worst": {
+      "volts": 0.11008,
+      "gate": 332,
+      "pin": "t332",
+      "pulse_index": 5866
+    },
+    "warnings": 0
+  },
+  "conditional": {
+    "worst": {
+      "volts": 0.08428,
+      "gate": 574,
+      "pin": "n574",
+      "pulse_index": 18
+    },
+    "warnings": 0
+  }
+}

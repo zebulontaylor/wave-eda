@@ -1,0 +1,103 @@
+{
+  "compact_cut15": {
+    "tt": {
+      "period_ps": 3000,
+      "launches": 10000,
+      "setup_min_fs": 26694,
+      "hold_min_fs": 318383,
+      "sample_errors": 0,
+      "aperture_errors": 0,
+      "first_bad_launch": null,
+      "passed": true,
+      "cae": {
+        "changes": 231521,
+        "captures": 400000,
+        "sample_errors": 0,
+        "first_sample_error": null,
+        "trace_errors": 0,
+        "first_trace_error": null,
+        "sha256": "2d2c351378d33c93e37bfd04d6b193dc7d42dfeef2884423455ce155f3e63ddf"
+      }
+    },
+    "ff": {
+      "period_ps": 1900,
+      "launches": 10000,
+      "setup_min_fs": 28757,
+      "hold_min_fs": 195626,
+      "sample_errors": 0,
+      "aperture_errors": 0,
+      "first_bad_launch": null,
+      "passed": true,
+      "cae": {
+        "changes": 226319,
+        "captures": 400000,
+        "sample_errors": 0,
+        "first_sample_error": null,
+        "trace_errors": 0,
+        "first_trace_error": null,
+        "sha256": "569e11e2146350d5b6a308a6fa4dc4edc641f96d8f06aa8245bc5cb2b3f2274d"
+      }
+    },
+    "ss": {
+      "period_ps": 12800,
+      "launches": 10000,
+      "setup_min_fs": 28313,
+      "hold_min_fs": 1142463,
+      "sample_errors": 0,
+      "aperture_errors": 0,
+      "first_bad_launch": null,
+      "passed": true,
+      "cae": {
+        "changes": 223163,
+        "captures": 400000,
+        "sample_errors": 0,
+        "first_sample_error": null,
+        "trace_errors": 0,
+        "first_trace_error": null,
+        "sha256": "98d44a6c291ea3c8bbcff9ea21319fe1503a07936ab35b6e256c1b984644f07c"
+      }
+    }
+  },
+  "tile_cm2700": {
+    "tt": {
+      "period_ps": 2800,
+      "launches": 10000,
+      "setup_min_fs": 458953,
+      "hold_min_fs": 422711,
+      "sample_errors": 0,
+      "aperture_errors": 0,
+      "first_bad_launch": null,
+      "passed": true,
+      "cae": {
+        "changes": 276863,
+        "captures": 400000,
+        "sample_errors": 0,
+        "first_sample_error": null,
+        "trace_errors": 0,
+        "first_trace_error": null,
+        "sha256": "5612354d960005f70a23ab7121833de3c2a8cbaf73343625cb96241e44330f45"
+      }
+    }
+  },
+  "tile_cm3100": {
+    "ss": {
+      "period_ps": 12400,
+      "launches": 10000,
+      "setup_min_fs": 738569,
+      "hold_min_fs": 547217,
+      "sample_errors": 0,
+      "aperture_errors": 0,
+      "first_bad_launch": null,
+      "passed": true,
+      "cae": {
+        "changes": 246649,
+        "captures": 400000,
+        "sample_errors": 0,
+        "first_sample_error": null,
+        "trace_errors": 0,
+        "first_trace_error": null,
+        "sha256": "f27991e5f6f4accdacd4d52f56545e41a115cee0013409ed0206577dfa8d7692"
+      }
+    }
+  }
+}

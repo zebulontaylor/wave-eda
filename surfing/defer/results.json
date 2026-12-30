@@ -1,0 +1,103 @@
+{
+  "bias1400": {
+    "baseline_sites": 7945,
+    "before": 487,
+    "depth": 18,
+    "extra_driver_sites": 217,
+    "launches": 256,
+    "min_hold_ps": 82,
+    "net_sites": 350,
+    "outputs_sha256": "32010f3f5ecb036c0c1947075d68baf2f091894c0f75b414d2f8b226f5d99a52",
+    "period_ps": 1400,
+    "pulse_checks": 129024,
+    "remaining": 424,
+    "removed": 63,
+    "source_sha256": "0397a7a823b172c7829c1bed50b3889407e60b06d60adf48532e69386bee2a75",
+    "tx_per_level": {
+      "0": 41,
+      "9": 7
+    },
+    "width_ps": 270
+  },
+  "bias720": {
+    "baseline_sites": 7945,
+    "before": 487,
+    "depth": 18,
+    "extra_driver_sites": 120,
+    "launches": 256,
+    "min_hold_ps": 74,
+    "net_sites": 123,
+    "outputs_sha256": "32010f3f5ecb036c0c1947075d68baf2f091894c0f75b414d2f8b226f5d99a52",
+    "period_ps": 720,
+    "pulse_checks": 138240,
+    "remaining": 460,
+    "removed": 27,
+    "source_sha256": "0397a7a823b172c7829c1bed50b3889407e60b06d60adf48532e69386bee2a75",
+    "tx_per_level": {
+      "0": 39,
+      "3": 9
+    },
+    "width_ps": 270
+  },
+  "dot4": {
+    "baseline_sites": 4532,
+    "before": 257,
+    "depth": 11,
+    "extra_driver_sites": 0,
+    "launches": 256,
+    "min_hold_ps": 410,
+    "net_sites": 0,
+    "outputs_sha256": "1d9169922f19bcf1a5fb0bbc463cdd78c36c9aae2284da11f1d1334679e24afb",
+    "period_ps": 720,
+    "pulse_checks": 82176,
+    "remaining": 257,
+    "removed": 0,
+    "source_sha256": "ebcf7a07a19d445d97f817157c90ea435b3d6b5c3509787ab751a59c80bff1ae",
+    "tx_per_level": {
+      "0": 32
+    },
+    "width_ps": 270
+  },
+  "rf": {
+    "baseline_sites": 416681,
+    "before": 33233,
+    "depth": 57,
+    "early_write_rejected": true,
+    "extra_driver_sites": 8163,
+    "launches": 32,
+    "min_hold_ps": 24280,
+    "net_sites": 70677,
+    "outputs_sha256": "c4788887001326914a990f347795295e0500791ba9d671fc772c7d8675a1c9ab",
+    "period_ps": 40000,
+    "pulse_checks": 816864,
+    "remaining": 24473,
+    "removed": 8760,
+    "source_sha256": "41d81060d4022c41a51be6eef77abe18a896d74c94e385bfb788fcc8149caa18",
+    "tx_per_level": {
+      "0": 48,
+      "10": 387,
+      "6": 31,
+      "8": 588
+    },
+    "width_ps": 1400
+  },
+  "tiled": {
+    "baseline_sites": 18128,
+    "before": 1028,
+    "depth": 11,
+    "extra_driver_sites": 0,
+    "launches": 256,
+    "min_hold_ps": 410,
+    "net_sites": 0,
+    "outputs_sha256": "2696e43de38deec880e81889ffeea5d90cb370bb0e00c4b82dac9580f054f676",
+    "period_ps": 720,
+    "pulse_checks": 328704,
+    "remaining": 1028,
+    "removed": 0,
+    "source_sha256": "2d880f6ae3756bfedc2d2a7412953ace68dbc860db2f513396d4494675db5352",
+    "tx_per_level": {
+      "0": 128
+    },
+    "width_ps": 270
+  }
+}
